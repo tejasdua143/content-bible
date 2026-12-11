@@ -1,0 +1,161 @@
+{
+ "id": "i07-bollywood-songs",
+ "working_title": "Hollywood hides its songs. Bollywood is starting to hide something too.",
+ "lens": "Hollywood is still hiding its musicals (with the Bollywood lip-sync twist)",
+ "why_this_lens": "It carries both premise_check corrections inside one story: Hollywood never fully let go of songs, it hides them, and Bollywood kept songs as a money engine while dropping the on-screen singing hero. The 1930 signs and the 2023 trailers give a fresh, visual open that neither bible script uses.",
+ "length_sec": 58,
+ "word_count": 147,
+ "hooks": [
+  {
+   "type": "contrarian",
+   "vo": "Hollywood still makes musicals. It hides them in the trailer.",
+   "visual": "Creator to camera, phone in hand playing a muted Hollywood trailer; finger-to-lips gesture.",
+   "text_overlay": "Hollywood hides its musicals",
+   "bridge": "",
+   "why": "Breaks the common belief that Hollywood has no songs and promises a secret."
+  },
+  {
+   "type": "stat",
+   "vo": "One Indian film, 1932: 71 songs. Still a Guinness record.",
+   "visual": "Heavy '71' slams onto screen over a Parsi-theatre-style curtain texture; Guinness-style badge.",
+   "text_overlay": "1932: 71 songs, one film",
+   "bridge": "(insert before beat 1) Hollywood went the other way. Today it hides its songs in the trailer.",
+   "why": "An absurd number with a date nobody expects."
+  },
+  {
+   "type": "question",
+   "vo": "Why do Bollywood films have songs when Hollywood films don't?",
+   "visual": "Split screen: Singin' in the Rain lamppost swing (swloMVFALXw) vs Saiyaara title song frame (BSJa1UytM8w).",
+   "text_overlay": "Why songs only here?",
+   "bridge": "(insert before beat 1) Hollywood has songs. It hides them.",
+   "why": "It is the top question people search on this topic, word for word."
+  },
+  {
+   "type": "story",
+   "vo": "1930. Hollywood released over 100 musicals. Then it panicked.",
+   "visual": "Sepia 1930s marquee mock-up, counter ticking up to 100+, then freezing.",
+   "text_overlay": "1930: 100+ musicals",
+   "bridge": "(replaces beats 1 and 2) The next year it made 14, and theatres put up signs saying their film was not a musical. In 2023, Wonka's trailer still cut out the singing.",
+   "why": "Date plus a rise-and-fall cliffhanger in one breath."
+  },
+  {
+   "type": "visual",
+   "vo": "This is the Wonka trailer. Notice anyone singing?",
+   "visual": "Screen recording of the Wonka trailer on a phone, with a 'singing?' search box overlay scanning the frames.",
+   "text_overlay": "Spot the singing",
+   "bridge": "(replaces beat 1) That's on purpose. One trailer editor said studios 'believe people won't go see a musical.'",
+   "why": "Viewers watch closely to check, and the answer surprises them."
+  },
+  {
+   "type": "callout",
+   "vo": "If you skip the songs in Bollywood films, watch this.",
+   "visual": "Creator thumbing the skip button on a song sequence, then stopping and looking at camera.",
+   "text_overlay": "Song skippers, wait",
+   "bridge": "(insert before beat 1) Hollywood skips them too, in its trailers.",
+   "why": "Calls out the realism camp who think songs are a speed breaker; they stay to argue."
+  }
+ ],
+ "recommended_hook": 0,
+ "body": [
+  {
+   "t": "3-10s",
+   "vo": "In 2023, Wonka's trailer cut out the singing. One trailer editor said studios 'believe people won't go see a musical.'",
+   "visual": "Wonka trailer frames (short excerpt, credited) with a red 'MUTED' tag; quote card from The Ringer.",
+   "text_overlay": "'people won't go see a musical'"
+  },
+  {
+   "t": "10-18s",
+   "vo": "Hollywood did this in 1930 too. Over 100 musicals that year, 14 the next. Theatres put up signs: this film is not a musical.",
+   "visual": "Counter drops 100+ to 14; AI mock-up of a 1930s marquee sign reading 'NOT A MUSICAL' (labelled illustration).",
+   "text_overlay": "1930: 100+. 1931: 14."
+  },
+  {
+   "t": "18-26s",
+   "vo": "A 1948 court ruling broke up the studio system. Then Fox lost about 100 million dollars on three late-60s musical flops.",
+   "visual": "Singin' in the Rain lobby card, then Hello, Dolly! (1969) trailer frame with a red loss stamp.",
+   "text_overlay": "Fox flops: ~$100M lost"
+  },
+  {
+   "t": "26-36s",
+   "vo": "India took the other road. Alam Ara, our first talkie, had seven songs. A year later, Indrasabha had 71. Those songs came from Parsi theatre.",
+   "visual": "Original 1931 Alam Ara poster, then '71' card (Guinness; some count 72), then Ardeshir Irani recording Alam Ara photo.",
+   "text_overlay": "1931: 7 songs. 1932: 71."
+  },
+  {
+   "t": "36-44s",
+   "vo": "And songs pay. Rocky Aur Rani sold its music rights for 30 crore before release, one rupee in six of its cost.",
+   "visual": "Pie chart: ₹30 cr music slice of ₹178 cr total cost.",
+   "text_overlay": "₹30 cr of ₹178 cr"
+  },
+  {
+   "t": "44-54s",
+   "vo": "Now Bollywood hides something too: the hero singing on screen. Since about 2009, songs have moved into the background.",
+   "visual": "Emosanal Attyachaar from Dev D (fF9Mp9N8hBQ) as a background-song example, then a split card: lip-sync vs background.",
+   "text_overlay": "Lip-sync is fading"
+  },
+  {
+   "t": "54-58s",
+   "vo": "Do you want lip-sync songs back?",
+   "visual": "Creator to camera, holding two cards: 'Lip-sync' and 'Background'.",
+   "text_overlay": "Lip-sync: yes or no?"
+  }
+ ],
+ "full_vo": "Hollywood still makes musicals. It hides them in the trailer. In 2023, Wonka's trailer cut out the singing. One trailer editor said studios 'believe people won't go see a musical.' Hollywood did this in 1930 too. Over 100 musicals that year, 14 the next. Theatres put up signs: this film is not a musical. A 1948 court ruling broke up the studio system. Then Fox lost about 100 million dollars on three late-60s musical flops. India took the other road. Alam Ara, our first talkie, had seven songs. A year later, Indrasabha had 71. Those songs came from Parsi theatre. And songs pay. Rocky Aur Rani sold its music rights for 30 crore before release, one rupee in six of its cost. Now Bollywood hides something too: the hero singing on screen. Since about 2009, songs have moved into the background. Do you want lip-sync songs back?",
+ "cta": "Do you want lip-sync songs back?",
+ "caption": "Hollywood made 100+ musicals in 1930 and still hides them in trailers today. India started with songs in 1931 and never stopped selling them: Rocky Aur Rani's music rights alone fetched ₹30 crore before release. What's fading now is the hero singing on screen. Lip-sync wapas chahiye ya nahi? #Bollywood #BollywoodSongs #Hollywood #Musicals #IndianCinema #FilmHistory #AlamAra #FilmyFacts",
+ "fact_check": [
+  {
+   "claim": "Studios cut singing from trailers for Wonka, Mean Girls and The Color Purple (2023); former trailer editor: studios 'believe people won't go see a musical'.",
+   "source_url": "https://www.theringer.com/2023/12/15/movies/hollywood-hiding-musicals-wonka-the-color-purple-mean-girls-trailers",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Hollywood released 100+ musicals in 1930 and 14 in 1931; theatre managers put up signs saying their film was not a musical.",
+   "source_url": "https://musicals101.com/1930film.htm",
+   "confidence": "solid"
+  },
+  {
+   "claim": "1948 US v. Paramount ruling forced studios to split production from theatres, widely seen as the end of the studio system.",
+   "source_url": "https://constitutioncenter.org/blog/the-day-the-supreme-court-killed-hollywoods-studio-system/",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Fox's combined losses on Doctor Dolittle, Star! and Hello, Dolly! (1967-69) were about $100 million.",
+   "source_url": "https://movingimagesource.us/articles/one-through-the-heart-20110620",
+   "confidence": "estimate"
+  },
+  {
+   "claim": "Alam Ara (14 March 1931), India's first talkie, had 7 songs.",
+   "source_url": "https://en.wikipedia.org/wiki/Alam_Ara",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Indrasabha (1932) had 71 songs per Guinness; other sources count 69 or 72.",
+   "source_url": "https://www.guinnessworldrecords.com/world-records/76131-most-songs-in-a-film-musical",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Indian film songs grew out of Parsi theatre (song-filled since the 1850s; Indrasabha adapts the 1853 play Inder Sabha; Javed Akhtar credits Parsi theatre traditions).",
+   "source_url": "https://en.wikipedia.org/wiki/Parsi_theatre",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Rocky Aur Rani Kii Prem Kahaani (₹178 cr cost) sold music rights to Saregama for ₹30 cr before release (about 17%).",
+   "source_url": "https://www.bollywoodhungama.com/news/box-office-special-features/budgeted-rs-178-cr-rocky-aur-rani-kii-prem-kahaani-recovers-90-investment-sale-satellite-digital-music-rights",
+   "confidence": "reported"
+  },
+  {
+   "claim": "Songs receded into the background of Hindi films between 2009 and 2013.",
+   "source_url": "https://www.filmcompanion.in/features/indepth-stories/does-bollywood-have-a-song-shaped-problem",
+   "confidence": "reported"
+  }
+ ],
+ "shoot_notes": [
+  "Alam Ara (1931) is a lost film. Use the poster and the Irani photo only; any YouTube 'Alam Ara' clip is the 1973 remake.",
+  "Keep film and trailer clips under 5 seconds with commentary over them; never run a full song as background audio.",
+  "Put a small 'per Guinness, some count 72' footnote on the 71 card, and 'reported' on the ₹30 cr card.",
+  "The 1930 'not a musical' sign is a paraphrase of theatre signs, not a surviving image. Label the marquee mock-up as an illustration.",
+  "Bridges marked '(replaces ...)' swap out the named body beats; '(insert before beat 1)' adds one line and keeps beat 1 as written.",
+  "Posting day: check for any new record music-rights deal; if you add the Ramayana ₹75 cr, say 'reported' and 'refundable advance'."
+ ]
+}

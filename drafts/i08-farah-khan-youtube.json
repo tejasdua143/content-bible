@@ -1,0 +1,165 @@
+{
+ "id": "i08-farah-khan-youtube",
+ "working_title": "Farah Khan's cooking channel, in four ingredients",
+ "lens": "The format teardown",
+ "why_this_lens": "The title promises a 'why', and a four-ingredient breakdown answers it with sourced facts (home tours, Dilip, brands, volume) that the audience saves and shares. Both bible scripts already cover fees-vs-ownership and the headline fact-check, so this takes the untouched lens and opens on the corrected claim.",
+ "length_sec": 56,
+ "word_count": 146,
+ "hooks": [
+  {
+   "type": "contrarian",
+   "vo": "Farah Khan says one YouTube year out-earned any directing year.",
+   "visual": "Split screen: Farah Khan portrait from her director era (Dec 2014) vs a frame of her in the vlog kitchen with Dilip.",
+   "text_overlay": "Kitchen beat Bollywood?",
+   "bridge": "",
+   "why": "A hit-film director saying a cooking channel paid her more flips how viewers rank Bollywood money."
+  },
+  {
+   "type": "stat",
+   "vo": "Zero to 3.3 million subscribers. She started at 59.",
+   "visual": "Channel page screen recording with the subscriber count, then a Gold Play Button graphic.",
+   "text_overlay": "0 to 3.3M at 59",
+   "bridge": "(insert before beat 1) That's Farah Khan, and she says one YouTube year paid more than any directing year.",
+   "why": "Big number plus an age nobody expects on YouTube."
+  },
+  {
+   "type": "question",
+   "vo": "Why would a four-hit director start a cooking channel?",
+   "visual": "Clapperboard snaps shut, hard cut to a frying pan sizzling in her kitchen.",
+   "text_overlay": "Director to cooking channel?",
+   "bridge": "(insert before beat 1) Because she says one YouTube year paid more than any directing year.",
+   "why": "The career move looks like a step down, so viewers want the logic."
+  },
+  {
+   "type": "story",
+   "vo": "April 2024. No film since 2014. Farah starts cooking videos.",
+   "visual": "Date card 'APR 2024' over the 'Farah Khan in Dec 2014' photo, then a first-vlog style kitchen frame.",
+   "text_overlay": "Last film: 2014",
+   "bridge": "(insert before beat 1) Within two years, she says one YouTube year paid more than any directing year.",
+   "why": "A dated cold open with a clear before state; viewers stay to see the after."
+  },
+  {
+   "type": "visual",
+   "vo": "Meet Dilip. Farah Khan's cook, and her co-star.",
+   "visual": "Freeze frame on Dilip's deadpan face from the Kajol episode (HAH88mU5pJc), slow zoom.",
+   "text_overlay": "Meet Dilip",
+   "bridge": "(insert before beat 1) Farah says one year of their YouTube show paid more than any directing year.",
+   "why": "Dilip's face alone stops Indian scrollers; comments show many watch only for him."
+  },
+  {
+   "type": "callout",
+   "vo": "If you think YouTube ads make celebrities rich, watch this.",
+   "visual": "Creator to camera holding a phone showing a YouTube ad countdown, then swipes it away.",
+   "text_overlay": "Ads aren't the money",
+   "bridge": "(insert before beat 1) Farah Khan says one YouTube year paid more than any directing year.",
+   "why": "Challenges a belief aspiring creators hold, and beat 6 pays it off."
+  }
+ ],
+ "recommended_hook": 0,
+ "body": [
+  {
+   "t": "3-11s",
+   "vo": "Her words on Soha Ali Khan's podcast: 'In my entire career, maybe in a year, I've not made so much money.' She has never shared a number.",
+   "visual": "Podcast clip CwCqVSJzVcQ at about 9:11-9:30 with burned-in captions; highlighter on 'maybe in a year'.",
+   "text_overlay": "'...maybe in a year...'"
+  },
+  {
+   "t": "11-14s",
+   "vo": "Her channel runs on four ingredients.",
+   "visual": "Four empty spice-box slots appear on a kitchen counter graphic.",
+   "text_overlay": "4 ingredients"
+  },
+  {
+   "t": "14-21s",
+   "vo": "One: a star's house. Her top episodes, Ananya Birla's mansion and Arpita Khan's home, sit near 17 million views each.",
+   "visual": "Thumbnails of MUixmY4Ovic (Ananya Birla) and 0y0QBipTWF0 (Aayush Sharma and Arpita Khan) with view counters.",
+   "text_overlay": "1. Star homes: ~17M views"
+  },
+  {
+   "t": "21-30s",
+   "vo": "Two: Dilip, her cook. He started on 20,000 rupees a month. Now he's shot a Myntra ad with Shah Rukh Khan and has a manager.",
+   "visual": "Kitchen clip of Dilip, then a short excerpt of the Myntra EORS ad (PBvxeTRGTJE) with Shah Rukh Khan.",
+   "text_overlay": "2. Dilip: ₹20K to SRK ad"
+  },
+  {
+   "t": "30-37s",
+   "vo": "Three: brands. She says, 'Literally every episode is branded.' She also says brands pay more than the ads.",
+   "visual": "Podcast clip CwCqVSJzVcQ at about 43:15, then brand logos (Licious, Duolingo, OZiva) popping onto the counter.",
+   "text_overlay": "3. 'Every episode is branded'"
+  },
+  {
+   "t": "37-46s",
+   "vo": "Four: volume. Her four films took ten years. The channel posts about twice a week, 301 videos since April 2024.",
+   "visual": "Timeline: four film posters spaced across 2004-2014, then a dense grid of 301 vlog thumbnails filling the screen.",
+   "text_overlay": "4 films vs 301 videos"
+  },
+  {
+   "t": "46-56s",
+   "vo": "She still plans to direct again, with Shah Rukh. So who's the real star of that channel, Farah or Dilip?",
+   "visual": "Photo of Shah Rukh Khan, Farah Khan and Abhishek Bachchan; then creator to camera with two cards: 'Farah' and 'Dilip'.",
+   "text_overlay": "Farah or Dilip?"
+  }
+ ],
+ "full_vo": "Farah Khan says one YouTube year out-earned any directing year. Her words on Soha Ali Khan's podcast: 'In my entire career, maybe in a year, I've not made so much money.' She has never shared a number. Her channel runs on four ingredients. One: a star's house. Her top episodes, Ananya Birla's mansion and Arpita Khan's home, sit near 17 million views each. Two: Dilip, her cook. He started on 20,000 rupees a month. Now he's shot a Myntra ad with Shah Rukh Khan and has a manager. Three: brands. She says, 'Literally every episode is branded.' She also says brands pay more than the ads. Four: volume. Her four films took ten years. The channel posts about twice a week, 301 videos since April 2024. She still plans to direct again, with Shah Rukh. So who's the real star of that channel, Farah or Dilip?",
+ "cta": "Who's the real star of that channel, Farah or Dilip?",
+ "caption": "Farah Khan says one year of YouTube paid her more than any year of directing. She's never shared a figure, so ignore the viral rupee numbers. The channel runs on star homes, Dilip, brand deals and two uploads a week. Farah ya Dilip, asli star kaun? #FarahKhan #Dilip #FarahKhanVlogs #YouTubeIndia #CreatorEconomy #Bollywood #ContentCreator",
+ "fact_check": [
+  {
+   "claim": "On Soha Ali Khan's podcast (uploaded 21 Nov 2025) she said: 'in my entire career maybe in a year I've not made so much money even though I've directed so many films.' Safe reading: one YouTube year beat any year of directing.",
+   "source_url": "https://www.youtube.com/watch?v=CwCqVSJzVcQ",
+   "confidence": "solid"
+  },
+  {
+   "claim": "She has never disclosed a rupee figure for her YouTube or film income; all circulating numbers are third-party estimates.",
+   "source_url": "https://www.altbollywood.com/post/farah-khan-youtube-earnings-vs-happy-new-year",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Top episodes (Ananya Birla's mansion; Aayush Sharma and Arpita Khan's home) have about 17 million views each (Dec 2026).",
+   "source_url": "https://www.youtube.com/@FarahKhanK",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Dilip's first salary was ₹20,000 a month.",
+   "source_url": "https://www.bollywoodshaadis.com/articles/farah-khan-reveals-dilips-salary-68245",
+   "confidence": "reported"
+  },
+  {
+   "claim": "Dilip appeared in Myntra's EORS ad with Shah Rukh Khan and Kiara Advani (22 May 2025).",
+   "source_url": "https://www.afaqs.com/news/advertising/srk-chops-onions-kiara-plays-charades-in-myntra-end-of-reason-sale-ad-9186627",
+   "confidence": "solid"
+  },
+  {
+   "claim": "By August 2025 Dilip had a professional manager.",
+   "source_url": "https://www.exchange4media.com/advertising-news/myntra-amazon-more-farah-khans-cook-dilip-becomes-brand-favourite-now-has-a-manager-146255.html",
+   "confidence": "reported"
+  },
+  {
+   "claim": "'Literally every episode is branded'; Farah and Gautami both said brands pay more than AdSense.",
+   "source_url": "https://www.youtube.com/watch?v=CwCqVSJzVcQ",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Four directed films from Main Hoon Na (2004) to Happy New Year (2014).",
+   "source_url": "https://www.buzzincontent.com/news/farah-khan-reveals-she-made-more-money-on-youtube-in-a-year-than-from-all-her-hit-films-10806504",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Channel launched April 2024; 301 long-form videos as of 10 Dec 2026, about 2 a week; about 3.3M subscribers.",
+   "source_url": "https://www.youtube.com/@FarahKhanK",
+   "confidence": "solid"
+  },
+  {
+   "claim": "In Jan 2026 she said she plans to direct again by end-2026, only with Shah Rukh Khan.",
+   "source_url": "https://www.freepressjournal.in/entertainment/i-will-do-it-with-shah-rukh-khan-farah-khan-confirms-her-directorial-comeback",
+   "confidence": "reported"
+  }
+ ],
+ "shoot_notes": [
+  "Never say 'more than her entire career' or compare her income with the ₹700 crore box office. Use only her quote with 'maybe in a year'.",
+  "Keep every podcast, vlog and Myntra excerpt under 10 seconds, with your VO over it and the source credited on screen.",
+  "Present Dilip as co-star and earner. No jokes about his accent or background.",
+  "Posting day: re-check subscriber count, video count (301) and top-episode views on the channel page, and whether her comeback film has been announced or dated.",
+  "Bridges marked '(insert before beat 1)' add one line and keep beat 1 as written."
+ ]
+}

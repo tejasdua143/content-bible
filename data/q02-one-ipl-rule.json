@@ -1,0 +1,2213 @@
+{
+ "id": "q02-one-ipl-rule",
+ "tab": "Cricket - quick",
+ "title": "One IPL rule I'd change",
+ "one_liner": "The IPL changes its rules almost every season, so pick the one that is broken and say how you would fix it: the Impact Player rule is the obvious pick, but the overseas pay cap, the 74-game format and the dead-ball DRS quirk are sharper picks nobody else is making.",
+ "premise_check": {
+  "verdict": "holds",
+  "note": "The idea holds and the timing is good. As of 10 Dec 2026: (1) The Impact Player rule is locked in through IPL 2027 under the 2025-27 player regulations (announced 28 Sep 2024). BCCI asked franchises for feedback by 31 Aug 2026, but Crictracker (5 Nov 2026, citing Hindustan Times) reports it stays for 2027 because at least four teams said a late withdrawal would wreck their auction plans. No official written notice had gone out at that point, and one Yahoo report said the Governing Council deferred the call, so treat it as 'expected to stay', not 'confirmed'. (2) The IPL 2027 mini-auction is on 16 Dec 2026 in Goa, the last one before a mega auction ahead of 2028. That makes 2027 the last season of this rules cycle, so any change you argue for becomes a live 2028 debate. (3) Several rules in the brief have already changed: captain bans for slow over-rates were scrapped in 2025 (demerit points and fines now), the saliva ban was lifted for IPL 2025, a dew ball change exists, and 2026 added stricter DRS and dugout rules. (4) Dhoni, the face of the uncapped rule, sat out all of IPL 2026 with a calf strain and retired as a player on 17 Nov 2026 to become CSK mentor. So the 'uncapped for Dhoni' angle is now a closed story, good for a retrospective but not a live complaint. (5) BBL is launching a 'designated batter' rule in 2026-27, an Impact Player cousin, so the 'other leagues scrapped it' argument needs care: BBL scrapped X-Factor in 2022 but is now trying a new version."
+ },
+ "backstory": "The IPL is a league that rewrites itself. Since 2023 it has added a 12th player, brought back saliva, allowed a second ball for dew, dropped captain bans for slow over-rates, started gauging bats on the field, and capped what an overseas star can earn at a mini-auction. Every season there is a new rule to love or hate, which is why \"one rule I'd change\" works as an opinion reel. The creator has a big menu. The trick is picking one and defending it with numbers.\n\nThe obvious pick is the Impact Player rule. Introduced in IPL 2023, it lets each team swap one player from its XI for one of five named substitutes during the match. In practice teams bat with eight specialists and bowl with six bowlers. The scoring numbers have climbed every season since: the run rate went from 9.56 in 2024 to 9.62 in 2025 to 9.85 in the 2026 league stage, against 8.30 in 2008. There were 61 scores of 200-plus in the 2026 league stage (another count says 65) after 52 in 2025, and in the first nine seasons combined there were 57. Sixes passed 1,400 for the first time. Punjab Kings chased 265 against Delhi.\n\nThe criticism comes from the top of Indian cricket. Rohit Sharma said in April 2024 he was \"not a big fan\" and that it would hold back all-rounders like Washington Sundar and Shivam Dube. Virat Kohli agreed a month later: \"Not every team has a Bumrah or a Rashid Khan.\" Bumrah said it \"does not help the bowler too much because the batting line-up becomes deeper and deeper.\" Siraj asked the IPL to \"please remove this impact sub thing.\" Axar Patel, an all-rounder and a captain, said in March 2026: \"I don't like this rule as I am an all-rounder myself.\" Shubman Gill said it \"takes the skill out of the game.\" On the eve of the 2026 final, Sachin Tendulkar said \"the impact player needs to go away.\" At the 2026 captains' meeting a majority of the ten captains voiced reservations. The BCCI's answer, through IPL chairman Arun Dhumal in 2024: \"If an all-rounder wants to find a place, he has to raise the bar.\"\n\nThe data is less one-sided than the quotes. A Cricsheet analysis by Nihal Moidu (May 2026) finds that overs bowled by top-seven batters fell from 8.3 per match before the rule to 5.6 after, and genuine all-rounder seasons halved from 8.8% to 4.5%. Sundar went from 3 overs a game in 2022 to 0.6 in 2026. But a Wisden study (March 2025) points out that Dube barely bowled even before the rule, and that when the Syed Mushtaq Ali Trophy dropped the rule, scoring went up anyway (run rate 8.57 without it vs 8.09 with it). Flat pitches and short boundaries share the blame.\n\nThe rule is safe for 2027. The BCCI asked franchises for feedback by 31 August 2026, and Crictracker reported in November that it will stay because teams had already built squads around it. The mini-auction is on 16 December 2026 in Goa. A mega auction follows for 2028, and that is the real window for change.\n\nThe less obvious picks are where a creator can stand out. The overseas pay cap meant Cameron Green was bought for Rs 25.20 crore but paid Rs 18 crore, with Rs 7.20 crore going to the BCCI. The two-year ban for withdrawals did not stop Ben Duckett pulling out days before IPL 2026; Gavaskar said \"a two-year ban is obviously not working.\" Ten teams play only 74 league-and-playoff games, not the 94 of a full home-and-away season, and Lalit Modi says that costs Rs 2,400 crore. A dead-ball quirk cost Punjab a run even after DRS overturned an lbw, and R Ashwin wrote: \"this rule needs to change ASAP!\" Other leagues show the range: BBL scrapped its X-Factor sub and Bash Boost point in 2022 but kept the batter-called Power Surge, and is now trying a designated batter. SA20 gives a bonus point for winning big.",
+ "key_facts": [
+  {
+   "fact": "The Impact Player rule continues for the full 2025-2027 cycle under the IPL Player Regulations announced on 28 Sep 2024. The same regulations allow 6 retentions or RTMs (max 5 capped, max 2 uncapped), a Rs 120 crore auction purse for 2025, and a Rs 7.5 lakh per-match fee for every playing member including the Impact Player.",
+   "source": "IPLT20.com",
+   "url": "https://www.iplt20.com/news/4109/ipl-governing-council-announces-tata-ipl-player-regulations-2025-27",
+   "date": "2024-09"
+  },
+  {
+   "fact": "Total salary cap (purse plus performance pay plus match fees) rises from Rs 146 crore in 2025 to Rs 151 crore in 2026 and Rs 157 crore in 2027.",
+   "source": "IPLT20.com",
+   "url": "https://www.iplt20.com/news/4109/ipl-governing-council-announces-tata-ipl-player-regulations-2025-27",
+   "date": "2024-09"
+  },
+  {
+   "fact": "Any player picked at auction who becomes unavailable before the season is banned from the IPL and the auction for 2 seasons. A capped Indian becomes 'uncapped' if he has not played international cricket or held a central contract for five calendar years.",
+   "source": "IPLT20.com",
+   "url": "https://www.iplt20.com/news/4109/ipl-governing-council-announces-tata-ipl-player-regulations-2025-27",
+   "date": "2024-09"
+  },
+  {
+   "fact": "CSK retained MS Dhoni as an uncapped player for Rs 4 crore before IPL 2025, down from Rs 12 crore in 2022, after the uncapped clause was revived.",
+   "source": "ESPN",
+   "url": "https://www.espn.com/cricket/story/_/id/41502988/ipl-2025-rule-change-allows-csk-option-retaining-ms-dhoni-uncapped-player",
+   "date": "2024-09"
+  },
+  {
+   "fact": "Dhoni sat out the entire IPL 2026 season with a calf strain and was announced as CSK mentor on 17 Nov 2026, ending his IPL playing career. CSK finished eighth.",
+   "source": "Khaleej Times",
+   "url": "https://www.khaleejtimes.com/cricket/ipl-career-over-dhoni-unveiled-as-chennai-team-mentor",
+   "date": "2026-11"
+  },
+  {
+   "fact": "KKR bought Cameron Green for Rs 25.20 crore at the IPL 2026 mini-auction (16 Dec 2025, Abu Dhabi), but the overseas maximum-fee rule caps his pay at Rs 18 crore. The other Rs 7.20 crore goes to the BCCI, while KKR's purse is debited the full amount.",
+   "source": "Business Today",
+   "url": "https://www.businesstoday.in/latest/trends/photo/why-cameron-green-won-rs2520-crore-but-took-home-rs18-crore-506904-2025-12-16",
+   "date": "2025-12"
+  },
+  {
+   "fact": "At the IPL 2026 captains' meeting in Mumbai on 25 Mar 2026, a majority of the 10 captains expressed reservations about the Impact Player rule. BCCI said it stays until 2027.",
+   "source": "Free Press Journal (PTI)",
+   "url": "https://www.freepressjournal.in/sports/ipl-2026-captains-meet-no-change-in-impact-player-rule-until-2027-despite-axar-patel-criticism",
+   "date": "2026-03"
+  },
+  {
+   "fact": "BCCI asked all 10 franchises for their views on the Impact Player rule, plus umpiring and playing conditions, with a deadline of 31 Aug 2026.",
+   "source": "Republic World",
+   "url": "https://www.republicworld.com/cricket/bcci-seeks-franchise-feedback-to-decide-future-of-impact-player-rule-ahead-of-ipl-2027-report-2026-08-31-135935",
+   "date": "2026-08"
+  },
+  {
+   "fact": "Crictracker (5 Nov 2026, citing Hindustan Times) reports the Impact Player rule will stay for IPL 2027. An IPL official: 'At least four teams had informed IPL that withdrawal of the rule this late would hamper their strategy significantly.' No official written notice had gone to franchises yet.",
+   "source": "Crictracker",
+   "url": "https://www.crictracker.com/cricket-news/ipls-impact-player-rule-to-continue-into-the-2027-season-1786/",
+   "date": "2026-11"
+  },
+  {
+   "fact": "The IPL 2027 mini-auction is set for 16 Dec 2026 in Goa. It is the last mini-auction of the cycle, with a mega auction scheduled ahead of 2028.",
+   "source": "Business Today",
+   "url": "https://www.businesstoday.in/sports/ipl/story/ipl-2027-auction-mini-auction-set-for-december-16-in-goa-all-you-need-to-know-563837-2026-10-27",
+   "date": "2026-10"
+  },
+  {
+   "fact": "IPL 2026 league stage: run rate 9.85 (2025: 9.62, 2024: 9.56, 2008: 8.30); 61 scores of 200+ (2025: 52); 16 successful 200+ chases; average winning score 217; spinners' economy 9.26. Playoffs were still to come when counted.",
+   "source": "Ratopati",
+   "url": "http://english.ratopati.com/story/64229/high-scoring-ipl-2026-batsmens-reign-bowlers-plight",
+   "date": "2026-05"
+  },
+  {
+   "fact": "Punjab Kings' chase of 265/4 against Delhi Capitals in IPL 2026 is the largest successful chase in IPL history.",
+   "source": "Ratopati",
+   "url": "http://english.ratopati.com/story/64229/high-scoring-ipl-2026-batsmens-reign-bowlers-plight",
+   "date": "2026-05"
+  },
+  {
+   "fact": "In the first 20 matches of IPL 2026 the powerplay run rate was 10.44, up from 7.49 in 2022, and the gap between powerplay and death-over scoring shrank to about 0.5 runs an over.",
+   "source": "ESPN",
+   "url": "https://africa.espn.com/cricket/story/_/id/48474161/ipl-2026-run-fest-already-flying-fifties-sixy-powerplays-routine-200s",
+   "date": "2026-04"
+  },
+  {
+   "fact": "RCB won IPL 2026, beating Gujarat Titans by five wickets in the final at Ahmedabad on 31 May 2026 after GT made 155/8. Kohli made 75* off 42. It was RCB's second straight title.",
+   "source": "Outlook India",
+   "url": "https://www.outlookindia.com/sports/cricket/ipl-2026-season-wrap-rcb-vs-gt-champions-vaibhav-sooryavanshi",
+   "date": "2026-05"
+  },
+  {
+   "fact": "Cricsheet analysis: overs bowled by top-seven batters fell from 8.3 per match (2018-2022) to 5.6 in the Impact era (6.6 in 2023, 6.3 in 2024, 5.4 in 2025, 3.8 in partial 2026). Genuine all-rounder seasons fell from 8.8% to 4.5%. The same metric rose 1.50 overs in the BBL and stayed flat in the T20 Blast.",
+   "source": "Cricket Unpacked (Nihal Moidu, Substack)",
+   "url": "https://nihalmoidu.substack.com/p/the-almost-all-rounder",
+   "date": "2026-05"
+  },
+  {
+   "fact": "Wisden counter-view: Sundar lost only about three balls per IPL match after the rule, Dube barely bowled even before it, and SMAT scoring rose after the rule was dropped there (run rate 8.09 with Impact Player, 8.57 without).",
+   "source": "Wisden",
+   "url": "https://www.wisden.com/series/ipl-2025/cricket-news/ipl-2025-why-the-impact-player-is-not-really-a-villain-for-indias-all-rounders",
+   "date": "2025-03"
+  },
+  {
+   "fact": "BCCI lifted the saliva ban for IPL 2025 after a captains' meeting. The ICC ban still applies in international cricket.",
+   "source": "Sky Sports",
+   "url": "https://www.skysports.com/cricket/news/12123/13332452/indian-premier-league-2025-ban-on-applying-saliva-to-cricket-ball-lifted-for-upcoming-tournament",
+   "date": "2025-03"
+  },
+  {
+   "fact": "From IPL 2025 captains are no longer banned for repeat slow over-rates and get demerit points and fines instead. Pant was still fined Rs 12 lakh, Rs 24 lakh and Rs 30 lakh for three LSG offences in 2025.",
+   "source": "ESPN",
+   "url": "https://africa.espn.com/cricket/story/_/id/45355228/ipl-2025-rishabh-pant-fined-inr-30-lakh-third-slow-rate-offence",
+   "date": "2025-05"
+  },
+  {
+   "fact": "Under the old rule Rishabh Pant was fined Rs 30 lakh and suspended for DC's match against RCB on 12 May 2024 after a third over-rate offence. DC were fighting for a playoff spot.",
+   "source": "ESPN",
+   "url": "https://africa.espn.com/cricket/story/_/id/40124018/ipl-2024-pant-suspended-one-match-due-slow-rate-miss-rcb-fixture",
+   "date": "2024-05"
+  },
+  {
+   "fact": "Digvesh Rathi's 'notebook' celebration cost him 25% and then 50% of his match fee, then a one-match suspension after his clash with Abhishek Sharma on 20 May 2025 (5 demerit points in total).",
+   "source": "ESPN",
+   "url": "https://africa.espn.com/cricket/story/_/id/45232711/ipl-2025-lsg-rathi-suspended-one-game-abhishek-incident",
+   "date": "2025-05"
+  },
+  {
+   "fact": "IPL 2026 rule changes: no match-day practice on the main square, non-squad players barred from the field, umpires no longer check for a wide during a caught-behind review unless the batter also reviews, and one optional ball change after the 10th over of second innings in evening games.",
+   "source": "Outlook India",
+   "url": "https://www.outlookindia.com/sports/cricket/ipl-2026-match-rules-playing-conditions-explained",
+   "date": "2026-03"
+  },
+  {
+   "fact": "On-field bat gauge checks started in IPL 2025 (limits: 2.68 in depth, 4.33 in width, 1.61 in edge). Sunil Narine's and Anrich Nortje's bats failed checks in KKR's game against PBKS.",
+   "source": "The National",
+   "url": "https://thenationalnews.com/sport/cricket/2025/04/16/ipl-2025-why-are-umpires-testing-bats-of-players-and-what-are-the-rules",
+   "date": "2025-04"
+  },
+  {
+   "fact": "In May 2026 Punjab lost a run against MI because the ball was dead once Vishnu Vinod was given out lbw, even though DRS overturned it. Ashwin: 'The wrong decision has cost Punjab a run, this rule needs to change ASAP!'",
+   "source": "Free Press Journal",
+   "url": "https://www.freepressjournal.in/sports/this-rule-needs-to-change-asap-r-ashwin-reacts-after-pbks-denied-run-despite-successful-drs-review-against-mi",
+   "date": "2026-05"
+  },
+  {
+   "fact": "Cricket Australia scrapped the BBL X-Factor substitute and the Bash Boost bonus point in Sep 2022 after team and fan feedback, kept the two-over batter-called Power Surge, and added DRS.",
+   "source": "ESPNcricinfo",
+   "url": "https://espncricinfo.com/story/bbl-and-wbbl-drs-confirmed-for-bbl-and-wbbl-with-bash-boost-and-x-factor-scrapped-1337150",
+   "date": "2022-09"
+  },
+  {
+   "fact": "BBL is introducing an optional designated batter (bats, does not field) and designated fielder (fields, does not bowl) from the 2026-27 season, men's competition only.",
+   "source": "cricket.com.au",
+   "url": "https://www.cricket.com.au/news/4434311/bbl-wbbl-new-rule-changes-designated-batter-fielder-bbl16-wbbl12-cricket-australia",
+   "date": "2026-01"
+  },
+  {
+   "fact": "SA20 gives 4 points for a win and a bonus point when the winning side's run rate beats the opponent's by a set margin (reported as 1.25). Sources word the margin differently.",
+   "source": "Wikipedia (2024 SA20)",
+   "url": "https://en.wikipedia.org/wiki/2024_SA20",
+   "date": "2024"
+  },
+  {
+   "fact": "Major League Cricket allows up to six overseas players in an XI, two more than the IPL. The ICC agreed in 2023 to a four-overseas cap for leagues run by Full Member boards.",
+   "source": "Wisden / ESPNcricinfo",
+   "url": "https://www.espncricinfo.com/story/icc-agrees-cap-four-overseas-players-new-t20-leagues-1387250",
+   "date": "2023-07"
+  },
+  {
+   "fact": "Lalit Modi (Apr 2026) says the IPL should go full home-and-away: 94 matches instead of 74, which he values at Rs 2,400 crore extra in media rights, half of it for the teams. These are his claims, not verified.",
+   "source": "Open Magazine",
+   "url": "https://openthemagazine.com/sports/not-what-we-sold-lalit-modi-criticises-ipl-format-flags-rs-2400-crore-loss",
+   "date": "2026-04"
+  },
+  {
+   "fact": "ESPNcricinfo's IPL 2025 review found only 21.13% of matches were close, the lowest of any season except 2011, despite a record number of 200+ totals.",
+   "source": "ESPNcricinfo",
+   "url": "https://www.espncricinfo.com/story/ipl-2025-trends-too-many-200-plus-scores-but-not-many-thrillers-1489188",
+   "date": "2025-06"
+  },
+  {
+   "fact": "Ben Duckett withdrew from IPL 2026 days before the season after DC bought him for Rs 2 crore. Gavaskar: 'a two-year ban is obviously not working.'",
+   "source": "News24",
+   "url": "https://news24online.com/sports/cricket/sunil-gavaskar-fumes-after-ben-duckett-last-moment-ipl-withdrawal-from-delhi-capitals-urges-bcci-for-strict-rules-says-two-years-ban-not-working/787004/",
+   "date": "2026-03"
+  },
+  {
+   "fact": "IPL 2025 Super Over rules: tied Super Overs repeat until there is a winner, all within roughly one hour of the main match, and a side's Super Over ends at two wickets.",
+   "source": "Outlook India",
+   "url": "https://www.outlookindia.com/sports/cricket/indian-premier-league-2025-bcci-sets-time-limit-for-super-overs-new-rule-explained",
+   "date": "2025-03"
+  },
+  {
+   "fact": "BCCI dropped the Impact Player rule from the Syed Mushtaq Ali Trophy (domestic T20). The IPL kept it.",
+   "source": "Wisden",
+   "url": "https://www.wisden.com/series/ipl-2025/cricket-news/ipl-2025-why-the-impact-player-is-not-really-a-villain-for-indias-all-rounders",
+   "date": "2025-03"
+  }
+ ],
+ "numbers": [
+  {
+   "value": "9.85",
+   "label": "IPL 2026 league-stage run rate, highest ever",
+   "context": "8.30 in 2008, 9.56 in 2024, 9.62 in 2025. Another report says 9.88; flag it.",
+   "url": "http://english.ratopati.com/story/64229/high-scoring-ipl-2026-batsmens-reign-bowlers-plight"
+  },
+  {
+   "value": "61 (or 65)",
+   "label": "200+ totals in IPL 2026",
+   "context": "The first nine IPL seasons (2008-2016) had 57 combined. 61 is the league-stage count; another source says 65 for the full season.",
+   "url": "http://english.ratopati.com/story/64229/high-scoring-ipl-2026-batsmens-reign-bowlers-plight"
+  },
+  {
+   "value": "1,426",
+   "label": "Sixes hit in IPL 2026, a season record",
+   "context": "1,294 in 2025. The league-stage count was 1,349, so playoffs added the rest. One six every ~12 balls vs one every 26 in 2009.",
+   "url": "https://www.newsbytesapp.com/news/sports/ipl-2026-records-1-426-sixes-key-stats/story"
+  },
+  {
+   "value": "265",
+   "label": "Biggest successful chase in IPL history (PBKS vs DC, 2026)",
+   "context": "The average winning score in 2026 was 217.",
+   "url": "http://english.ratopati.com/story/64229/high-scoring-ipl-2026-batsmens-reign-bowlers-plight"
+  },
+  {
+   "value": "8.3 to 5.6",
+   "label": "Overs bowled per match by top-7 batters, before vs after Impact Player",
+   "context": "3.8 in the partial 2026 season. In the BBL over the same period the figure rose by 1.5 overs.",
+   "url": "https://nihalmoidu.substack.com/p/the-almost-all-rounder"
+  },
+  {
+   "value": "3.0 to 0.6",
+   "label": "Washington Sundar's overs per IPL match, 2022 vs 2026 (partial)",
+   "context": "1.57 in 2025. He is the poster child of Rohit's argument.",
+   "url": "https://nihalmoidu.substack.com/p/the-almost-all-rounder"
+  },
+  {
+   "value": "21.13%",
+   "label": "Share of IPL 2025 matches that were close",
+   "context": "Lowest of any season except 2011, in a year with a record number of 200+ scores at the time.",
+   "url": "https://www.espncricinfo.com/story/ipl-2025-trends-too-many-200-plus-scores-but-not-many-thrillers-1489188"
+  },
+  {
+   "value": "Rs 25.20 cr vs Rs 18 cr",
+   "label": "Cameron Green's auction price vs what he is paid",
+   "context": "Rs 7.20 crore goes to the BCCI, but KKR's purse loses the full Rs 25.20 crore.",
+   "url": "https://www.businesstoday.in/latest/trends/photo/why-cameron-green-won-rs2520-crore-but-took-home-rs18-crore-506904-2025-12-16"
+  },
+  {
+   "value": "Rs 4 cr",
+   "label": "Dhoni's uncapped retention price for IPL 2025",
+   "context": "Down from Rs 12 crore. He then missed all of 2026 injured and retired in Nov 2026.",
+   "url": "https://www.espn.com/cricket/story/_/id/41502988/ipl-2025-rule-change-allows-csk-option-retaining-ms-dhoni-uncapped-player"
+  },
+  {
+   "value": "74 vs 94",
+   "label": "IPL matches now vs a full home-and-away season with 10 teams",
+   "context": "Modi claims the gap is worth Rs 2,400 crore in media rights. This is his claim, unverified.",
+   "url": "https://openthemagazine.com/sports/not-what-we-sold-lalit-modi-criticises-ipl-format-flags-rs-2400-crore-loss"
+  },
+  {
+   "value": "Rs 12L / 24L / 30L",
+   "label": "Captain fines for 1st, 2nd and 3rd slow over-rate offence",
+   "context": "Before 2025 the third offence also meant a ban (Pant missed a 2024 must-win game). Now it is only money and demerit points.",
+   "url": "https://africa.espn.com/cricket/story/_/id/45355228/ipl-2025-rishabh-pant-fined-inr-30-lakh-third-slow-rate-offence"
+  },
+  {
+   "value": "10.44",
+   "label": "Powerplay run rate in first 20 games of IPL 2026",
+   "context": "7.49 in 2022, a 39% rise in four seasons.",
+   "url": "https://africa.espn.com/cricket/story/_/id/48474161/ipl-2026-run-fest-already-flying-fifties-sixy-powerplays-routine-200s"
+  },
+  {
+   "value": "8.57 vs 8.09",
+   "label": "SMAT run rate without vs with the Impact Player",
+   "context": "Scoring kept rising after the domestic tournament dropped the rule, so pitches and bats matter too.",
+   "url": "https://www.wisden.com/series/ipl-2025/cricket-news/ipl-2025-why-the-impact-player-is-not-really-a-villain-for-indias-all-rounders"
+  },
+  {
+   "value": "Rs 7.5 lakh",
+   "label": "Match fee per playing member, Impact Player included, from 2025",
+   "context": "Paid on top of the auction contract. A 14-game regular earns an extra Rs 1.05 crore.",
+   "url": "https://www.iplt20.com/news/4109/ipl-governing-council-announces-tata-ipl-player-regulations-2025-27"
+  }
+ ],
+ "timeline": [
+  {
+   "date": "2009-2010",
+   "event": "Strategic timeouts introduced (7.5 minutes per side at first), later cut after players complained about momentum."
+  },
+  {
+   "date": "2020 (Dec)",
+   "event": "BBL launches Power Surge, X-Factor substitute and Bash Boost point."
+  },
+  {
+   "date": "2022",
+   "event": "IPL expands to 10 teams with a two-group, 14-games-each league format (74 matches total)."
+  },
+  {
+   "date": "2022 (Sep)",
+   "event": "BBL scraps X-Factor and Bash Boost and keeps Power Surge."
+  },
+  {
+   "date": "2023 (Mar)",
+   "event": "IPL introduces the Impact Player rule plus DRS for wides and height no-balls."
+  },
+  {
+   "date": "2024 (Apr)",
+   "event": "Rohit says he is 'not a big fan'; Siraj, Axar, Mukesh, Bumrah speak against it. Jay Shah calls it a 'test case'."
+  },
+  {
+   "date": "2024 (May)",
+   "event": "Kohli: 'Not every team has a Bumrah or a Rashid Khan.' Pant banned for one match over slow over-rate."
+  },
+  {
+   "date": "2024 (28 Sep)",
+   "event": "2025-27 player regulations: Impact Player extended to 2027, 6 retentions/RTM, uncapped clause revived, 2-year withdrawal ban."
+  },
+  {
+   "date": "2024 (Oct-Nov)",
+   "event": "CSK retain Dhoni as uncapped for Rs 4 crore. Mega auction for 2025."
+  },
+  {
+   "date": "2025 (Mar)",
+   "event": "Saliva ban lifted, captain over-rate bans scrapped, dew ball change and Super Over time limit added."
+  },
+  {
+   "date": "2025 (Apr-May)",
+   "event": "On-field bat gauge checks begin. Digvesh Rathi fined twice and then suspended over the notebook celebration."
+  },
+  {
+   "date": "2025 (16 Dec)",
+   "event": "IPL 2026 mini-auction in Abu Dhabi: Green sold for Rs 25.20 crore, paid Rs 18 crore."
+  },
+  {
+   "date": "2026 (Jan)",
+   "event": "BBL announces designated batter and fielder from 2026-27."
+  },
+  {
+   "date": "2026 (25 Mar)",
+   "event": "Captains' meeting: majority voice reservations about the Impact Player. Axar and Gill speak out publicly."
+  },
+  {
+   "date": "2026 (Mar-May)",
+   "event": "Record season: 9.85 run rate, 1,426 sixes, PBKS chase 265. Duckett withdraws days before the season."
+  },
+  {
+   "date": "2026 (30-31 May)",
+   "event": "Tendulkar: 'the impact player needs to go away.' RCB beat GT in the final for back-to-back titles."
+  },
+  {
+   "date": "2026 (31 Aug)",
+   "event": "Deadline for franchise feedback on the Impact Player rule."
+  },
+  {
+   "date": "2026 (5 Nov)",
+   "event": "Reports say Impact Player stays for 2027 because a late change would upset auction plans."
+  },
+  {
+   "date": "2026 (17 Nov)",
+   "event": "Dhoni retires as a player and becomes CSK mentor."
+  },
+  {
+   "date": "2026 (16 Dec)",
+   "event": "IPL 2027 mini-auction in Goa, the last before the 2028 mega auction."
+  }
+ ],
+ "people": [
+  {
+   "name": "Rohit Sharma",
+   "role": "Former India captain, MI batter",
+   "why_matters": "First big critic (Apr 2024): 'I'm not a big fan of impact player', says it holds back all-rounders like Sundar and Dube. Also admitted he had no alternative to offer."
+  },
+  {
+   "name": "Virat Kohli",
+   "role": "RCB, 2026 final Player of the Match",
+   "why_matters": "'There is a beauty in having an equal battle between bat and ball.' 'Only fours and sixes are not exciting in cricket.' Irony: he won the 2026 title in a low-scoring final."
+  },
+  {
+   "name": "MS Dhoni",
+   "role": "CSK, now mentor",
+   "why_matters": "Face of the uncapped rule (Rs 4 crore). On Impact Player: 'When it was introduced, I felt that the IPL was already in a great place.' Retired Nov 2026."
+  },
+  {
+   "name": "Jasprit Bumrah",
+   "role": "MI and India pacer",
+   "why_matters": "'The Impact Player rule, that does not help the bowler too much because the batting line-up becomes deeper and deeper.'"
+  },
+  {
+   "name": "Axar Patel",
+   "role": "DC captain, all-rounder",
+   "why_matters": "2024: 'they are thinking that everything will work as per batter's convenience.' 2026: 'I don't like this rule as I am an all-rounder myself... rules are rules.'"
+  },
+  {
+   "name": "Shubman Gill",
+   "role": "GT captain",
+   "why_matters": "Mar 2026: 'it takes the skill out of the game', 'I don't think there should be an impact player.' He then lost the low-scoring final."
+  },
+  {
+   "name": "Mohammed Siraj",
+   "role": "Pacer",
+   "why_matters": "2024: 'Please remove this impact sub thing.' Also welcomed the saliva ban being lifted in 2025."
+  },
+  {
+   "name": "Hardik Pandya",
+   "role": "MI captain",
+   "why_matters": "Mar 2025: 'it becomes difficult if you are not completely a 50-50 all-rounder to find your place.'"
+  },
+  {
+   "name": "Sachin Tendulkar",
+   "role": "Legend",
+   "why_matters": "Eve of the 2026 final: 'the impact player needs to go away.' Also proposed letting one bowler bowl five overs and splitting the powerplay."
+  },
+  {
+   "name": "Ricky Ponting",
+   "role": "PBKS head coach",
+   "why_matters": "2023: it 'almost negates the role of all-rounders'. Later: as a coach no, as a spectator yes. 'The T20 game is an entertainment package.'"
+  },
+  {
+   "name": "Sunil Gavaskar",
+   "role": "Commentator",
+   "why_matters": "Said the uncapped Rs 4 crore limit was raised 'to accommodate Mahendra Singh Dhoni'. Says the 2-year withdrawal ban 'is obviously not working'."
+  },
+  {
+   "name": "Arun Dhumal",
+   "role": "IPL chairman",
+   "why_matters": "Defends the rule: 'If an all-rounder wants to find a place, he has to raise the bar as an all-rounder.'"
+  },
+  {
+   "name": "Jay Shah",
+   "role": "Former BCCI secretary, now ICC chair",
+   "why_matters": "2024: rule is 'like a test case', 'This is not permanent, [but] I am not saying that it will go.'"
+  },
+  {
+   "name": "R Ashwin",
+   "role": "Retired spinner, YouTuber",
+   "why_matters": "His channel's 'Impact Player: Yes or No?' (165K views) is the richest comment thread. Also led the dead-ball DRS complaint in 2026."
+  },
+  {
+   "name": "Lalit Modi",
+   "role": "IPL founder",
+   "why_matters": "Says the 10-team format is 'not what we sold' and wants 94 home-and-away games."
+  },
+  {
+   "name": "Rishabh Pant",
+   "role": "LSG captain",
+   "why_matters": "Banned once (2024) and fined Rs 30 lakh twice for slow over-rates. Living proof of how that rule changed."
+  },
+  {
+   "name": "Digvesh Rathi",
+   "role": "LSG spinner",
+   "why_matters": "Notebook celebration made him the face of the code-of-conduct and send-off fines."
+  },
+  {
+   "name": "Cameron Green",
+   "role": "KKR all-rounder",
+   "why_matters": "Record Rs 25.20 crore buy, paid Rs 18 crore under the overseas cap."
+  },
+  {
+   "name": "Washington Sundar",
+   "role": "All-rounder",
+   "why_matters": "Data poster child: overs per game fell from 3.0 (2022) to 0.6 (2026)."
+  }
+ ],
+ "audience_talk": {
+  "summary": "Across Hindi, Hinglish, English and Tamil comment sections, the Impact Player rule is the one rule people want gone, and it is not close. The dominant argument is patriotic: it is killing Indian all-rounders, and India will pay at World Cups. The second is nostalgia. Fans remember 160-180 totals that went to the final over and say a six has lost its value now that 250 feels par. A third group calls it simply 'not cricket' because 12 players take part. A smaller, smarter group wants to fix it: make the sub uncapped-only or Indian-only, cap uses per season, or pay for it with bigger boundaries. Ads and timeouts come up as a background grievance ('विज्ञापन का भंडार'), along with fatigue from too much cricket. Umpiring (umpire's call, wides, Nitin Menon memes) draws more anger than most rules. Dhoni and the uncapped rule is a joke more than a complaint. When a creator asks fans to invent rules, they flood in with absurd ones and beg for a 'part 2', which makes this a strong comment-bait format. Few people defend the rule in comments; defenders tend to be Dream11 players or fans of batting-heavy teams.",
+  "themes": [
+   {
+    "theme": "Impact Player is killing Indian all-rounders",
+    "share": "dominant",
+    "what_they_say": "The single most repeated complaint. Fans name Dube, Sundar and Axar and tie it to India selection and World Cups.",
+    "quotes": [
+     {
+      "text": "True impact player rules ruined all the all rounders 🫵🏻",
+      "platform": "YouTube",
+      "likes": 165,
+      "url": "https://www.youtube.com/watch?v=mKYf7_AhVI0"
+     },
+     {
+      "text": "सच में इंपैक्ट खिलाड़ी रूल खत्म होना चाहिए इससे भारतीय ऑलराउंडर खत्म हो रहे हैं भाई 🎉🎉🎉",
+      "platform": "YouTube",
+      "likes": 11,
+      "url": "https://www.youtube.com/watch?v=tc_s2e7J5lA"
+     },
+     {
+      "text": "Already india is in great demand of allrounders.. impact sub demotivate franchise to pick a allrounder they will pick pure bowler & batsmen",
+      "platform": "YouTube",
+      "likes": 3,
+      "url": "https://www.youtube.com/watch?v=bXUQqqPX81E"
+     },
+     {
+      "text": "If we continue this rule for long time India will produce very less amount of ALL-ROUNDER",
+      "platform": "YouTube",
+      "likes": 6,
+      "url": "https://www.youtube.com/watch?v=wbkEyyVXxcY"
+     },
+     {
+      "text": "Without impact rule players like Axar and Dube would have become much improved allrounders.",
+      "platform": "YouTube",
+      "likes": 0,
+      "url": "https://www.youtube.com/watch?v=tc_s2e7J5lA"
+     },
+     {
+      "text": "Rohit is worried about World Cup, he could replace Hardik if Dube was bowling",
+      "platform": "YouTube",
+      "likes": 44,
+      "url": "https://www.youtube.com/watch?v=mKYf7_AhVI0"
+     }
+    ]
+   },
+   {
+    "theme": "Low-scoring thrillers were better than 250 vs 250",
+    "share": "dominant",
+    "what_they_say": "Nostalgia for 160-180 totals that went to the last over. Fans say a six has lost its value.",
+    "quotes": [
+     {
+      "text": "Successfully Defending 150 is way better than Successfully Chasing 240😢",
+      "platform": "YouTube",
+      "likes": 283,
+      "url": "https://www.youtube.com/watch?v=bXUQqqPX81E"
+     },
+     {
+      "text": "पहले 180 रन के आस-पास मारने पर कोई भी टिम सेफ समझ रही थी पर अब तो 250 रन भी कम लग रहा है",
+      "platform": "YouTube",
+      "likes": 106,
+      "url": "https://www.youtube.com/watch?v=6X0Jw8ObHH0"
+     },
+     {
+      "text": "पहले 160 रन पर भी मैच फसते थे मजा आता था बढ़िया कैच लिए जाते थे अब 250 रन बनते है आसान कैच छोड़े जा रहे है सिर्फ बल्लेबाजों का खेल बनाकर रख दिया है।",
+      "platform": "YouTube",
+      "likes": 81,
+      "url": "https://www.youtube.com/watch?v=6X0Jw8ObHH0"
+     },
+     {
+      "text": "Last over thriller is more interesting and entertaining than witnessing 30 sixes in an innings",
+      "platform": "YouTube",
+      "likes": 1,
+      "url": "https://www.youtube.com/watch?v=bXUQqqPX81E"
+     },
+     {
+      "text": "Cricket ko mazak bna diya h 2 saal pahle IPL me 180-90 bnane me fatt jati thi ab har match me 200 ban rhe h",
+      "platform": "YouTube",
+      "likes": 0,
+      "url": "https://www.youtube.com/watch?v=mKYf7_AhVI0"
+     },
+     {
+      "text": "Close match ka maza nahi raha ab to yeh batting premier league lagta hai",
+      "platform": "YouTube",
+      "likes": 4,
+      "url": "https://www.youtube.com/watch?v=6X0Jw8ObHH0"
+     }
+    ]
+   },
+   {
+    "theme": "Every rule is built for batters",
+    "share": "common",
+    "what_they_say": "Flat pitches, short boundaries, extra batter. Bowlers are seen as cannon fodder; some want bigger grounds as the trade-off.",
+    "quotes": [
+     {
+      "text": "Ipl के सारे नियम बैटर के लिए बालर के लिए घंटा इसीलिए मैं इस बार एक भी मैच नहीं देखा😂",
+      "platform": "YouTube",
+      "likes": 293,
+      "url": "https://www.youtube.com/watch?v=6X0Jw8ObHH0"
+     },
+     {
+      "text": "impact player se 8 pure batsman khelte hai , toh jyada 6s aur 4s lagenge , jyada entertainment... \n1 sided batsman's game.. 60 meter boundary..\nImpact player rakhna hai toh 85 meter boundary rakho , tabhi bowler ko kuch madad milegi ..",
+      "platform": "YouTube",
+      "likes": 0,
+      "url": "https://www.youtube.com/watch?v=tc_s2e7J5lA"
+     },
+     {
+      "text": "Boundaries are too shorts so that ipl becomes boring and 200 runs chasing like 120 runs",
+      "platform": "YouTube",
+      "likes": 3,
+      "url": "https://www.youtube.com/watch?v=6X0Jw8ObHH0"
+     },
+     {
+      "text": "If it continues to be like what ash na says, in future, no kids will try to become a bowler and everyone should try to become a batsman. Cricket is a game where batsman and bowlers need equal importance.",
+      "platform": "YouTube",
+      "likes": 2,
+      "url": "https://www.youtube.com/watch?v=bXUQqqPX81E"
+     }
+    ]
+   },
+   {
+    "theme": "12 players is not cricket",
+    "share": "common",
+    "what_they_say": "A purist argument: cricket is an XI, and international cricket does not use the rule, so IPL habits do not transfer.",
+    "quotes": [
+     {
+      "text": "Playing with 12 or 13 players, is really collapsing the basic structure of the game ..",
+      "platform": "YouTube",
+      "likes": 100,
+      "url": "https://www.youtube.com/watch?v=bXUQqqPX81E"
+     },
+     {
+      "text": "Impact player mtlb cricket me 12 players khel rhe not ideal",
+      "platform": "YouTube",
+      "likes": 0,
+      "url": "https://www.youtube.com/watch?v=tc_s2e7J5lA"
+     },
+     {
+      "text": "Impact rule is wrong bro. In ICC tournaments there is no impact rule. If players and team managements are used to impact rule in IPL they will struggle a lot with the combinations in ICC tournaments. With this impact player rule one player is not at all fielding which will affect his gameplay when he plays international tournaments. And also i wont agree with ur opinion on all rounders. With this rule someone like washington sundar is being benched through out the tournament.",
+      "platform": "YouTube",
+      "likes": 27,
+      "url": "https://www.youtube.com/watch?v=bXUQqqPX81E"
+     },
+     {
+      "text": "Jis rul ka international cricket ko koi fyda nahi\nTo impact rul hatna chahiye",
+      "platform": "YouTube",
+      "likes": 0,
+      "url": "https://www.youtube.com/watch?v=tc_s2e7J5lA"
+     }
+    ]
+   },
+   {
+    "theme": "Fix it, do not scrap it",
+    "share": "common",
+    "what_they_say": "Compromise ideas: limit uses per season, make the impact sub uncapped only, Indian only, or associate-nation players.",
+    "quotes": [
+     {
+      "text": "Impact player should be uncapped player. Whether it is indian Or foreign player",
+      "platform": "YouTube",
+      "likes": 453,
+      "url": "https://www.youtube.com/watch?v=bXUQqqPX81E"
+     },
+     {
+      "text": "Make limitation like if a team play 14 match so he may use impact player for 5 time so it will make even chance to all-rounder",
+      "platform": "YouTube",
+      "likes": 2,
+      "url": "https://www.youtube.com/watch?v=OKPQVVhWMsw"
+     },
+     {
+      "text": "If impact rule should apply only on Indian player's....they apply this rule uncapped player's get more chance and impact rule is finally accepted my people's",
+      "platform": "YouTube",
+      "likes": 5,
+      "url": "https://www.youtube.com/watch?v=bXUQqqPX81E"
+     },
+     {
+      "text": "My suggestion is: The same player should not be used as an impact player for two consecutive matches. E.g. if in one match, player A is replaced by player B, in the very next match, the same player A will not replace player B, nor will player B replace player A. Maybe, player A may replace player C, or player D will replace player B (or vice versa).\nThis should be done so that all players get batting exposure, which is necessary in international cricket, if need arises.",
+      "platform": "YouTube",
+      "likes": 2,
+      "url": "https://www.youtube.com/watch?v=KAYv7C4Ln-4"
+     },
+     {
+      "text": "IMPACT PLAYER RULE MUST BE CANCEL ❌ \n\nIF IMPACT PLAYER RULE CONTINUE THEN  CHANGE JN IT \n\nONLY ASSOCIATE TEAM PLAYER BECOME IMPACT PLAYER TO IMPROVE ASSOCIATE TEAM PERFORMANCE",
+      "platform": "YouTube",
+      "likes": 0,
+      "url": "https://www.youtube.com/watch?v=tc_s2e7J5lA"
+     }
+    ]
+   },
+   {
+    "theme": "Ads, overload and fatigue",
+    "share": "common",
+    "what_they_say": "Timeouts and ad breaks feel like the real reason for the format. Too much cricket year-round dulls the IPL.",
+    "quotes": [
+     {
+      "text": "विज्ञापन का भंडार खोल रखा है 😂😂",
+      "platform": "YouTube",
+      "likes": 74,
+      "url": "https://www.youtube.com/watch?v=6X0Jw8ObHH0"
+     },
+     {
+      "text": "More cricket, more ads, more teams, more runs and IPL died!",
+      "platform": "YouTube",
+      "likes": 46,
+      "url": "https://www.youtube.com/watch?v=6X0Jw8ObHH0"
+     },
+     {
+      "text": "Bolwer jab running kar raha hota hai tab screen par show hoga or jaise hi last ball dalta hai just usi time ad aa jati hai.",
+      "platform": "YouTube",
+      "likes": 0,
+      "url": "https://www.youtube.com/watch?v=6X0Jw8ObHH0"
+     },
+     {
+      "text": "सालभर क्रिकेट क्रिकेट क्रिकेट किसी भी चीज़ की अति उसकी एक्साइटमेंट को खत्म कर देती है।",
+      "platform": "YouTube",
+      "likes": 223,
+      "url": "https://www.youtube.com/watch?v=6X0Jw8ObHH0"
+     }
+    ]
+   },
+   {
+    "theme": "Playoffs and format redesigns",
+    "share": "niche",
+    "what_they_say": "Fans pitch 5-team playoffs where the table-topper goes straight to the final, echoing PDogg on Ashwin's channel.",
+    "quotes": [
+     {
+      "text": "The team that finishes first goes directly to Finals and there will be competition among the 2nd, 3rd and 4th team like a Tri series for the Final spot 🔥🔥.",
+      "platform": "YouTube",
+      "likes": 22,
+      "url": "https://www.youtube.com/watch?v=bXUQqqPX81E"
+     },
+     {
+      "text": "instead of pdogg's playoffs model ,i think this would be a better model\n1st placed team  -  direct finalist \n2nd vs 5th eliminator and 3rd vs 4th eliminator \nthen winner of eliminator 1 vs winner of eliminator 2  as qualifier\nthen 1st vs winner of qualifier as grand final,",
+      "platform": "YouTube",
+      "likes": 4,
+      "url": "https://www.youtube.com/watch?v=bXUQqqPX81E"
+     },
+     {
+      "text": "IPL 2027 new Rules 5 Team play off table top team Automatic in Final",
+      "platform": "YouTube",
+      "likes": 8,
+      "url": "https://www.youtube.com/watch?v=6X0Jw8ObHH0"
+     }
+    ]
+   },
+   {
+    "theme": "Umpiring and DRS anger",
+    "share": "niche",
+    "what_they_say": "Umpire's call and wide/no-ball calls get as much heat as the Impact Player in match-week comments.",
+    "quotes": [
+     {
+      "text": "Umpires Call ka bhi Kuch ho hate toh accha rahega….",
+      "platform": "YouTube",
+      "likes": 1,
+      "url": "https://www.youtube.com/watch?v=tc_s2e7J5lA"
+     },
+     {
+      "text": "No ball wide ball ko lekar bhi bolna chahiye na phir",
+      "platform": "YouTube",
+      "likes": 1,
+      "url": "https://www.youtube.com/watch?v=tc_s2e7J5lA"
+     },
+     {
+      "text": "agar Kisi team ke player Ne DRS liya aur DRS Sahi nikala to jis team ke player Ne DRS liya hoga UN team ko ek DRS free milega😂😂",
+      "platform": "YouTube",
+      "likes": 1,
+      "url": "https://www.youtube.com/watch?v=2GFuHlOt8fk"
+     }
+    ]
+   },
+   {
+    "theme": "The \"rule made for Dhoni\" joke",
+    "share": "niche",
+    "what_they_say": "Uncapped Dhoni is a running gag. Some even claim the Impact Player rule was built for him.",
+    "quotes": [
+     {
+      "text": "Cap player uncapped ho jayega 😂",
+      "platform": "YouTube",
+      "likes": 0,
+      "url": "https://www.youtube.com/watch?v=gxbryGhgAWk"
+     },
+     {
+      "text": "Rule no. 7 is Thala for reason..",
+      "platform": "YouTube",
+      "likes": 0,
+      "url": "https://www.youtube.com/watch?v=gxbryGhgAWk"
+     },
+     {
+      "text": "Good decision impact rules sirf dhoni Kelie hi tha",
+      "platform": "YouTube",
+      "likes": 0,
+      "url": "https://www.youtube.com/watch?v=tc_s2e7J5lA"
+     }
+    ]
+   },
+   {
+    "theme": "Comment-sourced fantasy rules (format reference)",
+    "share": "niche",
+    "what_they_say": "When a creator asks for rule ideas, the comments become the content. Absurd rules dominate, and people beg to be featured.",
+    "quotes": [
+     {
+      "text": "part 2 banao please  mera rule [ run out ka wicket bhi bowler ko mile 😂😂 ]",
+      "platform": "YouTube",
+      "likes": 3,
+      "url": "https://www.youtube.com/watch?v=2GFuHlOt8fk"
+     },
+     {
+      "text": "Jis player ne jeb me se chitti nikali usko 2 saal ka ban😂",
+      "platform": "YouTube",
+      "likes": 1,
+      "url": "https://www.youtube.com/watch?v=2GFuHlOt8fk"
+     }
+    ]
+   }
+  ],
+  "questions_people_ask": [
+   "Will the Impact Player rule be removed for IPL 2027?",
+   "Can an overseas player be substituted for another overseas player?",
+   "If a batter is out and the Impact Player comes in, can he still bat? (Is it 11 wickets?)",
+   "Why is the IPL only 74 matches with 10 teams?",
+   "How did Dhoni become uncapped?",
+   "Why did Cameron Green get only Rs 18 crore if he was sold for Rs 25.20 crore?",
+   "Why was the saliva ban lifted only in IPL?",
+   "Why does a team take a strategic timeout when it needs 1 run?",
+   "Is umpire's call fair, and why does a wrong out decision still kill the run?",
+   "Will the Impact Player come to international cricket?",
+   "How do Dream11 points work for impact subs?"
+  ],
+  "search_and_trend_notes": "Impact Player searches and videos spike three times a year: the captains' meeting in late March, any 250+ match or big statement (Rohit Apr 2024, Tendulkar May 2026), and auction or retention time (Nov-Dec). The 16 Dec 2026 Goa auction is the next spike. Running jokes: 'Mi to wese bhi 13 player leke hi khelta hai', the 'rule made for Dhoni/Thala for a reason' meme, Nitin Menon jokes in umpiring threads, and 'Successfully defending 150 is better than chasing 240'. Vaibhav Singh's 'THE IPL NEEDS THIS NEW RULE' (155K) shows that comment-sourced rule ideas pull views."
+ },
+ "perception": {
+  "mainstream_view": "The Impact Player rule made IPL a batting slog, killed all-rounders and should go. Most fans assume BCCI keeps it for TV ratings and money.",
+  "camps": [
+   {
+    "name": "Scrap it",
+    "believes": "12 players is not cricket; it hurts all-rounders, bowlers and India's T20 team.",
+    "who": "Rohit, Kohli, Bumrah, Siraj, Axar, Gill, Tendulkar, most commenters"
+   },
+   {
+    "name": "Keep it, it is entertainment",
+    "believes": "Runs sell, it gives an extra Indian player a game, and all-rounders should simply be better.",
+    "who": "BCCI/IPL (Dhumal), broadcasters, Ponting as a spectator, many casual and fantasy fans"
+   },
+   {
+    "name": "Fix it, do not scrap it",
+    "believes": "Tweak it: uncapped-only sub, limited uses, or pair it with bigger boundaries and bowler-friendly pitches.",
+    "who": "Ashwin/PDogg debate, Tendulkar (5-over spell idea), comment-section reformers"
+   },
+   {
+    "name": "It is not the real villain",
+    "believes": "Flat pitches, small grounds, bat technology and batting skill drove scores. SMAT scoring rose after the rule was dropped.",
+    "who": "Wisden analysis, data analysts"
+   },
+   {
+    "name": "Change something else",
+    "believes": "The bigger problems are the format (74 games), overseas pay caps, ads, or umpiring.",
+    "who": "Lalit Modi, Gavaskar (withdrawals), Ashwin (dead-ball DRS), fans annoyed by ads"
+   }
+  ],
+  "myths": [
+   {
+    "myth": "The Impact Player rule was scrapped for 2027.",
+    "reality": "BCCI sought feedback and dropped it from SMAT, but the IPL rule is reported to stay for 2027. A change can come for the 2028 mega-auction cycle at the earliest.",
+    "url": "https://www.crictracker.com/cricket-news/ipls-impact-player-rule-to-continue-into-the-2027-season-1786/"
+   },
+   {
+    "myth": "Captains still get banned for slow over-rates.",
+    "reality": "Bans were scrapped from IPL 2025. Now it is fines plus demerit points.",
+    "url": "https://africa.espn.com/cricket/story/_/id/45355228/ipl-2025-rishabh-pant-fined-inr-30-lakh-third-slow-rate-offence"
+   },
+   {
+    "myth": "The uncapped rule was invented for Dhoni.",
+    "reality": "It existed until 2021, was revived in 2024, and the Rs 4 crore band dates from 2022. Dhumal denies it was made for him; Gavaskar says the limit was raised for him. Both sides have a point.",
+    "url": "https://www.cricket.com/news/ipl-2025-sunil-gavaskar-unhappy-with-bccis-decision-to-tweak-uncapped-player-rule-to-accommodate-ms-dhoni-562025-1746517172585"
+   },
+   {
+    "myth": "Remove the Impact Player and scores drop back to 160.",
+    "reality": "SMAT's run rate rose after the rule was removed there (8.09 to 8.57). Pitches and batting evolution matter too.",
+    "url": "https://www.wisden.com/series/ipl-2025/cricket-news/ipl-2025-why-the-impact-player-is-not-really-a-villain-for-indias-all-rounders"
+   },
+   {
+    "myth": "Big Bash tried the same thing and scrapped it, so it never works.",
+    "reality": "BBL scrapped X-Factor in 2022 but is launching a designated batter rule in 2026-27, a close cousin.",
+    "url": "https://www.cricket.com.au/news/4434311/bbl-wbbl-new-rule-changes-designated-batter-fielder-bbl16-wbbl12-cricket-australia"
+   },
+   {
+    "myth": "A record auction price means the overseas player gets that money.",
+    "reality": "Overseas mini-auction pay is capped at Rs 18 crore; the excess goes to the BCCI.",
+    "url": "https://www.businesstoday.in/latest/trends/photo/why-cameron-green-won-rs2520-crore-but-took-home-rs18-crore-506904-2025-12-16"
+   }
+  ],
+  "what_nobody_is_saying": [
+   "The 2026 final was won defending nothing: GT made 155/8 and RCB chased with Kohli. The biggest game of the record season was a low-scorer.",
+   "The Impact Player is also a jobs rule: it guarantees 20 extra Indian match-day spots a night and Rs 7.5 lakh match fees. Scrapping it costs domestic players money.",
+   "The overseas pay cap lets franchises bid Rs 25 crore while the player gets Rs 18 crore and the BCCI pockets the rest. Nobody is asking where that money goes.",
+   "The 2028 mega auction is the real decision point. Any 'change this rule' reel is a pitch for 2028, not 2027.",
+   "BBL went from scrapping X-Factor to adding a designated batter, which suggests leagues think extra-batter rules sell.",
+   "The dead-ball rule after an overturned DRS costs real runs and is an easy IPL-only fix, as Ashwin pointed out."
+  ]
+ },
+ "lenses": [
+  {
+   "name": "Kill the Impact Player",
+   "angle": "Scrap it in 2028: 12 players broke the bat-ball balance and India's all-rounder pipeline. Use Sundar's 3.0 to 0.6 overs and the captains' revolt.",
+   "hook": "Sundar used to bowl 3 overs a game. Now: 0.6.",
+   "structure": "Stat hook > what the rule is in 10s > Rohit/Bumrah/Tendulkar quotes > the counter (SMAT runs rose anyway) > your verdict and the 2028 window",
+   "emotion": "outrage",
+   "why_it_could_work": "The audience already agrees, so it validates them with new data and big names.",
+   "risk": "Crowded topic. Avoid sounding like every other reel; lead with data, not opinion.",
+   "fit": "data graphic"
+  },
+  {
+   "name": "Keep it, but make it uncapped-only",
+   "angle": "Do not scrap it. Only an uncapped Indian can be the Impact Player, which turns a batting crutch into a talent pipeline.",
+   "hook": "Don't scrap the Impact Player. Fix it with one word.",
+   "structure": "Contrarian hook > why scrapping costs jobs and money > the fix (uncapped-only, top comment with 453 likes) > what changes > ask for votes",
+   "emotion": "curiosity",
+   "why_it_could_work": "Contrarian but fan-backed (the top comment on Ashwin's video). Feels smart, not angry.",
+   "risk": "Uncapped quality may be low; teams may still pick an uncapped batter.",
+   "fit": "talking head"
+  },
+  {
+   "name": "Earn your 12th player",
+   "angle": "Pay for the Impact Player: if you use one, you get a 75m minimum boundary, or the opponent gets a fifth over for one bowler (Tendulkar's idea).",
+   "hook": "Want a 12th player? Then pay for it.",
+   "structure": "Hook > the trade-off idea > Tendulkar's 5-over spell > BBL Power Surge as proof leagues tweak > verdict",
+   "emotion": "curiosity",
+   "why_it_could_work": "A fresh mechanic people can debate. Great comment bait.",
+   "risk": "Hard to explain in 45 seconds; needs a clean graphic.",
+   "fit": "green screen"
+  },
+  {
+   "name": "The overseas pay cap is a scam",
+   "angle": "Green was sold for Rs 25.20 crore and paid Rs 18 crore. Either cap the bid or pay the player; the BCCI should not pocket Rs 7.20 crore.",
+   "hook": "Sold for 25 crore. Paid 18. Where did 7 crore go?",
+   "structure": "Money hook > the rule and why it exists (stop mega-auction skippers) > who loses > fix: hard bid cap at 18 > question to viewer",
+   "emotion": "outrage",
+   "why_it_could_work": "Money plus a mystery. Few creators have covered it, and it peaks again at the 16 Dec auction.",
+   "risk": "The rule has a fair reason (stopping auction gaming). Present both sides or you look uninformed.",
+   "fit": "b-roll VO"
+  },
+  {
+   "name": "74 games is a con",
+   "angle": "Ten teams, but you do not play everyone home and away. Go to 94 games or go back to 8 teams.",
+   "hook": "Your team doesn't even play everyone twice.",
+   "structure": "Hook > the group format in one graphic > Lalit Modi's Rs 2,400 crore claim > player workload counter > verdict",
+   "emotion": "curiosity",
+   "why_it_could_work": "Most fans do not know how fixtures are drawn. 'Wait, what?' reactions get shares.",
+   "risk": "Modi is polarising and his numbers are unverified. Attribute clearly.",
+   "fit": "data graphic"
+  },
+  {
+   "name": "Bring back the captain ban",
+   "angle": "Over-rate fines are pocket change for crorepati captains. The 2025 change removed the only deterrent; Pant got fined Rs 30 lakh twice.",
+   "hook": "Rs 30 lakh fine. For a crorepati captain.",
+   "structure": "Pant fine vs his auction price (check and source it on screen) > 2024 ban vs 2025 fines > ads and timeouts make games longer anyway > fix: runs penalty or ban > ask",
+   "emotion": "humour",
+   "why_it_could_work": "A sharp ratio and a named star. A light tone works.",
+   "risk": "Before quoting Pant's salary, check it and cite the source on screen. It is not sourced in this bible.",
+   "fit": "talking head"
+  },
+  {
+   "name": "Fix the dead ball after DRS",
+   "angle": "If DRS overturns an out, the runs the batters would have taken should count. The umpire's mistake should not cost the batting side.",
+   "hook": "Umpire was wrong. DRS proved it. Team still lost a run.",
+   "structure": "Replay of PBKS vs MI moment > the rule > Ashwin's tweet > how a fix would work > ask",
+   "emotion": "outrage",
+   "why_it_could_work": "Simple, fair, nobody defends it. Feels like insider knowledge.",
+   "risk": "Small stakes (one run). Frame it as 'one run can decide a playoff spot'.",
+   "fit": "screen recording"
+  },
+  {
+   "name": "Steal from other leagues",
+   "angle": "Swap the Impact Player for BBL's Power Surge or SA20's bonus point: rules that add drama without a 12th player.",
+   "hook": "Australia tried the Impact Player first. And binned it.",
+   "structure": "BBL X-Factor story > Power Surge and SA20 bonus point explained > which one IPL should take > ask",
+   "emotion": "curiosity",
+   "why_it_could_work": "A world tour in 60 seconds gives the IPL audience something new.",
+   "risk": "BBL is now trying a designated batter, so mention it or get called out.",
+   "fit": "data graphic"
+  },
+  {
+   "name": "Ban the Dhoni rule (a farewell take)",
+   "angle": "With Dhoni retired, kill the uncapped loophole: it let a legend be paid Rs 4 crore and still block a real uncapped slot.",
+   "hook": "The 'Dhoni rule' just lost its only user.",
+   "structure": "Dhoni retirement news > how a World Cup winner became 'uncapped' > Gavaskar vs Dhumal > who else uses it > verdict",
+   "emotion": "nostalgia",
+   "why_it_could_work": "Topical (Nov 2026 retirement) and emotional; Dhoni content travels.",
+   "risk": "Thala fans swarm. Keep it about the rule, praise the man.",
+   "fit": "b-roll VO"
+  },
+  {
+   "name": "Make the withdrawal ban hurt",
+   "angle": "The two-year ban did not stop Duckett. Make pull-outs forfeit their next big-auction eligibility and pay a franchise penalty.",
+   "hook": "Bought for 2 crore. Gone before ball one.",
+   "structure": "Duckett story > current 2-year rule > Gavaskar quote > fix > ask",
+   "emotion": "outrage",
+   "why_it_could_work": "Fans hate overseas pull-outs, and the 16 Dec auction makes it timely.",
+   "risk": "Players have national duties; avoid xenophobic framing.",
+   "fit": "talking head"
+  }
+ ],
+ "hooks": [
+  {
+   "line": "If I could change one IPL rule, it wouldn't be the one you think.",
+   "type": "contrarian"
+  },
+  {
+   "line": "Washington Sundar went from 3 overs a game to 0.6.",
+   "type": "stat"
+  },
+  {
+   "line": "Successfully defending 150 beats chasing 240. Agree?",
+   "type": "question"
+  },
+  {
+   "line": "Sold for 25.20 crore. Paid 18. Who kept the 7?",
+   "type": "stat"
+  },
+  {
+   "line": "Kohli, Rohit, Bumrah and Sachin all hate this one rule.",
+   "type": "story"
+  },
+  {
+   "line": "Your team doesn't even play every team twice.",
+   "type": "contrarian"
+  },
+  {
+   "line": "The umpire was wrong, DRS proved it, and the team still lost a run.",
+   "type": "story"
+  },
+  {
+   "line": "61 scores of 200-plus. The first nine IPLs had 57.",
+   "type": "stat"
+  },
+  {
+   "line": "Australia tried the Impact Player first and binned it.",
+   "type": "story"
+  },
+  {
+   "line": "Don't scrap the Impact Player. Fix it.",
+   "type": "contrarian"
+  },
+  {
+   "line": "Dhoni retired. His rule should too.",
+   "type": "contrarian"
+  },
+  {
+   "line": "Rs 30 lakh fine. That's it?",
+   "type": "question"
+  },
+  {
+   "line": "The biggest IPL season ever ended with a 155-run final.",
+   "type": "stat"
+  },
+  {
+   "line": "Here's the 12th man nobody asked for.",
+   "type": "visual"
+  },
+  {
+   "line": "Bowlers, this one's for you.",
+   "type": "story"
+  },
+  {
+   "line": "What if using an Impact Player cost you 10 metres of boundary?",
+   "type": "question"
+  },
+  {
+   "line": "Ek rule badalna ho IPL mein, toh kaunsa?",
+   "type": "question"
+  }
+ ],
+ "scripts": [
+  {
+   "lens": "Kill the Impact Player",
+   "length_sec": 60,
+   "beats": [
+    {
+     "t": "0-3s",
+     "vo": "Washington Sundar used to bowl three overs a game. Now, zero point six.",
+     "visual": "Sundar bowling, then a bar chart dropping",
+     "text_overlay": "3.0 > 0.6 overs/match"
+    },
+    {
+     "t": "3-10s",
+     "vo": "Blame one rule. Since 2023 every IPL team gets a 12th player, the Impact Player.",
+     "visual": "Graphic: 11 player icons plus one glowing sub",
+     "text_overlay": "IMPACT PLAYER (since 2023)"
+    },
+    {
+     "t": "10-22s",
+     "vo": "So teams bat eight deep and bowl six specialists. Run rate this season: 9.85, the highest ever. Sixty-one scores of 200 plus. The first nine IPLs combined had fifty-seven.",
+     "visual": "Line chart of run rate 2008 to 2026, counter ticking 57 to 61",
+     "text_overlay": "9.85 RPO | 61 x 200+"
+    },
+    {
+     "t": "22-34s",
+     "vo": "Rohit said he's not a fan. Bumrah said the batting just gets deeper and deeper. Axar, a captain: 'I don't like this rule as I am an all-rounder myself.' And Sachin, on the eve of the final: it needs to go away.",
+     "visual": "Quote cards with photos, quick cuts",
+     "text_overlay": "Rohit. Bumrah. Axar. Sachin."
+    },
+    {
+     "t": "34-44s",
+     "vo": "Fair warning: when domestic cricket dropped the rule, scores still went up. So pitches matter too. But the all-rounder data doesn't lie. Top-order batters bowl a third less.",
+     "visual": "Split screen: SMAT 8.09 vs 8.57, then 8.3 to 5.6 overs",
+     "text_overlay": "Not the only villain. Still a villain."
+    },
+    {
+     "t": "44-54s",
+     "vo": "It's locked in for 2027. The real fight is the 2028 mega auction. That's when BCCI can kill it.",
+     "visual": "Calendar graphic: 2027 locked, 2028 circled",
+     "text_overlay": "2028 = the window"
+    },
+    {
+     "t": "54-60s",
+     "vo": "My rule change: eleven players, like every other cricket match. Yours? Comment.",
+     "visual": "Creator to camera, finger to comments",
+     "text_overlay": "Your one rule? 👇"
+    }
+   ]
+  },
+  {
+   "lens": "The overseas pay cap is a scam",
+   "length_sec": 45,
+   "beats": [
+    {
+     "t": "0-3s",
+     "vo": "Sold for 25 crore 20 lakh. Paid 18 crore. So where did seven crore go?",
+     "visual": "Auction paddle b-roll, number 25.20 crashing to 18",
+     "text_overlay": "25.20 cr > 18 cr"
+    },
+    {
+     "t": "3-12s",
+     "vo": "Cameron Green, KKR, last December. IPL has a rule: an overseas player bought at a mini-auction can't earn more than 18 crore.",
+     "visual": "Green photo, rule text card",
+     "text_overlay": "Overseas max fee rule"
+    },
+    {
+     "t": "12-22s",
+     "vo": "The extra 7 crore 20 lakh goes to the BCCI. But KKR's purse loses the full 25 crore 20 lakh.",
+     "visual": "Money flow graphic: KKR purse > Green 18 > BCCI 7.20",
+     "text_overlay": "KKR pays 25.20. Green gets 18."
+    },
+    {
+     "t": "22-32s",
+     "vo": "Why? To stop overseas stars skipping the big auction and cashing in when teams are desperate. Fair reason. Wrong fix.",
+     "visual": "Creator to camera",
+     "text_overlay": "Fair reason. Wrong fix."
+    },
+    {
+     "t": "32-40s",
+     "vo": "My change: cap the bid at 18 crore. If teams can't pay more, they can't lose more purse either.",
+     "visual": "Graphic: hammer stops at 18",
+     "text_overlay": "Cap the BID, not the PAY"
+    },
+    {
+     "t": "40-45s",
+     "vo": "Mini auction is on 16 December in Goa. Watch who crosses 18. Who's your pick?",
+     "visual": "Goa auction date card",
+     "text_overlay": "16 Dec, Goa 👇"
+    }
+   ]
+  }
+ ],
+ "visuals": {
+  "direction": "A scoreboard aesthetic: dark navy background, IPL-orange and neon green accents, and condensed sans-serif type (like Bebas or Oswald) for numbers. Quick cuts at 1-2 seconds a shot. Numbers count up on screen. Quote cards use player photos with a white quote bar and the date. For the 'rule menu' format, use a stack of cards the creator swipes through. Style references: Cricket by JB's data cuts, CREX explainers, Aakash Chopra's direct-to-camera delivery.",
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/2015_CWC_I_v_UAE_02-28_Sharma_%2801%29_%28cropped%29.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:2015_CWC_I_v_UAE_02-28_Sharma_(01)_(cropped).JPG",
+    "caption": "Rohit Sharma batting for India against United Arab Emirates during their 2015 Cricket World Cup match at the WACA Ground in Perth, Australia",
+    "credit": "Bahnfrend (CC BY-SA 4.0)",
+    "use": "Quote card: Rohit 'not a big fan' (Apr 2024)"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/2015_CWC_I_v_UAE_02-28_Sharma_%2804%29.JPG/1280px-2015_CWC_I_v_UAE_02-28_Sharma_%2804%29.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:2015_CWC_I_v_UAE_02-28_Sharma_(04).JPG",
+    "caption": "Rohit Sharma batting for India against United Arab Emirates during their 2015 Cricket World Cup match at the WACA Ground in Perth, Australia",
+    "credit": "Bahnfrend (CC BY-SA 4.0)",
+    "use": "Quote card: Rohit 'not a big fan' (Apr 2024)"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/RohitSharma_MumbaiIndians.png/1280px-RohitSharma_MumbaiIndians.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:RohitSharma_MumbaiIndians.png",
+    "caption": "Rohit Sharma playing for Mumbai Indians IPL 2026",
+    "credit": "Pranorup (CC BY-SA 4.0)",
+    "use": "Quote card: Rohit 'not a big fan' (Apr 2024)"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/2015_CWC_I_v_UAE_02-28_Kohli_%2803%29_%28cropped%29.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:2015_CWC_I_v_UAE_02-28_Kohli_(03)_(cropped).JPG",
+    "caption": "Virat Kohli batting for India against United Arab Emirates during their 2015 Cricket World Cup match at the WACA Ground in Perth, Australia.",
+    "credit": "Bahnfrend (CC BY-SA 4.0)",
+    "use": "Quote card: Kohli 'Not every team has a Bumrah'"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Virat_Kohli_at_Greenfield_Stadium_1.11.2018.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Virat_Kohli_at_Greenfield_Stadium_1.11.2018.jpg",
+    "caption": "Indian cricket team captain Virat Kohli at Greenfield Stadium, Trivandrum during match with West Indies team on 1st Novembeer 2018",
+    "credit": "Jishith (CC BY-SA 4.0)",
+    "use": "Quote card: Kohli 'Not every team has a Bumrah'"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Virat_Kohli_during_the_India_vs_Aus_4th_Test_match_at_Narendra_Modi_Stadium_on_09_March_2023.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Virat_Kohli_during_the_India_vs_Aus_4th_Test_match_at_Narendra_Modi_Stadium_on_09_March_2023.jpg",
+    "caption": "PM with Virat Kohli and Rohit Sharma during the India vs Australia 4th Test match at Narendra Modi Stadium at Ahemdabad, in Gujarat on March",
+    "credit": "Prime Minister's Office (GODL-India)",
+    "use": "Quote card: Kohli 'Not every team has a Bumrah'"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Virat_Kohli%27s_bat_at_Blades_of_Glory_Cricket_Museum%2C_Pune.jpg/1280px-Virat_Kohli%27s_bat_at_Blades_of_Glory_Cricket_Museum%2C_Pune.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Virat_Kohli%27s_bat_at_Blades_of_Glory_Cricket_Museum,_Pune.jpg",
+    "caption": "Virat Kohli's bat at Blades of Glory Cricket Museum, Pune",
+    "credit": "DesiBoy101 (CC BY 4.0)",
+    "use": "B-roll for bat-gauge rule segment"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Dhoni_behind_Stumps.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Dhoni_behind_Stumps.jpg",
+    "caption": "M S Dhoni keeping wickets on Day 2 of the Second Test of the Border Gavaskar Trophy 2010 - 11.",
+    "credit": "Pulkitsinha (CC BY-SA 2.0)",
+    "use": "Uncapped rule / Dhoni farewell lens"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/MS_Dhoni_%28Prabhav_%2723_-_RiGI_2023%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:MS_Dhoni_(Prabhav_%2723_-_RiGI_2023).jpg",
+    "caption": "MS Dhoni speaking at the panel discussion Prabhav '23, conducted by RIGI in 2023.",
+    "credit": "RIGI (CC BY 3.0)",
+    "use": "Uncapped rule / Dhoni farewell lens"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Mahendra_Singh_Dhoni_batting.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Mahendra_Singh_Dhoni_batting.JPG",
+    "caption": "Indian captain MS Dhoni batting against South Africa during the group stage match of 2013 ICC Champions Trophy. South African captain AB de ",
+    "credit": "Dee03 (CC BY-SA 3.0)",
+    "use": "Uncapped rule / Dhoni farewell lens"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/MS_Dhoni%27s_jersey_at_Blades_of_Glory_Cricket_Museum%2C_Pune.jpg/1280px-MS_Dhoni%27s_jersey_at_Blades_of_Glory_Cricket_Museum%2C_Pune.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:MS_Dhoni%27s_jersey_at_Blades_of_Glory_Cricket_Museum,_Pune.jpg",
+    "caption": "MS Dhoni's jersey at Blades of Glory Cricket Museum, Pune",
+    "credit": "DesiBoy101 (CC BY 4.0)",
+    "use": "Nostalgia shot for Dhoni farewell lens"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/England_v_India%2C_Trent_Bridge_%2844180102251%29.jpg/1280px-England_v_India%2C_Trent_Bridge_%2844180102251%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:England_v_India,_Trent_Bridge_(44180102251).jpg",
+    "caption": "R Ashwin bowling to Alistair Cook; Virat Kohli fielding on the left of the picture.",
+    "credit": "Dun.can from Leicestershire, UK (CC BY 2.0)",
+    "use": "Bowler's view quote card"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Jasprit_Bumrah_in_PMO_New_Delhi.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Jasprit_Bumrah_in_PMO_New_Delhi.jpg",
+    "caption": "PM meets the Players of T 20 World Cup winning team at 7, Lok Kalyan Marg, in New Delhi on July 04, 2024.",
+    "credit": "Prime Minister's Office (GODL-India)",
+    "use": "Bowler's view quote card"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Axar_Patel_in_PMO_New_Delhi.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Axar_Patel_in_PMO_New_Delhi.jpg",
+    "caption": "PM Shri Narendra Modi with Axar Patel",
+    "credit": "Prime Minister's Office (GODL-India)",
+    "use": "Quote card: Axar 'I don't like this rule'"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/New_Zealand_v_India%2C_1st_Test_%28November_2026%29_%E2%80%93_10_%28cropped%29.jpg/1280px-New_Zealand_v_India%2C_1st_Test_%28November_2026%29_%E2%80%93_10_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:New_Zealand_v_India,_1st_Test_(November_2026)_%E2%80%93_10_(cropped).jpg",
+    "caption": "Photos taken at New Zealand v India cricket match, 1st Test (19–23 November 2026) at the Basin Reserve, Wellington.",
+    "credit": "JaumeBG (CC BY-SA 4.0)",
+    "use": "Quote card: Gill 'takes the skill out of the game'"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/199Sachin.jpg/1280px-199Sachin.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:199Sachin.jpg",
+    "caption": "Sachin fielding at 199th TEST match in Eden Gardens",
+    "credit": "Royroydeb (CC BY-SA 3.0)",
+    "use": "Quote card: Tendulkar 'needs to go away'"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Master_Blaster_at_work.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Master_Blaster_at_work.jpg",
+    "caption": "Sachin smiling (India tour of Australia, 1st Test: Australia v India at Melbourne, Dec 26-29, 2007)",
+    "credit": "Vikas (CC BY 2.0)",
+    "use": "Quote card: Tendulkar 'needs to go away'"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Sachin-Tendulkar_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Sachin-Tendulkar_(cropped).jpg",
+    "caption": "Sachin Tendulkar at the launch of 'Hero Indian Super League'",
+    "credit": "Bollywood Hungama (CC BY 3.0)",
+    "use": "Quote card: Tendulkar 'needs to go away'"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/2018.02.03.20.00.53-Punter_Ponting_%2840385539852%29.jpg/1280px-2018.02.03.20.00.53-Punter_Ponting_%2840385539852%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:2018.02.03.20.00.53-Punter_Ponting_(40385539852).jpg",
+    "caption": "Darren Lehmann and Ricky Ponting during the 2017–18 Trans-Tasman Tri-Series",
+    "credit": "www.davidmolloyphotography.com from Sydney, Australia (CC BY 2.0)",
+    "use": "Ponting coach-vs-spectator quote"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Ricky_Ponting.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Ricky_Ponting.jpg",
+    "caption": "Australia are in trouble at 3/10 when Ricky Ponting decides to smash a couple of sixes. He went on to make 124 - his highest score in an ODI",
+    "credit": "Flickr user nellistc (CC BY 2.0)",
+    "use": "Ponting coach-vs-spectator quote"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Rishabh_Pant.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Rishabh_Pant.jpg",
+    "caption": "Shri Rishabh Pant",
+    "credit": "Prime Minister's Office (GODL-India)",
+    "use": "Over-rate lens"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Barabati_Stadium_IPL_Match_Pune_Warriors_India_vs._Deccan_Chargers.jpg/1280px-Barabati_Stadium_IPL_Match_Pune_Warriors_India_vs._Deccan_Chargers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Barabati_Stadium_IPL_Match_Pune_Warriors_India_vs._Deccan_Chargers.jpg",
+    "caption": "Pune Warriors India vs deccan chargers at cuttack",
+    "credit": "Kamalakanta777 (CC BY-SA 3.0)",
+    "use": "IPL atmosphere b-roll / auction history"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Indian_Premier_League.jpg/1280px-Indian_Premier_League.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Indian_Premier_League.jpg",
+    "caption": "The second semifinal of the 2008 IPL played between CSK and KXIP.",
+    "credit": "Ashwin John (CC BY-SA 2.0)",
+    "use": "IPL atmosphere b-roll / auction history"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Modi_at_IPL_Players_Auction.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Modi_at_IPL_Players_Auction.jpg",
+    "caption": "Modi at IPL Players Auction",
+    "credit": "http://www.topnews.in (CC BY 3.0)",
+    "use": "IPL atmosphere b-roll / auction history"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/SRH_fans_while_an_ipl_match.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:SRH_fans_while_an_ipl_match.jpg",
+    "caption": "SRH fans while an ipl match",
+    "credit": "Jms1241 (CC BY-SA 4.0)",
+    "use": "IPL atmosphere b-roll / auction history"
+   }
+  ],
+  "shot_list": [
+   {
+    "shot": "Creator to camera holding a 'rulebook' prop and ripping out a page",
+    "how": "shoot yourself",
+    "note": "Opening or closing gag for any lens"
+   },
+   {
+    "shot": "Run rate line chart 2008-2026 animating upward",
+    "how": "AI generate",
+    "note": "Build in After Effects/Canva with the exact data from numbers[]"
+   },
+   {
+    "shot": "12 player icons, one glowing as the Impact sub",
+    "how": "AI generate",
+    "note": "Simple vector, reuse across reels"
+   },
+   {
+    "shot": "Clip of Rohit on Club Prairie Fire podcast",
+    "how": "archive",
+    "note": "Short fair-use clip with credit, or a quote card instead"
+   },
+   {
+    "shot": "Tendulkar at ESPNcricinfo awards, May 2026",
+    "how": "archive",
+    "note": "Quote card safer than footage"
+   },
+   {
+    "shot": "PBKS 265 chase scorecard",
+    "how": "screen record",
+    "note": "Screen record the ESPNcricinfo or IPLT20 scorecard"
+   },
+   {
+    "shot": "Cameron Green auction moment",
+    "how": "archive",
+    "note": "JioHotstar auction broadcast; use a still with credit"
+   },
+   {
+    "shot": "Money-flow graphic KKR to Green to BCCI",
+    "how": "AI generate",
+    "note": "Three boxes with arrows"
+   },
+   {
+    "shot": "Fixtures grid showing who plays whom twice",
+    "how": "AI generate",
+    "note": "10x10 grid with 'twice' cells highlighted"
+   },
+   {
+    "shot": "Pant fined: fine vs salary scale",
+    "how": "AI generate",
+    "note": "Balance-scale animation"
+   },
+   {
+    "shot": "DRS screen showing ball missing leg",
+    "how": "archive",
+    "note": "Recreate as a graphic to avoid broadcast copyright"
+   },
+   {
+    "shot": "Ashwin tweet screenshot",
+    "how": "screen record",
+    "note": "Blur usernames other than Ashwin's"
+   },
+   {
+    "shot": "BBL Power Surge explainer graphic",
+    "how": "AI generate",
+    "note": "Overs 1-4 powerplay, plus a 2-over surge from 11-20"
+   },
+   {
+    "shot": "Comment screenshots from YouTube (top comments)",
+    "how": "screen record",
+    "note": "Blur usernames"
+   },
+   {
+    "shot": "Creator in a stadium stand or nets",
+    "how": "shoot yourself",
+    "note": "B-roll for authenticity"
+   },
+   {
+    "shot": "Bowler head-in-hands stock",
+    "how": "stock",
+    "note": "Search 'cricket bowler frustrated'"
+   },
+   {
+    "shot": "Dhoni walking out at Chepauk (archive)",
+    "how": "archive",
+    "note": "For the farewell lens; use Commons photo if footage is unavailable"
+   },
+   {
+    "shot": "Goa auction date card",
+    "how": "AI generate",
+    "note": "Closing CTA"
+   }
+  ],
+  "graphics": [
+   {
+    "idea": "Line chart: IPL run rate by season",
+    "data": "2008 8.30; 2024 9.56; 2025 9.62; 2026 9.85 (league stage)"
+   },
+   {
+    "idea": "Bar chart: 200+ totals",
+    "data": "2008-2016 combined 57; 2025 52; 2026 61 (league stage, another count 65)"
+   },
+   {
+    "idea": "Before/after: all-rounder bowling",
+    "data": "Top-7 batter overs per match 8.3 (2018-22) vs 6.6, 6.3, 5.4, 3.8 (2023-26). Sundar 3.0 (2022), 1.57 (2025), 0.6 (2026)"
+   },
+   {
+    "idea": "Money flow: Green auction",
+    "data": "Bid 25.20 cr; paid 18 cr; BCCI 7.20 cr"
+   },
+   {
+    "idea": "Comparison card: other leagues",
+    "data": "BBL: Power Surge (2 overs, batter calls, overs 11-20), X-Factor scrapped 2022, designated batter 2026-27. SA20: 4 pts a win + bonus point for a big run-rate win. MLC: up to 6 overseas. IPL: 4 overseas + Impact Player"
+   },
+   {
+    "idea": "Fixture math",
+    "data": "10 teams x full home-and-away = 90 league + 4 playoffs = 94; current = 70 + 4 = 74"
+   },
+   {
+    "idea": "Over-rate penalties then vs now",
+    "data": "Captain: Rs 12L, 24L, 30L + ban on 3rd (till 2024); 2025+: same fines + demerit points, no ban"
+   },
+   {
+    "idea": "Quote wall",
+    "data": "Rohit 'not a big fan' (Apr 2024); Kohli 'Not every team has a Bumrah' (May 2024); Axar 'I don't like this rule' (Mar 2026); Gill 'takes the skill out' (Mar 2026); Tendulkar 'needs to go away' (May 2026); Dhumal 'raise the bar' (Sep 2024)"
+   }
+  ],
+  "image_searches": [
+   {
+    "label": "Impact Player substitution card",
+    "query": "IPL impact player substitute board umpire signal"
+   },
+   {
+    "label": "Rohit podcast",
+    "query": "Rohit Sharma Club Prairie Fire podcast Vaughan Gilchrist"
+   },
+   {
+    "label": "Cameron Green KKR",
+    "query": "Cameron Green KKR jersey 2026"
+   },
+   {
+    "label": "Auction paddle",
+    "query": "IPL auction 2025 paddle raise auctioneer Mallika Sagar"
+   },
+   {
+    "label": "Dhoni mentor",
+    "query": "MS Dhoni CSK mentor November 2026"
+   },
+   {
+    "label": "Digvesh notebook",
+    "query": "Digvesh Rathi notebook celebration"
+   },
+   {
+    "label": "Pant over rate",
+    "query": "Rishabh Pant LSG captain frustrated umpire"
+   },
+   {
+    "label": "Washington Sundar bowling",
+    "query": "Washington Sundar bowling IPL GT"
+   },
+   {
+    "label": "BBL Power Surge",
+    "query": "BBL Power Surge graphic broadcast"
+   },
+   {
+    "label": "SA20 points table",
+    "query": "SA20 points table bonus point"
+   },
+   {
+    "label": "Tendulkar awards",
+    "query": "Sachin Tendulkar ESPNcricinfo awards May 2026"
+   },
+   {
+    "label": "Strategic timeout",
+    "query": "IPL strategic timeout huddle players"
+   },
+   {
+    "label": "Bat gauge",
+    "query": "IPL umpire bat gauge check 2025"
+   },
+   {
+    "label": "RCB 2026 title",
+    "query": "RCB IPL 2026 champions trophy celebration Kohli"
+   }
+  ],
+  "ai_image_prompts": [
+   "Vertical 9:16, a cricket team photo of 11 players in silhouette with a 12th player glowing in neon orange stepping in from the side, dark navy stadium background, floodlights, dramatic, poster style, no text, no logos",
+   "Vertical 9:16, a tired fast bowler sitting on the boundary rope at night under stadium lights, ball in hand, scoreboard blurred in background showing a huge total, cinematic, moody, no team logos",
+   "Vertical 9:16, an old leather rulebook on a wooden desk with one page being torn out, cricket ball beside it, warm spotlight, shallow depth of field, no text",
+   "Vertical 9:16, stacks of Indian rupee notes on a scale, one side labelled with an empty player silhouette and the other with a trophy, flat illustration, orange and navy palette, no real logos",
+   "Vertical 9:16, a giant analog stopwatch hovering over a cricket pitch at night with players huddled in a timeout, cinematic, satirical tone, no logos",
+   "Vertical 9:16, a world map with glowing cricket stadiums in Australia, South Africa, USA and India connected by lines, infographic style, dark background"
+  ],
+  "sound": [
+   "Tense ticking-clock bed for data reveals; drop into a punchy beat on the verdict",
+   "Auction gavel bang SFX for the money lens",
+   "Crowd roar and six SFX layered under the run-rate chart, cut to silence on 'bowlers'",
+   "Trending Hinglish 'rant' audio formats for the hook (pick current trending audio on Reels that week)",
+   "Commentary-style 'That's out of here!' impression as a comedic stinger",
+   "Soft nostalgic piano for the Dhoni farewell lens"
+  ]
+ },
+ "creator_refs": [
+  {
+   "name": "Ashwin (Ash ki Baat)",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=bXUQqqPX81E",
+   "steal": "A two-person debate where one side argues entertainment and the other purity; ends with a concrete alternative format (5-team playoffs)."
+  },
+  {
+   "name": "Vaibhav Singh",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=2GFuHlOt8fk",
+   "steal": "Crowd-sourced rules: ask the audience for rules, then react to the best and silliest. Comments ask for part 2."
+  },
+  {
+   "name": "Cricket by JB",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=KTOtrSUDUIA",
+   "steal": "One player plus one rule plus clean charts. Data told through a star."
+  },
+  {
+   "name": "CREX - Just Cricket",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=8OKckGHumQ4",
+   "steal": "'What if X league rules came to IPL' hypothetical framing, with quick graphics."
+  },
+  {
+   "name": "Neon Man Sports",
+   "platform": "YouTube Shorts",
+   "url": "https://www.youtube.com/watch?v=mKYf7_AhVI0",
+   "steal": "A 30-second quote-plus-verdict short: one clip, one question, done."
+  },
+  {
+   "name": "Aakash Chopra",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=6gXJITcSN-8",
+   "steal": "Hinglish direct-to-camera delivery with confident one-liners and a clear verdict."
+  },
+  {
+   "name": "Naarad TV",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=6X0Jw8ObHH0",
+   "steal": "Big provocative question in the title ('IPL Is Dying?') backed by a numbers narrative."
+  },
+  {
+   "name": "Cricbuzz Live",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=OKPQVVhWMsw",
+   "steal": "Stay-or-go panel: two experts, under 4 minutes, each gets one strong argument."
+  }
+ ],
+ "format_ideas": [
+  {
+   "format": "Rule menu carousel",
+   "how": "Instagram carousel companion: 8 slides, one rule per slide with a one-line problem and a one-line fix. The last slide says 'Vote in comments'. Pin the reel to it."
+  },
+  {
+   "format": "Series: 'One rule a week'",
+   "how": "Run 5 episodes in the lead-up to the 16 Dec auction and IPL 2027: Impact Player, overseas pay cap, 74 games, over-rate fines, dead-ball DRS."
+  },
+  {
+   "format": "Part 2 from comments",
+   "how": "Copy Vaibhav Singh: ask for rule ideas, then make a part 2 reacting to the best and funniest ones and credit commenters by first name only."
+  },
+  {
+   "format": "Duet/Remix with a player quote",
+   "how": "Stitch a 5s Rohit or Tendulkar quote clip (with credit), then counter or support it with one stat."
+  },
+  {
+   "format": "Poll story",
+   "how": "Instagram story poll 'Scrap or Keep Impact Player?' before posting; reveal the result in the reel's opening line."
+  },
+  {
+   "format": "GenZ vs Boomer skit",
+   "how": "Two characters (CREX format): the young fan loves 250 totals, the old fan misses 160 thrillers. The punchline is the 2026 final at 155."
+  }
+ ],
+ "captions_and_cta": {
+  "captions": [
+   "One IPL rule I'd delete tomorrow. Sundar went from 3 overs a game to 0.6. Your pick? 👇",
+   "Rohit, Kohli, Bumrah, Axar, Gill and Sachin all said it. BCCI kept it. The 2028 mega auction is the real deadline.",
+   "Sold for 25.20 crore, paid 18. The IPL rule nobody talks about."
+  ],
+  "comment_bait": [
+   "Scrap it, keep it, or fix it? One word.",
+   "Defending 150 or chasing 240: which match would you rather watch?",
+   "If you could change ONE IPL rule, what is it? Best answer gets a part 2."
+  ],
+  "hashtags": [
+   "#IPL",
+   "#IPL2027",
+   "#ImpactPlayer",
+   "#IPLAuction",
+   "#Cricket",
+   "#RohitSharma",
+   "#ViratKohli",
+   "#Bumrah",
+   "#CricketReels",
+   "#IndianCricket",
+   "#BCCI",
+   "#CricketTwitter",
+   "#T20",
+   "#IPLRules",
+   "#CricketHindi"
+  ]
+ },
+ "risks": [
+  {
+   "risk": "factual: rule status changes",
+   "mitigation": "Say 'reported to stay for 2027' unless BCCI confirms. Check news on the day of posting, especially after the 16 Dec auction."
+  },
+  {
+   "risk": "factual: conflicting season stats",
+   "mitigation": "Use the league-stage figures (9.85, 61, 1,349) with 'league stage' on screen, or full-season sixes (1,426) with a source. Do not mix them."
+  },
+  {
+   "risk": "backlash: Dhoni fandom",
+   "mitigation": "On the uncapped lens, criticise the rule and praise the player. Avoid 'rule made for Dhoni' as fact; present Gavaskar vs Dhumal."
+  },
+  {
+   "risk": "backlash: appearing anti-entertainment or elitist",
+   "mitigation": "Acknowledge the fun side (records, young Indians like Sooryavanshi) before the verdict."
+  },
+  {
+   "risk": "copyright: IPL/JioHotstar footage",
+   "mitigation": "Use Commons photos, recreated graphics, and short clips with credit. Avoid full broadcast clips; IPL is aggressive with takedowns."
+  },
+  {
+   "risk": "factual: misquoting players",
+   "mitigation": "Use quotes exactly as in key_facts and people, with the date on screen. Several quotes differ slightly across outlets; stick to ESPN, PTI and Tribune versions."
+  },
+  {
+   "risk": "factual: Lalit Modi revenue claim",
+   "mitigation": "Present Rs 2,400 crore as Modi's claim, never as fact."
+  }
+ ],
+ "sources": [
+  {
+   "title": "IPL Governing Council announces TATA IPL Player Regulations 2025-27",
+   "url": "https://www.iplt20.com/news/4109/ipl-governing-council-announces-tata-ipl-player-regulations-2025-27",
+   "publisher": "IPLT20"
+  },
+  {
+   "title": "IPL 2024: Rohit Sharma on Impact Player rule: 'I'm not a big fan'",
+   "url": "https://global.espn.com/cricket/story/_/id/39966893/ipl-2024-rohit-sharma-impact-player-rule-im-not-big-fan",
+   "publisher": "ESPN"
+  },
+  {
+   "title": "Kohli: Not every team has a Bumrah or Rashid",
+   "url": "https://africa.espn.com/cricket/story/_/id/40170118/ipl-2024-virat-kohli-impact-rule-not-every-team-jasprit-bumrah-rashid-khan",
+   "publisher": "ESPN"
+  },
+  {
+   "title": "Bumrah: want to make an impact early",
+   "url": "https://www.espn.com/cricket/story/_/id/39970357/ipl-2024-pbks-vs-mi-jasprit-bumrah-want-make-impact-early-ball-does-something",
+   "publisher": "ESPN"
+  },
+  {
+   "title": "Axar, Mukesh, Hussey speak on Impact Player rule",
+   "url": "https://africa.espn.com/cricket/story/_/id/39996790/ipl-2024-axar-patel-mukesh-kumar-michael-hussey-speak-impact-player-rule",
+   "publisher": "ESPN"
+  },
+  {
+   "title": "MS Dhoni speaks against a rule implemented in IPL",
+   "url": "https://crictoday.com/news/ms-dhoni-joins-virat-kohli-and-rohit-sharma-speaks-against-a-rule-implemented-in-ipl/",
+   "publisher": "Crictoday"
+  },
+  {
+   "title": "IPL 2026 Captains Meet: No change in Impact Player rule until 2027 despite Axar Patel criticism",
+   "url": "https://www.freepressjournal.in/sports/ipl-2026-captains-meet-no-change-in-impact-player-rule-until-2027-despite-axar-patel-criticism",
+   "publisher": "Free Press Journal"
+  },
+  {
+   "title": "Impact player takes the skill out of the game, makes it one-dimensional: Shubman Gill",
+   "url": "https://www.tribuneindia.com/news/cricket/impact-player-takes-the-skill-out-of-the-game-makes-it-one-dimensional-shubman-gill/",
+   "publisher": "Tribune India"
+  },
+  {
+   "title": "'Impact player needs to go away': Tendulkar",
+   "url": "https://online92.thedailystar.net/sports/cricket/news/impact-player-needs-go-away-tendulkar-calls-scrapping-ipl-rule-4187871",
+   "publisher": "The Daily Star"
+  },
+  {
+   "title": "Please remove this impact sub thing from IPL: Mohammed Siraj",
+   "url": "https://crictracker.com/cricket-news/please-remove-this-impact-sub-thing-from-ipl-mohammed-siraj",
+   "publisher": "Crictracker"
+  },
+  {
+   "title": "With Impact Player rule, you can play only 50-50 all-rounders: Hardik Pandya",
+   "url": "https://www.siasat.com/with-impact-player-rule-you-can-play-only-50-50-all-rounders-hardik-pandya-3196769/",
+   "publisher": "Siasat"
+  },
+  {
+   "title": "The impact player rule actually negates the role of all-rounders in the game: Ricky Ponting",
+   "url": "https://www.crictracker.com/cricket-news/the-impact-player-rule-actually-negates-the-role-of-all-rounders-in-the-game-ricky-ponting/",
+   "publisher": "Crictracker"
+  },
+  {
+   "title": "Punjab Kings head coach Ricky Ponting makes massive statement on impact player rule",
+   "url": "https://www.indiatvnews.com/sports/cricket/punjab-kings-head-coach-ricky-ponting-makes-massive-statement-on-impact-player-rule-2025-04-07-984372",
+   "publisher": "India TV"
+  },
+  {
+   "title": "IPL chairman Arun Dhumal backs Impact player rule",
+   "url": "https://www.sportskeeda.com/cricket/news-if-all-rounder-wants-find-place-raise-bar-ipl-chairman-arun-dhumal-backs-impact-player-rule",
+   "publisher": "Sportskeeda"
+  },
+  {
+   "title": "IPL's Impact Player rule to continue into the 2027 season",
+   "url": "https://www.crictracker.com/cricket-news/ipls-impact-player-rule-to-continue-into-the-2027-season-1786/",
+   "publisher": "Crictracker"
+  },
+  {
+   "title": "IPL 2027 auction: mini auction set for December 16 in Goa",
+   "url": "https://www.businesstoday.in/sports/ipl/story/ipl-2027-auction-mini-auction-set-for-december-16-in-goa-all-you-need-to-know-563837-2026-10-27",
+   "publisher": "Business Today"
+  },
+  {
+   "title": "High-scoring IPL 2026: batsmen's reign, bowlers' plight",
+   "url": "http://english.ratopati.com/story/64229/high-scoring-ipl-2026-batsmens-reign-bowlers-plight",
+   "publisher": "Ratopati"
+  },
+  {
+   "title": "IPL 2026 run fest: flying fifties, sixy powerplays, routine 200s",
+   "url": "https://africa.espn.com/cricket/story/_/id/48474161/ipl-2026-run-fest-already-flying-fifties-sixy-powerplays-routine-200s",
+   "publisher": "ESPN"
+  },
+  {
+   "title": "The Almost-All-Rounder",
+   "url": "https://nihalmoidu.substack.com/p/the-almost-all-rounder",
+   "publisher": "Cricket Unpacked (Substack)"
+  },
+  {
+   "title": "Why the Impact Player is not really a villain for India's all-rounders",
+   "url": "https://www.wisden.com/series/ipl-2025/cricket-news/ipl-2025-why-the-impact-player-is-not-really-a-villain-for-indias-all-rounders",
+   "publisher": "Wisden"
+  },
+  {
+   "title": "Why Cameron Green won Rs 25.20 crore but took home Rs 18 crore",
+   "url": "https://www.businesstoday.in/latest/trends/photo/why-cameron-green-won-rs2520-crore-but-took-home-rs18-crore-506904-2025-12-16",
+   "publisher": "Business Today"
+  },
+  {
+   "title": "IPL career over, Dhoni unveiled as Chennai team mentor",
+   "url": "https://www.khaleejtimes.com/cricket/ipl-career-over-dhoni-unveiled-as-chennai-team-mentor",
+   "publisher": "Khaleej Times"
+  },
+  {
+   "title": "Gavaskar unhappy with BCCI's decision to tweak uncapped player rule",
+   "url": "https://www.cricket.com/news/ipl-2025-sunil-gavaskar-unhappy-with-bccis-decision-to-tweak-uncapped-player-rule-to-accommodate-ms-dhoni-562025-1746517172585",
+   "publisher": "cricket.com"
+  },
+  {
+   "title": "Gavaskar fumes after Ben Duckett's last-moment IPL withdrawal",
+   "url": "https://news24online.com/sports/cricket/sunil-gavaskar-fumes-after-ben-duckett-last-moment-ipl-withdrawal-from-delhi-capitals-urges-bcci-for-strict-rules-says-two-years-ban-not-working/787004/",
+   "publisher": "News24"
+  },
+  {
+   "title": "BBL and WBBL to finally have DRS; Bash Boost and X-Factor scrapped",
+   "url": "https://espncricinfo.com/story/bbl-and-wbbl-drs-confirmed-for-bbl-and-wbbl-with-bash-boost-and-x-factor-scrapped-1337150",
+   "publisher": "ESPNcricinfo"
+  },
+  {
+   "title": "BBL/WBBL new rule changes: designated batter and fielder",
+   "url": "https://www.cricket.com.au/news/4434311/bbl-wbbl-new-rule-changes-designated-batter-fielder-bbl16-wbbl12-cricket-australia",
+   "publisher": "cricket.com.au"
+  },
+  {
+   "title": "'Not What We Sold': Lalit Modi criticises IPL format",
+   "url": "https://openthemagazine.com/sports/not-what-we-sold-lalit-modi-criticises-ipl-format-flags-rs-2400-crore-loss",
+   "publisher": "Open Magazine"
+  },
+  {
+   "title": "This rule needs to change ASAP: Ashwin after PBKS denied run despite successful DRS",
+   "url": "https://www.freepressjournal.in/sports/this-rule-needs-to-change-asap-r-ashwin-reacts-after-pbks-denied-run-despite-successful-drs-review-against-mi",
+   "publisher": "Free Press Journal"
+  },
+  {
+   "title": "IPL 2026 match rules and playing conditions explained",
+   "url": "https://www.outlookindia.com/sports/cricket/ipl-2026-match-rules-playing-conditions-explained",
+   "publisher": "Outlook India"
+  },
+  {
+   "title": "Pant suspended one match due to slow over-rate",
+   "url": "https://africa.espn.com/cricket/story/_/id/40124018/ipl-2024-pant-suspended-one-match-due-slow-rate-miss-rcb-fixture",
+   "publisher": "ESPN"
+  },
+  {
+   "title": "Rathi suspended one game after Abhishek incident",
+   "url": "https://africa.espn.com/cricket/story/_/id/45232711/ipl-2025-lsg-rathi-suspended-one-game-abhishek-incident",
+   "publisher": "ESPN"
+  },
+  {
+   "title": "IPL 2025 trends: more 200-plus scores than ever, but too few thrillers",
+   "url": "https://www.espncricinfo.com/story/ipl-2025-trends-too-many-200-plus-scores-but-not-many-thrillers-1489188",
+   "publisher": "ESPNcricinfo"
+  },
+  {
+   "title": "Indian Premier League 2025: saliva ban lifted",
+   "url": "https://www.skysports.com/cricket/news/12123/13332452/indian-premier-league-2025-ban-on-applying-saliva-to-cricket-ball-lifted-for-upcoming-tournament",
+   "publisher": "Sky Sports"
+  },
+  {
+   "title": "IPL 2025: why are umpires testing bats",
+   "url": "https://thenationalnews.com/sport/cricket/2025/04/16/ipl-2025-why-are-umpires-testing-bats-of-players-and-what-are-the-rules",
+   "publisher": "The National"
+  }
+ ],
+ "gaps": "1) Harsha Bhogle: no on-record Impact Player quote found. Search turned up only a 2020 tweet calling BBL's new rules 'gimmicks', and I could not open the original, so it is left out. Check his X account. 2) No direct Gavaskar quote on the Impact Player rule itself; his quotes here are on the uncapped rule and withdrawal bans. Pant: no Impact Player quote found, so he appears for over-rates only. 3) Close-finish share exists only for 2025 (21.13%, ESPNcricinfo search snippet; the page itself returned 403). No season-by-season close-finish series was verified. 4) Full-season 2026 totals conflict: 61 vs 65 scores of 200+, 1,349 (league stage) vs 1,426 sixes, run rate 9.85 vs 9.88. 5) No confirmed official BCCI statement on Impact Player for 2027; reports conflict (Crictracker says it stays, one Yahoo report says the decision was deferred). 6) Mid-season transfer window usage counts, playoff-format criticism, home/away venue imbalance data, and current Chinnaswamy boundary length were not found. The exact SA20 bonus-point formula (difference vs ratio) is unclear. 7) Strategic timeout length conflicts (2.5 vs 3 minutes). 8) Reddit was blocked (JSON returned nothing), so audience voice is YouTube only. Several high-view Hindi videos had thin comment sections. 9) The Daily Star URL for Tendulkar came from search results; the Deccan Herald version returned 403.",
+ "videos": [
+  {
+   "id": "bXUQqqPX81E",
+   "title": "Impact Player: Yes or No? | IPL Auction Debate | R Ashwin | PDogg",
+   "channel": "Ashwin",
+   "views": 165500,
+   "duration_s": 1515,
+   "kind": "podcast clip",
+   "why": "Ashwin and PDogg debate the rule; richest comment thread (top comment: uncapped-only impact sub, 453 likes). PDogg also pitches a 5-team playoff.",
+   "moment": "Playoff idea ~19:08; impact sub debate throughout"
+  },
+  {
+   "id": "OKPQVVhWMsw",
+   "title": "IPL Impact player rule: Stay or Go? DK and Rahane debate",
+   "channel": "Cricbuzz",
+   "views": 24608,
+   "duration_s": 196,
+   "kind": "news",
+   "why": "Cricbuzz DK vs Rahane quick debate; clean both-sides structure.",
+   "moment": ""
+  },
+  {
+   "id": "gZsxDew5a-A",
+   "title": "Impact Player Rule Debate: Stay or Go?",
+   "channel": "Cricbuzz",
+   "views": 10984,
+   "duration_s": 203,
+   "kind": "news",
+   "why": "Cricbuzz 'Stay or Go?' panel format to borrow.",
+   "moment": ""
+  },
+  {
+   "id": "XVjQMtZZWok",
+   "title": "IPL captains oppose the Impact Player Rule? What was discussed at the Captains' Meeting? | Sports...",
+   "channel": "Sports Tak",
+   "views": 12175,
+   "duration_s": 210,
+   "kind": "news",
+   "why": "Sports Tak on the 2026 captains' meeting where most captains opposed the rule.",
+   "moment": ""
+  },
+  {
+   "id": "tc_s2e7J5lA",
+   "title": "IPL 2026 RULES: CAPTAINS बोले NO IMPACT PLAYER. न हो CONTROVERSY इसलिए CAPTAINS को VIDEO दिखा समझाया",
+   "channel": "Game Changers",
+   "views": 67220,
+   "duration_s": 507,
+   "kind": "news",
+   "why": "Hindi coverage of the 2026 captains' meeting; 67K views and an angry comment thread.",
+   "moment": ""
+  },
+  {
+   "id": "8MeHFDq8T44",
+   "title": "IPL 2026 में Impact Player Rule को लेकर भड़के कप्तान Axar Patel और Shubman Gill! | SportsNext",
+   "channel": "SportsNext",
+   "views": 1226,
+   "duration_s": 191,
+   "kind": "news",
+   "why": "Axar and Gill criticise the rule before IPL 2026 (Hindi).",
+   "moment": ""
+  },
+  {
+   "id": "KAYv7C4Ln-4",
+   "title": "Jatin Sapru on what is the impact player rule and how teams can use it | IPL 2023",
+   "channel": "Star Sports",
+   "views": 196849,
+   "duration_s": 221,
+   "kind": "explainer",
+   "why": "Star Sports' Jatin Sapru explains the rule (196K). Comments show what confuses people.",
+   "moment": ""
+  },
+  {
+   "id": "-xD4Zpk7kEs",
+   "title": "EXPLAINER: Let's understand the 'Impact Player' rule | Sports Tak",
+   "channel": "Sports Tak",
+   "views": 83205,
+   "duration_s": 470,
+   "kind": "explainer",
+   "why": "Sports Tak explainer, 83K views; Hindi framing reference.",
+   "moment": ""
+  },
+  {
+   "id": "tVC_wBWPOaY",
+   "title": "IPL 2025 Impact Player Rule: इस बार कितना अलग है नियम, विदेशी या भारतीय में से कौन? समझिए पूरा Rule",
+   "channel": "News24 Sports",
+   "views": 94450,
+   "duration_s": 191,
+   "kind": "explainer",
+   "why": "News24 Hindi explainer on 2025 rule tweaks (94K).",
+   "moment": ""
+  },
+  {
+   "id": "m14VzZRyQ08",
+   "title": "IPL 2023 New Rules: क्या है Impact Player Rule? और भी हैं 4 नियम?",
+   "channel": "Jansatta",
+   "views": 71048,
+   "duration_s": 319,
+   "kind": "explainer",
+   "why": "Jansatta on the 2023 new rules, for historical context.",
+   "moment": ""
+  },
+  {
+   "id": "vy5kqzcfs34",
+   "title": "IMPACT PLAYER || Explained by Akash Chopra || TATA IPL 2023",
+   "channel": "Knowledge_HuB",
+   "views": 9647,
+   "duration_s": 177,
+   "kind": "explainer",
+   "why": "Aakash Chopra explains the Impact Player (2023).",
+   "moment": ""
+  },
+  {
+   "id": "mKYf7_AhVI0",
+   "title": "This RULE should be STOPPED? Rohit Sharma Statement! | Impact Player Rule IPL 2024 Cricket News",
+   "channel": "Neon Man Sports",
+   "views": 87759,
+   "duration_s": 32,
+   "kind": "short",
+   "why": "Neon Man Sports 32s short on Rohit's statement, 88K views; proof that a quick quote-plus-take format works.",
+   "moment": "Whole short"
+  },
+  {
+   "id": "nA4Bu2cnJVQ",
+   "title": "Impact Player rule: Opinions from Kohli, Dhawan, Stokes & Rohit",
+   "channel": "The Covert Indian",
+   "views": 41966,
+   "duration_s": 261,
+   "kind": "source footage",
+   "why": "Compilation of Kohli, Dhawan, Stokes and Rohit opinions; source of player soundbites.",
+   "moment": ""
+  },
+  {
+   "id": "k6SKPciyobc",
+   "title": "Rohit Sharma के साथ Virat Kohli ने भी की IPL के नियम की आलोचना, Jay Shah बोले थे...! IPL 2024",
+   "channel": "The Lallantop",
+   "views": 11124,
+   "duration_s": 222,
+   "kind": "news",
+   "why": "Lallantop on Kohli joining Rohit's criticism and Jay Shah's response.",
+   "moment": ""
+  },
+  {
+   "id": "KTOtrSUDUIA",
+   "title": "How The Impact Player Changed Virat Kohli's T20 Batting",
+   "channel": "Cricket by JB",
+   "views": 19865,
+   "duration_s": 787,
+   "kind": "explainer",
+   "why": "Cricket by JB: how the Impact Player changed Kohli's T20 batting. Data storytelling reference.",
+   "moment": ""
+  },
+  {
+   "id": "RPqeAf3OWxI",
+   "title": "Impact Player Rule in IPL: Game Changer or Career Killer? 🔥 Full Truth Revealed!",
+   "channel": "Cricmind",
+   "views": 20155,
+   "duration_s": 465,
+   "kind": "explainer",
+   "why": "'Game Changer or Career Killer?' 20K views; pros and cons structure.",
+   "moment": ""
+  },
+  {
+   "id": "xxyckNsr1tI",
+   "title": "GenZ vs Boomer Episode 2 | The Death of Bowling in IPL 2026!",
+   "channel": "CREX - Just Cricket and Vimal Kumar",
+   "views": 15670,
+   "duration_s": 1466,
+   "kind": "podcast clip",
+   "why": "CREX GenZ vs Boomer on the 'death of bowling' in 2026; a format idea for a two-voice reel.",
+   "moment": "13:51 genz argument"
+  },
+  {
+   "id": "Ok6z2JpgBGs",
+   "title": "Why Impact Player Rule is HATED? |CREX",
+   "channel": "CREX - Just Cricket",
+   "views": 1340,
+   "duration_s": 236,
+   "kind": "explainer",
+   "why": "CREX on why the Impact Player rule is hated.",
+   "moment": ""
+  },
+  {
+   "id": "8OKckGHumQ4",
+   "title": "What If These BBL Rules Were Applied in the IPL? 🤯",
+   "channel": "CREX - Just Cricket",
+   "views": 23312,
+   "duration_s": 180,
+   "kind": "explainer",
+   "why": "CREX: what if BBL rules were applied in the IPL; direct reference for the other-leagues lens.",
+   "moment": ""
+  },
+  {
+   "id": "TlwJvctcCeM",
+   "title": "BBL New Rules Explained | BBL 2020 | New Rules | X factor | Bash Boost | Power Surge | New Rules",
+   "channel": "TCTV Sports",
+   "views": 6785,
+   "duration_s": 498,
+   "kind": "explainer",
+   "why": "BBL 2020 rules explained: X-Factor, Bash Boost, Power Surge.",
+   "moment": ""
+  },
+  {
+   "id": "2ZpgWdbgco4",
+   "title": "WHAT IS BASH BOOST X-FACTOR | NEW BIG BASH RULES EXPLAINED",
+   "channel": "SOLid SOra",
+   "views": 1449,
+   "duration_s": 485,
+   "kind": "explainer",
+   "why": "Another BBL new-rules explainer.",
+   "moment": ""
+  },
+  {
+   "id": "lpEkfDfDiJU",
+   "title": "Sachin Tendulkar Wants Impact Player Rule Removed From IPL,Suggests Two-Part Powerplay In T20Cricket",
+   "channel": "Sports Tak",
+   "views": 6362,
+   "duration_s": 369,
+   "kind": "news",
+   "why": "Sports Tak: Tendulkar wants the Impact Player removed and suggests a two-part powerplay.",
+   "moment": ""
+  },
+  {
+   "id": "8tB4gPvlpuA",
+   "title": "IPL से Impact Player Rule 2027 तक कहीं नहीं जा रहा, लेकिन क्यों? | IPL 2026 | BCCI",
+   "channel": "Khabargaon",
+   "views": 3132,
+   "duration_s": 283,
+   "kind": "explainer",
+   "why": "Khabargaon (Hindi): why the Impact Player isn't going anywhere until 2027.",
+   "moment": ""
+  },
+  {
+   "id": "_icE84gwgeE",
+   "title": "PREPARATIONS TO CONTINUE THE IMPACT PLAYER RULE, IPL FRANCHISES MAKE PLANS BEFORE THE AUCTION| Sp...",
+   "channel": "Sports Tak",
+   "views": 12307,
+   "duration_s": 358,
+   "kind": "news",
+   "why": "Sports Tak: franchises plan for the rule continuing before the auction.",
+   "moment": ""
+  },
+  {
+   "id": "6X0Jw8ObHH0",
+   "title": "IPL Is Dying? How 10 Teams Ruined IPL’s Real Thrill | IPL 2026 Explained IPL Downfall",
+   "channel": "Naarad TV",
+   "views": 147176,
+   "duration_s": 581,
+   "kind": "explainer",
+   "why": "Naarad TV 'IPL Is Dying?' (147K); fan fatigue and ad complaints in comments.",
+   "moment": ""
+  },
+  {
+   "id": "2GFuHlOt8fk",
+   "title": "THE IPL NEEDS THIS NEW RULE 🔥 !!",
+   "channel": "Vaibhav Singh",
+   "views": 155321,
+   "duration_s": 327,
+   "kind": "style reference",
+   "why": "Vaibhav Singh 'THE IPL NEEDS THIS NEW RULE' (155K) builds a video from viewer-submitted rules. Copy the format.",
+   "moment": ""
+  },
+  {
+   "id": "U2zLkutae6k",
+   "title": "Everything Wrong with IPL in 9 minutes and 56 seconds",
+   "channel": "TSB TV.",
+   "views": 128204,
+   "duration_s": 596,
+   "kind": "style reference",
+   "why": "'Everything Wrong with IPL in 9 minutes 56 seconds' (128K) for a rapid-fire complaints format.",
+   "moment": ""
+  },
+  {
+   "id": "gxbryGhgAWk",
+   "title": "MS Dhoni CSK के लिए BCCI ने बदला IPL नियम, गुस्साए फ़ैन्स ने सुना दिया! IPL 2025 retentions",
+   "channel": "Lallantop Sports",
+   "views": 2890,
+   "duration_s": 187,
+   "kind": "news",
+   "why": "Lallantop on BCCI changing the uncapped rule for Dhoni.",
+   "moment": ""
+  },
+  {
+   "id": "4YU9oXX7x48",
+   "title": "DIGVESH RATHI CELEBRATED AGAIN 😂😂 PRIYANSH ARYA CENTURY | CSK VS PBKS | KKR VS LSG | IPL 2025",
+   "channel": "Tanay",
+   "views": 443596,
+   "duration_s": 361,
+   "kind": "short",
+   "why": "Tanay on Digvesh Rathi celebrating again (444K); celebration-fine angle reference.",
+   "moment": ""
+  },
+  {
+   "id": "NNaCZnxwoZE",
+   "title": "Digvesh Rathi's Notebook Celebration & its link to Virat Kohli | RCB vs RR,DC VS MI",
+   "channel": "Shefalii Bagga",
+   "views": 2363,
+   "duration_s": 504,
+   "kind": "explainer",
+   "why": "Digvesh Rathi's notebook celebration and its link to Kohli.",
+   "moment": ""
+  },
+  {
+   "id": "rkcwFMYlyPI",
+   "title": "Big changes in IPL 2026: BCCI implements strict new rules due to…, decides to ban…",
+   "channel": "NewsBook",
+   "views": 198120,
+   "duration_s": 209,
+   "kind": "news",
+   "why": "NewsBook on IPL 2026 strict new rules (198K).",
+   "moment": ""
+  },
+  {
+   "id": "mJXXts33xuY",
+   "title": "Breaking : 4 New Rule In IPL 2026 | Slow Over Rate | Pitch | Time | New Ball | CSK | RCB | MI",
+   "channel": "News24 Sports",
+   "views": 74291,
+   "duration_s": 243,
+   "kind": "news",
+   "why": "News24: 4 new IPL 2026 rules (slow over rate, pitch, time, new ball).",
+   "moment": ""
+  },
+  {
+   "id": "urfXJjoPMXo",
+   "title": "IPL 2026 UPDATE: No practice on match day, open nets banned, learn BCCI's new rules for IPL 19",
+   "channel": "Sports Tak",
+   "views": 26437,
+   "duration_s": 320,
+   "kind": "news",
+   "why": "Sports Tak: no match-day practice and other 2026 BCCI rules.",
+   "moment": ""
+  },
+  {
+   "id": "1ppilVFzpMo",
+   "title": "The Real Strategic Timeout",
+   "channel": "Rasta, India",
+   "views": 2915,
+   "duration_s": 40,
+   "kind": "short",
+   "why": "'The Real Strategic Timeout' 40s comedic short; tone reference for the timeout gag.",
+   "moment": ""
+  },
+  {
+   "id": "wbkEyyVXxcY",
+   "title": "🔴YAARON KI BAAT: Impact player, Shubman Gill-Gujarat Titans, Ton for Rajat Patidar",
+   "channel": "Sports Yaari",
+   "views": 64011,
+   "duration_s": 2920,
+   "kind": "podcast clip",
+   "why": "Sports Yaari discussing the Impact Player when it launched; fans' early reactions.",
+   "moment": ""
+  },
+  {
+   "id": "V5EkhxHUTCY",
+   "title": "\"SOMETHING MUST CHANGE!\" - Sam Billings SLAMS 'TERRIBLE' IPL Rule & REVEALS Advice For Jacob Bethell",
+   "channel": "talkSPORT Cricket",
+   "views": 3527,
+   "duration_s": 1009,
+   "kind": "interview",
+   "why": "Sam Billings on what The Hundred can learn from the IPL and the rule he would scrap (Jun 2026).",
+   "moment": ""
+  },
+  {
+   "id": "jlJgxbYYfLU",
+   "title": "IPL Trade and Retention Rules: कैसे होती है खिलाड़ियों की अदला-बदली| Window कब खुलती है? Explainer",
+   "channel": "News24 Sports",
+   "views": 27355,
+   "duration_s": 323,
+   "kind": "explainer",
+   "why": "News24 on IPL trade and retention rules; background for the transfer-window angle.",
+   "moment": ""
+  },
+  {
+   "id": "dNt1uzp7CTM",
+   "title": "IPL Bat Rules Explained: What is the Bat Gauge Test? ",
+   "channel": "crictoday",
+   "views": 360,
+   "duration_s": 212,
+   "kind": "explainer",
+   "why": "crictoday: IPL bat rules and the bat gauge test.",
+   "moment": ""
+  },
+  {
+   "id": "_x5Xtj4h2Vk",
+   "title": "1011",
+   "channel": "Umpire’s Call by Anil Chaudhary",
+   "views": 216268,
+   "duration_s": 541,
+   "kind": "interview",
+   "why": "Anil Chaudhary's 'Umpire's Call' channel (216K) for umpiring-rule takes.",
+   "moment": ""
+  }
+ ]
+}

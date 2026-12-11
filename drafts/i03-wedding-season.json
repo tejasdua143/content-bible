@@ -1,0 +1,154 @@
+{
+ "id": "i03-wedding-season",
+ "working_title": "Who counted India's 52 lakh weddings?",
+ "lens": "Who counted 52 lakh weddings?",
+ "why_this_lens": "Every outlet repeats CAIT's 52 lakh / ₹7.5 lakh crore without checking it, so a quick maths check is fresh and gives the viewer a reason to doubt the headline. It still carries the calendar squeeze and the scale, and it applies the bible's main correction: these are trader projections, and average-cost figures measure different people.",
+ "length_sec": 55,
+ "word_count": 147,
+ "hooks": [
+  {
+   "type": "question",
+   "vo": "Who counted India's 52 lakh weddings this season?",
+   "visual": "Creator holds up a phone with the CAIT '52 lakh weddings' headline (The Pioneer), squints at it",
+   "text_overlay": "52 lakh shaadiyan? Who counted?",
+   "bridge": "",
+   "why": "Everyone has seen the number; almost nobody has asked where it came from."
+  },
+  {
+   "type": "stat",
+   "vo": "52 lakh weddings. ₹7.5 lakh crore. 25 days.",
+   "visual": "Three gold number cards slam in on a marigold background, one per beat",
+   "text_overlay": "25 days. ₹7.5 lakh crore.",
+   "bridge": "",
+   "why": "Three huge numbers in three seconds; the scale alone stops the thumb."
+  },
+  {
+   "type": "contrarian",
+   "vo": "India's ₹7.5 lakh crore wedding number has never been audited.",
+   "visual": "Creator to camera, stamps 'ESTIMATE' on a printed headline",
+   "text_overlay": "Never audited",
+   "bridge": "",
+   "why": "Challenges a number viewers took as fact; they want to know who to believe."
+  },
+  {
+   "type": "story",
+   "vo": "On 19 November, a traders' body announced 52 lakh weddings.",
+   "visual": "Typewriter date card '19 Nov 2026', then the CAIT release on screen",
+   "text_overlay": "19 Nov: 52 lakh weddings",
+   "bridge": "",
+   "why": "A dated cold-open makes the number feel like a story with a source to chase."
+  },
+  {
+   "type": "visual",
+   "vo": "One wedding card, one calculator, one very big number.",
+   "visual": "Top-down shot: a wedding invite, a calculator; creator types 5200000 ÷ 25",
+   "text_overlay": "Let's check the maths",
+   "bridge": "",
+   "why": "A tactile prop and a sum in progress; viewers stay for the answer."
+  },
+  {
+   "type": "callout",
+   "vo": "If you've got three shaadis this month, this number includes you.",
+   "visual": "Creator fans out three wedding cards to camera",
+   "text_overlay": "Three shaadis this month?",
+   "bridge": "",
+   "why": "Speaks to the viewer's own December calendar; instant self-recognition."
+  }
+ ],
+ "recommended_hook": 0,
+ "body": [
+  {
+   "t": "3-10s",
+   "vo": "The figure comes from CAIT, a traders' body: 52 lakh weddings and ₹7.5 lakh crore, 21 November to 15 December.",
+   "visual": "Screen-record The Pioneer's CAIT story; highlight '21 November to 15 December'",
+   "text_overlay": "CAIT estimate: 21 Nov to 15 Dec"
+  },
+  {
+   "t": "10-18s",
+   "vo": "Why so tight? Chaturmas ended around 20 November. Kharmas starts 16 December. Many families avoid weddings in both.",
+   "visual": "Signature calendar animation: July to January, grey blocks for Chaturmas and Kharmas, a thin gold 25-day strip between (Commons 'Diya lit at a Tamil Nadu wedding' as background)",
+   "text_overlay": "25 days, down from 44"
+  },
+  {
+   "t": "18-28s",
+   "vo": "Now the maths. That's over two lakh weddings a day. India's usual yearly estimate is 80 lakh to one crore. So, over half a year's weddings in 25 days.",
+   "visual": "Calculator close-up: 52,00,000 ÷ 25 = 2,08,000; then a bar showing 52 lakh against 80 lakh to 1 crore",
+   "text_overlay": "Half a year in 25 days?"
+  },
+  {
+   "t": "28-37s",
+   "vo": "CAIT builds it by consulting 300 trade leaders and 550 associations, before the season starts. India has no official wedding count.",
+   "visual": "Text cards: '300+ trade leaders', '550 associations', 'Projection, not audit'; Commons 'Baraat procession in Varanasi' behind",
+   "text_overlay": "Projection, not a count"
+  },
+  {
+   "t": "37-47s",
+   "vo": "Even the average cost depends on who you ask. CAIT's numbers work out to about ₹14 lakh. Jefferies said ₹12 lakh. WedMeGood's own users report ₹40.9 lakh.",
+   "visual": "Three price tags swing in, each labelled with its source and sample: 'CAIT implied', 'Jefferies 2024', 'WedMeGood users'",
+   "text_overlay": "₹12L vs ₹14L vs ₹40.9L"
+  },
+  {
+   "t": "47-55s",
+   "vo": "The squeeze is real. The 52 lakh is a traders' forecast, and nobody audits it afterwards. How many weddings did you attend this season?",
+   "visual": "Creator to camera, wedding lights bokeh behind; counter graphic '1, 2, 3...?'",
+   "text_overlay": "Your count? Comment below."
+  }
+ ],
+ "full_vo": "Who counted India's 52 lakh weddings this season? The figure comes from CAIT, a traders' body: 52 lakh weddings and ₹7.5 lakh crore, 21 November to 15 December. Why so tight? Chaturmas ended around 20 November. Kharmas starts 16 December. Many families avoid weddings in both. Now the maths. That's over two lakh weddings a day. India's usual yearly estimate is 80 lakh to one crore. So, over half a year's weddings in 25 days. CAIT builds it by consulting 300 trade leaders and 550 associations, before the season starts. India has no official wedding count. Even the average cost depends on who you ask. CAIT's numbers work out to about ₹14 lakh. Jefferies said ₹12 lakh. WedMeGood's own users report ₹40.9 lakh. The squeeze is real. The 52 lakh is a traders' forecast, and nobody audits it afterwards. How many weddings did you attend this season?",
+ "cta": "How many weddings did you attend this season? Drop the number.",
+ "caption": "52 lakh weddings in 25 days, ₹7.5 lakh crore: that's CAIT's projection, built from trader consultations before the season started. India has no official wedding count, and the 'average wedding' swings from ₹12 lakh to ₹40.9 lakh depending on who you ask. The calendar squeeze (Chaturmas to Kharmas) is the part nobody disputes.\n\n#WeddingSeason #ShaadiSeason #IndianWedding #WeddingEconomy #CAIT #Kharmas",
+ "fact_check": [
+  {
+   "claim": "CAIT projects about 52 lakh weddings and ₹7.5 lakh crore, 21 Nov to 15 Dec 2026",
+   "source_url": "https://dailypioneer.com/business/52-lakh-weddings-to-drive-rs-75-lakh-crore-business-cait",
+   "confidence": "estimate"
+  },
+  {
+   "claim": "Chaturmas ended with Devuthani Ekadashi around 20 Nov 2026; Kharmas runs 16 Dec 2026 to 14 Jan 2027",
+   "source_url": "https://www.thedailyjagran.com/lite/spiritual/why-are-weddings-avoided-during-kharmas-month-know-its-dates-mythological-significance-and-what-you-should-do-10338440",
+   "confidence": "solid"
+  },
+  {
+   "claim": "The 2026 season is 25 days vs 44 days in 2025",
+   "source_url": "https://www.businesstoday.in/latest/trends/photo/jewellery-alone-is-rs1-2-lakh-crore-where-indias-wedding-season-money-goes-569723-2026-11-26",
+   "confidence": "solid"
+  },
+  {
+   "claim": "52 lakh in 25 days is over 2 lakh weddings a day",
+   "source_url": "https://dailypioneer.com/business/52-lakh-weddings-to-drive-rs-75-lakh-crore-business-cait",
+   "confidence": "estimate"
+  },
+  {
+   "claim": "Annual Indian weddings: 8-10 million most quoted, no official count",
+   "source_url": "https://ibef.org/blogs/examining-the-economic-impact-of-india-s-wedding-industry",
+   "confidence": "estimate"
+  },
+  {
+   "claim": "CAIT consults over 300 trade leaders and 550 associations; projections are not audited totals",
+   "source_url": "https://dailypioneer.com/business/52-lakh-weddings-to-drive-rs-75-lakh-crore-business-cait",
+   "confidence": "solid"
+  },
+  {
+   "claim": "CAIT-implied average about ₹14.4 lakh per wedding",
+   "source_url": "https://www.businesstoday.in/latest/trends/photo/jewellery-alone-is-rs1-2-lakh-crore-where-indias-wedding-season-money-goes-569723-2026-11-26",
+   "confidence": "estimate"
+  },
+  {
+   "claim": "Jefferies (2024): average Indian wedding about $14,500 (about ₹12 lakh)",
+   "source_url": "https://in.benzinga.com/content/39503756/indian-weddings-cost-3-times-the-average-annual-income-jefferies-sees-opportunity-for-lenders",
+   "confidence": "reported"
+  },
+  {
+   "claim": "WedMeGood 2026-27 average budget ₹40.9 lakh among its users",
+   "source_url": "https://www.wedmegood.com/blog/wedmegood-annual-wedding-industry-report-2026-2027/",
+   "confidence": "solid"
+  }
+ ],
+ "shoot_notes": [
+  "Post before 15 December 2026 while the season is live; if posting after, change 'this season' tense and lead with Kharmas.",
+  "Screen-capture The Pioneer CAIT release, the Business Today breakdown (25 vs 44 days, implied averages) and the WedMeGood report page.",
+  "Shoot the calculator and wedding-card props top-down; build the calendar animation as the signature graphic.",
+  "Say 'many families' for Chaturmas and Kharmas, and add a line in the caption or pinned comment that South Indian and other calendars differ. No mockery of the ritual.",
+  "Use Commons or own footage of weddings; blur private guests. Recheck whether CAIT has released a post-season figure on posting day."
+ ]
+}

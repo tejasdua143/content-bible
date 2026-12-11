@@ -1,0 +1,166 @@
+{
+ "id": "r05-kohli-18-years",
+ "working_title": "Kohli's loyalty, with receipts: 19 seasons at RCB",
+ "lens": "The receipts of loyalty",
+ "why_this_lens": "Loyalty is abstract; a salary staircase with a voluntary dip and an on-record 'I have thought about it' makes it concrete and arguable. The bible scripts used sliding doors and one-club legends, and the lost finals belong to the r06 reel.",
+ "length_sec": 58,
+ "word_count": 145,
+ "hooks": [
+  {
+   "type": "stat",
+   "vo": "₹12 lakh in 2008. ₹21 crore now. One franchise.",
+   "visual": "Salary staircase graphic builds bottom-up in RCB red: 12L, 8.28 cr, 12.5 cr, 17 cr, 15 cr, 21 cr. Kohli Commons photo (Virat_Kohli_IPL.jpg) at the top step.",
+   "text_overlay": "₹12 lakh → ₹21 crore",
+   "bridge": "",
+   "why": "A 175x pay rise at one employer is a number people want explained."
+  },
+  {
+   "type": "question",
+   "vo": "What did 19 years of loyalty cost Virat Kohli?",
+   "visual": "Creator to camera holding a receipt printout, Kohli photo on screen behind.",
+   "text_overlay": "Loyalty: the receipts",
+   "bridge": "",
+   "why": "Everyone calls him loyal. Nobody shows the bill."
+  },
+  {
+   "type": "contrarian",
+   "vo": "Kohli's loyalty to RCB came with a pay cut.",
+   "visual": "Salary staircase with the 2022 step dropping from ₹17 cr to ₹15 cr, red down-arrow.",
+   "text_overlay": "₹17 cr → ₹15 cr",
+   "bridge": "",
+   "why": "A star taking less money breaks the usual story of athletes chasing pay."
+  },
+  {
+   "type": "story",
+   "vo": "2022. Kohli admits other teams have been calling him.",
+   "visual": "Quote card over RCB podcast still: 'I've been approached a few times.' News clip (YouTube qra06G2V0Eg) for 1s.",
+   "text_overlay": "\"I've been approached\"",
+   "bridge": "To see why he stayed, go back to 2008. RCB pick a 19-year-old Kohli in the Under-19 draft. ₹12 lakh a season.",
+   "why": "Opens on the moment he nearly left, a fact most fans don't know."
+  },
+  {
+   "type": "visual",
+   "vo": "Watch Kohli's RCB salary climb. Then drop.",
+   "visual": "Creator stacks six printed salary cards into a staircase on a desk, then pulls the 2022 card one step down.",
+   "text_overlay": "19 seasons of pay",
+   "bridge": "",
+   "why": "A physical staircase and a sudden drop give the eye a reason to stay."
+  },
+  {
+   "type": "callout",
+   "vo": "If you think Kohli never thought about leaving RCB, listen.",
+   "visual": "Creator leans in, points at camera.",
+   "text_overlay": "He thought about it",
+   "bridge": "",
+   "why": "Corrects a belief most fans hold (bible myth: 'Kohli never considered leaving')."
+  }
+ ],
+ "recommended_hook": 2,
+ "body": [
+  {
+   "t": "3-9s",
+   "vo": "2008. RCB pick a 19-year-old Kohli in the Under-19 draft. ₹12 lakh a season.",
+   "visual": "RCB 2008 kit colours (Royal_Challengers_Bangalore_colours_2008.svg), staircase step 1 lights up: ₹12L.",
+   "text_overlay": "2008: ₹12 lakh"
+  },
+  {
+   "t": "9-17s",
+   "vo": "2011. RCB can keep four players. They keep one. Kohli, over Dravid and Kumble. Pay: ₹8.28 crore.",
+   "visual": "Four retention slots, three empty, one filled with Kohli (Virat_Kohli_batting_2013.jpg). Dravid in early RCB kit (Rahul_dravid_Bangalore_Royal_Challengers_(cropped).jpg) fades out.",
+   "text_overlay": "Retained: 1 of 4"
+  },
+  {
+   "t": "17-22s",
+   "vo": "By 2018 he's on ₹17 crore, the biggest salary in the IPL.",
+   "visual": "Staircase step: ₹17 cr, gold highlight.",
+   "text_overlay": "2018: ₹17 cr"
+  },
+  {
+   "t": "22-31s",
+   "vo": "In 2021 he quits the captaincy. RCB retain him at ₹15 crore, when the top slot allowed 16. Reports called it his choice, to leave money for the squad.",
+   "visual": "Staircase step drops to ₹15 cr. Text card: 'Slot ceiling ₹16 cr'.",
+   "text_overlay": "2022: ₹15 cr (cap was ₹16)"
+  },
+  {
+   "t": "31-39s",
+   "vo": "Other franchises asked him to enter the auction. In 2022 he said, \"I have thought about it.\" He stayed.",
+   "visual": "RCB podcast quote clip (YouTube qra06G2V0Eg) for 2s, then quote card.",
+   "text_overlay": "\"I have thought about it\""
+  },
+  {
+   "t": "39-47s",
+   "vo": "Cynics say loyalty is easy on ₹17 crore. RCB had to keep picking him too, at every mega auction.",
+   "visual": "Split card: 'His choice' / 'RCB's choice', retention years 2011, 2018, 2022, 2025 flashing.",
+   "text_overlay": "Loyalty goes both ways"
+  },
+  {
+   "t": "47-55s",
+   "vo": "Today: ₹21 crore, retained for 2027. If he plays, that's season 20 in one shirt.",
+   "visual": "Counter ticks 19 → 20 over Kohli portrait (Virat_Kohli_portrait.jpg). Business Today retention headline for 1s.",
+   "text_overlay": "Season 20 loading"
+  },
+  {
+   "t": "55-58s",
+   "vo": "Would you take a pay cut to stay at your company?",
+   "visual": "Creator to camera.",
+   "text_overlay": "Pay cut to stay? 👇"
+  }
+ ],
+ "full_vo": "Kohli's loyalty to RCB came with a pay cut. 2008. RCB pick a 19-year-old Kohli in the Under-19 draft. ₹12 lakh a season. 2011. RCB can keep four players. They keep one. Kohli, over Dravid and Kumble. Pay: ₹8.28 crore. By 2018 he's on ₹17 crore, the biggest salary in the IPL. In 2021 he quits the captaincy. RCB retain him at ₹15 crore, when the top slot allowed 16. Reports called it his choice, to leave money for the squad. Other franchises asked him to enter the auction. In 2022 he said, \"I have thought about it.\" He stayed. Cynics say loyalty is easy on ₹17 crore. RCB had to keep picking him too, at every mega auction. Today: ₹21 crore, retained for 2027. If he plays, that's season 20 in one shirt. Would you take a pay cut to stay at your company?",
+ "cta": "Would you take a pay cut to stay at your company?",
+ "caption": "₹12 lakh in 2008. Retained alone over Dravid and Kumble in 2011. ₹17 crore by 2018. Took ₹15 crore in 2022 when the slot allowed ₹16. Admitted other teams called. Retained for 2027, which would be season 20 at RCB. Would you take a pay cut to stay? #ViratKohli #RCB #IPL #KingKohli #IPL2027 #RoyalChallengersBengaluru",
+ "fact_check": [
+  {
+   "claim": "Kohli picked by RCB in the 2008 U19 draft; ₹12 lakh a season (2008-10)",
+   "source_url": "https://www.crictracker.com/cricket-appeal/virat-kohlis-ipl-wealth-salary-changes-from-2008-to-2024",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Before IPL 2011 RCB retained only Kohli despite four retentions, releasing Dravid and Kumble",
+   "source_url": "https://sportskeeda.com/cricket/news-virat-kohli-sole-rcb-player-retained-2011",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Salary ₹8.28 cr from 2011 and ₹17 cr from 2018 (highest IPL salary at the time)",
+   "source_url": "https://www.crictracker.com/cricket-appeal/virat-kohlis-ipl-wealth-salary-changes-from-2008-to-2024",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Retained at ₹15 cr for 2022 when first-slot ceiling was ₹16 cr, down from ₹17 cr; reported as voluntary",
+   "source_url": "https://cricketaddictor.com/indian-premier-league-ipl-2022/virat-kohli-takes-a-big-pay-cut-as-rcb-retain-him",
+   "confidence": "reported"
+  },
+  {
+   "claim": "Kohli quit RCB captaincy after 2021",
+   "source_url": "https://africa.espn.com/cricket/story/_/id/32382823/kkr-vs-rcb-ipl-2021-eliminator-given-120-per-cent-franchise-virat-kohli-rcb-captain",
+   "confidence": "solid"
+  },
+  {
+   "claim": "2022 RCB podcast: 'I've been approached a few times... to come into the auction somehow, I have thought about it.'",
+   "source_url": "https://www.wionews.com/sports/i-have-thought-about-it-virat-kohli-reveals-he-has-been-approached-by-ipl-franchises-in-past-to-leave-rcb-451428",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Retained at ₹21 cr from IPL 2025",
+   "source_url": "https://thefederal.com/cricket/ipl-2025-kohli-hints-at-playing-till-2027-to-complete-20-years-at-rcb-153719",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Retained for IPL 2027 (17 Nov 2026); 2027 would be his 20th season",
+   "source_url": "https://www.businesstoday.in/sports/ipl/story/rcb-ipl-2027-retention-list-virat-kohli-rajat-patidar-retained-jacob-bethell-released-568019-2026-11-17",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Played all 19 IPL seasons for RCB, only player to do so",
+   "source_url": "https://www.guinnessworldrecords.com/news/2026/3/king-kohli-set-to-continue-dominance-of-ipl-stats-with-19th-stint-for-rcb",
+   "confidence": "solid"
+  }
+ ],
+ "shoot_notes": [
+  "Say '19 seasons', not '18 years'. The sheet title is one season out of date.",
+  "Word the 2022 drop as 'reports called it his choice'. It was ₹2 crore off his salary, not a forced cut.",
+  "Use the verified quote only: 'I have thought about it.' Don't paraphrase it as 'he almost left'.",
+  "Skip 4 June 2025 homecoming or parade footage entirely. Use RCB-owned uploads and Commons stills.",
+  "Posting day: if the 16 Dec auction or any Kohli announcement changes his 2027 status, update the last beat."
+ ]
+}

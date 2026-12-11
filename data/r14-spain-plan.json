@@ -1,0 +1,1964 @@
+{
+ "id": "r14-spain-plan",
+ "tab": "RCB",
+ "title": "RCB is following the plan that won Spain the World Cup (a core that plays together)",
+ "one_liner": "Spain won 2010 with seven Barcelona starters who already knew each other's passes; RCB won 2025 and 2026 by keeping one squad together and letting its players spend the off-season side by side at Baroda and Madhya Pradesh.",
+ "premise_check": {
+  "verdict": "partly holds",
+  "note": "Spain have now won TWO men's World Cups: 2010 (1-0 vs Netherlands, Iniesta 116') and 2026 (1-0 vs Argentina after extra time, Ferran Torres, 19 July 2026, MetLife Stadium). The 'core that plays together' plan fits 2010 best: 7 of the 11 starters in the 2010 final were Barcelona players (Puyol, Pique, Busquets, Xavi, Iniesta, Pedro, plus Villa, who had signed for Barca just before the tournament). It fits 2026 more loosely. De la Fuente's 26-man squad had 8 Barcelona players and no Real Madrid player, but only 3 Barca players started the 2026 final (Cubarsi, Olmo, Yamal), with Pedri on the bench and Barca's Ferran Torres scoring as a substitute. Use 2010 as the main reference and treat 2026 as 'the Barca core still sits underneath'. Cricket side: RCB did win IPL 2025 and IPL 2026 (beat GT by 5 wickets, 31 May 2026). Krunal Pandya, Jitesh Sharma and Rasikh Salam all played for Baroda in the 2026-27 Syed Mushtaq Ali Trophy, which Baroda won on 6 Dec 2026. Rajat Patidar captains Madhya Pradesh, and RCB's Venkatesh Iyer is an MP player. Andy Flower also coaches London Spirit in The Hundred, alongside his RCB boss Mo Bobat, but I found no core RCB player in that Spirit squad, so the 'Flower plus RCB players in other leagues' overlap is weak. RCB management does talk about continuity (Bobat: 'the right balance between continuity and stability'; Flower: 'a very strong core'), but nobody at RCB has said the domestic overlaps are a plan or compared it to Spain. The Baroda cluster formed because Jitesh and Rasikh moved there in July 2025, reportedly helped by their RCB link to Krunal (anonymous source). So the Spain comparison is the creator's analogy, not RCB's stated strategy."
+ },
+ "backstory": "On 11 July 2010 in Johannesburg, Spain beat the Netherlands 1-0 in extra time to win their first World Cup. Seven of the eleven starters wore Barcelona shirts at club level: Carles Puyol, Gerard Pique, Sergio Busquets, Xavi, Andres Iniesta, Pedro and David Villa, who had signed for Barca just before the tournament. Barcelona's own site counts eight Barca players in the winning 23. Cesc Fabregas, another La Masia graduate then at Arsenal, came on in the 87th minute and set up Iniesta's winner in the 116th.\n\nThe Barca spine was the product of a style, not a selection quirk. Luis Aragones bet on small, technical passers built around Xavi and won Euro 2008, where Xavi was named player of the tournament. Pep Guardiola then took over Barcelona in 2008 and won the treble in his first season with Xavi, Iniesta and a young Busquets. By South Africa, del Bosque inherited a midfield that trained together every day. Portugal coach Carlos Queiroz said before playing them that Spain's team came from the Barca style. The numbers show the shape of it: Spain scored only 8 goals in 7 games, the fewest by any World Cup winner, but conceded none in the knockouts. Xavi made 544 passes, more than anyone at the tournament, and Spain averaged roughly 527 passes per game against a tournament average of 343 (Prozone). Spain then won Euro 2012, beating Italy 4-0 in the final.\n\nOther winners fit the same pattern. Germany started the 2014 final with six Bayern Munich players, and Mario Gotze, also Bayern, came off the bench to score in the 113th minute, so seven Bayern players featured. Italy's 2006 winners had four Juventus starters plus Del Piero off the bench, while Pirlo and Gattuso came from Milan, all during the Calciopoli scandal. Spain's women won the 2023 World Cup with seven Barcelona players in their starting XI.\n\nSpain won again on 19 July 2026, beating Argentina 1-0 after extra time in New Jersey. This time the picture is mixed. De la Fuente picked 8 Barcelona players and, for the first time since 1950, no Real Madrid player, but only Cubarsi, Olmo and Yamal started the final. Rodri, Fabian Ruiz, Cucurella and Porro all played abroad. Spain won 2026 with a shared national style more than with one club's XI.\n\nThe science is split. Mukherjee, Uzzi and colleagues (Nature Human Behaviour, 2018) found that prior shared success between teammates predicts wins in every sport they tested, IPL included: in IPL 2013 data it lifted correct predictions from 71% to 78%. But Le Coz and colleagues (Journal of Big Data, 2025) looked at 19,721 international matches and found shared experience had no independent effect on results once team strength was counted. It only helped pass success, and only when the earlier passes between the same players had worked.\n\nNow RCB. They won their first IPL in 2025 and defended it in 2026, beating Gujarat Titans by five wickets in Ahmedabad on 31 May with Virat Kohli 75 not out. Between seasons, their players keep playing together. In July 2025 Jitesh Sharma moved from Vidarbha to Baroda, and Rasikh Salam left Jammu and Kashmir for Baroda, where RCB teammate Krunal Pandya is captain. On 6 December 2026 that trio won Baroda the Syed Mushtaq Ali Trophy: Jitesh hit 51 off 17 in the semi-final, and Rasikh made 67 not out off 36 in the final. Captain Rajat Patidar leads Madhya Pradesh, where RCB's Venkatesh Iyer also plays. RCB kept 17 players for 2026 and 20 for 2027. Flower: 'we have retained the bulk of our squad and a very strong core.'\n\nThe honest limit: a T20 innings is a string of one-on-one contests, and cricket chemistry shows up in running, field placings and bowling plans, not in 600 passes a game. Cricket has its own cores: Australia's NSW pipeline and CSK's early Tamil Nadu group around Ashwin, Murali Vijay and Badrinath. The Spain comparison is an analogy the creator is drawing. RCB have not described their plan that way.",
+ "key_facts": [
+  {
+   "fact": "Spain beat the Netherlands 1-0 after extra time in the 2010 World Cup final at Soccer City, Johannesburg; Iniesta scored in the 116th minute; attendance 84,490.",
+   "source": "Wikipedia (2010 FIFA World Cup final)",
+   "url": "https://en.wikipedia.org/wiki/2010_FIFA_World_Cup_final",
+   "date": "2010-07"
+  },
+  {
+   "fact": "Seven Barcelona players started the 2010 final: Puyol, Pique, Busquets, Xavi, Iniesta, Pedro and Villa. Eight Barca players were in Spain's winning squad (add Valdes).",
+   "source": "FC Barcelona",
+   "url": "https://www.fcbarcelona.com/en/news/1123445/2010-world-cup-finals-and-fc-barcelona-vii",
+   "date": "2010-07"
+  },
+  {
+   "fact": "David Villa had signed for Barcelona just before the 2010 tournament, so he counts as a Barca player in the seven, though he had played the 2009-10 season for Valencia.",
+   "source": "FC Barcelona",
+   "url": "https://www.fcbarcelona.com/en/news/1123445/2010-world-cup-finals-and-fc-barcelona-vii",
+   "date": "2010-07"
+  },
+  {
+   "fact": "Spain scored only 8 goals at the 2010 World Cup, the fewest by any winner (previous low was 11), and conceded zero in the knockout stage.",
+   "source": "FIFA (Inside FIFA)",
+   "url": "https://inside.fifa.com/en/news/spain-s-2010-conquerors-in-numbers",
+   "date": "2010"
+  },
+  {
+   "fact": "Xavi made 544 passes at the 2010 World Cup, the most of any player, and covered 80 km, also the tournament high.",
+   "source": "FIFA (Inside FIFA)",
+   "url": "https://inside.fifa.com/en/news/spain-s-2010-conquerors-in-numbers",
+   "date": "2010"
+  },
+  {
+   "fact": "Prozone measured Spain at 527 passes per game at the 2010 World Cup against a tournament average of 343, with an 89% pass success rate. A separate analysis gives 3,796 completed passes in 7 games (86.9%), so figures differ by method.",
+   "source": "Prozone via Issuu / arXiv 1108.0261",
+   "url": "https://issuu.com/prozone/docs/prozone_wc_analysis_summary",
+   "date": "2010"
+  },
+  {
+   "fact": "Spain won the 2026 World Cup on 19 July 2026, beating Argentina 1-0 after extra time at MetLife Stadium, New Jersey. Ferran Torres scored. It was Spain's second title.",
+   "source": "NPR / ABC News",
+   "url": "https://abcnews.com/culture/story/spain-argentina-win-2026-world-cup/?id=134824556",
+   "date": "2026-07"
+  },
+  {
+   "fact": "Spain's 2026 final XI: Unai Simon; Porro, Cubarsi, Laporte, Cucurella; Rodri, Fabian Ruiz, Olmo; Yamal, Oyarzabal, Baena. Pedri was on the bench. Only Cubarsi, Olmo and Yamal were Barcelona players.",
+   "source": "beIN Sports",
+   "url": "https://www.beinsports.com/en-us/soccer/fifa-world-cup-2026/articles/confirmed-lineups-for-spain-and-argentina-in-the-fifa-world-cup-final-2026-07-19",
+   "date": "2026-07"
+  },
+  {
+   "fact": "De la Fuente's 26-man 2026 World Cup squad included 8 Barcelona players (Joan Garcia, Eric Garcia, Cubarsi, Pedri, Gavi, Ferran Torres, Yamal, Olmo) and no Real Madrid player, the first Spain World Cup squad without one since 1950.",
+   "source": "Al Jazeera / Reuters",
+   "url": "https://www.aljazeera.com/sports/2026/5/25/yamal-in-spains-world-cup-squad-but-no-room-for-real-madrid-players",
+   "date": "2026-05"
+  },
+  {
+   "fact": "Germany started the 2014 World Cup final with six Bayern Munich players; Bayern's Mario Gotze came on and scored, making seven Bayern players in the final.",
+   "source": "FC Bayern / Deadspin",
+   "url": "https://deadspin.com/how-bayern-munich-won-the-world-cup-1604644323/",
+   "date": "2014-07"
+  },
+  {
+   "fact": "Juventus had five players in Italy's 2006 World Cup final: Buffon, Zambrotta, Cannavaro, Camoranesi and Del Piero (sub). Milan's Pirlo and Gattuso also started.",
+   "source": "Juventus FC",
+   "url": "https://www.juventus.com/en/news/articles/when-juventus-won-the-world-cup",
+   "date": "2006-07"
+  },
+  {
+   "fact": "Nine Barcelona players started the 2023 Women's World Cup final: seven for Spain and two for England (Walsh, Bronze).",
+   "source": "The National",
+   "url": "https://www.thenationalnews.com/sport/football/2023/08/21/andy-mitten-huge-day-for-barca-as-nine-of-clubs-players-started-womens-world-cup-final",
+   "date": "2023-08"
+  },
+  {
+   "fact": "Prior shared success between teammates significantly improved the odds of winning in NBA, EPL, IPL, MLB and Dota 2 data; in IPL 2013 it raised correct match predictions from 71% to 78%.",
+   "source": "Mukherjee et al., Nature Human Behaviour (PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6446935",
+   "date": "2018"
+  },
+  {
+   "fact": "Across 19,721 international matches, shared club experience had no independent effect on results once FIFA ranking and team strength were counted; it did predict pass success when earlier interactions had been successful.",
+   "source": "Le Coz et al., Journal of Big Data",
+   "url": "https://library.kab.ac.ug/Record/doaj-art-73fa02071c92416dad6ac592ea1c885d",
+   "date": "2025-07"
+  },
+  {
+   "fact": "RCB beat Gujarat Titans by five wickets in the IPL 2026 final in Ahmedabad on 31 May 2026 to win back-to-back titles; Kohli made 75 not out.",
+   "source": "IPLT20 / cricket.com.au",
+   "url": "https://www.cricket.com.au/news/4512147/royal-challengers-bengaluru-beat-gujarat-titans-ipl-2026-final-virat-kohli-75-runs-josh-hazlewood-tim-david-sooryavanshi-mvp",
+   "date": "2026-05"
+  },
+  {
+   "fact": "Rasikh Salam moved from Jammu and Kashmir to Baroda for 2025-26 after getting a JKCA NOC; reports linked the move to his RCB teammate and Baroda captain Krunal Pandya (anonymous source). Jitesh Sharma moved to Baroda from Vidarbha the same window.",
+   "source": "IANS",
+   "url": "https://ianslive.in/rasikh-salam-moves-to-baroda-from-jammu-kashmir-ahead-of-202526-domestic-season--20250709165115",
+   "date": "2025-07"
+  },
+  {
+   "fact": "Baroda beat Andhra by seven wickets in the SMAT 2026-27 final in Nagpur on 6 Dec 2026 (154/3 in 17 overs chasing 151). Rasikh Salam made 67* off 36; Krunal 19* as captain.",
+   "source": "News24",
+   "url": "https://news24online.com/sports/rasikh-salam-safvan-patel-shine-as-baroda-clinch-third-syed-mushtaq-ali-trophy-title/960514/",
+   "date": "2026-12"
+  },
+  {
+   "fact": "Jitesh Sharma hit 51* off 17 balls as Baroda beat Vidarbha by seven wickets in the SMAT semi-final.",
+   "source": "Telangana Today",
+   "url": "https://telanganatoday.com/jitesh-sharma-smashes-51-off-17-balls-as-baroda-storm-into-smat-final",
+   "date": "2026-12"
+  },
+  {
+   "fact": "Rajat Patidar was named Madhya Pradesh captain for SMAT 2026-27, with Chandrakant Pandit as MP coach.",
+   "source": "MyKhel / Free Press Journal",
+   "url": "https://www.mykhel.com/cricket/madhya-pradesh-smat-2026-squad-rajat-patidar-to-captain-full-squad-revealed-458423.html",
+   "date": "2026-11"
+  },
+  {
+   "fact": "RCB retained 17 players from the 2025 title squad before IPL 2026; Mo Bobat said they were trying 'to strike the right balance between continuity and stability, but also striving for improvements.'",
+   "source": "Royal Challengers (official)",
+   "url": "https://royalchallengers.com/rcb-cricket-news/news/right-balance-between-continuity-and-stability-mo-bobat-as-rcb-retain-17",
+   "date": "2025-11"
+  },
+  {
+   "fact": "RCB retained 20 and released 6 before IPL 2027 (17 Nov 2026), keeping Kohli, Patidar, Krunal, Jitesh, Rasikh and Venkatesh Iyer; Bethell released.",
+   "source": "Free Press Journal",
+   "url": "https://www.freepressjournal.in/sports/defending-champions-royal-challengers-bengaluru-retain-core-squad-ahead-of-ipl-2027-auction",
+   "date": "2026-11"
+  },
+  {
+   "fact": "Andy Flower is head coach of London Spirit in The Hundred, where Mo Bobat is director of cricket; Flower left Trent Rockets for the job.",
+   "source": "SportsDunia",
+   "url": "https://www.sportsdunia.com/cricket-news/london-spirit-follows-rcb-path-appoints-new-coach",
+   "date": "2025-10"
+  },
+  {
+   "fact": "Xavi on Barcelona's model: 'Our model was imposed by Cruyff; it's an Ajax model' (Guardian interview with Sid Lowe, 2011).",
+   "source": "TNT Sports (quoting The Guardian)",
+   "url": "https://www.tntsports.co.uk/football/euro-icons-2008-xavi-and-the-rise-of-spain_sto7794117/story.shtml",
+   "date": "2011"
+  },
+  {
+   "fact": "Xavi, Iniesta and Busquets played about 182 Barcelona matches together, winning 124, drawing 40 and losing 18 (single source, repeated elsewhere).",
+   "source": "Football Team News",
+   "url": "https://footballteamnews.com/news-item/the-best-midfield-in-football-of-all-time-ftn",
+   "date": "2015"
+  }
+ ],
+ "numbers": [
+  {
+   "value": "7 of 11",
+   "label": "Barcelona players in Spain's 2010 World Cup final XI",
+   "context": "Two-thirds of the team that won the World Cup trained at the same club every day",
+   "url": "https://www.fcbarcelona.com/en/news/1123445/2010-world-cup-finals-and-fc-barcelona-vii"
+  },
+  {
+   "value": "3 of 11",
+   "label": "Barcelona starters in Spain's 2026 final XI",
+   "context": "Same country, same trophy, far less club concentration. Squad still had 8 Barca players.",
+   "url": "https://www.beinsports.com/en-us/soccer/fifa-world-cup-2026/articles/confirmed-lineups-for-spain-and-argentina-in-the-fifa-world-cup-final-2026-07-19"
+  },
+  {
+   "value": "544",
+   "label": "Xavi's passes at the 2010 World Cup",
+   "context": "Most of any player at the tournament",
+   "url": "https://inside.fifa.com/en/news/spain-s-2010-conquerors-in-numbers"
+  },
+  {
+   "value": "527 vs 343",
+   "label": "Spain's passes per game vs tournament average (2010, Prozone)",
+   "context": "Nearly 200 more passes a game than the average team",
+   "url": "https://issuu.com/prozone/docs/prozone_wc_analysis_summary"
+  },
+  {
+   "value": "8 goals",
+   "label": "Spain's total goals in winning the 2010 World Cup",
+   "context": "Fewest ever by a World Cup winner; previous low was 11",
+   "url": "https://inside.fifa.com/en/news/spain-s-2010-conquerors-in-numbers"
+  },
+  {
+   "value": "182",
+   "label": "Barcelona matches with Xavi, Iniesta and Busquets all on the pitch",
+   "context": "124 wins, 40 draws, 18 losses (single-source figure)",
+   "url": "https://footballteamnews.com/news-item/the-best-midfield-in-football-of-all-time-ftn"
+  },
+  {
+   "value": "7",
+   "label": "Bayern players in Germany's 2014 World Cup final (6 starters + Gotze)",
+   "context": "Same pattern four years later",
+   "url": "https://deadspin.com/how-bayern-munich-won-the-world-cup-1604644323/"
+  },
+  {
+   "value": "71% to 78%",
+   "label": "Correct IPL match predictions before and after adding 'prior shared success'",
+   "context": "From the Nature Human Behaviour study; cricket was one of the five sports tested",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6446935"
+  },
+  {
+   "value": "19,721",
+   "label": "International matches in the 2025 study that found no independent effect of shared experience on results",
+   "context": "The strongest counter-evidence to the 'core' theory",
+   "url": "https://library.kab.ac.ug/Record/doaj-art-73fa02071c92416dad6ac592ea1c885d"
+  },
+  {
+   "value": "3",
+   "label": "RCB players in Baroda's SMAT 2026-27 title side: Krunal, Jitesh, Rasikh",
+   "context": "Two of them moved to Baroda in the same July 2025 window",
+   "url": "https://news24online.com/sports/rasikh-salam-safvan-patel-shine-as-baroda-clinch-third-syed-mushtaq-ali-trophy-title/960514/"
+  },
+  {
+   "value": "17 then 20",
+   "label": "Players RCB retained before IPL 2026 and before IPL 2027",
+   "context": "Squad turnover kept low two years in a row",
+   "url": "https://www.freepressjournal.in/sports/defending-champions-royal-challengers-bengaluru-retain-core-squad-ahead-of-ipl-2027-auction"
+  },
+  {
+   "value": "0",
+   "label": "Real Madrid players in Spain's 2026 World Cup squad",
+   "context": "First time since 1950",
+   "url": "https://www.aljazeera.com/sports/2026/5/25/yamal-in-spains-world-cup-squad-but-no-room-for-real-madrid-players"
+  }
+ ],
+ "timeline": [
+  {
+   "date": "2006",
+   "event": "Italy win the World Cup with a Juventus-Milan spine amid the Calciopoli scandal. Spanish TV commentator Andres Montes popularises the phrase 'tiki-taka'."
+  },
+  {
+   "date": "June 2008",
+   "event": "Aragones's Spain win Euro 2008, beating Germany 1-0; Xavi named player of the tournament."
+  },
+  {
+   "date": "2008-09",
+   "event": "Guardiola takes over Barcelona and wins the treble with Xavi, Iniesta and Busquets."
+  },
+  {
+   "date": "11 July 2010",
+   "event": "Spain win the World Cup 1-0 vs Netherlands with seven Barca starters; Iniesta scores in the 116th minute."
+  },
+  {
+   "date": "July 2012",
+   "event": "Spain beat Italy 4-0 in the Euro 2012 final, completing Euro-World Cup-Euro."
+  },
+  {
+   "date": "13 July 2014",
+   "event": "Germany beat Argentina 1-0; Bayern's Gotze scores, seven Bayern players feature."
+  },
+  {
+   "date": "August 2023",
+   "event": "Spain women win the World Cup with seven Barcelona starters."
+  },
+  {
+   "date": "3 June 2025",
+   "event": "RCB win their first IPL title after 18 seasons."
+  },
+  {
+   "date": "July 2025",
+   "event": "Jitesh Sharma (from Vidarbha) and Rasikh Salam (from J&K) move to Baroda, joining RCB teammate Krunal Pandya."
+  },
+  {
+   "date": "15 Nov 2025",
+   "event": "RCB retain 17 players; Bobat talks of 'continuity and stability'."
+  },
+  {
+   "date": "25 May 2026",
+   "event": "Spain name a World Cup squad with 8 Barca players and no Real Madrid player."
+  },
+  {
+   "date": "31 May 2026",
+   "event": "RCB beat GT by five wickets to win back-to-back IPL titles."
+  },
+  {
+   "date": "19 July 2026",
+   "event": "Spain beat Argentina 1-0 after extra time to win their second World Cup; Barca's Ferran Torres scores off the bench."
+  },
+  {
+   "date": "17 Nov 2026",
+   "event": "RCB retain 20 for IPL 2027; Flower: 'a very strong core'."
+  },
+  {
+   "date": "6 Dec 2026",
+   "event": "Baroda, with Krunal, Jitesh and Rasikh, win the Syed Mushtaq Ali Trophy."
+  }
+ ],
+ "people": [
+  {
+   "name": "Xavi Hernandez",
+   "role": "Barcelona and Spain midfielder, Euro 2008 player of the tournament",
+   "why_matters": "The centre of the Barca-Spain style; 544 passes in 2010."
+  },
+  {
+   "name": "Andres Iniesta",
+   "role": "Barcelona and Spain midfielder",
+   "why_matters": "Scored the 2010 winner; La Masia graduate."
+  },
+  {
+   "name": "Sergio Busquets",
+   "role": "Barcelona and Spain holding midfielder",
+   "why_matters": "Third piece of the trio; went from Barca B to World Cup winner in about two years."
+  },
+  {
+   "name": "Luis Aragones",
+   "role": "Spain coach 2004-2008",
+   "why_matters": "Built Spain around Xavi and small technical passers; won Euro 2008."
+  },
+  {
+   "name": "Vicente del Bosque",
+   "role": "Spain coach 2008-2016",
+   "why_matters": "Kept the Barca spine and added Xabi Alonso and Casillas from Madrid; won 2010 and Euro 2012."
+  },
+  {
+   "name": "Pep Guardiola",
+   "role": "Barcelona coach 2008-2012",
+   "why_matters": "His Barca trained the same players daily in the system Spain then used."
+  },
+  {
+   "name": "Luis de la Fuente",
+   "role": "Spain coach since 2022",
+   "why_matters": "Won Euro 2024 and the 2026 World Cup with 8 Barca players in the squad but a mixed-club XI. Said 'I don't look at where the players come from.'"
+  },
+  {
+   "name": "Ferran Torres",
+   "role": "Barcelona forward",
+   "why_matters": "Scored the 2026 World Cup final winner off the bench."
+  },
+  {
+   "name": "Joachim Low",
+   "role": "Germany coach 2006-2021",
+   "why_matters": "Won 2014 with a Bayern spine; the clearest copy of the pattern."
+  },
+  {
+   "name": "Brian Uzzi",
+   "role": "Northwestern University sociologist, co-author",
+   "why_matters": "Co-wrote the study showing prior shared success predicts wins, IPL included."
+  },
+  {
+   "name": "Andy Flower",
+   "role": "RCB head coach; London Spirit head coach",
+   "why_matters": "Two IPL titles; publicly backed keeping 'a very strong core'."
+  },
+  {
+   "name": "Mo Bobat",
+   "role": "RCB director of cricket; London Spirit director of cricket",
+   "why_matters": "Architect of RCB's retention policy: 'continuity and stability'."
+  },
+  {
+   "name": "Krunal Pandya",
+   "role": "RCB all-rounder; Baroda captain",
+   "why_matters": "Hub of the Baroda overlap; won SMAT 2026-27 as captain."
+  },
+  {
+   "name": "Jitesh Sharma",
+   "role": "RCB wicketkeeper-batter; Baroda",
+   "why_matters": "Moved to Baroda in 2025; 51* off 17 in the SMAT semi-final."
+  },
+  {
+   "name": "Rasikh Salam",
+   "role": "RCB pacer; Baroda",
+   "why_matters": "Moved from J&K; 67* off 36 in the SMAT final."
+  },
+  {
+   "name": "Rajat Patidar",
+   "role": "RCB captain; Madhya Pradesh captain",
+   "why_matters": "Led RCB to two titles; plays domestic cricket with RCB's Venkatesh Iyer at MP."
+  }
+ ],
+ "audience_talk": {
+  "summary": "Football fans already believe the Barca-Spain story. Under FIFA's own 2010 tiki-taka video, the top complaint is that it skipped Pep, Barcelona and Cruyff, and fans repeat counts like '7 players of fc Barcelona'. One commenter has already spotted the pattern across sports: 'In 2006 it was ac milan and italy and in 2014 it was bayern Munich and Germany.' The 2026 final changed the argument. Under the FIFA highlights, the most-liked team line is 'Argentina had a messi. Spain had a team,' echoing the 2014 classic 'Argentina had Messi, Germany had a team' (29K likes). Some viewers push back on the club angle: one notes Spain won Euro 2024 without relying much on Barca or Madrid players, and another laughs 'Only 3 players in starting lineup'. Thierry Henry's clip gets the 'They build teams and not individuals' line quoted back. RCB fans are in celebration and hat-trick mode ('2027 loading'), with Patidar's Madhya Pradesh pride ('Mp ka chora') and plenty of jokes at the expense of Raunak and GT. RCB fans do not talk about Baroda or domestic overlaps at all. That gap is the reel's whitespace and its risk: the audience has no ready frame for it, so the Spain hook has to do the work.",
+  "themes": [
+   {
+    "theme": "Spain's titles were really Barcelona's",
+    "share": "dominant",
+    "what_they_say": "Fans credit Barca, La Masia and Cruyff for Spain's wins and mock Madrid.",
+    "quotes": [
+     {
+      "text": "Not a word about Pep, not a word about Barcelona, not a word about Cruyff.",
+      "platform": "YouTube",
+      "likes": 318,
+      "url": "https://www.youtube.com/watch?v=bVef_dPVXBw"
+     },
+     {
+      "text": "Barcelona gives world cup to the Spain , Real madrid gives home ticket 😂",
+      "platform": "YouTube",
+      "likes": 151,
+      "url": "https://www.youtube.com/watch?v=bVef_dPVXBw"
+     },
+     {
+      "text": "That Spanish squad was having 7 players of fc Barcelona , 95% goals scored by Barcelona players for Spain in that WC 😍😘",
+      "platform": "YouTube",
+      "likes": 4,
+      "url": "https://www.youtube.com/watch?v=bVef_dPVXBw"
+     },
+     {
+      "text": "Barça and La Masia were the main two reasons to their success in the 2010 world cup.",
+      "platform": "YouTube",
+      "likes": 55,
+      "url": "https://www.youtube.com/watch?v=bVef_dPVXBw"
+     },
+     {
+      "text": "You forgot the most important piece, Johan Cruyff",
+      "platform": "YouTube",
+      "likes": 87,
+      "url": "https://www.youtube.com/watch?v=3auJQVtNFXs"
+     },
+     {
+      "text": "Yamal, Pedri, Eric, Cubarsi, Olmo, Gavi, Ferran, Joan Garcia. All Barcelona players. And dont forget that Cucurella also came up through La Masia, even if players for Madrid now.",
+      "platform": "YouTube",
+      "likes": 3,
+      "url": "https://www.youtube.com/watch?v=3auJQVtNFXs"
+     }
+    ]
+   },
+   {
+    "theme": "A team beats a superstar",
+    "share": "dominant",
+    "what_they_say": "The 'X had Messi, Y had a team' line is the internet's default caption for collective wins.",
+    "quotes": [
+     {
+      "text": "Argentina had Messi , Germany had a team.",
+      "platform": "YouTube",
+      "likes": 29000,
+      "url": "https://www.youtube.com/watch?v=ffAYByv2pLc"
+     },
+     {
+      "text": "Argentina had a messi. Spain had a team.",
+      "platform": "YouTube",
+      "likes": 4900,
+      "url": "https://www.youtube.com/watch?v=6HaHNYjnghE"
+     },
+     {
+      "text": "Well deserved Spain, well deserved. Civilized, focused and professional till the end. A true team ! ❤",
+      "platform": "YouTube",
+      "likes": 87,
+      "url": "https://www.youtube.com/watch?v=6HaHNYjnghE"
+     },
+     {
+      "text": "“They build teams and not individuals”, that’s really deep",
+      "platform": "YouTube",
+      "likes": 1100,
+      "url": "https://www.youtube.com/watch?v=YMdc4nam_lY"
+     },
+     {
+      "text": "803 passes, endless control, deserved champions. 🇪🇸🏆",
+      "platform": "YouTube",
+      "likes": 2700,
+      "url": "https://www.youtube.com/watch?v=6HaHNYjnghE"
+     }
+    ]
+   },
+   {
+    "theme": "The pattern repeats across countries",
+    "share": "niche",
+    "what_they_say": "A few fans spot club cores behind other winners.",
+    "quotes": [
+     {
+      "text": "In 2006 it was  ac milan and italy and in 2014 it was bayern Munich and Germany",
+      "platform": "YouTube",
+      "likes": 1,
+      "url": "https://www.youtube.com/watch?v=bVef_dPVXBw"
+     },
+     {
+      "text": "Juventus: Gianluigi Buffon, Fabio Cannavaro, Gianluca Zambrotta, Mauro Camoranesi and Alessandro Del Piero  Milan: Alessandro Nesta, Andrea Pirlo, Gennaro Gattuso, Alberto Gilardino and Filippo Inzaghi",
+      "platform": "YouTube",
+      "likes": 3,
+      "url": "https://www.youtube.com/watch?v=oIbfWU4K1Pg"
+     },
+     {
+      "text": "Actually, italy was lead by Pirlo and Totti. Not juventus players",
+      "platform": "YouTube",
+      "likes": 7,
+      "url": "https://www.youtube.com/watch?v=oIbfWU4K1Pg"
+     },
+     {
+      "text": "Now we are in the female version of the spanish dynasty....has anyone seen bacelona and spain female teams? Love their football and attitude",
+      "platform": "YouTube",
+      "likes": 106,
+      "url": "https://www.youtube.com/watch?v=JnARI_aBD1M"
+     }
+    ]
+   },
+   {
+    "theme": "Pushback: it is national style, not one club",
+    "share": "common",
+    "what_they_say": "Skeptics point to 2024 and 2026, when Spain won with players from many clubs.",
+    "quotes": [
+     {
+      "text": "The way they won the recent Euros was the biggest example of this. They didn't even have to rely on Barcelona or Real Madrid players all that much.",
+      "platform": "YouTube",
+      "likes": 25,
+      "url": "https://www.youtube.com/watch?v=YMdc4nam_lY"
+     },
+     {
+      "text": "Only 3 players in starting lineup 😂",
+      "platform": "YouTube",
+      "likes": 0,
+      "url": "https://www.youtube.com/watch?v=3auJQVtNFXs"
+     },
+     {
+      "text": "What I find interesting is that the rise of Spain happened even before the rise of Pep's Barcelona",
+      "platform": "YouTube",
+      "likes": 12,
+      "url": "https://www.youtube.com/watch?v=JnARI_aBD1M"
+     },
+     {
+      "text": "I think apart of Spain`s issue is that everyone had their prime at the same time.  Xavi, Iniesta, Busquets, Xabi Alonso, David Silva, Cesc, David Villa and Pedro.",
+      "platform": "YouTube",
+      "likes": 437,
+      "url": "https://www.youtube.com/watch?v=JnARI_aBD1M"
+     },
+     {
+      "text": "Spanish players are not flashy, arrogant, or individualistic. You see this more in France, England, Portugal, Brazil. They play as a team, with a common goal, and with humility.",
+      "platform": "YouTube",
+      "likes": 750,
+      "url": "https://www.youtube.com/watch?v=YMdc4nam_lY"
+     }
+    ]
+   },
+   {
+    "theme": "RCB fans: hat-trick loading, Patidar pride",
+    "share": "dominant",
+    "what_they_say": "Celebration, trolling rivals, MP pride in Patidar, and no talk of domestic overlaps.",
+    "quotes": [
+     {
+      "text": "Next year hat-trick marega Rcb        🏆🏆🏆 Loading 🤫❤️‍🔥🥹",
+      "platform": "YouTube",
+      "likes": 636,
+      "url": "https://www.youtube.com/watch?v=cw7HZVrXhvs"
+     },
+     {
+      "text": "Mp ka chora Rajat patidar 💀",
+      "platform": "YouTube",
+      "likes": 52,
+      "url": "https://www.youtube.com/watch?v=cw7HZVrXhvs"
+     },
+     {
+      "text": "Ek madhya pradeshi  sab pe bhari❤ 0:50",
+      "platform": "YouTube",
+      "likes": 14,
+      "url": "https://www.youtube.com/watch?v=cw7HZVrXhvs"
+     },
+     {
+      "text": "Ab koi nahin bolega ki last time tukka lga tha ab dekho Rcb❤",
+      "platform": "YouTube",
+      "likes": 12,
+      "url": "https://www.youtube.com/watch?v=cw7HZVrXhvs"
+     },
+     {
+      "text": "Not Just because of rajat but all players played very well❤❤❤❤❤❤❤",
+      "platform": "YouTube",
+      "likes": 0,
+      "url": "https://www.youtube.com/watch?v=GlPYxfCyoF8"
+     },
+     {
+      "text": "RCB 2008 Bad RCB 2026 an 2025 😂😂gret",
+      "platform": "YouTube",
+      "likes": 1,
+      "url": "https://www.youtube.com/watch?v=GlPYxfCyoF8"
+     }
+    ]
+   },
+   {
+    "theme": "RCB tactics and team play, not just Kohli",
+    "share": "niche",
+    "what_they_say": "Some fans credit planning over stars.",
+    "quotes": [
+     {
+      "text": "GT’s top order usually dominates by playing safe, powerful shots down the ground. But RCB’s tactical masterclass changed the game! By relentlessly bowling short and good-length bouncers, RCB forced them to play in the air.",
+      "platform": "YouTube",
+      "likes": 31,
+      "url": "https://www.youtube.com/watch?v=mYx0AGd68RE"
+     },
+     {
+      "text": "Rajat patidar back to  back 2 IPL trophy 🏆",
+      "platform": "YouTube",
+      "likes": 120,
+      "url": "https://www.youtube.com/watch?v=cw7HZVrXhvs"
+     },
+     {
+      "text": "As an RCB and Indian fan I got ( 2024 wpl , T20 WC 2024, champions trophy 2025 , IPL 2025, Wpl 2026 , T20 WC 2026 and IPL 2026) from drought to heaven 🎉❤",
+      "platform": "YouTube",
+      "likes": 100,
+      "url": "https://www.youtube.com/watch?v=mYx0AGd68RE"
+     }
+    ]
+   }
+  ],
+  "questions_people_ask": [
+   "How many Barcelona players were in Spain's 2010 World Cup team?",
+   "Was Spain's tiki-taka really just Barcelona's style?",
+   "Did Spain win 2026 with Barca players too?",
+   "Why were there no Real Madrid players in Spain's 2026 squad?",
+   "Is Pedri from La Masia? (He is not; he came from Las Palmas.)",
+   "Can RCB win a hat-trick of IPL titles in 2027?",
+   "Why did Jitesh Sharma and Rasikh Salam move to Baroda?",
+   "Does playing together actually make a team better, or is it just talent?",
+   "Which is better, Spain 2010 or Spain 2026?"
+  ],
+  "search_and_trend_notes": "Spain 2010 vs 2026 comparisons are a live format after the July 2026 final (TNT Sports Brasil head-to-head, 89K views; several Shorts). 'X had Messi, Y had a team' is the recurring meme. RCB search spikes around 31 May (final), mid-November (retentions) and now the 16 Dec 2026 IPL auction in Goa. Baroda's SMAT win on 6 Dec 2026 got little YouTube traction (most videos under 30K views), so the 'RCB trio at Baroda' angle is under-covered. The 'Ee sala cup namdu' chant has flipped to 'hat-trick loading'."
+ },
+ "perception": {
+  "mainstream_view": "Football fans broadly accept that Spain's 2008-2012 dynasty was built on Barcelona. Cricket fans credit RCB's titles to Kohli, Patidar's captaincy and Flower-Bobat auction smarts, and have not connected the domestic overlaps to RCB's success.",
+  "camps": [
+   {
+    "name": "Club-core believers",
+    "believes": "Players who play together daily win tournaments; Spain 2010, Germany 2014 and Italy 2006 prove it.",
+    "who": "Barca fans, tactics YouTubers, many football commenters"
+   },
+   {
+    "name": "National-style school",
+    "believes": "Spain win because every academy teaches the same game; 2024 and 2026 show it works without one club.",
+    "who": "Thierry Henry clip viewers, Spanish football analysts"
+   },
+   {
+    "name": "Talent-first skeptics",
+    "believes": "Golden generations win because the players are just better; chemistry is a story told afterwards.",
+    "who": "Stats-minded fans; supported by the 2025 Journal of Big Data study"
+   },
+   {
+    "name": "Kohli-centric RCB fans",
+    "believes": "RCB won because Kohli finally got support; domestic overlaps are trivia.",
+    "who": "Mass RCB fanbase"
+   },
+   {
+    "name": "Cricket is different",
+    "believes": "T20 is a batter-vs-bowler sport; football-style chemistry does not transfer.",
+    "who": "Cricket analysts, older fans"
+   }
+  ],
+  "myths": [
+   {
+    "myth": "All of Spain's 2010 starters were Barcelona players.",
+    "reality": "Seven were. Casillas, Ramos and Xabi Alonso were Real Madrid; Capdevila was Villarreal.",
+    "url": "https://en.wikipedia.org/wiki/2010_FIFA_World_Cup_final"
+   },
+   {
+    "myth": "Spain's 2026 winners were the Barca XI again.",
+    "reality": "Only Cubarsi, Olmo and Yamal started the final; Pedri was on the bench. Barca did supply 8 of 26 in the squad and the winning goal.",
+    "url": "https://www.beinsports.com/en-us/soccer/fifa-world-cup-2026/articles/confirmed-lineups-for-spain-and-argentina-in-the-fifa-world-cup-final-2026-07-19"
+   },
+   {
+    "myth": "Science proves that teams who play together win.",
+    "reality": "Evidence is split: a 2018 study found shared success predicts wins, but a 2025 study of 19,721 internationals found no independent effect on results.",
+    "url": "https://library.kab.ac.ug/Record/doaj-art-73fa02071c92416dad6ac592ea1c885d"
+   },
+   {
+    "myth": "RCB deliberately placed its players at Baroda.",
+    "reality": "Players choose state moves and need NOCs. Reports credit Krunal's personal link, via an anonymous source; RCB has made no statement.",
+    "url": "https://ianslive.in/rasikh-salam-moves-to-baroda-from-jammu-kashmir-ahead-of-202526-domestic-season--20250709165115"
+   },
+   {
+    "myth": "Tiki-taka was invented by Guardiola.",
+    "reality": "Xavi credits Cruyff and Ajax: 'Our model was imposed by Cruyff; it's an Ajax model.' Aragones won Euro 2008 before Pep's first season.",
+    "url": "https://www.tntsports.co.uk/football/euro-icons-2008-xavi-and-the-rise-of-spain_sto7794117/story.shtml"
+   }
+  ],
+  "what_nobody_is_saying": [
+   "The Nature Human Behaviour shared-success study actually used IPL data, so the cricket link has published support, not only a football analogy.",
+   "Spain's 2026 win is the counter-example: a mixed-club XI won. So the honest framing is 'core in the squad, style in the country'.",
+   "Baroda's SMAT title gave three RCB players months of competitive cricket together in the off-season, something IPL rivals with scattered domestic players do not get.",
+   "The Flower-Bobat pair is itself a 'core': same coach and director at RCB, England and London Spirit.",
+   "Club cores win national titles when the coach copies the club's system. RCB is the reverse: a franchise borrowing state-team time."
+  ]
+ },
+ "lenses": [
+  {
+   "name": "The Barca blueprint",
+   "angle": "Spain 2010 = 7 Barca starters; RCB = one squad that keeps playing together. Same plan, different sport.",
+   "hook": "Spain won the World Cup with one club's players.",
+   "structure": "1) 7 of 11 Barca stat card 2) Xavi-Iniesta-Busquets, 182 games together 3) Bayern 2014, Juve 2006 4) RCB: 20 retained, 3 at Baroda 5) Is this the plan?",
+   "emotion": "curiosity",
+   "why_it_could_work": "Big-name football payoff before the cricket reveal; easy to visualise.",
+   "risk": "Overclaims if you skip that RCB never said this.",
+   "fit": "data graphic"
+  },
+  {
+   "name": "Science says yes, then no",
+   "angle": "Two studies disagree: shared success predicts wins (IPL included) vs no effect in 19,721 internationals.",
+   "hook": "Scientists tested if playing together wins. They disagree.",
+   "structure": "1) Question 2) Study A with IPL numbers 3) Study B 19,721 matches 4) The fine print: it is successful passes, not time 5) What it means for RCB",
+   "emotion": "curiosity",
+   "why_it_could_work": "Smart-creator positioning; the IPL detail surprises.",
+   "risk": "Can feel like a lecture; keep numbers to three.",
+   "fit": "talking head"
+  },
+  {
+   "name": "Spain 2026 breaks the theory",
+   "angle": "Counter-lens: Spain just won 2026 with only 3 Barca starters, so cores are overrated.",
+   "hook": "Spain just won the World Cup. With 3 Barca starters.",
+   "structure": "1) 2010: 7 Barca 2) 2026: 3 Barca 3) What actually carried over: a style 4) RCB lesson: keep the style, not just the names",
+   "emotion": "surprise",
+   "why_it_could_work": "Contrarian and fresh; uses the newest World Cup.",
+   "risk": "Undercuts the RCB-fan feel-good angle.",
+   "fit": "data graphic"
+  },
+  {
+   "name": "Cricket isn't football",
+   "angle": "Counter-lens: T20 is ball-by-ball duels, so chemistry matters less than in a 600-pass game.",
+   "hook": "Tiki-taka needs 500 passes. Cricket needs one ball.",
+   "structure": "1) Spain's pass numbers 2) A T20 innings = 120 one-on-one contests 3) Where chemistry does show in cricket: running, field, death plans 4) Verdict: helps, doesn't decide",
+   "emotion": "contrarian",
+   "why_it_could_work": "Honest; sparks debate comments.",
+   "risk": "RCB fans may read it as hate.",
+   "fit": "talking head"
+  },
+  {
+   "name": "The Baroda La Masia",
+   "angle": "Baroda is RCB's off-season Barca: same players winning together in December.",
+   "hook": "RCB's trophy prep happened in Nagpur, not Bengaluru.",
+   "structure": "1) SMAT final 6 Dec 2) Krunal, Jitesh, Rasikh 3) How Jitesh and Rasikh moved 4) Spain parallel 5) Coincidence or plan?",
+   "emotion": "pride",
+   "why_it_could_work": "Timely; under-covered.",
+   "risk": "Overlaps with sibling Baroda reel; keep it short here.",
+   "fit": "b-roll VO"
+  },
+  {
+   "name": "Teams that won as clubs",
+   "angle": "Montage history: Italy 2006 Juve, Spain 2010 Barca, Germany 2014 Bayern, Spain women 2023 Barca, then RCB.",
+   "hook": "Four World Cups. Four club cores.",
+   "structure": "1) 2006 Juve/Milan 2) 2010 Barca 3) 2014 Bayern 4) 2023 Barca Femeni 5) RCB as the cricket version",
+   "emotion": "awe",
+   "why_it_could_work": "Fast pattern montage; loopable.",
+   "risk": "Copyrighted match footage; use stills and graphics.",
+   "fit": "data graphic"
+  },
+  {
+   "name": "Messi had Messi",
+   "angle": "'Argentina had Messi, Spain had a team' meme applied to the IPL: RCB is the team, others buy stars.",
+   "hook": "Argentina had Messi. Spain had a team.",
+   "structure": "1) The meme 2) 2014 and 2026 finals 3) IPL: auction churn vs RCB's retained 20 4) Kohli as the Messi who chose a team",
+   "emotion": "humour",
+   "why_it_could_work": "Rides a 29K-like meme the audience already knows.",
+   "risk": "Kohli fans may dislike being 'the Messi who needed a team'.",
+   "fit": "green screen"
+  },
+  {
+   "name": "Same coach, same boss",
+   "angle": "The core starts at the top: Flower and Bobat together at England, RCB and London Spirit, like del Bosque inheriting Aragones's spine.",
+   "hook": "RCB's real core isn't on the field.",
+   "structure": "1) Flower-Bobat history 2) Retention quotes 3) Spain's coaching continuity 4) Stability beats churn",
+   "emotion": "curiosity",
+   "why_it_could_work": "Fresh management angle.",
+   "risk": "Less visual; few fans know Bobat.",
+   "fit": "talking head"
+  },
+  {
+   "name": "Mumbai did it first",
+   "angle": "Counter-history: cricket already had cores (Australia's NSW pipeline, early CSK Tamil Nadu group). RCB is not new.",
+   "hook": "Cricket had a Barcelona before football did.",
+   "structure": "1) NSW players in Australia's teams 2) CSK's early TN core 3) Why it faded in IPL auctions 4) RCB reviving it",
+   "emotion": "nostalgia",
+   "why_it_could_work": "Gives cricket nerds something; balances the football-heavy framing.",
+   "risk": "Thin sourcing on exact counts; keep claims general.",
+   "fit": "b-roll VO"
+  }
+ ],
+ "hooks": [
+  {
+   "line": "Spain won the World Cup with seven players from one club.",
+   "type": "stat"
+  },
+  {
+   "line": "RCB is copying the plan that won Spain the World Cup.",
+   "type": "contrarian"
+  },
+  {
+   "line": "Argentina had Messi. Spain had a team.",
+   "type": "story"
+  },
+  {
+   "line": "Xavi, Iniesta, Busquets: 182 games together before 2010 ended.",
+   "type": "stat"
+  },
+  {
+   "line": "Why do World Cup winners look like club teams?",
+   "type": "question"
+  },
+  {
+   "line": "Spain won 2026 with only three Barca starters. So was the theory wrong?",
+   "type": "question"
+  },
+  {
+   "line": "Three RCB players just won another trophy. Not the IPL.",
+   "type": "story"
+  },
+  {
+   "line": "Scientists used IPL data to prove teamwork wins.",
+   "type": "stat"
+  },
+  {
+   "line": "Tiki-taka needs 500 passes. Cricket needs one ball.",
+   "type": "contrarian"
+  },
+  {
+   "line": "Bayern 2014. Barca 2010. Juventus 2006. RCB 2026?",
+   "type": "visual"
+  },
+  {
+   "line": "Spain scored only 8 goals and still won the World Cup.",
+   "type": "stat"
+  },
+  {
+   "line": "RCB kept 20 players. Every other team reshuffled.",
+   "type": "stat"
+  },
+  {
+   "line": "RCB's December was spent in a Baroda jersey.",
+   "type": "visual"
+  },
+  {
+   "line": "Does playing together actually make you win? Two studies disagree.",
+   "type": "question"
+  },
+  {
+   "line": "Football's best kept secret is now RCB's plan.",
+   "type": "contrarian"
+  },
+  {
+   "line": "Spain 2026 had zero Real Madrid players. Think about that.",
+   "type": "stat"
+  }
+ ],
+ "scripts": [
+  {
+   "lens": "The Barca blueprint",
+   "length_sec": 60,
+   "beats": [
+    {
+     "t": "0-3s",
+     "vo": "Spain won the World Cup with seven players from one club.",
+     "visual": "Spain 2010 final XI on a pitch graphic; 7 dots turn Barca red-blue",
+     "text_overlay": "7 of 11 = BARCELONA"
+    },
+    {
+     "t": "3-12s",
+     "vo": "Puyol, Pique, Busquets, Xavi, Iniesta, Pedro, Villa. They didn't meet in June. They'd been passing to each other at Barca all year.",
+     "visual": "Player cards slide in; Xavi-Iniesta-Busquets triangle animation",
+     "text_overlay": "Xavi-Iniesta-Busquets: 182 games together"
+    },
+    {
+     "t": "12-22s",
+     "vo": "Xavi alone made 544 passes. Spain averaged 527 a game when the average team managed 343.",
+     "visual": "Pass-map animation, bar chart 527 vs 343",
+     "text_overlay": "527 vs 343 passes/game"
+    },
+    {
+     "t": "22-30s",
+     "vo": "And it keeps happening. Germany 2014: seven Bayern players in the final. Italy 2006: built on Juventus and Milan.",
+     "visual": "Three trophy cards: 2006 Juve, 2010 Barca, 2014 Bayern",
+     "text_overlay": "Club core = World Cup?"
+    },
+    {
+     "t": "30-45s",
+     "vo": "Now look at RCB. Two titles in a row. Twenty players retained. And in December, Krunal, Jitesh and Rasikh won the Mushtaq Ali Trophy together for Baroda. Patidar leads MP with Venkatesh Iyer.",
+     "visual": "Squad overlap chart: RCB circle overlapping Baroda and MP circles",
+     "text_overlay": "RCB in Dec: Baroda 3, MP 2"
+    },
+    {
+     "t": "45-55s",
+     "vo": "Is it a plan? RCB haven't said so. But Andy Flower says they kept 'a very strong core', and Mo Bobat talks about continuity.",
+     "visual": "Quote cards with Flower and Bobat",
+     "text_overlay": "'a very strong core' - Andy Flower"
+    },
+    {
+     "t": "55-60s",
+     "vo": "Spain proved it in football. Can RCB make it three in cricket?",
+     "visual": "IPL trophy with 2025, 2026, 2027? labels",
+     "text_overlay": "Hat-trick loading?"
+    }
+   ]
+  },
+  {
+   "lens": "Spain 2026 breaks the theory",
+   "length_sec": 55,
+   "beats": [
+    {
+     "t": "0-3s",
+     "vo": "Spain just won the World Cup with three Barca starters.",
+     "visual": "2026 final XI graphic, only 3 dots coloured",
+     "text_overlay": "2026: 3 of 11"
+    },
+    {
+     "t": "3-12s",
+     "vo": "In 2010 it was seven. That was the famous theory: pick one club's core and win.",
+     "visual": "Split screen 2010 (7) vs 2026 (3)",
+     "text_overlay": "2010: 7  |  2026: 3"
+    },
+    {
+     "t": "12-24s",
+     "vo": "Science is split too. One study, using IPL data, says teams with shared success win more. Another checked 19,721 international games and found no effect on results.",
+     "visual": "Two paper covers, numbers pop",
+     "text_overlay": "71% to 78% vs 'no effect'"
+    },
+    {
+     "t": "24-36s",
+     "vo": "So what did Spain keep? A style. Every Spanish academy now teaches the same game, so a Rodri from City fits beside a Yamal from Barca.",
+     "visual": "Map of Spain clubs feeding one shirt",
+     "text_overlay": "Core in the squad. Style in the country."
+    },
+    {
+     "t": "36-48s",
+     "vo": "That's the real test for RCB. They kept twenty players, and three of them just won a domestic title at Baroda. But a T20 is 120 one-on-one battles, not 500 passes.",
+     "visual": "Baroda celebration still; ball-by-ball grid",
+     "text_overlay": "Cricket != football"
+    },
+    {
+     "t": "48-55s",
+     "vo": "Chemistry helps. It doesn't bowl the last over. Your call: plan or coincidence?",
+     "visual": "Poll sticker style card",
+     "text_overlay": "Plan or coincidence?"
+    }
+   ]
+  }
+ ],
+ "visuals": {
+  "direction": "Split-sport look: Spain red-and-gold vs RCB red-and-black, joined by Barca blaugrana for the 'core' highlights. Pitch and cricket-ground top-down diagrams in flat vector style, dots that recolour by club. Fast cuts (1-2s) on stats, slower on the analogy reveal. Bold condensed sans (Bebas or Anton) for numbers, clean grotesk for captions. Reference: Tifo Football explainers and FIFA 'in numbers' cards.",
+  "images": [
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/FIFA_World_Cup_2010_Final_Line-ups.jpg/1280px-FIFA_World_Cup_2010_Final_Line-ups.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:FIFA_World_Cup_2010_Final_Line-ups.jpg",
+    "caption": "Spain and Netherlands line up before the 2010 final",
+    "credit": "Antonio Olmedo / CC BY-SA 2.0",
+    "use": "Opening beat: the 2010 final XI"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/FIFA_World_Cup_2010_Spain_with_cup.jpg/1280px-FIFA_World_Cup_2010_Spain_with_cup.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:FIFA_World_Cup_2010_Spain_with_cup.jpg",
+    "caption": "Spain celebrate with the 2010 World Cup trophy",
+    "credit": "Anthony  Stanley / CC BY-SA 2.0",
+    "use": "Payoff after the 7-of-11 stat"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/2012_2013_-_06_Xavi_Hern%C3%A1ndez.jpg/1280px-2012_2013_-_06_Xavi_Hern%C3%A1ndez.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:2012_2013_-_06_Xavi_Hern%C3%A1ndez.jpg",
+    "caption": "Xavi in Barcelona colours",
+    "credit": "Castroquini / CC BY-SA 3.0",
+    "use": "Xavi 544-passes card"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Andres_Iniesta_2018.jpg/1280px-Andres_Iniesta_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Andres_Iniesta_2018.jpg",
+    "caption": "Andres Iniesta",
+    "credit": "Tam Tam / CC BY-SA 2.0",
+    "use": "116th-minute winner beat"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Spain_-_Chile_-_10-09-2013_-_Geneva_-_Andres_Iniesta_4.jpg/1280px-Spain_-_Chile_-_10-09-2013_-_Geneva_-_Andres_Iniesta_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Spain_-_Chile_-_10-09-2013_-_Geneva_-_Andres_Iniesta_4.jpg",
+    "caption": "Iniesta playing for Spain, 2013",
+    "credit": "Clément Bucco-Lechat / CC BY-SA 3.0",
+    "use": "Spain shirt version of the Barca core"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Bar%C3%A7a_-_Napoli_-_20140806_-_Andres_Iniesta.jpg/1280px-Bar%C3%A7a_-_Napoli_-_20140806_-_Andres_Iniesta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Bar%C3%A7a_-_Napoli_-_20140806_-_Andres_Iniesta.jpg",
+    "caption": "Iniesta playing for Barcelona, 2014",
+    "credit": "Clément Bucco-Lechat / CC BY-SA 3.0",
+    "use": "Club vs country split screen"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/S._Busquets_%282009-05%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:S._Busquets_(2009-05).jpg",
+    "caption": "Sergio Busquets in 2009, a year before the World Cup",
+    "credit": "https://www.flickr.com/photos/alextremps/ / CC BY 2.0",
+    "use": "Busquets: Barca B to World Cup in two years"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Sergio_Busquets_2013_Catalonia_%281%29.jpg/1280px-Sergio_Busquets_2013_Catalonia_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Sergio_Busquets_2013_Catalonia_(1).jpg",
+    "caption": "Busquets, 2013",
+    "credit": "Xavier Rondón Medina / CC BY-SA 2.0",
+    "use": "Trio graphic"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Sergio_Busquets_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Sergio_Busquets_2018.jpg",
+    "caption": "Busquets, 2018",
+    "credit": "Анна Нэсси / CC BY-SA 3.0",
+    "use": "Trio graphic alt"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Vicente_del_Bosque_-_Teamchef_Spain_%2801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Vicente_del_Bosque_-_Teamchef_Spain_(01).jpg",
+    "caption": "Vicente del Bosque as Spain coach, June 2010",
+    "credit": "Steindy (talk) 08:45, 5 June 2010 (UTC) / CC BY-SA 3.0",
+    "use": "Coach beat"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Vicente_del_Bosque_Euro_2012_final.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Vicente_del_Bosque_Euro_2012_final.jpg",
+    "caption": "Del Bosque at the Euro 2012 final",
+    "credit": "Илья Хохлов / CC BY-SA 3.0",
+    "use": "Euro 2012 4-0 beat"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Vicente_del_Bosque_-_Teamchef_Spain_%2802%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Vicente_del_Bosque_-_Teamchef_Spain_(02).jpg",
+    "caption": "Del Bosque, June 2010",
+    "credit": "Steindy (talk) 08:39, 5 June 2010 (UTC) / CC BY-SA 3.0",
+    "use": "Alt coach image"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Masia_del_Bar%C3%A7a.jpg/1280px-Masia_del_Bar%C3%A7a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Masia_del_Bar%C3%A7a.jpg",
+    "caption": "The original La Masia farmhouse",
+    "credit": "Aniol / CC BY-SA 4.0",
+    "use": "Origin story beat"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Germany_champions_2014_FIFA_World_Cup.jpg/1280px-Germany_champions_2014_FIFA_World_Cup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Germany_champions_2014_FIFA_World_Cup.jpg",
+    "caption": "Germany celebrate the 2014 World Cup",
+    "credit": "Danilo Borges/Portal da Copa copa2014.gov.br Licença Creative Commons Atribuição 3.0 Brasil / CC BY 3.0",
+    "use": "Bayern 2014 pattern beat"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/2023FWWC_Final_%28celebration%29.jpg/1280px-2023FWWC_Final_%28celebration%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:2023FWWC_Final_(celebration).jpg",
+    "caption": "Spain celebrate winning the 2023 Women's World Cup",
+    "credit": "Storm machine / CC BY-SA 4.0",
+    "use": "Barca Femeni pattern beat"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/2014._Camp_Nou._M%C3%A9s_que_un_club._Barcelona_B40.jpg/1280px-2014._Camp_Nou._M%C3%A9s_que_un_club._Barcelona_B40.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:2014._Camp_Nou._M%C3%A9s_que_un_club._Barcelona_B40.jpg",
+    "caption": "Camp Nou 'Mes que un club' seats",
+    "credit": "Luis Miguel Bugallo Sánchez (Lmbuga) / CC BY-SA 3.0",
+    "use": "Barcelona establishing shot"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Camp_Nou_-_Interior_%282005%29.jpg/1280px-Camp_Nou_-_Interior_%282005%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Camp_Nou_-_Interior_(2005).jpg",
+    "caption": "Camp Nou interior",
+    "credit": "Mutari 09:33, 21 September 2007 (UTC) / Public domain",
+    "use": "Barcelona b-roll"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Andy_Flower_coaching.jpg/1280px-Andy_Flower_coaching.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Andy_Flower_coaching.jpg",
+    "caption": "Andy Flower coaching",
+    "credit": "Afghanistan Cricket Board / CC BY 3.0",
+    "use": "Flower 'very strong core' quote card"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Andy_Flower.jpg/1280px-Andy_Flower.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Andy_Flower.jpg",
+    "caption": "Andy Flower",
+    "credit": "NAPARAZZI / CC BY-SA 2.0",
+    "use": "Alt Flower image"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Krunal_Pandya_and_Hardik_Pandya_%28cropped%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Krunal_Pandya_and_Hardik_Pandya_(cropped).jpg",
+    "caption": "Krunal Pandya (with Hardik)",
+    "credit": "Bollywood Hungama / CC BY 3.0",
+    "use": "Baroda captain in the overlap Venn"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/RCB_Away_Colours.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:RCB_Away_Colours.jpg",
+    "caption": "RCB away colours",
+    "credit": "Sudhanvahegde / CC0",
+    "use": "RCB section header"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Virat_Kohli_at_the_2015_IPL_opening_ceremony.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Virat_Kohli_at_the_2015_IPL_opening_ceremony.jpg",
+    "caption": "Virat Kohli at the 2015 IPL opening ceremony",
+    "credit": "Bollywood Hungama / CC BY 3.0",
+    "use": "Kohli as 'the Messi who chose a team'"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Royal_Challengers_Bangalore_colours.svg/1280px-Royal_Challengers_Bangalore_colours.svg.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Royal_Challengers_Bangalore_colours.svg",
+    "caption": "RCB kit colours graphic",
+    "credit": "Juwe at English Wikipedia / CC BY-SA 3.0",
+    "use": "Colour reference for graphics"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/New_Masia_building%2C_at_the_Ciutat_Esportiva_Joan_Gamper.jpg/1280px-New_Masia_building%2C_at_the_Ciutat_Esportiva_Joan_Gamper.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:New_Masia_building,_at_the_Ciutat_Esportiva_Joan_Gamper.jpg",
+    "caption": "New La Masia building at the Ciutat Esportiva Joan Gamper",
+    "credit": "Wikimedia Commons (see page for author/license)",
+    "use": "Where the core was built"
+   }
+  ],
+  "shot_list": [
+   {
+    "shot": "Spain 2010 final XI on a pitch, 7 Barca dots lighting up",
+    "how": "AI generate",
+    "note": "Build in After Effects or Canva; names from Wikipedia final page"
+   },
+   {
+    "shot": "Iniesta 116th-minute goal moment",
+    "how": "archive",
+    "note": "Clip from FIFA 'Last 8 Minutes' (b2dtG5lkhvQ), under 5s, fair-use commentary"
+   },
+   {
+    "shot": "Xavi-Iniesta-Busquets passing triangle animation",
+    "how": "AI generate",
+    "note": "Motion graphic, not footage"
+   },
+   {
+    "shot": "Pass-volume bar chart 527 vs 343",
+    "how": "AI generate",
+    "note": "Data graphic"
+   },
+   {
+    "shot": "2014 Gotze goal still",
+    "how": "archive",
+    "note": "FIFA highlights ffAYByv2pLc"
+   },
+   {
+    "shot": "Italy 2006 trophy lift still",
+    "how": "archive",
+    "note": "Getty editorial or Commons"
+   },
+   {
+    "shot": "Spain women 2023 celebration",
+    "how": "archive",
+    "note": "FIFA video T9BfcJiy1L4"
+   },
+   {
+    "shot": "Spain 2026 final: Ferran Torres winner",
+    "how": "archive",
+    "note": "FIFA highlights 6HaHNYjnghE"
+   },
+   {
+    "shot": "2010 vs 2026 XI split screen",
+    "how": "AI generate",
+    "note": "Data graphic"
+   },
+   {
+    "shot": "RCB IPL 2026 trophy celebration",
+    "how": "archive",
+    "note": "RCB official extended cut xl_Vu95DnPk"
+   },
+   {
+    "shot": "Baroda SMAT final celebration",
+    "how": "archive",
+    "note": "News photo; credit BCCI domestic or agency"
+   },
+   {
+    "shot": "Venn diagram RCB / Baroda / MP squads",
+    "how": "AI generate",
+    "note": "Names: Krunal, Jitesh, Rasikh | Patidar, Venkatesh Iyer"
+   },
+   {
+    "shot": "Creator talking head in RCB jersey holding a Spain scarf",
+    "how": "shoot yourself",
+    "note": "Visual pun for the analogy"
+   },
+   {
+    "shot": "Two research paper covers with highlighted lines",
+    "how": "screen record",
+    "note": "PMC page and Journal of Big Data page"
+   },
+   {
+    "shot": "Flower and Bobat quote cards",
+    "how": "AI generate",
+    "note": "Text cards with official RCB photo if licensed"
+   },
+   {
+    "shot": "Ball-by-ball grid (120 squares) vs pass map",
+    "how": "AI generate",
+    "note": "For the 'cricket is not football' counter-beat"
+   },
+   {
+    "shot": "La Masia building exterior",
+    "how": "stock",
+    "note": "Commons or stock"
+   }
+  ],
+  "graphics": [
+   {
+    "idea": "Club-colour line-up: Spain 2010 final XI",
+    "data": "Barca 7 (Puyol, Pique, Busquets, Xavi, Iniesta, Pedro, Villa); Real Madrid 3 (Casillas, Ramos, Xabi Alonso); Villarreal 1 (Capdevila)"
+   },
+   {
+    "idea": "Line-up comparison 2010 vs 2026 Spain finals",
+    "data": "2010: 7 Barca starters. 2026: 3 (Cubarsi, Olmo, Yamal); Barca squad members 8 of 26; winner Ferran Torres (Barca, sub)"
+   },
+   {
+    "idea": "World Cup club cores bar chart",
+    "data": "Italy 2006 Juve 5 in final (4 starters + Del Piero); Spain 2010 Barca 7; Germany 2014 Bayern 7 (6 + Gotze); Spain women 2023 Barca 7 starters; Spain 2026 Barca 3 starters"
+   },
+   {
+    "idea": "Passing dominance bar",
+    "data": "Spain 527 passes/game vs tournament average 343 (Prozone 2010); Xavi 544 total passes"
+   },
+   {
+    "idea": "Research split card",
+    "data": "Mukherjee et al 2018: IPL prediction 71% to 78% with shared success. Le Coz et al 2025: 19,721 internationals, no independent effect on results"
+   },
+   {
+    "idea": "RCB overlap Venn",
+    "data": "RCB 2027 retained 20; Baroda: Krunal (capt), Jitesh, Rasikh; MP: Patidar (capt), Venkatesh Iyer; London Spirit: Flower (coach), Bobat (DoC)"
+   },
+   {
+    "idea": "SMAT final scorecard card",
+    "data": "Andhra 150; Baroda 154/3 (17 ov), won by 7 wkts, Nagpur, 6 Dec 2026; Rasikh 67* (36), Krunal 19* (23)"
+   },
+   {
+    "idea": "Retention streak",
+    "data": "RCB retained 17 (Nov 2025) and 20 (Nov 2026)"
+   }
+  ],
+  "image_searches": [
+   {
+    "label": "Spain 2010 final line-up photo",
+    "query": "Spain starting XI team photo World Cup final 2010 Soccer City Getty"
+   },
+   {
+    "label": "Iniesta goal 2010",
+    "query": "Iniesta goal Netherlands World Cup final 2010 celebration"
+   },
+   {
+    "label": "Xavi Iniesta Busquets together",
+    "query": "Xavi Iniesta Busquets Barcelona 2011 together"
+   },
+   {
+    "label": "Spain Barca players with trophy",
+    "query": "Puyol Pique Xavi Iniesta World Cup trophy Barcelona celebration 2010"
+   },
+   {
+    "label": "Spain 2026 trophy lift",
+    "query": "Spain lift World Cup trophy MetLife 2026 Rodri"
+   },
+   {
+    "label": "Ferran Torres winner 2026",
+    "query": "Ferran Torres goal World Cup final 2026 Argentina"
+   },
+   {
+    "label": "Germany 2014 Bayern core",
+    "query": "Germany World Cup 2014 trophy Lahm Neuer Muller Schweinsteiger"
+   },
+   {
+    "label": "Italy 2006 Juventus",
+    "query": "Cannavaro lifts World Cup 2006 Berlin"
+   },
+   {
+    "label": "Spain women 2023",
+    "query": "Spain women World Cup 2023 trophy Aitana Bonmati Olga Carmona"
+   },
+   {
+    "label": "RCB 2026 champions",
+    "query": "RCB IPL 2026 champions trophy Kohli Patidar Ahmedabad"
+   },
+   {
+    "label": "Baroda SMAT 2026",
+    "query": "Baroda Syed Mushtaq Ali Trophy 2026 champions Krunal Pandya trophy"
+   },
+   {
+    "label": "Flower and Bobat",
+    "query": "Andy Flower Mo Bobat RCB press conference"
+   },
+   {
+    "label": "Tiki-taka pass map",
+    "query": "Spain passing network World Cup 2010 diagram"
+   },
+   {
+    "label": "La Masia",
+    "query": "La Masia Barcelona academy building"
+   }
+  ],
+  "ai_image_prompts": [
+   "Vertical 9:16 top-down football pitch at night, eleven glowing dots in a 4-2-3-1 shape, seven glowing in deep blue and garnet, four in white, minimal flat vector style, dark green background, space at top for bold headline",
+   "Vertical 9:16 split illustration: left half a red Spanish football shirt, right half a red and black cricket jersey, joined by a glowing thread, flat graphic poster style, high contrast",
+   "Vertical 9:16 abstract passing network: thin gold lines connecting eleven nodes on a dark pitch, dense triangles in midfield, data-visualisation aesthetic",
+   "Vertical 9:16 Venn diagram of three translucent circles labelled only by colour (red-black, maroon, saffron), floating cricket balls inside the overlaps, clean infographic style",
+   "Vertical 9:16 cinematic shot of an empty cricket ground at dusk with floodlights, a single football resting on the pitch, moody, shallow depth of field",
+   "Vertical 9:16 vintage newspaper collage of four World Cup trophies with year stamps 2006, 2010, 2014, 2026, paper texture, red ink circles"
+  ],
+  "sound": [
+   "Spanish guitar or flamenco-style rhythm under the football half, switching to a dhol or stadium chant for the RCB half",
+   "Ticking or ball-tap SFX timed to each pass in the pass-map animation",
+   "Trending 'reveal' audio drop for the 7-of-11 stat",
+   "Peter Drury-style commentary feel (do not use the real broadcast audio) for the winner moment",
+   "'Ee sala cup namdu' crowd chant ambience for the RCB close, from your own recording or royalty-free crowd"
+  ]
+ },
+ "videos": [
+  {
+   "id": "_tpx-b1OIs4",
+   "title": "2010 FIFA World Cup Champions | Spain | Every Goal",
+   "channel": "FIFA",
+   "views": 1368595,
+   "duration_s": 386,
+   "kind": "source footage",
+   "why": "Every Spain goal in 2010; shows how few they scored (8)",
+   "moment": ""
+  },
+  {
+   "id": "b2dtG5lkhvQ",
+   "title": "Last 8 Minutes of 2010 FIFA World Cup Final | Netherlands v Spain",
+   "channel": "FIFA",
+   "views": 4522746,
+   "duration_s": 509,
+   "kind": "source footage",
+   "why": "Iniesta's winner and the final minutes",
+   "moment": "Iniesta goal near the end"
+  },
+  {
+   "id": "bVef_dPVXBw",
+   "title": "How Tiki-Taka Took Spain To World Cup Glory",
+   "channel": "FIFA",
+   "views": 699751,
+   "duration_s": 319,
+   "kind": "explainer",
+   "why": "FIFA's own tiki-taka explainer; comments are the best Barca-credit voice",
+   "moment": ""
+  },
+  {
+   "id": "y9bb6Ce3Cec",
+   "title": "Spain ● Road to the World Cup Victory - 2010",
+   "channel": "Vanemas2",
+   "views": 3550663,
+   "duration_s": 496,
+   "kind": "source footage",
+   "why": "Road-to-victory montage for fast b-roll",
+   "moment": ""
+  },
+  {
+   "id": "XkHqr0vbGWU",
+   "title": "🇪🇸 All of Spain's 2010 World Cup Goals | Villa, Iniesta & Puyol!",
+   "channel": "FIFA",
+   "views": 910223,
+   "duration_s": 175,
+   "kind": "short",
+   "why": "Quick goals reel for a 3s cutaway",
+   "moment": ""
+  },
+  {
+   "id": "yLt4vEmt2Eg",
+   "title": "When Iniesta Won Spain Their First FIFA World Cup",
+   "channel": "FIFA",
+   "views": 1359362,
+   "duration_s": 229,
+   "kind": "short",
+   "why": "FIFA short on Iniesta's winner",
+   "moment": ""
+  },
+  {
+   "id": "3pCPQDxZzfY",
+   "title": "Andres Iniesta goal vs Netherlands",
+   "channel": "ALL THE ANGLES",
+   "views": 0,
+   "duration_s": 0,
+   "kind": "short",
+   "why": "All angles of Iniesta's goal",
+   "moment": ""
+  },
+  {
+   "id": "jVtcKaT5wbk",
+   "title": "Cesc Fabregas Forced To Wear Barca/Barcelona Shirt by Piqué & Puyol at World Cup Celebration 2010",
+   "channel": "HoYeAHxD",
+   "views": 81847,
+   "duration_s": 35,
+   "kind": "short",
+   "why": "Pique and Puyol make Fabregas wear a Barca shirt at the 2010 celebration: the club-core moment on camera",
+   "moment": ""
+  },
+  {
+   "id": "KRI2KQaH2SM",
+   "title": "World Cup Final 2010: Spain players Puyol and Xavi celebrate",
+   "channel": "comeyco",
+   "views": 34770,
+   "duration_s": 19,
+   "kind": "short",
+   "why": "Puyol and Xavi celebrate",
+   "moment": ""
+  },
+  {
+   "id": "pqb3KIlvigk",
+   "title": "FIFA World Cup Final 2010: Plaza España, Barcelona",
+   "channel": "Charbel Bou-Antoun",
+   "views": 115042,
+   "duration_s": 411,
+   "kind": "source footage",
+   "why": "Barcelona city celebrating the 2010 final",
+   "moment": ""
+  },
+  {
+   "id": "tResxp9hOHo",
+   "title": "La Masia: The History of Barcelona’s Academy",
+   "channel": "Tifo Football by The Athletic",
+   "views": 281398,
+   "duration_s": 619,
+   "kind": "explainer",
+   "why": "Tifo on La Masia history; pitch-graphic style reference",
+   "moment": ""
+  },
+  {
+   "id": "NIyy00N14Rw",
+   "title": "Finding The Next Andres Iniesta",
+   "channel": "The Barca Way",
+   "views": 0,
+   "duration_s": 0,
+   "kind": "documentary",
+   "why": "Sky Sports on the Barca way; La Masia interviews",
+   "moment": ""
+  },
+  {
+   "id": "3auJQVtNFXs",
+   "title": "How La Masia Built The World Cup’s Scariest Squad…",
+   "channel": "GOATV",
+   "views": 111789,
+   "duration_s": 1136,
+   "kind": "explainer",
+   "why": "La Masia and the 2026 squad; comments argue about 'only 3 starters'",
+   "moment": ""
+  },
+  {
+   "id": "JnARI_aBD1M",
+   "title": "The Rise Of The Spanish Dynasty",
+   "channel": "When Spain Ruled The World",
+   "views": 0,
+   "duration_s": 524557,
+   "kind": "documentary",
+   "why": "Spain 2008-2012 dynasty story",
+   "moment": ""
+  },
+  {
+   "id": "aWemxnBq1Ec",
+   "title": "Xavi, Iniesta & Messi ● Golden Trio [TIKI TAKA]",
+   "channel": "Footballin",
+   "views": 4802991,
+   "duration_s": 327,
+   "kind": "style reference",
+   "why": "Xavi-Iniesta-Messi tiki-taka compilation for pass-map visuals",
+   "moment": ""
+  },
+  {
+   "id": "wn5oOH0-M3o",
+   "title": "xavi ineista busquets",
+   "channel": "allas FCB",
+   "views": 1199169,
+   "duration_s": 27,
+   "kind": "short",
+   "why": "Xavi-Iniesta-Busquets trio short",
+   "moment": ""
+  },
+  {
+   "id": "sko8H-7eMCg",
+   "title": "Barca: Top 10 Most Beautiful Tiki-Taka Goals!",
+   "channel": "BarcaStudio",
+   "views": 8177004,
+   "duration_s": 890,
+   "kind": "source footage",
+   "why": "Barca tiki-taka goals",
+   "moment": ""
+  },
+  {
+   "id": "6HaHNYjnghE",
+   "title": "Highlights",
+   "channel": "Spain 1-0 Argentina",
+   "views": 0,
+   "duration_s": 0,
+   "kind": "source footage",
+   "why": "2026 final highlights; 'Argentina had a messi. Spain had a team.' comment",
+   "moment": "Ferran Torres extra-time goal"
+  },
+  {
+   "id": "PCZu5Lr5KRg",
+   "title": "FULL MATCH",
+   "channel": "Spain v Argentina",
+   "views": 0,
+   "duration_s": 0,
+   "kind": "source footage",
+   "why": "Full 2026 final for exact moments",
+   "moment": ""
+  },
+  {
+   "id": "KN0UsIfOnSk",
+   "title": "The GOAL that won SPAIN the WORLD CUP Ferran Torres 106th minute",
+   "channel": "World Cup Channel - The Experience - Lee Kormish",
+   "views": 705968,
+   "duration_s": 39,
+   "kind": "short",
+   "why": "Ferran Torres winner, 39s",
+   "moment": ""
+  },
+  {
+   "id": "5Fr_hK0DIEY",
+   "title": "2010 SPAIN VS. 2026 SPAIN: WHICH WORLD CHAMPION IS BETTER?",
+   "channel": "HEAD-TO-HEAD",
+   "views": 0,
+   "duration_s": 89912,
+   "kind": "style reference",
+   "why": "TNT Sports Brasil 2010 vs 2026 head-to-head format",
+   "moment": ""
+  },
+  {
+   "id": "CuKTFBDiAU0",
+   "title": "Spain ● Road to Glory",
+   "channel": "2010 & 2026 World Cups ⭐⭐",
+   "views": 0,
+   "duration_s": 172290,
+   "kind": "source footage",
+   "why": "Spain 2010 and 2026 road-to-glory montage",
+   "moment": ""
+  },
+  {
+   "id": "lPgyfX7y3CE",
+   "title": "Spain Can Control Everything… Except Messi?",
+   "channel": "Tactical Analysis",
+   "views": 0,
+   "duration_s": 0,
+   "kind": "explainer",
+   "why": "FIFA Training Centre tactical analysis of Spain 2026",
+   "moment": ""
+  },
+  {
+   "id": "YMdc4nam_lY",
+   "title": "Thierry Henry explains why Spanish football has been so dominant 🇪🇸💪",
+   "channel": "UCL Today",
+   "views": 0,
+   "duration_s": 0,
+   "kind": "podcast clip",
+   "why": "Thierry Henry: 'They build teams and not individuals'",
+   "moment": ""
+  },
+  {
+   "id": "ffAYByv2pLc",
+   "title": "2014 WORLD CUP FINAL: Germany 1-0 Argentina (AET)",
+   "channel": "FIFA",
+   "views": 10689227,
+   "duration_s": 130,
+   "kind": "source footage",
+   "why": "2014 final; 'Argentina had Messi, Germany had a team' comment (29K likes)",
+   "moment": "Gotze 113'"
+  },
+  {
+   "id": "MhfIfjUAdzM",
+   "title": "2014 FIFA World Cup Champions",
+   "channel": "Germany",
+   "views": 0,
+   "duration_s": 0,
+   "kind": "source footage",
+   "why": "Every Germany 2014 goal",
+   "moment": ""
+  },
+  {
+   "id": "oIbfWU4K1Pg",
+   "title": "How a Broken Nation, Led by Five Players from a Fallen Club, Became World Champions.",
+   "channel": "Vi Ball",
+   "views": 60689,
+   "duration_s": 707,
+   "kind": "explainer",
+   "why": "Italy 2006 led by five Juventus players amid Calciopoli",
+   "moment": ""
+  },
+  {
+   "id": "P0u3iLyiOoI",
+   "title": "What was Calciopoli?",
+   "channel": "Tifo Football by The Athletic",
+   "views": 195616,
+   "duration_s": 539,
+   "kind": "explainer",
+   "why": "Tifo on Calciopoli for context",
+   "moment": ""
+  },
+  {
+   "id": "T9BfcJiy1L4",
+   "title": "FULL MATCH",
+   "channel": "Spain v England",
+   "views": 0,
+   "duration_s": 0,
+   "kind": "source footage",
+   "why": "Full 2023 Women's World Cup final",
+   "moment": ""
+  },
+  {
+   "id": "xl-Z79ylhlU",
+   "title": "The amazing facts behind the FIFA Women’s World Cup 2023™ Final!",
+   "channel": "Spain v England",
+   "views": 0,
+   "duration_s": 666980,
+   "kind": "documentary",
+   "why": "FIFA+ facts behind the 2023 final",
+   "moment": ""
+  },
+  {
+   "id": "zMMPfBydTeI",
+   "title": "The Best Team is Not the Best Team",
+   "channel": "Michael MacKelvie",
+   "views": 469081,
+   "duration_s": 1323,
+   "kind": "explainer",
+   "why": "'The Best Team is Not the Best Team': team chemistry essay",
+   "moment": ""
+  },
+  {
+   "id": "toZ5O-2rxMc",
+   "title": "SSAC13: EOS: The Science of Team Chemistry",
+   "channel": "42 Analytics",
+   "views": 995,
+   "duration_s": 1552,
+   "kind": "podcast clip",
+   "why": "MIT Sloan panel on the science of team chemistry",
+   "moment": ""
+  },
+  {
+   "id": "xl_Vu95DnPk",
+   "title": "RCB की लगातार दूसरी चैंपियनशिप जीत का जश्न: एक्सटेंडेड कट",
+   "channel": "IPL 2026",
+   "views": 0,
+   "duration_s": 343569,
+   "kind": "source footage",
+   "why": "RCB official extended cut of the 2026 title celebration",
+   "moment": ""
+  },
+  {
+   "id": "GlPYxfCyoF8",
+   "title": "RCB Full Documentary",
+   "channel": "From Rock Bottom to Back-to-Back Champions 🏆",
+   "views": 0,
+   "duration_s": 286779,
+   "kind": "documentary",
+   "why": "RCB rock bottom to back-to-back documentary",
+   "moment": ""
+  },
+  {
+   "id": "cw7HZVrXhvs",
+   "title": "RCB crowned IPL 2026 Champions",
+   "channel": "IPL Finals",
+   "views": 0,
+   "duration_s": 0,
+   "kind": "style reference",
+   "why": "RJ Raunac Hinglish reaction; top RCB fan comments",
+   "moment": ""
+  },
+  {
+   "id": "mYx0AGd68RE",
+   "title": "क्रिकबज़ लाइव हिंदी: फाइनल",
+   "channel": "#RCB ने अपना खिताब बरकरार रखा! कोहली की शानदार अगुवाई में जीत का पीछ...",
+   "views": 0,
+   "duration_s": 195066,
+   "kind": "news",
+   "why": "Cricbuzz Hindi final analysis; tactical comments",
+   "moment": ""
+  },
+  {
+   "id": "FyGCSFp0EJM",
+   "title": "KOHLI Finishes off in Style! 🔥RCB CHAMPIONS AGAIN 💀 Shubman 💔",
+   "channel": "IPL FINAL 2026",
+   "views": 0,
+   "duration_s": 772280,
+   "kind": "style reference",
+   "why": "Pahul Walia final reaction, high-energy Hinglish",
+   "moment": ""
+  },
+  {
+   "id": "0Jh-gVGZzL4",
+   "title": "Krunal Pandya On Leading Baroda To Syed Mushtaq Ali Trophy Title, RCB, Virat Kohli & India Comeback",
+   "channel": "India Today",
+   "views": 1089,
+   "duration_s": 941,
+   "kind": "interview",
+   "why": "Krunal Pandya on leading Baroda to the SMAT title, RCB and Kohli",
+   "moment": ""
+  },
+  {
+   "id": "3PAiWmVsv0Y",
+   "title": "ಚಚ್ಚಿ ಬಿಸಾಕಿದ RCB ಹುಡುಗ! ಬ್ಯಾನ್ ಆಗಿದ್ದವನೇ  ಇಂದು ಚಾಂಪಿಯನ್ ಮಾಡಿದ",
+   "channel": "Rasikh salam dhar",
+   "views": 0,
+   "duration_s": 0,
+   "kind": "news",
+   "why": "Kannada short on Rasikh Salam's SMAT heroics",
+   "moment": ""
+  },
+  {
+   "id": "i5WreSvXdUs",
+   "title": "🏆 BARODA BECOMES SMAT 2026 CHAMPION! 😱 RCB's Krunal, Jitesh, and Rasikh set the stage on fire! 🔥",
+   "channel": "Elite Cric",
+   "views": 53,
+   "duration_s": 509,
+   "kind": "news",
+   "why": "Baroda SMAT 2026 win featuring RCB trio (low views)",
+   "moment": ""
+  }
+ ],
+ "creator_refs": [
+  {
+   "name": "Tifo Football by The Athletic",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=tResxp9hOHo",
+   "steal": "Hand-drawn pitch graphics that explain a system in under 10 minutes"
+  },
+  {
+   "name": "FIFA (official)",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=bVef_dPVXBw",
+   "steal": "Fan-voice explainers mixed with archive, 5-minute arc"
+  },
+  {
+   "name": "CBS Sports Golazo (Thierry Henry)",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=YMdc4nam_lY",
+   "steal": "One pundit sentence as the whole thesis ('They build teams')"
+  },
+  {
+   "name": "TNT Sports Brasil",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=5Fr_hK0DIEY",
+   "steal": "Position-by-position head-to-head format (2010 vs 2026)"
+  },
+  {
+   "name": "Football Iconic",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=JnARI_aBD1M",
+   "steal": "Dynasty storytelling with era montages"
+  },
+  {
+   "name": "RJ Raunac",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=cw7HZVrXhvs",
+   "steal": "Short Hinglish reaction format that RCB fans already engage with"
+  },
+  {
+   "name": "Cricbuzz",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=mYx0AGd68RE",
+   "steal": "Tactical breakdown language for the 'RCB planned it' angle"
+  }
+ ],
+ "format_ideas": [
+  {
+   "format": "Two-part series",
+   "how": "Part 1: how club cores won four World Cups. Part 2: is RCB doing it? End part 1 on the RCB tease."
+  },
+  {
+   "format": "Carousel companion",
+   "how": "Slide per tournament: club logo, number of starters, trophy. Last slide: RCB Venn."
+  },
+  {
+   "format": "Comment-reply follow-up",
+   "how": "Reply to the top 'cricket isn't football' comment with the IPL study numbers."
+  },
+  {
+   "format": "Auction-day tie-in",
+   "how": "Post before the 16 Dec 2026 IPL auction: 'RCB only have 5 slots because they kept their core'."
+  },
+  {
+   "format": "Stitch/duet with Henry clip",
+   "how": "Use the 'They build teams' line as the cold open, then pivot to RCB."
+  },
+  {
+   "format": "Poll story",
+   "how": "IG story poll: 'Plan or coincidence?' with the Baroda trio photo."
+  }
+ ],
+ "captions_and_cta": {
+  "captions": [
+   "Spain won the World Cup with 7 Barca players. RCB kept 20 and won Baroda's trophy in December too. Plan or coincidence?",
+   "Argentina had Messi. Spain had a team. RCB is betting on the second one.",
+   "4 World Cups, 4 club cores. Is RCB building cricket's version?"
+  ],
+  "comment_bait": [
+   "Does chemistry matter more in football or cricket? Defend your answer.",
+   "Which team's core is stronger: Spain 2010's Barca seven or RCB's retained 20?",
+   "Will RCB make it three in a row in 2027?"
+  ],
+  "hashtags": [
+   "#RCB",
+   "#IPL2027",
+   "#EeSalaCupNamdu",
+   "#Spain",
+   "#WorldCup2026",
+   "#TikiTaka",
+   "#Barcelona",
+   "#LaMasia",
+   "#Xavi",
+   "#Iniesta",
+   "#KrunalPandya",
+   "#RajatPatidar",
+   "#SMAT",
+   "#CricketVsFootball",
+   "#SportsScience"
+  ]
+ },
+ "risks": [
+  {
+   "risk": "factual: saying RCB follows Spain's plan as if RCB said so",
+   "mitigation": "Say 'looks like' and quote Flower and Bobat on continuity; state no one at RCB has compared it to Spain."
+  },
+  {
+   "risk": "factual: Villa counted as Barca",
+   "mitigation": "Add on-screen note 'signed for Barca before the tournament' or say '6 plus Villa, who had just signed'."
+  },
+  {
+   "risk": "factual: Spain 2026 framed as a Barca XI",
+   "mitigation": "Use 2010 as the anchor; show 2026's 3 starters honestly."
+  },
+  {
+   "risk": "factual: Rasikh's Baroda move attributed to Krunal",
+   "mitigation": "The link comes from an anonymous source; say 'reportedly'."
+  },
+  {
+   "risk": "copyright: FIFA and IPL match footage",
+   "mitigation": "Use under 5s clips with commentary, or stills and graphics; prefer Commons images listed here."
+  },
+  {
+   "risk": "backlash: RCB fans reading the counter-lenses as hate, or rival fans calling it fan-boy content",
+   "mitigation": "Present both studies and the 'cricket is different' point; end on a question."
+  }
+ ],
+ "sources": [
+  {
+   "title": "2010 FIFA World Cup final",
+   "url": "https://en.wikipedia.org/wiki/2010_FIFA_World_Cup_final",
+   "publisher": "Wikipedia"
+  },
+  {
+   "title": "2010: World Cup finals and FC Barcelona (VII)",
+   "url": "https://www.fcbarcelona.com/en/news/1123445/2010-world-cup-finals-and-fc-barcelona-vii",
+   "publisher": "FC Barcelona"
+  },
+  {
+   "title": "Spain's 2010 conquerors in numbers",
+   "url": "https://inside.fifa.com/en/news/spain-s-2010-conquerors-in-numbers",
+   "publisher": "FIFA"
+  },
+  {
+   "title": "Prozone World Cup analysis summary",
+   "url": "https://issuu.com/prozone/docs/prozone_wc_analysis_summary",
+   "publisher": "Prozone"
+  },
+  {
+   "title": "FIFA World Cup 2010: A Network Analysis of the Champion Team Play",
+   "url": "https://arxiv.org/abs/1108.0261",
+   "publisher": "arXiv (Cotta et al.)"
+  },
+  {
+   "title": "Spain defeats Argentina 1-0 to win 2026 World Cup",
+   "url": "https://abcnews.com/culture/story/spain-argentina-win-2026-world-cup/?id=134824556",
+   "publisher": "ABC News"
+  },
+  {
+   "title": "Spain is the 2026 World Cup champion",
+   "url": "https://www.npr.org/2026/07/19/nx-s1-5899071/spain-2026-world-cup-champion",
+   "publisher": "NPR"
+  },
+  {
+   "title": "Confirmed lineups for Spain and Argentina in the World Cup final",
+   "url": "https://www.beinsports.com/en-us/soccer/fifa-world-cup-2026/articles/confirmed-lineups-for-spain-and-argentina-in-the-fifa-world-cup-final-2026-07-19",
+   "publisher": "beIN Sports"
+  },
+  {
+   "title": "Yamal in Spain's World Cup squad, but no room for Real Madrid players",
+   "url": "https://www.aljazeera.com/sports/2026/5/25/yamal-in-spains-world-cup-squad-but-no-room-for-real-madrid-players",
+   "publisher": "Al Jazeera"
+  },
+  {
+   "title": "De la Fuente says Spain come before club loyalty",
+   "url": "https://www.thestar.com.my/sport/football/2026/05/26/soccer-de-la-fuente-says-spain-come-before-club-loyalty-after-first-world-cup-squad-without-real-madrid-players",
+   "publisher": "The Star / Reuters"
+  },
+  {
+   "title": "How Bayern Munich won the World Cup",
+   "url": "https://deadspin.com/how-bayern-munich-won-the-world-cup-1604644323/",
+   "publisher": "Deadspin"
+  },
+  {
+   "title": "Bayern World Cup facts and figures",
+   "url": "https://fcbayern.com/en/news/2014/07/bayern-world-cup-facts-and-figures",
+   "publisher": "FC Bayern"
+  },
+  {
+   "title": "When Juventus won the World Cup",
+   "url": "https://www.juventus.com/en/news/articles/when-juventus-won-the-world-cup",
+   "publisher": "Juventus FC"
+  },
+  {
+   "title": "Huge day for Barca as nine of club's players started Women's World Cup final",
+   "url": "https://www.thenationalnews.com/sport/football/2023/08/21/andy-mitten-huge-day-for-barca-as-nine-of-clubs-players-started-womens-world-cup-final",
+   "publisher": "The National"
+  },
+  {
+   "title": "Prior shared success predicts victory in team competitions",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6446935",
+   "publisher": "Nature Human Behaviour (PMC)"
+  },
+  {
+   "title": "Reassessing the impact of shared experience in football",
+   "url": "https://library.kab.ac.ug/Record/doaj-art-73fa02071c92416dad6ac592ea1c885d",
+   "publisher": "Journal of Big Data (DOAJ record)"
+  },
+  {
+   "title": "Euro Icons 2008: Xavi and the Barca-fication of Spain",
+   "url": "https://www.tntsports.co.uk/football/euro-icons-2008-xavi-and-the-rise-of-spain_sto7794117/story.shtml",
+   "publisher": "TNT Sports"
+  },
+  {
+   "title": "The best midfield in football of all time",
+   "url": "https://footballteamnews.com/news-item/the-best-midfield-in-football-of-all-time-ftn",
+   "publisher": "Football Team News"
+  },
+  {
+   "title": "RCB beat GT in IPL 2026 final",
+   "url": "https://www.cricket.com.au/news/4512147/royal-challengers-bengaluru-beat-gujarat-titans-ipl-2026-final-virat-kohli-75-runs-josh-hazlewood-tim-david-sooryavanshi-mvp",
+   "publisher": "cricket.com.au"
+  },
+  {
+   "title": "Rasikh Salam moves to Baroda from Jammu & Kashmir",
+   "url": "https://ianslive.in/rasikh-salam-moves-to-baroda-from-jammu-kashmir-ahead-of-202526-domestic-season--20250709165115",
+   "publisher": "IANS"
+  },
+  {
+   "title": "Rasikh Salam, Safvan Patel shine as Baroda clinch third SMAT title",
+   "url": "https://news24online.com/sports/rasikh-salam-safvan-patel-shine-as-baroda-clinch-third-syed-mushtaq-ali-trophy-title/960514/",
+   "publisher": "News24"
+  },
+  {
+   "title": "Jitesh Sharma smashes 51 off 17 balls as Baroda storm into SMAT final",
+   "url": "https://telanganatoday.com/jitesh-sharma-smashes-51-off-17-balls-as-baroda-storm-into-smat-final",
+   "publisher": "Telangana Today"
+  },
+  {
+   "title": "Madhya Pradesh SMAT 2026 squad: Rajat Patidar to captain",
+   "url": "https://www.mykhel.com/cricket/madhya-pradesh-smat-2026-squad-rajat-patidar-to-captain-full-squad-revealed-458423.html",
+   "publisher": "MyKhel"
+  },
+  {
+   "title": "Right balance between continuity and stability: Mo Bobat",
+   "url": "https://royalchallengers.com/rcb-cricket-news/news/right-balance-between-continuity-and-stability-mo-bobat-as-rcb-retain-17",
+   "publisher": "Royal Challengers Bengaluru"
+  },
+  {
+   "title": "Defending champions RCB retain core squad ahead of IPL 2027 auction",
+   "url": "https://www.freepressjournal.in/sports/defending-champions-royal-challengers-bengaluru-retain-core-squad-ahead-of-ipl-2027-auction",
+   "publisher": "Free Press Journal"
+  },
+  {
+   "title": "Andy Flower confident in RCB's retained core",
+   "url": "https://www.outlookindia.com/sports/cricket/andy-flower-head-coach-royal-challengers-bengaluru-rcb-ipl-auction-2027-gujarat-titans-parthiv-patel",
+   "publisher": "Outlook India"
+  },
+  {
+   "title": "London Spirit follows RCB path, appoints new coach",
+   "url": "https://www.sportsdunia.com/cricket-news/london-spirit-follows-rcb-path-appoints-new-coach",
+   "publisher": "SportsDunia"
+  },
+  {
+   "title": "New South Wales selection bias",
+   "url": "https://en.wikipedia.org/wiki/New_South_Wales_selection_bias",
+   "publisher": "Wikipedia"
+  },
+  {
+   "title": "Tamil players in CSK dwindling",
+   "url": "https://inmathi.com/2022/02/21/tamil-players-in-csk-dwindling-team-has-funds-yet-didnt-pick-more-men-from-home/41773/",
+   "publisher": "Inmathi"
+  }
+ ],
+ "gaps": "1) No verbatim del Bosque or Aragones quote crediting Barcelona's club chemistry; the best-sourced is Queiroz's pre-match line and Xavi's 'Ajax model' remark. 2) No exact Xavi-Iniesta-Busquets minutes together; the 182-match figure comes from one site. 3) Euro 2008 and Euro 2012 final XI club counts not verified (web search hit a usage limit). 4) The Andy Flower overlap is weak: he and Bobat run London Spirit, but I found no core RCB player in Spirit's 2026 squad. 5) Exact numbers for the Australia NSW core and the CSK Tamil Nadu core were not found; keep those claims general. 6) Reddit and X were blocked, so all audience quotes are YouTube; the Baroda/RCB videos had almost no comments. 7) Venkatesh Iyer's presence in MP's 2026-27 SMAT squad is unconfirmed (partial squad lists)."
+}

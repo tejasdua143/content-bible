@@ -1,0 +1,155 @@
+{
+ "id": "i12-tanmay-bhat",
+ "working_title": "Tanmay Bhat's one trick, two screens",
+ "lens": "Same trick, two screens",
+ "why_this_lens": "It answers 'what does he do?' with one idea instead of a list: his reaction channel and his team's ads run on the same formula. Both bible scripts list things (ads, income streams); this one connects them, so the reveal lands as an insight a marketer would save.",
+ "length_sec": 56,
+ "word_count": 148,
+ "hooks": [
+  {
+   "type": "contrarian",
+   "vo": "Dravid's road rage ad and Vicky Kaushal's meme video: same man.",
+   "visual": "Split screen: CRED Dravid ad (Im8-ymK-T_Y) on top, 'Vicky Kaushal reacts to Vicky Kaushal memes' (8E9XRKrKY9E) below. Both freeze on the last word.",
+   "text_overlay": "Same man behind both?",
+   "bridge": "",
+   "why": "Two clips everyone has seen, joined by a link almost nobody knows. The viewer stays to check the claim."
+  },
+  {
+   "type": "stat",
+   "vo": "One Swiggy ad from Tanmay Bhat's team has 74.8 million views.",
+   "visual": "Swiggy 'Arriving now: Chawla?!' (FTrdsgNLuyM), 1s clip, view counter ticking to 74.8M.",
+   "text_overlay": "74.8M views. One ad.",
+   "bridge": "",
+   "why": "A huge number tied to a meme-reaction YouTuber does not fit the picture viewers carry of him."
+  },
+  {
+   "type": "question",
+   "vo": "What does Tanmay Bhat do, apart from laughing at memes?",
+   "visual": "Freeze frame of him laughing on a reaction stream, record-scratch SFX.",
+   "text_overlay": "What does he DO?",
+   "bridge": "",
+   "why": "It is the exact question in the title and in his comments ('How does he make money if his videos are just reactions?')."
+  },
+  {
+   "type": "story",
+   "vo": "April 2021. Rahul Dravid screams 'Indiranagar ka gunda hoon main.'",
+   "visual": "CRED 'Great for the good' Dravid ad (j8KpV-4_mRg), 2s of the scream, '2021' stamp.",
+   "text_overlay": "CRED x Dravid, 2021",
+   "bridge": "Tanmay Bhat co-wrote that. You know him as the guy laughing at memes on a 5.56-million-subscriber channel.",
+   "why": "A line half of India can quote starts the reel on recognition before any explaining."
+  },
+  {
+   "type": "visual",
+   "vo": "Fans say the laugh in this Dravid ad is Tanmay Bhat's.",
+   "visual": "Play the Dravid extended cut at 0:31 (Im8-ymK-T_Y), zoom on the waveform, then slap the 439-like comment 'That's definitely Tanmay Laughing' on screen.",
+   "text_overlay": "0:31. Listen.",
+   "bridge": "",
+   "why": "An audio Easter egg asks the viewer to replay and listen, which buys the next few seconds."
+  },
+  {
+   "type": "callout",
+   "vo": "If you only know Tanmay Bhat from meme reviews, watch this.",
+   "visual": "Talking head, point at camera; his channel page blurred behind you.",
+   "text_overlay": "You don't know Tanmay",
+   "bridge": "",
+   "why": "Most viewers fit the callout, and it promises a fact they are missing."
+  }
+ ],
+ "recommended_hook": 0,
+ "body": [
+  {
+   "t": "3-8s",
+   "vo": "Tanmay Bhat. You know him as the guy laughing at memes on a 5.56-million-subscriber channel.",
+   "visual": "Screen-record of @tanmaybhat channel page with the date visible, then a 1s laugh clip from 'BEST MEMES OF 2025' (Bp_MryE2cmw).",
+   "text_overlay": "5.56M subscribers"
+  },
+  {
+   "t": "8-16s",
+   "vo": "In 2021 he and Devaiah Bopanna wrote CRED's ad where Rahul Dravid loses his temper in traffic.",
+   "visual": "Dravid ad (j8KpV-4_mRg), 2-3s, with a credit card stamped over it: 'Written by Tanmay Bhat, Devaiah Bopanna & team'.",
+   "text_overlay": "Written by: Bhat, Bopanna & team"
+  },
+  {
+   "t": "16-24s",
+   "vo": "Now open his channel. Vicky Kaushal reacting to his own memes: 12.4 million views. Varun Dhawan, same format: 10 million.",
+   "visual": "Thumbnails of 8E9XRKrKY9E and OwZUkNgSk7E with view counts flipping like a scoreboard.",
+   "text_overlay": "12.4M + 10.1M"
+  },
+  {
+   "t": "24-33s",
+   "vo": "It's one trick on two screens. Take a famous face, flip them against type, and let them laugh at themselves.",
+   "visual": "Split screen: Dravid screaming top, Vicky laughing bottom. Then you on camera, counting the three steps on fingers.",
+   "text_overlay": "Famous face. Against type. Self-roast."
+  },
+  {
+   "t": "33-43s",
+   "vo": "In 2023 the two of them turned that partnership into an agency, Moonshot. About 32 CRED films so far. Moonshot's reel also lists Swiggy's Juhi Chawla ad.",
+   "visual": "Scroll of Moonshot's YouTube video list (screen-record), then the Swiggy Chawla ad (FTrdsgNLuyM), 2s.",
+   "text_overlay": "Moonshot, est. July 2023"
+  },
+  {
+   "t": "43-49s",
+   "vo": "That one ad has 74.8 million views, more than any video on his own channel.",
+   "visual": "Two bars: Swiggy Chawla 74.8M vs his channel's top hit. Bar for the ad keeps growing off the top of the frame.",
+   "text_overlay": "74.8M vs his best"
+  },
+  {
+   "t": "49-56s",
+   "vo": "So what does Tanmay Bhat do? He writes celebrities into jokes about themselves. Which ad did you not know came from his team?",
+   "visual": "Grid of six ad thumbnails: Dravid, Siway SRK (46dqQPktFs0), Lenskart (3L85pDZQz_U), Neeraj (ZMpEeE0v2y8), Swiggy Chawla, Gambhir Rejection (g1vWmGkbAGQ).",
+   "text_overlay": "Which one surprised you?"
+  }
+ ],
+ "full_vo": "Dravid's road rage ad and Vicky Kaushal's meme video: same man. Tanmay Bhat. You know him as the guy laughing at memes on a 5.56-million-subscriber channel. In 2021 he and Devaiah Bopanna wrote CRED's ad where Rahul Dravid loses his temper in traffic. Now open his channel. Vicky Kaushal reacting to his own memes: 12.4 million views. Varun Dhawan, same format: 10 million. It's one trick on two screens. Take a famous face, flip them against type, and let them laugh at themselves. In 2023 the two of them turned that partnership into an agency, Moonshot. About 32 CRED films so far. Moonshot's reel also lists Swiggy's Juhi Chawla ad. That one ad has 74.8 million views, more than any video on his own channel. So what does Tanmay Bhat do? He writes celebrities into jokes about themselves. Which ad did you not know came from his team?",
+ "cta": "Which ad did you not know came from his team?",
+ "caption": "Rahul Dravid's road rage, SRK begging for his own app, Juhi Chawla delivered by Swiggy. Tanmay Bhat, Devaiah Bopanna and their writers' room are behind a lot of ads you've quoted. Same formula as his reaction channel: famous face, against type, laughing at themselves.\n\n#TanmayBhat #Moonshot #CRED #IndiranagarKaGunda #Advertising #IndianAds #CreatorEconomy #Infotainment",
+ "fact_check": [
+  {
+   "claim": "Main channel @tanmaybhat has 5.56M subscribers (checked 10 Dec 2026)",
+   "source_url": "https://www.youtube.com/@tanmaybhat",
+   "confidence": "solid"
+  },
+  {
+   "claim": "CRED Dravid 'Indiranagar ka gunda' ad (Apr 2021) written by Tanmay Bhat and Devaiah Bopanna, produced by Early Man Film; other reports add Puneet Chadha and Nupur Pai",
+   "source_url": "https://afaqs.com/news/advertising/when-rahul-dravid-lost-his-cool-courtesy-of-cred",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Vicky Kaushal reacts to his own memes: 12.45M views; Varun Dhawan: 10.1M",
+   "source_url": "https://www.youtube.com/watch?v=8E9XRKrKY9E",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Moonshot announced 11 July 2023 by Bhat and Bopanna",
+   "source_url": "https://www.socialsamosa.com/2023/07/ex-aib-tanmay-bhatt-devaiah-bopanna-new-content-studio-moonshot",
+   "confidence": "solid"
+  },
+  {
+   "claim": "About 32 CRED films in nearly six years (count includes pre-Moonshot work by the same team)",
+   "source_url": "https://manifest-media.in/advertising/080726/spotlighting-indias-independent-companies-moonshot.html",
+   "confidence": "reported"
+  },
+  {
+   "claim": "Moonshot's own showreel lists Swiggy Instamart (Juhi Chawla)",
+   "source_url": "https://www.youtube.com/channel/UClPT9ruazPnqvmSNOHup3jA/videos",
+   "confidence": "reported"
+  },
+  {
+   "claim": "Swiggy 'Arriving now: Chawla?!' has 74.8M views, more than any single video on his channel",
+   "source_url": "https://www.youtube.com/watch?v=FTrdsgNLuyM",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Fans attribute the laugh at 0:31 of the Dravid extended cut to Tanmay (439-like comment); unconfirmed (hook option only)",
+   "source_url": "https://www.youtube.com/watch?v=Im8-ymK-T_Y",
+   "confidence": "reported"
+  }
+ ],
+ "shoot_notes": [
+  "Credit the team every time: show Bopanna's name on the Dravid card. The 2021 ad predates Moonshot, so the VO says 'he and Devaiah Bopanna wrote', never 'Moonshot made'.",
+  "Swiggy Chawla credit rests on Moonshot's own reel: keep 'Moonshot's reel lists' in the VO and an on-screen 'per Moonshot's showreel' tag.",
+  "Recheck on posting day: subscriber count, Vicky/Varun view counts, Swiggy ad views, and his channel's top video (Swiggy must still beat it).",
+  "Ad clips 1-3s each with commentary on screen; no ad music. Use thumbnails where a clip runs long.",
+  "This cut skips 2018 by design. If a comment thread turns to AIB, reply with the plain facts (stepped away after failing to act on complaints about Utsav Chakraborty; apologised May 2019) and delete comments that blame Mahima Kukreja."
+ ]
+}

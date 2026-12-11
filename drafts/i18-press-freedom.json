@@ -1,0 +1,166 @@
+{
+ "id": "i18-press-freedom",
+ "working_title": "India vs Pakistan on press freedom: a 0.65-point gap",
+ "lens": "The 0.65-point verdict",
+ "why_this_lens": "One number nobody knows reframes the headline without taking a side, and it leaves room for RSF's case, the government's case and a second index in under a minute. The bible's two scripts used 'steelman both' (75s) and 'rank flips'; this one keeps both cases but anchors them to the gap and the sub-score split.",
+ "length_sec": 58,
+ "word_count": 150,
+ "hooks": [
+  {
+   "type": "stat",
+   "vo": "India trails Pakistan on press freedom by 0.65 points of 100.",
+   "visual": "Two plain number cards side by side, 31.96 (India) and 32.61 (Pakistan), a thin ruler showing the 0.65 gap on a 0-100 scale",
+   "text_overlay": "Gap: 0.65 out of 100",
+   "bridge": "That's RSF's 2026 index: India 157th, Pakistan 153rd, of 180.",
+   "why": "Everyone knows the headline; nobody knows how small the gap is."
+  },
+  {
+   "type": "question",
+   "vo": "Is Pakistan's press really freer than India's?",
+   "visual": "Creator to camera, plain background, RSF 2026 world map (Commons Press_freedom_2026.svg) behind",
+   "text_overlay": "Is Pakistan's press freer?",
+   "bridge": "",
+   "why": "The exact question people type; sober framing invites both camps."
+  },
+  {
+   "type": "contrarian",
+   "vo": "Last year, India ranked above Pakistan on press freedom.",
+   "visual": "Ranking card flips: 2025 India 151, Pakistan 158; then 2026",
+   "text_overlay": "2025: India ahead",
+   "bridge": "",
+   "why": "Breaks the belief that India always ranks below Pakistan."
+  },
+  {
+   "type": "story",
+   "vo": "Each year, a Paris NGO ranks 180 countries on press freedom.",
+   "visual": "RSF headquarters in Paris (Commons Siège de RSF), RSF logo fades in",
+   "text_overlay": "RSF ranks 180 countries",
+   "bridge": "",
+   "why": "Calm cold open; sets up who decides the rank before the numbers."
+  },
+  {
+   "type": "visual",
+   "vo": "Two scores. 31.96 and 32.61. One of them is India's.",
+   "visual": "Creator holds up two cards with the scores, flips them to reveal the country names",
+   "text_overlay": "31.96 vs 32.61",
+   "bridge": "In RSF's 2026 index, India has the lower one: 157th. Pakistan is 153rd.",
+   "why": "A guessing game with props; viewers pick a card before the reveal."
+  },
+  {
+   "type": "callout",
+   "vo": "If you've shared 'India below Pakistan', read the fine print.",
+   "visual": "Creator holds a phone showing a generic headline card (no outlet branding), zooms to the small print",
+   "text_overlay": "Read the fine print",
+   "bridge": "",
+   "why": "Speaks to people on both sides who shared the headline."
+  }
+ ],
+ "recommended_hook": 0,
+ "body": [
+  {
+   "t": "3-10s",
+   "vo": "In RSF's 2026 index, India ranks 157th with 31.96. Pakistan ranks 153rd with 32.61. The gap is 0.65, out of 100.",
+   "visual": "Navy data card, two scores count up to two decimals; small tag 'RSF, 30 Apr 2026'",
+   "text_overlay": "157th vs 153rd (2026)"
+  },
+  {
+   "t": "10-17s",
+   "vo": "In 2025, India led: 151st to Pakistan's 158th. Both sit in RSF's lowest band.",
+   "visual": "Ten-year line chart 2017-2026, India and Pakistan lines crossing; band shading below 45",
+   "text_overlay": "2025: India 151, Pak 158"
+  },
+  {
+   "t": "17-25s",
+   "vo": "The score has five parts. India wins legal and economic. Pakistan wins political, social and safety.",
+   "visual": "Five-row scorecard, each row lights up for the winner; no sports SFX",
+   "text_overlay": "India 2, Pakistan 3"
+  },
+  {
+   "t": "25-34s",
+   "vo": "RSF's case: anti-terror and sedition laws used against reporters, and big media held by groups close to power. India also logged 65 internet shutdowns in 2025.",
+   "visual": "Text cards with source tags (RSF India page; Access Now 2025); stock newspaper stall b-roll (Commons, Kolkata)",
+   "text_overlay": "RSF's case (+ Access Now)"
+  },
+  {
+   "t": "34-44s",
+   "vo": "The government's case: about 10 unnamed experts per country, a method it calls non-transparent. And Pakistan scores safer, though RSF calls it one of the most dangerous countries for journalists.",
+   "visual": "Text card quoting Anurag Thakur's 2022 Rajya Sabha reply; safety bar 32.77 vs 40.78 beside RSF's Pakistan quote",
+   "text_overlay": "The government's case"
+  },
+  {
+   "t": "44-51s",
+   "vo": "Freedom House, a second index, scores India 62 and Pakistan 32. It still gives India's media 2 of 4.",
+   "visual": "Freedom House scorecard: 62 vs 32, then India media indicator 2/4",
+   "text_overlay": "Freedom House: 62 vs 32"
+  },
+  {
+   "t": "51-58s",
+   "vo": "So the four places between them sit inside the noise. Both rank in the bottom 30. Whose case convinced you, RSF's or the government's?",
+   "visual": "Creator to camera; pinned-comment card 'all sources linked'",
+   "text_overlay": "RSF or government?"
+  }
+ ],
+ "full_vo": "India trails Pakistan on press freedom by 0.65 points of 100. That's RSF's 2026 index: India 157th, Pakistan 153rd, of 180. In 2025, India led: 151st to Pakistan's 158th. Both sit in RSF's lowest band. The score has five parts. India wins legal and economic. Pakistan wins political, social and safety. RSF's case: anti-terror and sedition laws used against reporters, and big media held by groups close to power. India also logged 65 internet shutdowns in 2025. The government's case: about 10 unnamed experts per country, a method it calls non-transparent. And Pakistan scores safer, though RSF calls it one of the most dangerous countries for journalists. Freedom House, a second index, scores India 62 and Pakistan 32. It still gives India's media 2 of 4. So the four places between them sit inside the noise. Both rank in the bottom 30. Whose case convinced you, RSF's or the government's?",
+ "cta": "Whose case convinced you, RSF's or the government's?",
+ "caption": "RSF 2026: India 157th (31.96), Pakistan 153rd (32.61). In 2025 India was ahead. Both sit in RSF's 'very serious' band. RSF's case and the government's objections, with sources in the pinned comment. RSF changed its method in 2022, so compare older ranks with care. #PressFreedom #RSF #WorldPressFreedomIndex #India #Pakistan #Explained",
+ "fact_check": [
+  {
+   "claim": "RSF 2026: India 157th, 31.96; Pakistan 153rd, 32.61; gap 0.65",
+   "source_url": "https://rsf.org/en/country/india",
+   "confidence": "solid"
+  },
+  {
+   "claim": "2025: India 151st (32.96), Pakistan 158th (29.62)",
+   "source_url": "https://scroll.in/latest/1092488/india-ranks-157-out-of-180-countries-in-2026-world-press-freedom-index",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Both in RSF's lowest band, 'very serious' (below 45); both rank in the bottom 30 of 180",
+   "source_url": "https://rsf.org/en/country/pakistan",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Sub-scores 2026: India ahead on legal (39.59 vs 34.57) and economic (32.63 vs 28.21); Pakistan ahead on political, social, safety (40.78 vs 32.77)",
+   "source_url": "https://rsf.org/en/country/pakistan",
+   "confidence": "solid"
+  },
+  {
+   "claim": "RSF cites sedition and anti-terror (UAPA) laws used against reporters and media concentrated in groups close to Ambani and Adani",
+   "source_url": "https://rsf.org/en/country/india",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Access Now counted 65 internet shutdowns in India in 2025",
+   "source_url": "https://www.accessnow.org/internet-shutdowns-2025/",
+   "confidence": "solid"
+  },
+  {
+   "claim": "About 10 respondents per country, RSF's own 2023 estimate; names not published",
+   "source_url": "https://newslaundry.com/2023/05/03/press-freedom-index-why-afghanistan-outperformed-india-who-measures-it-and-how-accurate-is-the-data",
+   "confidence": "reported"
+  },
+  {
+   "claim": "Government (Anurag Thakur, July 2022) called RSF's method 'questionable and non-transparent' with a 'very low sample size'",
+   "source_url": "https://www.outlookindia.com/national/government-rejects-world-press-freedom-index-findings-says-methodology-questionable-non-transparent--news-210949",
+   "confidence": "reported"
+  },
+  {
+   "claim": "RSF calls Pakistan 'one of the most dangerous countries in the world for journalists'",
+   "source_url": "https://rsf.org/en/country/pakistan",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Freedom House 2026: India 62, Pakistan 32; India's media indicator D1 2/4",
+   "source_url": "https://freedomhouse.org/country/india/freedom-world/2026",
+   "confidence": "solid"
+  }
+ ],
+ "shoot_notes": [
+  "Keep tone level: no war imagery, no flags clashing, no sports SFX on the scorecard. Equal screen time for RSF's case and the government's case.",
+  "Say 'in 2026' with every rank. Add a small on-screen note on the line chart: 'RSF changed its method in 2022; compare with care.'",
+  "Attribute every characterisation on screen ('RSF says', 'the minister said'). Do not show Pakistan's Freedom House media score (unverified in the bible).",
+  "Pin a comment with all source links. Moderate slurs and jingoism in comments.",
+  "Recheck rsf.org country pages on posting day; if RSF publishes a 2027 index (expected around 3 May), the whole script needs new numbers.",
+  "Use own graphics and Commons images; skip news-channel clips. No images of killed journalists in this cut."
+ ]
+}

@@ -1,0 +1,1964 @@
+{
+ "id": "q01-all-time-rcb-xi",
+ "tab": "Cricket - quick",
+ "title": "Rate my all-time RCB XI",
+ "one_liner": "RCB has two trophies now, so the all-time XI has to pick between the legends who never won (Gayle, Kumble, Steyn) and the champions who did (Hazlewood, Krunal, Bhuvi), and the 4-overseas rule makes you bench at least one icon.",
+ "premise_check": {
+  "verdict": "holds",
+  "note": "Verified: RCB won IPL 2025 (beat PBKS by 6 runs, Ahmedabad, 3 June 2025, Krunal Pandya POTM 4-0-17-2) and IPL 2026 (beat GT by 5 wickets, Ahmedabad, 31 May 2026, Kohli 75* off 42, POTM). RCB is only the third side to defend the title after CSK and MI. What changed: pre-2025 XIs (ESPNcricinfo 2020, Aakash Chopra 2020) contain zero title winners; 2026 XIs (Kohli, Dinesh Karthik) now split on whether 2025-26 players belong. Kohli (March 2026) picked only one player from the title squads (Patidar); Karthik picked five (Patidar captain, Jitesh, Krunal, Hazlewood, plus Bhuvi as impact). That split is the whole debate. Also note: the 4-overseas cap still applies, and if your XI already has 4 overseas players the impact sub must be Indian."
+ },
+ "backstory": "For 17 seasons, picking an all-time RCB XI was a parlour game about heartbreak. The franchise reached three finals (2009, 2011, 2016) and lost all three, so every list was a team of brilliant individuals who never won anything. ESPNcricinfo called it \"the toughest all-time XI to put together\" in May 2020, because few players stayed long enough to build a case, and the gap between the top three (Kohli, Gayle, de Villiers) and everyone else was enormous.\n\nThen RCB won it all. On 3 June 2025 in Ahmedabad, under new captain Rajat Patidar, they beat Punjab Kings by 6 runs (190/9 vs 184/7). Krunal Pandya was Player of the Match with 4-0-17-2. On 31 May 2026, at the same ground, they beat Gujarat Titans by five wickets with 12 balls left; Kohli made 75* off 42 and his fastest IPL fifty (25 balls). RCB became the third franchise to retain the title, after CSK and MI. Kohli finished 2026 with 675 runs, Patidar became the first RCB captain to pass 500 in a season (501), and Bhuvneshwar Kumar took 28 wickets, one short of Rabada's Purple Cap.\n\nThat rewrote the debate. The old legends have the numbers: Kohli 9,336 RCB runs in 283 matches, de Villiers 4,491 at a 158.63 strike rate, Gayle 3,163 at an average of 43.32 with five hundreds including 175* off 66 balls, Chahal 139 wickets, Kumble's 5/5 and a 6.57 economy. The new champions have medals and their own numbers: Hazlewood 60 wickets in only 40 games (strike rate 15.1), Bhuvneshwar 45 in 30, Krunal 31 wickets plus a final POTM, Patidar the best RCB strike rate of anyone with 500+ balls (164.48).\n\nThe hard constraint is the 4-overseas rule. RCB's greatest overseas players fill more than four slots: Gayle, de Villiers, Faf du Plessis, Phil Salt, Kallis, Steyn, Starc, Hazlewood, Tim David, Maxwell. If you pick Gayle and ABD, you have two slots left for Starc, Steyn, Hazlewood, Faf and Kallis. Kohli used his on Starc and Steyn and left out Hazlewood, the bowler who won two titles. Karthik used his on Gayle, Faf, ABD and Hazlewood, which means no Steyn and no Starc. ESPNcricinfo in 2020 used theirs on Gayle, ABD, Ross Taylor and Starc, and admitted the side was lopsided with no genuine all-rounder. Steyn himself, asked in April 2026 for RCB's top five bowlers, named Chahal, Hazlewood, Starc, Harshal and Kumble, and left himself out.\n\nThe keeper slot is the other fight. Dinesh Karthik has 937 runs at 162.95 and a cult following; Jitesh Sharma has 377 runs but an 85* off 33 that sealed a top-two finish in 2025; ABD kept for South Africa, and picking him as keeper frees a batting slot. Karthik left himself out of his own XI for Jitesh, and his Cricbuzz comment section is full of fans putting him back in.\n\nFans fight hardest about five things in comments: Kumble being forgotten, Steyn vs Starc vs Hazlewood, Kallis missing, DK vs Jitesh, and whether one-or-two-season title players (Krunal, Jitesh, Salt) deserve spots over long-serving names. A reel that asks viewers to rate an XI should force one of those choices on screen and leave it unresolved.",
+ "key_facts": [
+  {
+   "fact": "RCB won their first IPL title on 3 June 2025, beating Punjab Kings by 6 runs in Ahmedabad (RCB 190/9, PBKS 184/7). Krunal Pandya was POTM with 4-0-17-2.",
+   "source": "IPLT20 / Sportskeeda",
+   "url": "https://www.sportskeeda.com/cricket/rcb-vs-pbks-ipl-2025-final-full-list-award-winners-player-match-scorecard-records",
+   "date": "2025-06"
+  },
+  {
+   "fact": "RCB retained the title on 31 May 2026, beating Gujarat Titans by 5 wickets with 12 balls left (GT 155/8, RCB 161/5). Third franchise after CSK and MI to defend the IPL.",
+   "source": "Sky Sports",
+   "url": "https://www.skysports.com/cricket/news/12123/13549602/virat-kohli-stars-as-royal-challengers-bengaluru-defend-ipl-title-with-five-wicket-victory-over-gujarat-titans",
+   "date": "2026-05"
+  },
+  {
+   "fact": "Kohli made 75* off 42 in the 2026 final, his fastest IPL fifty (25 balls), and was Player of the Match.",
+   "source": "IPLT20 match report",
+   "url": "https://www.iplt20.com/news/article/tata-ipl-2026-final-rcb-v-gt-match-report",
+   "date": "2026-05"
+  },
+  {
+   "fact": "Rajat Patidar captained both title wins and scored 501 runs in 2026, the first RCB captain to pass 500 in a season.",
+   "source": "RCB official",
+   "url": "https://royalchallengers.com/rcb-cricket-news/news/from-virat-kohli-to-tim-david-rcbs-top-five-batters-in-ipl-2026",
+   "date": "2026-06"
+  },
+  {
+   "fact": "Bhuvneshwar Kumar took 28 wickets at 7.95 in 2026, one short of Kagiso Rabada's Purple Cap (29).",
+   "source": "RCB official",
+   "url": "https://royalchallengers.com/rcb-cricket-news/news/from-bhuvneshwar-kumar-to-josh-hazlewood-rcbs-top-five-bowlers-in-ipl-2026",
+   "date": "2026-06"
+  },
+  {
+   "fact": "Kohli's all-time RCB XI (RCB video, March 2026): Gayle, Kohli, de Villiers, KL Rahul, Patidar, Dinesh Karthik (wk), Harshal Patel, Kumble, Starc, Steyn, Chahal. Only Patidar is from the title squads. No Hazlewood, no Siraj.",
+   "source": "CricTracker / Sports Digest",
+   "url": "https://www.crictracker.com/cricket-news/ipl-2026-virat-kohli-picks-his-all-time-royal-challengers-bengaluru-xi",
+   "date": "2026-03"
+  },
+  {
+   "fact": "Dinesh Karthik's all-time RCB XI (Cricbuzz, March 2026): Gayle, du Plessis, Kohli, Patidar (c), de Villiers, Jitesh Sharma (wk), Krunal, Harshal, Siraj, Chahal, Hazlewood. Impact options Padikkal and Bhuvneshwar. He left himself, Kumble, Steyn and Starc out.",
+   "source": "Khel Now",
+   "url": "https://khelnow.com/cricket/dinesh-karthik-all-time-rcb-xi-ipl-202603",
+   "date": "2026-03"
+  },
+  {
+   "fact": "ESPNcricinfo's 2020 all-time XI: Gayle, Parthiv Patel (wk), Kohli, de Villiers, Ross Taylor, Uthappa, Vinay Kumar, Starc, Kumble, S Aravind, Chahal. Six automatic picks: Kohli, Gayle, ABD, Kumble, Chahal, Vinay Kumar.",
+   "source": "ESPN / ESPNcricinfo",
+   "url": "https://www.espn.in/cricket/story/_/id/29202751/what-does-royal-challengers-bangalore-all-xi-look-like",
+   "date": "2020-05"
+  },
+  {
+   "fact": "ESPNcricinfo picked Starc over Steyn for \"death-overs bowling in more batting friendly seasons\" and Taylor over Kallis and Dilshan for middle-order stability.",
+   "source": "ESPN / ESPNcricinfo",
+   "url": "https://www.espn.in/cricket/story/_/id/29202751/what-does-royal-challengers-bangalore-all-xi-look-like",
+   "date": "2020-05"
+  },
+  {
+   "fact": "Aakash Chopra's all-time RCB XI: Kohli (c), Gayle, KL Rahul (wk), de Villiers, Ross Taylor, Uthappa, Starc, Kumble, Chahal, Vinay Kumar, Zaheer Khan. He dropped Steyn because of the overseas cap.",
+   "source": "Cricket Addictor",
+   "url": "https://cricketaddictor.com/cricket/aakash-chopra-all-time-rcb-xi",
+   "date": "2020"
+  },
+  {
+   "fact": "Dale Steyn's top five RCB bowlers (April 2026): Chahal, Hazlewood, Starc, Harshal Patel, Kumble. He did not include himself.",
+   "source": "IANS",
+   "url": "https://ianslive.in/chahal-leads-as-steyn-reveals-rcbs-top-five-all-time-bowlers--20260410141250",
+   "date": "2026-04"
+  },
+  {
+   "fact": "AB de Villiers has not published an RCB-only XI that we could find. His all-time IPL XI (2025 podcast) includes four RCB players: Kohli at 3, himself at 5, Chahal, and Vettori at 11.",
+   "source": "Sportskeeda",
+   "url": "https://sportskeeda.com/cricket/news-ab-de-villiers-names-two-former-rcb-captains-all-time-ipl-xi-amid-wcl-2025",
+   "date": "2025-08"
+  },
+  {
+   "fact": "Kohli holds 9,336 runs for RCB in 283 matches, average 40.41, SR 134.79, 9 hundreds and 68 fifties (2008-2026).",
+   "source": "ESPNcricinfo Statsguru",
+   "url": "https://stats.cricinfo.com/ci/engine/records/batting/most_runs_career.html?id=117;team=4340;type=trophy",
+   "date": "2026"
+  },
+  {
+   "fact": "Chahal is RCB's all-time leading wicket-taker: 139 in 113 matches at economy 7.58 (2014-2021). Harshal Patel is second with 99.",
+   "source": "ESPNcricinfo Statsguru",
+   "url": "https://stats.cricinfo.com/ci/engine/records/bowling/most_wickets_career.html?id=117;team=4340;type=trophy",
+   "date": "2026"
+  },
+  {
+   "fact": "Rajat Patidar has the highest RCB strike rate among batters with 500+ balls: 164.48 (Cricinfo) / 165.14 (Wikipedia, 27 May 2026 snapshot).",
+   "source": "ESPNcricinfo / Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/List_of_Royal_Challengers_Bengaluru_records",
+   "date": "2026"
+  },
+  {
+   "fact": "Kumble's 5/5 vs Rajasthan Royals at Cape Town (18 April 2009) is still RCB's best bowling figures in an innings.",
+   "source": "Wikipedia records list",
+   "url": "https://en.wikipedia.org/wiki/List_of_Royal_Challengers_Bengaluru_records",
+   "date": "2009-04"
+  },
+  {
+   "fact": "Gayle's 175* vs Pune Warriors (23 April 2013) is RCB's highest individual score.",
+   "source": "Wikipedia records list",
+   "url": "https://en.wikipedia.org/wiki/List_of_Royal_Challengers_Bengaluru_records",
+   "date": "2013-04"
+  },
+  {
+   "fact": "IPL rule: maximum 4 overseas players in the XI; if the XI already has 4, the impact player cannot be overseas. BCCI was reviewing the impact rule ahead of 2027 with no final decision found.",
+   "source": "Outlook India",
+   "url": "https://www.outlookindia.com/sports/cricket/ipl-impact-player-rule-continue-2027-season-indian-premier-league",
+   "date": "2026"
+  },
+  {
+   "fact": "Kohli scored 973 runs in IPL 2016 with four hundreds, still the single-season record.",
+   "source": "Cricket Country",
+   "url": "https://www.cricketcountry.com/news/ipl-2016-virat-kohli-bags-orange-cap-after-record-breaking-season-for-royal-challengers-bangalore-452953/amp",
+   "date": "2016-05"
+  },
+  {
+   "fact": "Gayle scored 733 runs for RCB in 2012 and became the only player to retain the Orange Cap.",
+   "source": "cricket.com.au",
+   "url": "https://www.cricket.com.au/news/3283667",
+   "date": "2012"
+  }
+ ],
+ "numbers": [
+  {
+   "value": "9,336",
+   "label": "Kohli RCB runs (283 matches, 2008-2026)",
+   "context": "More than double the next man, de Villiers (4,491).",
+   "url": "https://stats.cricinfo.com/ci/engine/records/batting/most_runs_career.html?id=117;team=4340;type=trophy"
+  },
+  {
+   "value": "158.63",
+   "label": "de Villiers RCB strike rate (4,491 runs, avg 41.20)",
+   "context": "Higher than Gayle (152.72) and Kohli (134.79).",
+   "url": "https://stats.cricinfo.com/ci/engine/records/batting/most_runs_career.html?id=117;team=4340;type=trophy"
+  },
+  {
+   "value": "43.32",
+   "label": "Gayle RCB batting average (3,163 runs in 85 matches)",
+   "context": "Best average in RCB history (min 20 inns), with 5 hundreds in only 84 innings.",
+   "url": "https://en.wikipedia.org/wiki/List_of_Royal_Challengers_Bengaluru_records"
+  },
+  {
+   "value": "139",
+   "label": "Chahal RCB wickets (113 matches, econ 7.58)",
+   "context": "40 more than anyone else; Harshal is next on 99.",
+   "url": "https://stats.cricinfo.com/ci/engine/records/bowling/most_wickets_career.html?id=117;team=4340;type=trophy"
+  },
+  {
+   "value": "6.57",
+   "label": "Kumble RCB economy (45 wkts in 42 matches)",
+   "context": "Only Vettori (6.31, 17 wkts) is cheaper. Kumble also has the 5/5.",
+   "url": "https://stats.cricinfo.com/ci/engine/records/bowling/most_wickets_career.html?id=117;team=4340;type=trophy"
+  },
+  {
+   "value": "15.1",
+   "label": "Hazlewood RCB strike rate (60 wkts in 40 matches)",
+   "context": "A wicket every 2.5 overs; Steyn called it \"every two overs he's taking a wicket\".",
+   "url": "https://stats.cricinfo.com/ci/engine/records/bowling/most_wickets_career.html?id=117;team=4340;type=trophy"
+  },
+  {
+   "value": "34 vs 32",
+   "label": "Starc vs Steyn RCB wickets (27 vs 33 matches)",
+   "context": "Starc avg 20.38, econ 7.16; Steyn avg 28.81, econ 7.33. Starc wins on numbers, Steyn on vibes.",
+   "url": "https://stats.cricinfo.com/ci/engine/records/bowling/most_wickets_career.html?id=117;team=4340;type=trophy"
+  },
+  {
+   "value": "164.48",
+   "label": "Patidar RCB strike rate (1,612 runs)",
+   "context": "Best of any RCB batter with 500+ balls, ahead of DK (162.95) and ABD (158.63).",
+   "url": "https://stats.cricinfo.com/ci/engine/records/batting/most_runs_career.html?id=117;team=4340;type=trophy"
+  },
+  {
+   "value": "937 vs 377",
+   "label": "DK vs Jitesh RCB runs (SR 162.95 vs 155.14)",
+   "context": "DK in 60 matches over 4 stints; Jitesh in 31 matches across both title years.",
+   "url": "https://stats.cricinfo.com/ci/engine/records/batting/most_runs_career.html?id=117;team=4340;type=trophy"
+  },
+  {
+   "value": "45 in 30",
+   "label": "Bhuvneshwar RCB wickets (2025-2026, econ 8.55)",
+   "context": "Joint 7th on RCB list after only two seasons; 28 in 2026 alone.",
+   "url": "https://stats.cricinfo.com/ci/engine/records/bowling/most_wickets_career.html?id=117;team=4340;type=trophy"
+  },
+  {
+   "value": "1 of 11",
+   "label": "Title winners in Kohli's all-time XI",
+   "context": "Only Patidar. Karthik's XI has five title-era names.",
+   "url": "https://cricketaddictor.com/cricket-news/virat-kohli-picks-all-time-rcb-playing-xi-with-only-one-batter-from-ipl-2026-squad-416102"
+  },
+  {
+   "value": "18 years",
+   "label": "Wait for RCB's first title (2008-2025)",
+   "context": "Then a second the very next year.",
+   "url": "https://www.iplt20.com/news/article/tata-ipl-2025-final-rcb-vs-pbks-match-report"
+  },
+  {
+   "value": "1,132 runs / 23 wkts",
+   "label": "Kallis for RCB (2008-2010), SR 112.19, bowling avg 49.56",
+   "context": "The name fans demand most is statistically one of the weaker cases.",
+   "url": "https://stats.cricinfo.com/ci/engine/records/batting/most_runs_career.html?id=117;team=4340;type=trophy"
+  },
+  {
+   "value": "185.33",
+   "label": "Tim David RCB strike rate (493 runs, avg 37.92)",
+   "context": "Highest SR of any RCB batter in the top 20 run-scorers.",
+   "url": "https://stats.cricinfo.com/ci/engine/records/batting/most_runs_career.html?id=117;team=4340;type=trophy"
+  }
+ ],
+ "timeline": [
+  {
+   "date": "2008",
+   "event": "RCB founded; Rahul Dravid captains the first season. Kallis, Kumble, Zaheer, Boucher, Steyn, Praveen Kumar in squad."
+  },
+  {
+   "date": "18 Apr 2009",
+   "event": "Kumble takes 5/5 vs RR at Cape Town; as captain he takes RCB to the 2009 final, lost to Deccan Chargers."
+  },
+  {
+   "date": "2011",
+   "event": "Gayle joins as replacement; RCB reach the final and lose to CSK."
+  },
+  {
+   "date": "23 Apr 2013",
+   "event": "Gayle 175* off 66 vs Pune Warriors, still the highest IPL score."
+  },
+  {
+   "date": "2016",
+   "event": "Kohli 973 runs, de Villiers 687; RCB lose the final to SRH."
+  },
+  {
+   "date": "21 May 2020",
+   "event": "ESPNcricinfo publishes its all-time RCB XI: Parthiv opens, Starc over Steyn, no Kallis."
+  },
+  {
+   "date": "2021",
+   "event": "Harshal Patel takes 32 wickets, Purple Cap. Maxwell arrives."
+  },
+  {
+   "date": "2022",
+   "event": "Faf du Plessis made captain; Hazlewood and Hasaranga (26 wkts in 2022) join core."
+  },
+  {
+   "date": "2025",
+   "event": "Rajat Patidar made captain; Salt, Hazlewood, Bhuvneshwar, Krunal, Jitesh, Tim David in squad."
+  },
+  {
+   "date": "3 Jun 2025",
+   "event": "RCB beat PBKS by 6 runs in Ahmedabad: first title after 18 years. Krunal POTM."
+  },
+  {
+   "date": "13 Mar 2026",
+   "event": "Dinesh Karthik picks his all-time RCB XI on Cricbuzz: Patidar captain, Jitesh keeper, Hazlewood in, Kumble and Steyn out."
+  },
+  {
+   "date": "16 Mar 2026",
+   "event": "RCB release Kohli's all-time XI video: Gayle, ABD, Starc, Steyn as overseas; Hazlewood out."
+  },
+  {
+   "date": "10 Apr 2026",
+   "event": "Steyn names RCB's top five bowlers: Chahal, Hazlewood, Starc, Harshal, Kumble."
+  },
+  {
+   "date": "31 May 2026",
+   "event": "RCB beat GT by 5 wickets in Ahmedabad to retain the title. Kohli 75* POTM."
+  }
+ ],
+ "people": [
+  {
+   "name": "Virat Kohli",
+   "role": "Opener/No. 3, RCB since 2008, captain 2011-2023",
+   "why_matters": "Automatic pick. Debate is whether he opens or bats 3, and whether he or Patidar captains. Picked his own all-time XI in March 2026."
+  },
+  {
+   "name": "AB de Villiers",
+   "role": "Middle order / part-time keeper, 2011-2021",
+   "why_matters": "4,491 runs at SR 158.63. Using him as keeper frees a batting slot. Batting position (3, 4 or 5) splits fans."
+  },
+  {
+   "name": "Chris Gayle",
+   "role": "Opener, 2011-2017",
+   "why_matters": "Best average (43.32), 175*. Some new XIs drop him for Faf or Salt; that is a guaranteed fight."
+  },
+  {
+   "name": "Rajat Patidar",
+   "role": "No. 4, captain of both title sides",
+   "why_matters": "The only title player Kohli picked. Karthik made him captain over Kohli."
+  },
+  {
+   "name": "Dinesh Karthik",
+   "role": "Keeper-finisher 2015, 2022-2024; RCB mentor",
+   "why_matters": "Dropped himself for Jitesh in his own XI; comments revolt."
+  },
+  {
+   "name": "Jitesh Sharma",
+   "role": "Keeper 2025-2026",
+   "why_matters": "85* off 33 chasing 228 in 2025. Title medals vs DK's longevity."
+  },
+  {
+   "name": "Anil Kumble",
+   "role": "Leg-spinner/captain 2008-2010",
+   "why_matters": "5/5, 6.57 economy, 2009 final. Most-cited \"how can you forget\" name in comments."
+  },
+  {
+   "name": "Yuzvendra Chahal",
+   "role": "Leg-spinner 2014-2021",
+   "why_matters": "139 wickets. In every XI we found, including ABD's IPL XI."
+  },
+  {
+   "name": "Josh Hazlewood",
+   "role": "Pacer 2022-2026",
+   "why_matters": "60 wickets at SR 15.1, two titles. Kohli left him out; fans called it the biggest snub."
+  },
+  {
+   "name": "Dale Steyn",
+   "role": "Pacer 2008-2010, 2019-2020",
+   "why_matters": "32 wkts, avg 28.81. Fan favourite; numbers lose to Starc."
+  },
+  {
+   "name": "Mitchell Starc",
+   "role": "Pacer 2014-2015",
+   "why_matters": "34 wkts in 27 at avg 20.38. ESPNcricinfo, Chopra and Kohli all picked him."
+  },
+  {
+   "name": "Krunal Pandya",
+   "role": "Spin all-rounder 2025-2026",
+   "why_matters": "2025 final POTM; 31 wkts + 335 runs. Only genuine all-rounder option with RCB silverware."
+  },
+  {
+   "name": "Bhuvneshwar Kumar",
+   "role": "Swing bowler 2025-2026",
+   "why_matters": "45 wkts in 30, 28 in 2026. Indian, so he never costs an overseas slot."
+  },
+  {
+   "name": "Harshal Patel",
+   "role": "Death bowler 2012-2017, 2021-2023",
+   "why_matters": "99 wkts, 32 in 2021. Picked by both Kohli and DK."
+  },
+  {
+   "name": "Jacques Kallis",
+   "role": "All-rounder 2008-2010",
+   "why_matters": "Fans demand him; RCB numbers are modest (SR 112.19, bowling avg 49.56)."
+  },
+  {
+   "name": "Aakash Chopra",
+   "role": "Commentator, YouTuber",
+   "why_matters": "His XI (Starc over Steyn, Taylor in) drew 273K views and an anti-Taylor comment section."
+  }
+ ],
+ "audience_talk": {
+  "summary": "Comment sections under all-time RCB XI videos turn into a wall of fan-written XIs. Nobody agrees on the last four slots. The loudest complaint is omission: \"How can you forget Kumble\", \"Where is Kallis\", \"how can you miss Steyngun\". Under Dinesh Karthik's Cricbuzz XI the top comments praise Faf's inclusion, call Kumble's absence \"a crime\", and demand DK replace Jitesh, his own pick. Under Aakash Chopra's 2020 XI, fans attack Ross Taylor and Vinay Kumar and ask for Yuvraj, Kallis and Steyn. A growing post-2025 camp builds XIs around Patidar (c), Krunal, Bhuvi and Hazlewood, while old-guard fans call one-season title players \"disrespectful to old players who played many years\". People rarely mention the overseas cap unless forced; the few who do (picking Maxwell over Faf \"because of this rule\") write the longest, most-liked explanations. Running jokes: the \"49 all out\" team, Kohli \"obsession with KL\", and \"E Saala Cup Namde\" now turned into three-peat hopes.",
+  "themes": [
+   {
+    "theme": "Kumble is criminally forgotten",
+    "share": "dominant",
+    "what_they_say": "Kumble's 5/5, economy and 2009 captaincy should make him automatic; leaving him out is disrespect.",
+    "quotes": [
+     {
+      "text": "The fact that Anil Kumble wasn't even mentioned is a crime. He was underrated for RCB.",
+      "platform": "YouTube",
+      "likes": 81,
+      "url": "https://www.youtube.com/watch?v=JL65lU_QQDY"
+     },
+     {
+      "text": "Kumble has an ipl economy rate of 6.58 , besides captaining Rcb to the ipl 2009 final. Should walk into any Rcb 11.",
+      "platform": "YouTube",
+      "likes": 1,
+      "url": "https://www.youtube.com/watch?v=JL65lU_QQDY"
+     },
+     {
+      "text": "How can you not mention Anil Kumble?",
+      "platform": "YouTube",
+      "likes": 0,
+      "url": "https://www.youtube.com/watch?v=JL65lU_QQDY"
+     },
+     {
+      "text": "Gayle, kohli, Patidar, ABD, Ross Taylor, DK, Kumble(c), Starc, Hazlewood, Chahal, Bhuvi.. impact : Krunal\n\nremember 2009 we almost won! Kumble and Taylor were phenomenal .. Kumble lead from the front, took Gilchrist out in first over against Deccan chargers in the finals",
+      "platform": "YouTube",
+      "likes": 1,
+      "url": "https://www.youtube.com/watch?v=JL65lU_QQDY"
+     }
+    ]
+   },
+   {
+    "theme": "DK vs Jitesh for the gloves",
+    "share": "dominant",
+    "what_they_say": "Fans overrule DK's modesty and put him back in his own XI; Jitesh gets the impact sub at best.",
+    "quotes": [
+     {
+      "text": "DK in place of Jitesh and Jitesh as the impact sub.",
+      "platform": "YouTube",
+      "likes": 58,
+      "url": "https://www.youtube.com/watch?v=JL65lU_QQDY"
+     },
+     {
+      "text": "Dinesh Kartik is an all time great of RCB.",
+      "platform": "YouTube",
+      "likes": 46,
+      "url": "https://www.youtube.com/watch?v=JL65lU_QQDY"
+     },
+     {
+      "text": "U missed the best wk batsman of rcb Dinesh Karthik 😂❤",
+      "platform": "YouTube",
+      "likes": 16,
+      "url": "https://www.youtube.com/watch?v=JL65lU_QQDY"
+     },
+     {
+      "text": "Jitesh Sharma, because it was his innings against LSG that helped us win our first IPL title.",
+      "platform": "YouTube",
+      "likes": 5,
+      "url": "https://www.youtube.com/watch?v=Y2qvI7OIsRI"
+     }
+    ]
+   },
+   {
+    "theme": "Steyn vs Starc vs Hazlewood (the overseas squeeze)",
+    "share": "dominant",
+    "what_they_say": "Every list loses one of the three. Steyn has the love, Starc the numbers, Hazlewood the trophies.",
+    "quotes": [
+     {
+      "text": "Steyn is the best. Injuries destroyed him but still hes the  best",
+      "platform": "YouTube",
+      "likes": 60,
+      "url": "https://www.youtube.com/watch?v=cWupegbaaFQ"
+     },
+     {
+      "text": "STEYN is a legend.. Starc very VERY good..but Steyn is something legendary",
+      "platform": "YouTube",
+      "likes": 9,
+      "url": "https://www.youtube.com/watch?v=cWupegbaaFQ"
+     },
+     {
+      "text": "HazleGod is Missing",
+      "platform": "YouTube",
+      "likes": 1,
+      "url": "https://www.youtube.com/watch?v=6rxSn3Ovh0s"
+     },
+     {
+      "text": "Hazzlewood instead of starc",
+      "platform": "YouTube",
+      "likes": 1,
+      "url": "https://www.youtube.com/watch?v=355o9_9Jn6g"
+     },
+     {
+      "text": "how can you miss Steyngun??",
+      "platform": "YouTube",
+      "likes": 1,
+      "url": "https://www.youtube.com/watch?v=JL65lU_QQDY"
+     }
+    ]
+   },
+   {
+    "theme": "Kallis and the missing all-rounder",
+    "share": "common",
+    "what_they_say": "Fans say Kallis solves the balance problem; few check his RCB strike rate.",
+    "quotes": [
+     {
+      "text": "Jacques Kallis could have been the all-rounder + middle order batsman you were looking for.",
+      "platform": "YouTube",
+      "likes": 67,
+      "url": "https://www.youtube.com/watch?v=cWupegbaaFQ"
+     },
+     {
+      "text": "Instead of ross i think you should have gone with jaque kallis",
+      "platform": "YouTube",
+      "likes": 67,
+      "url": "https://www.youtube.com/watch?v=cWupegbaaFQ"
+     },
+     {
+      "text": "Kallis made 2010 in ipl for RCB  572 runs ,13 wickets  6 half century . That season kallis almost  not got Orange cup because sachin made  few 50 runs than kallis",
+      "platform": "YouTube",
+      "likes": 0,
+      "url": "https://www.youtube.com/watch?v=Y2qvI7OIsRI"
+     },
+     {
+      "text": "Where is allrounder",
+      "platform": "YouTube",
+      "likes": 0,
+      "url": "https://www.youtube.com/watch?v=JL65lU_QQDY"
+     }
+    ]
+   },
+   {
+    "theme": "Old legends vs new champions",
+    "share": "common",
+    "what_they_say": "One camp says one or two title seasons should not beat years of service; the other builds XIs around 2025-26 heroes.",
+    "quotes": [
+     {
+      "text": "5 players from current squad and Jitesh Sharma and krunal played just 1 season how the hell they can be in 18 year combined squad,so disrespectful to old players who played many years,esp kumble who took them in finals and dravid zaheer khan many more.",
+      "platform": "YouTube",
+      "likes": 0,
+      "url": "https://www.youtube.com/watch?v=JL65lU_QQDY"
+     },
+     {
+      "text": "Good to see faf getting respect for everything he has done for team",
+      "platform": "YouTube",
+      "likes": 110,
+      "url": "https://www.youtube.com/watch?v=JL65lU_QQDY"
+     },
+     {
+      "text": "Only og rcb fans know value of Ross Taylor with his gm bat was a monster",
+      "platform": "YouTube",
+      "likes": 11,
+      "url": "https://www.youtube.com/watch?v=JL65lU_QQDY"
+     },
+     {
+      "text": "Greats who did not do that well for RCB: / J Kallis, M Boucher, D Steyn, S Watson, Y Singh, M Muralidharan, U Yadav, B McCullum, R Uthappa, R Taylor, H Klaasen, M Stoinis, Z Khan, D Vettori, R Dravid",
+      "platform": "YouTube",
+      "likes": 1,
+      "url": "https://www.youtube.com/watch?v=Y2qvI7OIsRI"
+     }
+    ]
+   },
+   {
+    "theme": "The overseas rule forces ugly choices",
+    "share": "niche",
+    "what_they_say": "The few fans who apply the 4-overseas cap write long justifications, and those threads are the most thoughtful.",
+    "quotes": [
+     {
+      "text": "Because faf is an overseas player and there is a 4 overseas player constraint , I decided to put someone like maxwell ahead as he can bowl few crucial overs as well",
+      "platform": "YouTube",
+      "likes": 0,
+      "url": "https://www.youtube.com/watch?v=JL65lU_QQDY"
+     },
+     {
+      "text": "I can't understand why people put him at no.5 when we know that he has never produced consistent performances at that place",
+      "platform": "YouTube",
+      "likes": 0,
+      "url": "https://www.youtube.com/watch?v=JL65lU_QQDY"
+     },
+     {
+      "text": "Remove Ross Taylor and Vinay Kumar\nAdd Yuvraj Singh and dale steyn\nAll rounder problem partially solved",
+      "platform": "YouTube",
+      "likes": 41,
+      "url": "https://www.youtube.com/watch?v=cWupegbaaFQ"
+     }
+    ]
+   },
+   {
+    "theme": "Batting order and Kohli's picks",
+    "share": "niche",
+    "what_they_say": "Kohli opening vs No. 3, and KL Rahul's place in Kohli's XI draw sarcasm.",
+    "quotes": [
+     {
+      "text": "Kohli obsession with kl",
+      "platform": "YouTube",
+      "likes": 1,
+      "url": "https://www.youtube.com/watch?v=355o9_9Jn6g"
+     },
+     {
+      "text": "Sir aapne Rahul se open na krvake kohli ko open krvaya...mtlb opener ko 3 or  no.3 order batsman ko openor..kyo?",
+      "platform": "YouTube",
+      "likes": 10,
+      "url": "https://www.youtube.com/watch?v=cWupegbaaFQ"
+     },
+     {
+      "text": "Ye toa whi  team h n 49 run all out 😂😂",
+      "platform": "YouTube",
+      "likes": 0,
+      "url": "https://www.youtube.com/watch?v=355o9_9Jn6g"
+     },
+     {
+      "text": "Your all time best should be have been played or possible, this team not possible bcs they all played in different time frame",
+      "platform": "YouTube",
+      "likes": 2,
+      "url": "https://www.youtube.com/watch?v=u5rfgFQwDMU"
+     }
+    ]
+   },
+   {
+    "theme": "Three-peat hope and current-squad gaps",
+    "share": "common",
+    "what_they_say": "Under Star Sports retention videos fans talk three-peat and a missing quality spinner.",
+    "quotes": [
+     {
+      "text": "It's a hatrick time",
+      "platform": "YouTube",
+      "likes": 197,
+      "url": "https://www.youtube.com/watch?v=lQ8y1gclFCo"
+     },
+     {
+      "text": "1 achhe spinner ki kami hai baaki to team solid hai 👏👏👏",
+      "platform": "YouTube",
+      "likes": 103,
+      "url": "https://www.youtube.com/watch?v=lQ8y1gclFCo"
+     }
+    ]
+   }
+  ],
+  "questions_people_ask": [
+   "Why is Kumble not in the XI?",
+   "Where is Kallis?",
+   "How can you leave out Steyn?",
+   "Should DK keep over Jitesh?",
+   "Should Kohli open or bat at 3?",
+   "Is Hazlewood better than Starc for RCB?",
+   "Should Patidar or Kohli captain the all-time XI?",
+   "Do one-season title players (Krunal, Jitesh, Salt) belong in an all-time XI?",
+   "Where does ABD bat: 3, 4 or 5?",
+   "Who is the all-rounder in this team?"
+  ],
+  "search_and_trend_notes": "All-time RCB XI content spikes pre-season (March) and after titles. March 2026 saw both Kohli's RCB video and DK's Cricbuzz pick, with outlets framing them around snubs (\"No Mohammed Siraj\", \"Hazlewood excluded\"). IPL 2027 auction and retention chatter (Dec 2026) keeps RCB XI videos active; Star Sports' \"RCB's Perfect XI\" retention video has 379K views. Running jokes: \"49 all out\", \"E Saala Cup Namde\" now turned into \"three-peat\", \"Kohli obsession with KL\". Fans love commenting full numbered XIs, which is why the format bait-works."
+ },
+ "perception": {
+  "mainstream_view": "Kohli, Gayle, de Villiers and Chahal are locks; the rest is taste. Most fans assume Steyn and Kallis were RCB greats, and assume the title squads are too new to count.",
+  "camps": [
+   {
+    "name": "Legends camp",
+    "believes": "Longevity and peak moments matter more than trophies: Gayle, Kumble, Steyn, Kallis, Zaheer.",
+    "who": "Older fans, Aakash Chopra commenters, ESPNcricinfo 2020 XI"
+   },
+   {
+    "name": "Champions camp",
+    "believes": "The players who finally won belong: Patidar (c), Krunal, Bhuvi, Hazlewood, Jitesh.",
+    "who": "Post-2025 fans, Dinesh Karthik's XI"
+   },
+   {
+    "name": "Stats camp",
+    "believes": "Pick by RCB numbers only: Starc over Steyn, Hazlewood strike rate, no Kallis, Patidar on SR.",
+    "who": "Analytics fans, Steyn himself (top-5 list)"
+   },
+   {
+    "name": "Kohli-knows-best camp",
+    "believes": "Kohli's own XI (Starc and Steyn, KL Rahul) is the final word.",
+    "who": "Kohli fan accounts, news outlets"
+   }
+  ],
+  "myths": [
+   {
+    "myth": "Kallis was an RCB great.",
+    "reality": "For RCB he made 1,132 runs at SR 112.19 and took 23 wickets at 49.56. His big season was 2010 (572 runs) but he was a slow accumulator.",
+    "url": "https://stats.cricinfo.com/ci/engine/records/bowling/most_wickets_career.html?id=117;team=4340;type=trophy"
+   },
+   {
+    "myth": "Steyn was RCB's best overseas bowler.",
+    "reality": "Steyn: 32 wkts in 33, avg 28.81. Starc: 34 in 27, avg 20.38. Hazlewood: 60 in 40, SR 15.1. Steyn ranked Hazlewood and Starc above himself.",
+    "url": "https://ianslive.in/chahal-leads-as-steyn-reveals-rcbs-top-five-all-time-bowlers--20260410141250"
+   },
+   {
+    "myth": "Kohli's XI includes the title winners.",
+    "reality": "Only Patidar from the 2025-26 squads made it. No Hazlewood, Krunal, Bhuvi, Salt or Jitesh.",
+    "url": "https://cricketaddictor.com/cricket-news/virat-kohli-picks-all-time-rcb-playing-xi-with-only-one-batter-from-ipl-2026-squad-416102"
+   },
+   {
+    "myth": "You can just add an overseas impact player.",
+    "reality": "If your XI already has 4 overseas players, the impact sub must be Indian.",
+    "url": "https://www.outlookindia.com/sports/cricket/ipl-impact-player-rule-continue-2027-season-indian-premier-league"
+   },
+   {
+    "myth": "Siraj is a must-pick as RCB's long-time pace spearhead.",
+    "reality": "Siraj has 83 wickets in 87 matches at avg 31.44 and econ 8.60; Bhuvneshwar has 45 in 30 at avg 21.86.",
+    "url": "https://stats.cricinfo.com/ci/engine/records/bowling/most_wickets_career.html?id=117;team=4340;type=trophy"
+   }
+  ],
+  "what_nobody_is_saying": [
+   "The overseas cap is the real selector: name your 4 overseas first and the XI builds itself. Almost no video shows this order.",
+   "RCB's best \"all-rounder\" by numbers is Krunal (31 wkts, 335 runs, final POTM), not Kallis, Watson or Maxwell.",
+   "Bhuvneshwar is the cheat code: elite numbers and Indian, so he never eats an overseas slot.",
+   "Both titles came in Ahmedabad, not Chinnaswamy; the legends-era XI never won at home either.",
+   "Hasaranga (35 wkts in 26, 26 in 2022) is missing from almost every XI despite a better average than Chahal.",
+   "Patidar has a higher RCB strike rate (164.48) than ABD (158.63), a stat that can make old fans furious."
+  ]
+ },
+ "lenses": [
+  {
+   "name": "Stats XI",
+   "angle": "Pure RCB numbers, no reputations. XI: Gayle, Kohli, Patidar, de Villiers, Dinesh Karthik (wk), Krunal, Harshal, Bhuvneshwar, Kumble, Chahal, Hazlewood. Overseas: Gayle, ABD, Hazlewood (3), so the impact sub can be overseas: Tim David (SR 185.33). Out: Steyn, Starc, Kallis, Faf.",
+   "hook": "I picked my RCB XI using only RCB stats. Steyn is out.",
+   "structure": "1) Rule: RCB numbers only. 2) Lock Kohli/Gayle/ABD/Chahal with one stat each. 3) Shock picks: Patidar SR 164, Bhuvi 45 in 30, Hazlewood SR 15. 4) Casualties: Steyn, Kallis. 5) Rate it 1-10.",
+   "emotion": "curiosity",
+   "why_it_could_work": "Numbers give the creator cover and still produce outrage omissions.",
+   "risk": "Feels like a spreadsheet if pacing drags.",
+   "fit": "data graphic"
+  },
+  {
+   "name": "Vibes / legends XI",
+   "angle": "The team that made you love RCB before trophies. XI: Gayle, Kohli (c), Dravid, de Villiers (wk), Kallis, Uthappa, Zaheer, Kumble, Steyn, Vinay Kumar, Chahal. Overseas: Gayle, ABD, Kallis, Steyn (4), impact sub must be Indian: Harshal. Out: every 2025-26 hero.",
+   "hook": "This RCB XI never won a trophy. Would it beat the champions?",
+   "structure": "1) Nostalgia cold open (Gayle 175*). 2) Name the XI with one memory each. 3) Admit the flaw: no title winners, Kallis SR 112. 4) Ask: legends XI vs champions XI, who wins?",
+   "emotion": "nostalgia",
+   "why_it_could_work": "OG fans flood comments defending 2009-2016 names.",
+   "risk": "Stats crowd will roast Kallis and Vinay.",
+   "fit": "b-roll VO"
+  },
+  {
+   "name": "Champions-only XI",
+   "angle": "Only players who lifted the 2025 or 2026 trophy. XI: Salt, Kohli, Padikkal, Patidar (c), Jitesh (wk), Tim David, Romario Shepherd, Krunal, Bhuvneshwar, Hazlewood, Suyash. Overseas: Salt, David, Shepherd, Hazlewood (4). Impact (Indian only): Rasikh Salam or Yash Dayal.",
+   "hook": "Only trophy winners allowed. Gayle, ABD and Kumble are out.",
+   "structure": "1) Rule: medal or no spot. 2) Build XI fast. 3) The pain: no ABD, no Gayle, no Chahal. 4) Ask: does this XI beat the legends?",
+   "emotion": "pride",
+   "why_it_could_work": "New fans love it; old fans hate it; both comment.",
+   "risk": "Seen as glory-hunting.",
+   "fit": "talking head"
+  },
+  {
+   "name": "Controversial XI",
+   "angle": "Built to start fights. XI: Faf, Kohli, Patidar (c), de Villiers, Maxwell, Dinesh Karthik (wk), Krunal, Harshal, Bhuvneshwar, Chahal, Hazlewood. Overseas: Faf, ABD, Maxwell, Hazlewood. No Gayle, no Kumble, no Steyn, Patidar captain over Kohli.",
+   "hook": "No Gayle. Patidar captain. Fight me.",
+   "structure": "1) Drop the bombs first. 2) Defend each with one stat. 3) Read the angriest comment you expect. 4) \"Rate it out of 10\".",
+   "emotion": "outrage",
+   "why_it_could_work": "Pure comment bait with defensible stats behind every call.",
+   "risk": "Kohli fans may take Patidar captaincy personally; keep tone playful.",
+   "fit": "green screen"
+  },
+  {
+   "name": "Kohli vs DK XI",
+   "angle": "Two RCB insiders picked in the same week of March 2026 and disagree on 6 slots. Put them side by side and make viewers choose.",
+   "hook": "Kohli and DK picked RCB XIs. They disagree on six players.",
+   "structure": "1) Show both XIs. 2) Highlight differences: Starc/Steyn vs Hazlewood/Siraj, DK vs Jitesh, Kumble vs Krunal. 3) Who is right? 4) My verdict.",
+   "emotion": "curiosity",
+   "why_it_could_work": "Borrowed authority; viewers pick a side.",
+   "risk": "Must credit RCB and Cricbuzz; do not reuse their footage at length.",
+   "fit": "data graphic"
+  },
+  {
+   "name": "One spot left",
+   "angle": "Lock 10, leave slot 11 open between Steyn, Starc and Hazlewood under the overseas cap.",
+   "hook": "Ten spots done. One left. Steyn, Starc or Hazlewood?",
+   "structure": "1) Speed-run 10 locks. 2) Three-card face-off with RCB stats. 3) Twist: Steyn ranked himself out. 4) Comment your pick.",
+   "emotion": "curiosity",
+   "why_it_could_work": "Single binary-ish choice gets the highest reply rate.",
+   "risk": "Short; needs strong graphics.",
+   "fit": "data graphic"
+  },
+  {
+   "name": "Blind ranking",
+   "angle": "Show anonymised RCB stat lines (avg, SR, wickets) and pick before reveal. Player C (SR 164) turns out to be Patidar, not ABD.",
+   "hook": "Pick your RCB No. 4 without seeing names.",
+   "structure": "1) Three blind stat cards. 2) Pick. 3) Reveal. 4) Repeat for keeper (DK vs Jitesh vs Parthiv).",
+   "emotion": "humour",
+   "why_it_could_work": "Reveals bias; viewers rewatch.",
+   "risk": "Needs tight editing.",
+   "fit": "screen recording"
+  },
+  {
+   "name": "The overseas cap is the real selector",
+   "angle": "Explainer: list 10 overseas greats, show only 4 fit, and that every famous XI is defined by who they cut.",
+   "hook": "RCB has 10 overseas legends. Only four can play.",
+   "structure": "1) Grid of 10 overseas. 2) Remove one by one with a reason. 3) Show what Kohli, DK and ESPN kept. 4) Ask for your 4.",
+   "emotion": "awe",
+   "why_it_could_work": "Nobody frames it this way; teaches a rule while baiting picks.",
+   "risk": "Slightly nerdy for casual fans.",
+   "fit": "data graphic"
+  },
+  {
+   "name": "Tier list",
+   "angle": "S to D tier of 20 RCB names by RCB-only impact.",
+   "hook": "Ranking every RCB legend. Kallis is in C tier.",
+   "structure": "1) S tier locks. 2) Shock placements. 3) Fill the XI from the top tiers. 4) Ask for tier fights.",
+   "emotion": "outrage",
+   "why_it_could_work": "Tier lists are native to reels and invite disagreement on every tile.",
+   "risk": "Too many names for 60s; cap at 16.",
+   "fit": "screen recording"
+  }
+ ],
+ "hooks": [
+  {
+   "line": "I picked RCB's all-time XI. Steyn didn't make it.",
+   "type": "contrarian"
+  },
+  {
+   "line": "RCB has two trophies now. Does Gayle still make the XI?",
+   "type": "question"
+  },
+  {
+   "line": "Kohli picked his RCB XI and left out the man who won him two titles.",
+   "type": "story"
+  },
+  {
+   "line": "Patidar strikes faster for RCB than AB de Villiers.",
+   "type": "stat"
+  },
+  {
+   "line": "Ten overseas legends. Four spots. Who goes?",
+   "type": "question"
+  },
+  {
+   "line": "Kallis for RCB: strike rate 112. Still want him?",
+   "type": "stat"
+  },
+  {
+   "line": "DK dropped himself from his own RCB XI.",
+   "type": "story"
+  },
+  {
+   "line": "Rate this RCB XI out of 10. Be honest.",
+   "type": "question"
+  },
+  {
+   "line": "Hazlewood takes a wicket every 15 balls for RCB.",
+   "type": "stat"
+  },
+  {
+   "line": "Steyn ranked five RCB bowlers. He left himself out.",
+   "type": "story"
+  },
+  {
+   "line": "Only trophy winners allowed in this RCB XI.",
+   "type": "contrarian"
+  },
+  {
+   "line": "One spot left: Steyn, Starc or Hazlewood?",
+   "type": "question"
+  },
+  {
+   "line": "Kumble took 5 for 5. Why does nobody pick him?",
+   "type": "question"
+  },
+  {
+   "line": "Legends XI vs Champions XI. Who wins?",
+   "type": "visual"
+  },
+  {
+   "line": "No Gayle. Patidar captain. Fight me.",
+   "type": "contrarian"
+  },
+  {
+   "line": "Kohli and DK picked RCB XIs. Six players differ.",
+   "type": "visual"
+  }
+ ],
+ "scripts": [
+  {
+   "lens": "One spot left",
+   "length_sec": 45,
+   "beats": [
+    {
+     "t": "0-3s",
+     "vo": "Ten spots done. One left. Steyn, Starc or Hazlewood?",
+     "visual": "XI board with slot 11 blinking; three face tiles below",
+     "text_overlay": "ALL-TIME RCB XI: 1 SPOT LEFT"
+    },
+    {
+     "t": "3-12s",
+     "vo": "Gayle, Kohli, Patidar, de Villiers, DK keeping, Krunal, Harshal, Bhuvi, Kumble, Chahal. That's Gayle and ABD as overseas, so two overseas slots left, but I only need one bowler.",
+     "visual": "Tiles snap into slots, overseas counter ticks 1, 2",
+     "text_overlay": "OVERSEAS: 2/4"
+    },
+    {
+     "t": "12-20s",
+     "vo": "Steyn. 32 wickets for RCB, average 28.8. The legend.",
+     "visual": "Steyn photo + stat card",
+     "text_overlay": "STEYN 32 wkts | avg 28.81 | econ 7.33"
+    },
+    {
+     "t": "20-27s",
+     "vo": "Starc. 34 wickets in just 27 games, average 20.4.",
+     "visual": "Starc card",
+     "text_overlay": "STARC 34 wkts | avg 20.38 | econ 7.16"
+    },
+    {
+     "t": "27-34s",
+     "vo": "Hazlewood. 60 wickets in 40, one every 15 balls, and two trophies.",
+     "visual": "Hazlewood card + two trophy icons",
+     "text_overlay": "HAZLEWOOD 60 wkts | SR 15.1 | 2x champion"
+    },
+    {
+     "t": "34-40s",
+     "vo": "Plot twist: Steyn ranked RCB's best bowlers and put himself outside the top five. Kohli still picked him over Hazlewood.",
+     "visual": "Quote card from IANS; Kohli XI flash",
+     "text_overlay": "\"A strike rate of 13 means... every two overs he's taking a wicket\" - Steyn on Hazlewood"
+    },
+    {
+     "t": "40-45s",
+     "vo": "My pick is Hazlewood. Yours? Comment the name and rate the XI out of 10.",
+     "visual": "Hazlewood drops into slot 11, board complete",
+     "text_overlay": "RATE IT /10 👇"
+    }
+   ]
+  },
+  {
+   "lens": "Kohli vs DK XI",
+   "length_sec": 60,
+   "beats": [
+    {
+     "t": "0-3s",
+     "vo": "Kohli and DK both picked RCB's all-time XI in March. They disagree on six players.",
+     "visual": "Split screen, two team sheets",
+     "text_overlay": "KOHLI XI vs DK XI"
+    },
+    {
+     "t": "3-12s",
+     "vo": "Agreed: Gayle, Kohli, de Villiers, Patidar, Harshal, Chahal. That's the core.",
+     "visual": "Six names glow gold on both sides",
+     "text_overlay": "6 COMMON PICKS"
+    },
+    {
+     "t": "12-22s",
+     "vo": "Fight one: keeper. Kohli picks DK. DK picks... Jitesh. He dropped himself.",
+     "visual": "DK vs Jitesh cards: 937 runs SR 163 vs 377 runs SR 155",
+     "text_overlay": "DK DROPPED DK 😭"
+    },
+    {
+     "t": "22-32s",
+     "vo": "Fight two: overseas pace. Kohli goes Starc and Steyn. DK goes Hazlewood and spends a slot on Faf. Kohli's XI has no Hazlewood.",
+     "visual": "Overseas counter on both sides 4/4",
+     "text_overlay": "STARC + STEYN vs FAF + HAZLEWOOD"
+    },
+    {
+     "t": "32-42s",
+     "vo": "Fight three: Kohli has Kumble and KL Rahul. DK has Krunal and Siraj, and makes Patidar captain.",
+     "visual": "Swap animation",
+     "text_overlay": "KUMBLE vs KRUNAL | C: KOHLI? PATIDAR?"
+    },
+    {
+     "t": "42-52s",
+     "vo": "Kohli's XI is the legends. DK's is the champions: five title-era players.",
+     "visual": "Trophy count overlay: Kohli XI 1 title player, DK XI 5",
+     "text_overlay": "1 vs 5 TITLE WINNERS"
+    },
+    {
+     "t": "52-60s",
+     "vo": "I'm taking DK's XI with DK keeping. Whose side are you on? Comment Kohli or DK.",
+     "visual": "Creator to camera",
+     "text_overlay": "KOHLI or DK? 👇"
+    }
+   ]
+  }
+ ],
+ "visuals": {
+  "direction": "RCB red (#EC1C24) and black with gold for trophy-era callouts. Fast cuts, 1-1.5s per tile. Team-sheet board on a dark Chinnaswamy plate; overseas counter as a persistent top-right badge (plane icon x/4). Bold condensed type (Bebas Neue or Anton) for names, mono for stats. Reference style: Cricbuzz XI explainers meets tier-list screen recordings.",
+  "images": [
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Virat_Kohli_portrait.jpg/1280px-Virat_Kohli_portrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Virat_Kohli_portrait.jpg",
+    "caption": "Virat Kohli portrait",
+    "credit": "Anand Anil, CC BY-SA 4.0",
+    "use": "Cover frame and every \"Kohli in or out\" beat"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Virat_Kohli_charity.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Virat_Kohli_charity.jpg",
+    "caption": "Virat Kohli at a charity dinner",
+    "credit": "Bollywood Hungama, CC BY 3.0",
+    "use": "Captain-choice beat: Kohli vs Patidar"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Virat_Kohli_in_PMO_New_Delhi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Virat_Kohli_in_PMO_New_Delhi.jpg",
+    "caption": "Kohli at PMO, New Delhi",
+    "credit": "Prime Minister's Office, GODL-India",
+    "use": "Backup Kohli cut-out for tier list"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Virat_Kohli_during_the_India_vs_Aus_4th_Test_match_at_Narendra_Modi_Stadium_on_09_March_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Virat_Kohli_during_the_India_vs_Aus_4th_Test_match_at_Narendra_Modi_Stadium_on_09_March_2023.jpg",
+    "caption": "Kohli at Narendra Modi Stadium, Ahmedabad (venue of both RCB title wins)",
+    "credit": "Prime Minister's Office, GODL-India",
+    "use": "Over \"both titles were won in Ahmedabad\" line"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/AB_de_Villiers.jpg/1280px-AB_de_Villiers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:AB_de_Villiers.jpg",
+    "caption": "AB de Villiers playing a pull shot in the nets",
+    "credit": "Julian Berzins, CC BY-SA 3.0",
+    "use": "ABD slot reveal"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/AB_de_Villiers_2.jpg/1280px-AB_de_Villiers_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:AB_de_Villiers_2.jpg",
+    "caption": "AB de Villiers at SCG training, 2009",
+    "credit": "paddynapper, CC BY-SA 2.0",
+    "use": "Keeper debate: ABD with gloves?"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Chris_Gayle%2C_2010_%281%29.jpg/1280px-Chris_Gayle%2C_2010_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Chris_Gayle,_2010_(1).jpg",
+    "caption": "Chris Gayle, Canberra 2010",
+    "credit": "paddynapper, CC BY-SA 2.0",
+    "use": "Opener slot reveal, 175* stat card"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Anil_Kumble.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Anil_Kumble.jpg",
+    "caption": "Anil Kumble portrait",
+    "credit": "shrivsa from Bangalore, India, CC BY-SA 2.0",
+    "use": "Kumble 5/5 and \"most underrated\" beat"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Anil_Kumble_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Anil_Kumble_(1).jpg",
+    "caption": "Anil Kumble",
+    "credit": "CRICKETNEXT, CC BY 3.0",
+    "use": "Alt Kumble cut-out"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Yuzvendra_Chahal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Yuzvendra_Chahal.jpg",
+    "caption": "Yuzvendra Chahal",
+    "credit": "BBC News اردو, CC BY 3.0",
+    "use": "Spinner slot: 139 wickets card"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Prime_Minister_Of_Bharat_Shri_Narendra_Damodardas_Modi_with_Shri_Yuzvendra_Chahal.jpg/1280px-Prime_Minister_Of_Bharat_Shri_Narendra_Damodardas_Modi_with_Shri_Yuzvendra_Chahal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Prime_Minister_Of_Bharat_Shri_Narendra_Damodardas_Modi_with_Shri_Yuzvendra_Chahal.jpg",
+    "caption": "Chahal with PM after T20 WC 2024",
+    "credit": "Prime Minister's Office, GODL-India",
+    "use": "Crop to Chahal only for tier list"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Yuzvendra_Chahal_in_PMO_New_Delhi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Yuzvendra_Chahal_in_PMO_New_Delhi.jpg",
+    "caption": "Chahal at PMO",
+    "credit": "Prime Minister's Office, GODL-India",
+    "use": "Alt Chahal cut-out"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Dale_Steyn_YM.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Dale_Steyn_YM.jpg",
+    "caption": "Dale Steyn at Adelaide Oval training",
+    "credit": "YellowMonkey/Blnguyen, CC BY-SA 4.0",
+    "use": "Steyn vs Starc vs Hazlewood face-off"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/4_23_Mitchell_Starc.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:4_23_Mitchell_Starc.jpg",
+    "caption": "Mitchell Starc bowling",
+    "credit": "Dave Morton, Public domain",
+    "use": "Starc 34 wickets at 20.38 card"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Mitchell_Starc_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Mitchell_Starc_2023.jpg",
+    "caption": "Mitchell Starc 2023",
+    "credit": "Prime Video AU & NZ, CC BY 3.0",
+    "use": "Alt Starc cut-out"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/5_03_Josh_Hazlewood.jpg/1280px-5_03_Josh_Hazlewood.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:5_03_Josh_Hazlewood.jpg",
+    "caption": "Josh Hazlewood bowling",
+    "credit": "Dave Morton, Public domain",
+    "use": "Hazlewood 60 wickets, 2 titles card"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Josh_Hazlewood_bowling.jpg/1280px-Josh_Hazlewood_bowling.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Josh_Hazlewood_bowling.jpg",
+    "caption": "Josh Hazlewood bowling at Adelaide nets",
+    "credit": "YellowMonkey, CC BY-SA 3.0",
+    "use": "Overseas squeeze graphic"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/JOSH_HAZLEWOOD_%286310529933%29.jpg/1280px-JOSH_HAZLEWOOD_%286310529933%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:JOSH_HAZLEWOOD_(6310529933).jpg",
+    "caption": "Josh Hazlewood portrait",
+    "credit": "NAPARAZZI, CC BY-SA 2.0",
+    "use": "Tier list tile"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Dinesh.Karthik.jpg/1280px-Dinesh.Karthik.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Dinesh.Karthik.jpg",
+    "caption": "Dinesh Karthik portrait",
+    "credit": "Anand Anil, CC BY-SA 4.0",
+    "use": "Keeper debate: DK vs Jitesh"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Dinesh_Karthik_fielding.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Dinesh_Karthik_fielding.jpg",
+    "caption": "Dinesh Karthik at Adelaide Oval",
+    "credit": "Blnguyen, CC BY-SA 3.0",
+    "use": "Alt DK tile"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Jacques_Kallis_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Jacques_Kallis_2.jpg",
+    "caption": "Jacques Kallis at Adelaide training",
+    "credit": "YellowMonkey/Blnguyen, CC BY-SA 4.0",
+    "use": "Kallis omission beat"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Jacques_Kallis_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Jacques_Kallis_6.jpg",
+    "caption": "Jacques Kallis during IPL 2015 (KKR kit)",
+    "credit": "Kolkata Knight Riders - Official, CC BY 3.0",
+    "use": "Use only cropped to face; he is in KKR kit"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Chinnaswamy_Cricket_Stadium.jpg/1280px-Chinnaswamy_Cricket_Stadium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Chinnaswamy_Cricket_Stadium.jpg",
+    "caption": "M. Chinnaswamy Stadium",
+    "credit": "Roving-Aye!, CC BY-SA 2.0",
+    "use": "Opening establishing shot"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/M._Chinnaswamy_Stadium_%288697937415%29.jpg/1280px-M._Chinnaswamy_Stadium_%288697937415%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:M._Chinnaswamy_Stadium_(8697937415).jpg",
+    "caption": "Chinnaswamy \"All set for the IPL\"",
+    "credit": "Ashwin Kumar from Bangalore, India, CC BY-SA 2.0",
+    "use": "Background plate for XI graphic"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/M._Chinnaswamy_Stadium_%288699061202%29.jpg/1280px-M._Chinnaswamy_Stadium_%288699061202%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:M._Chinnaswamy_Stadium_(8699061202).jpg",
+    "caption": "Chinnaswamy under lights",
+    "credit": "Ashwin Kumar from Bangalore, India, CC BY-SA 2.0",
+    "use": "Background plate for CTA"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Chinnaswamy_Stadium_during_India_vs_New_Zealand_Test_Match%2COctober_2024_2.jpg/1280px-Chinnaswamy_Stadium_during_India_vs_New_Zealand_Test_Match%2COctober_2024_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Chinnaswamy_Stadium_during_India_vs_New_Zealand_Test_Match,October_2024_2.jpg",
+    "caption": "Chinnaswamy, Oct 2024",
+    "credit": "Raghavan2010, CC0",
+    "use": "B-roll plate"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Royal_Challengers_Bangalore_colours.svg/1280px-Royal_Challengers_Bangalore_colours.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Royal_Challengers_Bangalore_colours.svg",
+    "caption": "RCB kit colour icon",
+    "credit": "The original uploader was Juwe at English Wikipedia., CC BY-SA 3.0",
+    "use": "Colour reference for graphics"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Royal_Challengers_Bangalore_colours_2008.svg/1280px-Royal_Challengers_Bangalore_colours_2008.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Royal_Challengers_Bangalore_colours_2008.svg",
+    "caption": "RCB 2008 kit colours",
+    "credit": "Juwe at English Wikipedia, CC BY-SA 3.0",
+    "use": "\"Then vs now\" XI split screen"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Flag_of_Australia_%28converted%29.svg/1280px-Flag_of_Australia_%28converted%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Australia_(converted).svg",
+    "caption": "Flag of Australia",
+    "credit": "Ian Fieggen (vector), Public domain",
+    "use": "Overseas-slot counter icon"
+   }
+  ],
+  "shot_list": [
+   {
+    "shot": "Creator to camera holding phone with XI board",
+    "how": "shoot yourself",
+    "note": "Opening and CTA."
+   },
+   {
+    "shot": "Team-sheet board filling slot by slot",
+    "how": "AI generate",
+    "note": "Build in Canva/After Effects; keep slot 11 blinking."
+   },
+   {
+    "shot": "Overseas counter ticking 1/4 to 4/4 with a buzzer at 5",
+    "how": "AI generate",
+    "note": "Core visual device."
+   },
+   {
+    "shot": "Gayle 175* sixes montage",
+    "how": "archive",
+    "note": "Use under fair-use length or licensed highlights; see video ids."
+   },
+   {
+    "shot": "ABD 133* vs MI 2015",
+    "how": "archive",
+    "note": "Short clip only."
+   },
+   {
+    "shot": "Kumble 5/5 2009",
+    "how": "archive",
+    "note": "Rare footage; a still plus stat card works."
+   },
+   {
+    "shot": "2025 final last ball and Kohli in tears",
+    "how": "archive",
+    "note": "Emotional anchor for champions lens."
+   },
+   {
+    "shot": "2026 final Kohli 75* finish",
+    "how": "archive",
+    "note": "Pairs with back-to-back graphic."
+   },
+   {
+    "shot": "Kohli XI reel screenshot",
+    "how": "screen record",
+    "note": "Credit RCB."
+   },
+   {
+    "shot": "DK Cricbuzz XI screenshot",
+    "how": "screen record",
+    "note": "Credit Cricbuzz."
+   },
+   {
+    "shot": "Comment section scroll showing \"How can you forget Kumble\"",
+    "how": "screen record",
+    "note": "Blur usernames."
+   },
+   {
+    "shot": "Tier list drag-and-drop",
+    "how": "screen record",
+    "note": "Use TierMaker with Commons headshots."
+   },
+   {
+    "shot": "Chinnaswamy wide establishing",
+    "how": "stock",
+    "note": "Commons images listed."
+   },
+   {
+    "shot": "Hand placing printed player cards on a table",
+    "how": "shoot yourself",
+    "note": "Tactile draft format."
+   },
+   {
+    "shot": "Split-screen Legends XI vs Champions XI",
+    "how": "AI generate",
+    "note": "Red vs gold halves."
+   },
+   {
+    "shot": "Steyn quote card",
+    "how": "AI generate",
+    "note": "IANS quote, credit."
+   },
+   {
+    "shot": "Blind stat cards flipping to reveal names",
+    "how": "AI generate",
+    "note": "Patidar reveal."
+   }
+  ],
+  "graphics": [
+   {
+    "idea": "Overseas squeeze grid",
+    "data": "Gayle 3,163 runs avg 43.32 | ABD 4,491 SR 158.63 | Faf 1,636 avg 38.04 | Salt 605 SR 173.35 | Kallis 1,132 runs + 23 wkts | Tim David 493 SR 185.33 | Maxwell 1,266 + 18 wkts | Steyn 32 wkts | Starc 34 wkts | Hazlewood 60 wkts. Pick 4."
+   },
+   {
+    "idea": "Pacer face-off card",
+    "data": "Steyn 33 m 32 w avg 28.81 econ 7.33 | Starc 27 m 34 w avg 20.38 econ 7.16 | Hazlewood 40 m 60 w avg 22.21 econ 8.82 SR 15.1"
+   },
+   {
+    "idea": "Keeper comparison",
+    "data": "DK 60 m 937 r avg 24.65 SR 162.95 | Jitesh 31 m 377 r avg 23.56 SR 155.14 | Parthiv 32 m 731 r SR 130.07 | Boucher 27 m 388 r SR 128.05"
+   },
+   {
+    "idea": "Spinner bars",
+    "data": "Chahal 139 w econ 7.58 | Kumble 45 w econ 6.57 | Hasaranga 35 w in 26 m | Krunal 31 w econ 8.33 | Suyash 17 w econ 9.00 | Vettori 17 w econ 6.31"
+   },
+   {
+    "idea": "Kohli XI vs DK XI table",
+    "data": "Kohli: Gayle, Kohli, ABD, KL Rahul, Patidar, DK, Harshal, Kumble, Starc, Steyn, Chahal | DK: Gayle, Faf, Kohli, Patidar (c), ABD, Jitesh, Krunal, Harshal, Siraj, Chahal, Hazlewood"
+   },
+   {
+    "idea": "Published XIs heatmap (player x source)",
+    "data": "Sources: ESPNcricinfo 2020, Chopra 2020, Kohli 2026, DK 2026. Gayle 4/4, ABD 4/4, Kohli 4/4, Chahal 4/4, Kumble 3/4, Starc 3/4, Patidar 2/4, DK 1/4 as keeper (Kohli), Steyn 1/4, Hazlewood 1/4, Taylor 2/4, Uthappa 2/4, Vinay 2/4, KL Rahul 2/4, Harshal 2/4"
+   },
+   {
+    "idea": "Strike-rate ladder (500+ balls)",
+    "data": "Patidar 164.48 | DK 162.95 | Maxwell 159.24 | ABD 158.63 | Gayle 152.72 | Faf 146.99 | Kohli 134.79 | Kallis 112.19"
+   },
+   {
+    "idea": "Title-era season card",
+    "data": "2025: Kohli 657 runs, Hazlewood 22 wkts, Krunal final POTM 4-0-17-2. 2026: Kohli 675 runs SR 165.54, Patidar 501, Bhuvi 28 wkts, Kohli final 75*."
+   }
+  ],
+  "image_searches": [
+   {
+    "label": "Kohli lifting 2025 trophy",
+    "query": "Virat Kohli IPL 2025 trophy celebration Ahmedabad"
+   },
+   {
+    "label": "Kohli 2026 final",
+    "query": "Virat Kohli 75 not out IPL 2026 final RCB GT"
+   },
+   {
+    "label": "Gayle in RCB kit",
+    "query": "Chris Gayle RCB 175 celebration 2013"
+   },
+   {
+    "label": "ABD in RCB kit",
+    "query": "AB de Villiers RCB 133 Wankhede 2015"
+   },
+   {
+    "label": "Kumble RCB captain",
+    "query": "Anil Kumble RCB captain 2009 IPL final"
+   },
+   {
+    "label": "Steyn RCB",
+    "query": "Dale Steyn Royal Challengers Bangalore 2019"
+   },
+   {
+    "label": "Starc RCB",
+    "query": "Mitchell Starc RCB 2015 yorker"
+   },
+   {
+    "label": "Hazlewood RCB",
+    "query": "Josh Hazlewood RCB wicket celebration 2025"
+   },
+   {
+    "label": "Krunal final POTM",
+    "query": "Krunal Pandya player of the match IPL 2025 final"
+   },
+   {
+    "label": "DK RCB finisher",
+    "query": "Dinesh Karthik RCB finisher 2022 celebration"
+   },
+   {
+    "label": "Jitesh 85 vs LSG",
+    "query": "Jitesh Sharma 85 not out LSG RCB 2025"
+   },
+   {
+    "label": "Patidar captain trophy",
+    "query": "Rajat Patidar captain IPL trophy RCB"
+   },
+   {
+    "label": "Bhuvneshwar RCB",
+    "query": "Bhuvneshwar Kumar RCB 2026 wicket"
+   },
+   {
+    "label": "Kohli ABD hug",
+    "query": "Kohli de Villiers hug IPL 2025 final"
+   }
+  ],
+  "ai_image_prompts": [
+   "9:16 vertical, dark stadium at night with red floodlights, a glowing cricket team sheet board with 11 empty slots, slot 11 pulsing gold, cinematic, no text, no logos",
+   "9:16 vertical, three silhouetted fast bowlers in red and gold kits side by side under a spotlight, smoke, dramatic rim light, no faces, no logos",
+   "9:16 vertical, split composition: left half sepia-toned vintage cricket memorabilia, right half bright gold confetti and a generic golden trophy, red divider line, no text",
+   "9:16 vertical, close-up of hands placing cricket player cards on a dark wooden table, red and black colour grade, shallow depth of field, no names visible",
+   "9:16 vertical, minimalist flat illustration of a cricket field from above with 11 red player dots and 4 marked with small airplane icons, dark background",
+   "9:16 vertical, a red cricket helmet resting on a bench in an empty stadium dressing room, two golden trophies blurred in the background, moody lighting, no logos"
+  ],
+  "sound": [
+   "Trending \"pick one\" / draft-style beat with a bass drop on each reveal",
+   "Old-school RCB anthem vibe is copyrighted; use a royalty-free stadium chant loop",
+   "Tick-tock SFX while slot 11 blinks; buzzer when overseas counter hits 5",
+   "Crowd roar SFX on each legend lock-in",
+   "Nostalgic piano under the legends XI section, switch to hype trap for champions XI"
+  ]
+ },
+ "videos": [
+  {
+   "id": "JL65lU_QQDY",
+   "title": "RCB All-time XI | Kohli at No. 3? Who Opens? Dinesh Karthik Picks",
+   "channel": "Cricbuzz",
+   "views": 100544,
+   "duration_s": 214,
+   "kind": "interview",
+   "why": "DK's full XI and reasoning; comments are the best fan-voice mine.",
+   "moment": "Keeper section where he picks Jitesh"
+  },
+  {
+   "id": "cWupegbaaFQ",
+   "title": "Should STEYN be in RCB's ALL-TIME XI? | #AakashVani | IPL Fantasy Cricket",
+   "channel": "Aakash Chopra",
+   "views": 273432,
+   "duration_s": 296,
+   "kind": "explainer",
+   "why": "Benchmark format from a big creator; Steyn vs Starc framing.",
+   "moment": ""
+  },
+  {
+   "id": "6rxSn3Ovh0s",
+   "title": "Virat Kohli picks his all-time RCB XI; Gayle and AB de Villiers make the cut, Hazlewood excluded",
+   "channel": "Sports Today",
+   "views": 59397,
+   "duration_s": 228,
+   "kind": "news",
+   "why": "News framing of Kohli's XI with the Hazlewood angle.",
+   "moment": ""
+  },
+  {
+   "id": "355o9_9Jn6g",
+   "title": "From Gayle to Starc: Virat Kohli Names His All-Time RCB XI, Any Shocking Snub? || IPL || IPL 2026 ||",
+   "channel": "Sports Tak",
+   "views": 5953,
+   "duration_s": 394,
+   "kind": "news",
+   "why": "Hindi framing of Kohli's picks; uploaded 16 Mar 2026.",
+   "moment": ""
+  },
+  {
+   "id": "lQ8y1gclFCo",
+   "title": "RCB's Perfect XI? Virat Kohli, Rajat Patidar & The Josh Hazlewood Question! | #TATAIPL Retention",
+   "channel": "Star Sports",
+   "views": 378903,
+   "duration_s": 249,
+   "kind": "news",
+   "why": "Current-squad debate for a \"then vs now\" reel.",
+   "moment": ""
+  },
+  {
+   "id": "Y2qvI7OIsRI",
+   "title": "RCB All-Time XI Debate: What's Your Best XI? | The Toughest Picks Ever",
+   "channel": "Game Changers",
+   "views": 4988,
+   "duration_s": 1455,
+   "kind": "podcast clip",
+   "why": "Long debate; comments full of fan XIs.",
+   "moment": ""
+  },
+  {
+   "id": "OvMXFJ1NF5c",
+   "title": "Building the Perfect RCB Team: An All-Time IPL Live Draft | #ipl2026 #commbox",
+   "channel": "CommBoxTV",
+   "views": 4961,
+   "duration_s": 2343,
+   "kind": "style reference",
+   "why": "Draft format reference.",
+   "moment": ""
+  },
+  {
+   "id": "orhEAEYAxaA",
+   "title": "Rajat Patidar's All-Time XI 3",
+   "channel": "Sports Launchpad By Saurav Yaduvanshi",
+   "views": 33225,
+   "duration_s": 186,
+   "kind": "short",
+   "why": "Patidar's own all-time XI angle; not opened in detail.",
+   "moment": ""
+  },
+  {
+   "id": "cWFVbx7Q4ok",
+   "title": "RCB 🆚 MI ALL TIME 11! 😱 WHO WILL WIN? | RC25 V8",
+   "channel": "Satyajeet Ka KONTENT",
+   "views": 68064,
+   "duration_s": 713,
+   "kind": "style reference",
+   "why": "Game-sim format: all-time XI vs rival XI.",
+   "moment": ""
+  },
+  {
+   "id": "7FIgXlBfhfs",
+   "title": "MI All Time XI vs RCB All Time XI - Run Feast😍🔥- Cricket 24",
+   "channel": "Hyphyvert Gamer",
+   "views": 75697,
+   "duration_s": 1496,
+   "kind": "style reference",
+   "why": "Video-game sim; part-2 idea.",
+   "moment": ""
+  },
+  {
+   "id": "wzOAYVENzGo",
+   "title": "RCB All Time XI VS CSK All Time XI 😍🔥 - Thriller - Cricket 24",
+   "channel": "Hyphyvert Gamer",
+   "views": 56676,
+   "duration_s": 1608,
+   "kind": "style reference",
+   "why": "Same, vs CSK.",
+   "moment": ""
+  },
+  {
+   "id": "6z2pXan8R8s",
+   "title": "Is RCB Bowling Best of ALL Time ? RCB bowling Analysis…",
+   "channel": "Rameshth Neekhra Cricket",
+   "views": 168412,
+   "duration_s": 1524,
+   "kind": "explainer",
+   "why": "Bowling-unit analysis for the pacer debate.",
+   "moment": ""
+  },
+  {
+   "id": "zFT_ePmjp8E",
+   "title": "🔴AAJ KA AGENDA: IPL ALL TIME GREATEST XI | DEBATE & DISCUSSION ON!",
+   "channel": "Sports Tak",
+   "views": 178852,
+   "duration_s": 1706,
+   "kind": "podcast clip",
+   "why": "Hindi debate format.",
+   "moment": ""
+  },
+  {
+   "id": "MFbvcp2KQXQ",
+   "title": "RCB Squad 2026: Royal Challengers Bengaluru Strongest Playing 11 after IPL 2026 Auction",
+   "channel": "NewsBook and CricketBook By Shubhankar",
+   "views": 531995,
+   "duration_s": 385,
+   "kind": "explainer",
+   "why": "High-view current XI explainer; pacing reference.",
+   "moment": ""
+  },
+  {
+   "id": "u5rfgFQwDMU",
+   "title": "RCB All Time best playing XI | Royal Challengers Bangalore",
+   "channel": "SWING",
+   "views": 2510,
+   "duration_s": 667,
+   "kind": "style reference",
+   "why": "Small creator; comments show KL Rahul and Watson demands.",
+   "moment": ""
+  },
+  {
+   "id": "UNdLFG6zr4o",
+   "title": "All time IPL XI of Each Team | Mi, CSK, KKR, RCB, DC, SRH, PBKS, RR All time XI #ipl2022",
+   "channel": "RG CRICNERD",
+   "views": 51143,
+   "duration_s": 33,
+   "kind": "short",
+   "why": "33-second format reference.",
+   "moment": ""
+  },
+  {
+   "id": "-7eU1buec40",
+   "title": "VIRAT KOHLI SPECIAL: If Virat Kohli is not in the ALL TIME XI then it is not the ALL TIME XI, no ...",
+   "channel": "Sports Tak",
+   "views": 36549,
+   "duration_s": 513,
+   "kind": "podcast clip",
+   "why": "Kohli-centric framing.",
+   "moment": ""
+  },
+  {
+   "id": "nCBNNQzqkF4",
+   "title": "Kohli, Gayle take RCB upto 2nd spot with thumping win over KXIP",
+   "channel": "JioHotstar",
+   "views": 25685875,
+   "duration_s": 155,
+   "kind": "source footage",
+   "why": "Official Kohli-Gayle highlights (25.7M views).",
+   "moment": ""
+  },
+  {
+   "id": "c8z6ThhGh1c",
+   "title": "IPL 2016 Epic Match 🔥 Virat Kohli & Chris Gayle Batting Highlights | RCB vs KXIP",
+   "channel": "CricketShotty ",
+   "views": 152235,
+   "duration_s": 719,
+   "kind": "source footage",
+   "why": "2016 opening pair.",
+   "moment": ""
+  },
+  {
+   "id": "ouXXaZZF7lg",
+   "title": "Virat Kohli and AB De Villiers record partnership IPL - RCB",
+   "channel": "Royal Powerplay!",
+   "views": 19529,
+   "duration_s": 1012,
+   "kind": "source footage",
+   "why": "Kohli-ABD partnership.",
+   "moment": ""
+  },
+  {
+   "id": "WZFCRUAPkUA",
+   "title": "🔥 Chris Gayle 175* OFF (66) balls full highlights | HD | 17 Sixes full Madness by universal Boss |",
+   "channel": "Cricket Tamasha",
+   "views": 20189,
+   "duration_s": 1353,
+   "kind": "source footage",
+   "why": "Gayle 175* (fan upload; copyright risk).",
+   "moment": ""
+  },
+  {
+   "id": "ztpi6Yqayns",
+   "title": "Chris Gayle - 175 runs 66 balls The Universe Boss' Special Innings",
+   "channel": "Vinay Jaiswal",
+   "views": 66270,
+   "duration_s": 295,
+   "kind": "source footage",
+   "why": "Shorter 175* cut.",
+   "moment": ""
+  },
+  {
+   "id": "OQzcPxP6S0Q",
+   "title": "Kumble Ka 5/5! RR 58 Par Simti, RCB 75 Run Se Jeeta | IPL 2009 | Pitch Pe Bawaal",
+   "channel": "Pitch Pe Bawaal",
+   "views": 16,
+   "duration_s": 95,
+   "kind": "short",
+   "why": "Kumble 5/5 reference.",
+   "moment": ""
+  },
+  {
+   "id": "_1BhVWZzFDQ",
+   "title": "hat trick wicket by Harshal Patel #rcb  wonderful bowling performance #rcbfans vs #mumbaiindians",
+   "channel": "Yoyo",
+   "views": 20944,
+   "duration_s": 140,
+   "kind": "source footage",
+   "why": "Harshal hat-trick 2021.",
+   "moment": ""
+  },
+  {
+   "id": "DLbhBz_KDv4",
+   "title": "आईपीएल सीजन 14 में छा गए हर्षल पटेल, 32 विकेट के साथ पर्पल कैप के पास हर्षल पटेल !",
+   "channel": "TV9 Bharatvarsh",
+   "views": 1929,
+   "duration_s": 176,
+   "kind": "news",
+   "why": "Harshal 32-wicket season.",
+   "moment": ""
+  },
+  {
+   "id": "WZPY3xVedQc",
+   "title": "Virat Kohli talks about the IPL 2025 win, Rajat Patidar, Jitesh Sharma and more",
+   "channel": "Royal Challengers Bengaluru",
+   "views": 3193102,
+   "duration_s": 187,
+   "kind": "interview",
+   "why": "Kohli on Patidar and Jitesh; supports champions lens.",
+   "moment": ""
+  },
+  {
+   "id": "esJKKejAK-g",
+   "title": "Exactly 6 months ago, our 18 year dream finally came true! | RCB | IPL 2025",
+   "channel": "Royal Challengers Bengaluru",
+   "views": 175792,
+   "duration_s": 144,
+   "kind": "source footage",
+   "why": "Official title recap.",
+   "moment": ""
+  },
+  {
+   "id": "KntOGN-KEx8",
+   "title": "RCB  Winning Moment in IPL Final 2025 Vs PBKS🔥 | Virat Kohli #rcbians #rcb #ipl2025 #ipl",
+   "channel": "Stadium Yatra",
+   "views": 871820,
+   "duration_s": 203,
+   "kind": "source footage",
+   "why": "Crowd-angle winning moment.",
+   "moment": ""
+  },
+  {
+   "id": "k5tiQaa2wV4",
+   "title": "Phil Salt Expresses His Emotions After RCB's IPL 2025 Win",
+   "channel": "Royal Challengers Bengaluru",
+   "views": 367394,
+   "duration_s": 44,
+   "kind": "short",
+   "why": "Salt case for champions XI.",
+   "moment": ""
+  },
+  {
+   "id": "WNRzxaQHv0E",
+   "title": "RCB ARE CHAMPIONS!😭 VIRAT KOHLI Wins IPL After 18 Years🏆 | RCB vs PBKS Final 2025",
+   "channel": "Pahul Walia",
+   "views": 956624,
+   "duration_s": 1132,
+   "kind": "style reference",
+   "why": "Fan-reaction creator format.",
+   "moment": ""
+  },
+  {
+   "id": "rDY3NDkSmsU",
+   "title": "RCB WINNING MOMENT 🏆🔥 VIRAT KOHLI CRYING | RCB CELEBRATION AFTER FINAL | IPL 2025 FINAL",
+   "channel": "Tanay",
+   "views": 679756,
+   "duration_s": 527,
+   "kind": "source footage",
+   "why": "Emotional b-roll.",
+   "moment": ""
+  },
+  {
+   "id": "iGJEGB5TmJE",
+   "title": "RCB vs GT, IPL 2026 Final: Dressing Room Chat ft. Head Coach Andy Flower and Virat Kohli",
+   "channel": "Royal Challengers Bengaluru",
+   "views": 1785613,
+   "duration_s": 316,
+   "kind": "interview",
+   "why": "2026 title dressing room.",
+   "moment": ""
+  },
+  {
+   "id": "kVVaElo466Q",
+   "title": "GT vs RCB: Dominant Royal Challengers Bengaluru claim back-to-back IPL titles",
+   "channel": "NewsBook",
+   "views": 470032,
+   "duration_s": 953,
+   "kind": "explainer",
+   "why": "2026 title explainer.",
+   "moment": ""
+  },
+  {
+   "id": "cw7HZVrXhvs",
+   "title": "RCB crowned IPL 2026 Champions | IPL Finals | RCB vs GT | @RJRaunac",
+   "channel": "RJ Raunac No-Po",
+   "views": 424757,
+   "duration_s": 287,
+   "kind": "style reference",
+   "why": "Creator reaction to 2026 title.",
+   "moment": ""
+  },
+  {
+   "id": "NSULs4KfKCw",
+   "title": "RCB VS GT FINAL : WE ARE CHAMPIONS AGAIN - VLOG 155",
+   "channel": "Snax Gaming",
+   "views": 750747,
+   "duration_s": 1669,
+   "kind": "style reference",
+   "why": "Fan vlog, 750K views.",
+   "moment": ""
+  },
+  {
+   "id": "Fl7RXiorm3A",
+   "title": "Patidar ne Peet Diya 😈 RCB Thrashed Gujarat to be in Final! 🥵 RCB vs GT Q1 Highlights 2026",
+   "channel": "Cric Point",
+   "views": 136220,
+   "duration_s": 816,
+   "kind": "source footage",
+   "why": "Patidar 93* in Qualifier 1.",
+   "moment": ""
+  },
+  {
+   "id": "VOeApNjlb8M",
+   "title": "Six Hitting Contest at RCB Unbox 2025 | Balls Land in Cubbon Park & MG Road | IPL 2025",
+   "channel": "Royal Challengers Bengaluru",
+   "views": 5245534,
+   "duration_s": 88,
+   "kind": "short",
+   "why": "Official RCB short style.",
+   "moment": ""
+  },
+  {
+   "id": "tDmEySLnlJI",
+   "title": "RCB Formed a Lethal Playing 11 Before the IPL 2027 Auction! RCB Team Management",
+   "channel": "Barun Kumar 17",
+   "views": 107513,
+   "duration_s": 606,
+   "kind": "news",
+   "why": "Dec 2026 retention context.",
+   "moment": ""
+  }
+ ],
+ "creator_refs": [
+  {
+   "name": "Aakash Chopra",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=cWupegbaaFQ",
+   "steal": "Frame the whole video as one question (\"Should Steyn be in?\") instead of a list."
+  },
+  {
+   "name": "Cricbuzz (Dinesh Karthik)",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=JL65lU_QQDY",
+   "steal": "Pinned \"What's your all-time XI?\" comment to seed replies; position-by-position build with one-line reasons."
+  },
+  {
+   "name": "Royal Challengers Bengaluru",
+   "platform": "Instagram / YouTube",
+   "url": "https://www.youtube.com/watch?v=WZPY3xVedQc",
+   "steal": "Player picks shot as a quick-fire reel; use the Kohli XI as source to react to."
+  },
+  {
+   "name": "Star Sports",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=lQ8y1gclFCo",
+   "steal": "Title phrased as a question with one named controversy (\"The Josh Hazlewood Question\")."
+  },
+  {
+   "name": "Hyphyvert Gamer",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=7FIgXlBfhfs",
+   "steal": "Simulate all-time XI vs rival XI in a cricket game for a part 2."
+  },
+  {
+   "name": "RG CRICNERD",
+   "platform": "YouTube Shorts",
+   "url": "https://www.youtube.com/watch?v=UNdLFG6zr4o",
+   "steal": "33-second all-time XI, names only, fast cut."
+  },
+  {
+   "name": "NewsBook (Shubhankar)",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=MFbvcp2KQXQ",
+   "steal": "Clean team-sheet graphic with slot-by-slot voiceover; 531K views on a squad video."
+  }
+ ],
+ "format_ideas": [
+  {
+   "format": "Tier list",
+   "how": "S/A/B/C/D tiers of 16 RCB names using Commons headshots; XI = top tiers under overseas cap."
+  },
+  {
+   "format": "Live draft",
+   "how": "Creator and a friend alternate picks from a pool of 30, 4-overseas cap enforced, audience votes winner."
+  },
+  {
+   "format": "Blind ranking",
+   "how": "Anonymised RCB stat lines; viewers guess before reveal (Patidar SR 164 surprise)."
+  },
+  {
+   "format": "One spot left",
+   "how": "Lock 10, leave slot 11 for comments; part 2 announces the most-voted name."
+  },
+  {
+   "format": "Legends vs Champions",
+   "how": "Two XIs, sim the match in Cricket 24 or ask viewers who wins."
+  },
+  {
+   "format": "Carousel companion",
+   "how": "Slide per position with 2-3 candidates and RCB stats; last slide blank XI template to screenshot and fill."
+  },
+  {
+   "format": "Series",
+   "how": "All-time XI for each IPL team; RCB first since it has the freshest \"trophy changes everything\" angle."
+  }
+ ],
+ "captions_and_cta": {
+  "captions": [
+   "Two trophies changed everything. Rate my all-time RCB XI out of 10 👇",
+   "Only 4 overseas allowed. Gayle, ABD, Hazlewood... who did I cut? 🔴",
+   "Kohli picked Steyn. DK picked Hazlewood. I picked... rate it 👇"
+  ],
+  "comment_bait": [
+   "One spot left: Steyn, Starc or Hazlewood?",
+   "DK or Jitesh behind the stumps?",
+   "Kohli or Patidar as captain of the all-time XI?"
+  ],
+  "hashtags": [
+   "#RCB",
+   "#RoyalChallengersBengaluru",
+   "#ViratKohli",
+   "#IPL",
+   "#IPL2027",
+   "#AllTimeXI",
+   "#ABdeVilliers",
+   "#ChrisGayle",
+   "#PlayBold",
+   "#EeSalaCupNamdu",
+   "#CricketReels",
+   "#IPLAuction",
+   "#RajatPatidar",
+   "#Hazlewood"
+  ]
+ },
+ "risks": [
+  {
+   "risk": "copyright: IPL/JioHotstar match footage",
+   "mitigation": "Use stills from Commons, stat graphics and short reaction clips; avoid long highlights from fan re-uploads."
+  },
+  {
+   "risk": "factual: stat snapshots differ (Wikipedia 27 May 2026 vs Cricinfo after final, e.g. Patidar 1,597 vs 1,612 runs)",
+   "mitigation": "Quote Cricinfo Statsguru numbers and say \"RCB stats to IPL 2026\"."
+  },
+  {
+   "risk": "backlash: Kohli fandom over dropping him as captain or batting him at 3",
+   "mitigation": "Keep Kohli in every XI; frame captaincy as a poll."
+  },
+  {
+   "risk": "factual: mixing RCB-only and career IPL stats",
+   "mitigation": "Label every card \"for RCB\"; Kumble's RCB economy is 6.57 (Statsguru); a top fan comment says 6.58, so do not copy fan numbers."
+  },
+  {
+   "risk": "backlash: fan wars with CSK/MI pages in comments",
+   "mitigation": "Do not bait other franchises; keep the reel about RCB choices."
+  },
+  {
+   "risk": "attribution: Kohli and DK XIs are from RCB and Cricbuzz videos",
+   "mitigation": "Credit on screen; no direct reuse of their footage beyond a screenshot."
+  }
+ ],
+ "sources": [
+  {
+   "title": "RCB most runs (IPL)",
+   "url": "https://stats.cricinfo.com/ci/engine/records/batting/most_runs_career.html?id=117;team=4340;type=trophy",
+   "publisher": "ESPNcricinfo Statsguru"
+  },
+  {
+   "title": "RCB most wickets (IPL)",
+   "url": "https://stats.cricinfo.com/ci/engine/records/bowling/most_wickets_career.html?id=117;team=4340;type=trophy",
+   "publisher": "ESPNcricinfo Statsguru"
+  },
+  {
+   "title": "List of Royal Challengers Bengaluru records",
+   "url": "https://en.wikipedia.org/wiki/List_of_Royal_Challengers_Bengaluru_records",
+   "publisher": "Wikipedia"
+  },
+  {
+   "title": "TATA IPL 2026 Final: RCB v GT match report",
+   "url": "https://www.iplt20.com/news/article/tata-ipl-2026-final-rcb-v-gt-match-report",
+   "publisher": "IPLT20"
+  },
+  {
+   "title": "Virat Kohli stars as RCB defend IPL title",
+   "url": "https://www.skysports.com/cricket/news/12123/13549602/virat-kohli-stars-as-royal-challengers-bengaluru-defend-ipl-title-with-five-wicket-victory-over-gujarat-titans",
+   "publisher": "Sky Sports"
+  },
+  {
+   "title": "RCB beat Gujarat Titans in IPL 2026 final",
+   "url": "https://www.cricket.com.au/news/4512147/royal-challengers-bengaluru-beat-gujarat-titans-ipl-2026-final-virat-kohli-75-runs-josh-hazlewood-tim-david-sooryavanshi-mvp",
+   "publisher": "cricket.com.au"
+  },
+  {
+   "title": "TATA IPL 2025 Final RCB vs PBKS match report",
+   "url": "https://www.iplt20.com/news/article/tata-ipl-2025-final-rcb-vs-pbks-match-report",
+   "publisher": "IPLT20"
+  },
+  {
+   "title": "RCB vs PBKS IPL 2025 final award winners",
+   "url": "https://www.sportskeeda.com/cricket/rcb-vs-pbks-ipl-2025-final-full-list-award-winners-player-match-scorecard-records",
+   "publisher": "Sportskeeda"
+  },
+  {
+   "title": "IPL 2026: Virat Kohli picks his all-time RCB XI",
+   "url": "https://www.crictracker.com/cricket-news/ipl-2026-virat-kohli-picks-his-all-time-royal-challengers-bengaluru-xi",
+   "publisher": "CricTracker"
+  },
+  {
+   "title": "Virat Kohli picks his all-time RCB playing XI",
+   "url": "https://sportsdigest.in/virat-kohli-picks-rcb-playing-xi-in-ipl/184835/amp/",
+   "publisher": "Sports Digest"
+  },
+  {
+   "title": "Virat Kohli picks all-time RCB XI with only one batter from IPL 2026 squad",
+   "url": "https://cricketaddictor.com/cricket-news/virat-kohli-picks-all-time-rcb-playing-xi-with-only-one-batter-from-ipl-2026-squad-416102",
+   "publisher": "Cricket Addictor"
+  },
+  {
+   "title": "Dinesh Karthik all-time RCB XI",
+   "url": "https://khelnow.com/cricket/dinesh-karthik-all-time-rcb-xi-ipl-202603",
+   "publisher": "Khel Now"
+  },
+  {
+   "title": "What does the Royal Challengers Bangalore all-time XI look like?",
+   "url": "https://www.espn.in/cricket/story/_/id/29202751/what-does-royal-challengers-bangalore-all-xi-look-like",
+   "publisher": "ESPN / ESPNcricinfo"
+  },
+  {
+   "title": "Pick your all-time Royal Challengers XI",
+   "url": "https://www.espncricinfo.com/story/pick-your-all-time-royal-challengers-xi-1223070",
+   "publisher": "ESPNcricinfo"
+  },
+  {
+   "title": "Aakash Chopra picks his all-time RCB XI",
+   "url": "https://cricketaddictor.com/cricket/aakash-chopra-all-time-rcb-xi",
+   "publisher": "Cricket Addictor"
+  },
+  {
+   "title": "AB de Villiers names two former RCB captains in his all-time IPL XI",
+   "url": "https://sportskeeda.com/cricket/news-ab-de-villiers-names-two-former-rcb-captains-all-time-ipl-xi-amid-wcl-2025",
+   "publisher": "Sportskeeda"
+  },
+  {
+   "title": "Chahal leads as Steyn reveals RCB's top five all-time bowlers",
+   "url": "https://ianslive.in/chahal-leads-as-steyn-reveals-rcbs-top-five-all-time-bowlers--20260410141250",
+   "publisher": "IANS"
+  },
+  {
+   "title": "RCB's top five batters in IPL 2026",
+   "url": "https://royalchallengers.com/rcb-cricket-news/news/from-virat-kohli-to-tim-david-rcbs-top-five-batters-in-ipl-2026",
+   "publisher": "Royal Challengers Bengaluru"
+  },
+  {
+   "title": "RCB's top five bowlers in IPL 2026",
+   "url": "https://royalchallengers.com/rcb-cricket-news/news/from-bhuvneshwar-kumar-to-josh-hazlewood-rcbs-top-five-bowlers-in-ipl-2026",
+   "publisher": "Royal Challengers Bengaluru"
+  },
+  {
+   "title": "Numbers that defined IPL 2025",
+   "url": "https://www.outlookindia.com/sports/cricket/rcb-maiden-win-high-run-rates-sai-sudharsan-run-scoring-numbers-that-defined-ipl-2025",
+   "publisher": "Outlook India"
+  },
+  {
+   "title": "IPL Impact Player rule: will BCCI continue it for 2027?",
+   "url": "https://www.outlookindia.com/sports/cricket/ipl-impact-player-rule-continue-2027-season-indian-premier-league",
+   "publisher": "Outlook India"
+  },
+  {
+   "title": "IPL 2016: Kohli bags Orange Cap",
+   "url": "https://www.cricketcountry.com/news/ipl-2016-virat-kohli-bags-orange-cap-after-record-breaking-season-for-royal-challengers-bangalore-452953/amp",
+   "publisher": "Cricket Country"
+  },
+  {
+   "title": "Gayle retains Orange Cap (2012)",
+   "url": "https://www.cricket.com.au/news/3283667",
+   "publisher": "cricket.com.au"
+  },
+  {
+   "title": "Wanindu Hasaranga IPL career",
+   "url": "https://www.mykhel.com/cricket/players/wanindu-hasaranga-ipl-p8261/",
+   "publisher": "myKhel"
+  }
+ ],
+ "gaps": "ESPNcricinfo article pages returned 403, so the 2020 XI was read via the ESPN.in mirror; the ESPNcricinfo readers' vote result was not found. No RCB-only all-time XI from AB de Villiers or a Wisden all-time RCB XI could be found; ABD's IPL-wide XI is used instead. Livingstone and Dilshan bowling, and Livingstone's RCB batting line, fall outside the Statsguru top-50 tables (Livingstone under 162 runs for RCB); exact figures not pulled. Hasaranga is missing from the Cricinfo team-filtered wicket table; his 35 wkts in 26 matches comes from search results (myKhel/Sportskeeda), not Statsguru. Phil Salt's 2026 season (6 matches, ~202 runs, derived from 605 career minus 2025) and the reason for his limited 2026 games were not verified. Kohli 2025 total: 657 (Outlook) vs 614 in 14 innings (pre-final mid-season figure); used 657. Kohli final score: Sky Sports text says 75*, its scorecard box says 65* off 40; IPLT20 and others say 75* off 42. Reddit JSON was blocked; no Reddit or X quotes. Instagram comments on the RCB Kohli XI reel were not reachable. Wikimedia rate-limited several image checks; only URLs that returned 200/206 are listed. No free-licence photos of Patidar, Harshal, Krunal, Bhuvneshwar or Zaheer were found."
+}

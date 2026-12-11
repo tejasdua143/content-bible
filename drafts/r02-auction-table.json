@@ -1,0 +1,165 @@
+{
+ "id": "r02-auction-table",
+ "working_title": "The ₹23.5 crore bid RCB lost on purpose",
+ "lens": "The ₹23.5 crore bid they lost",
+ "why_this_lens": "One player, two prices, one year apart gives a clean setup and payoff in under a minute. It explains the whole spread-the-money plan through a single bid, and leaves trophies and Kohli to the sibling reels.",
+ "length_sec": 56,
+ "word_count": 149,
+ "hooks": [
+  {
+   "type": "stat",
+   "vo": "RCB lost him at ₹23.5 crore. Then bought him for 7.",
+   "visual": "Creator holds a printed red auction paddle reading 23.5, flips it to reveal 7 on the back. Venkatesh Iyer Commons photo (Venkatesh_Iyer.png) pops in beside the paddle.",
+   "text_overlay": "₹23.5 CR → ₹7 CR",
+   "bridge": "",
+   "why": "Same player, two prices a year apart. The gap begs an explanation."
+  },
+  {
+   "type": "question",
+   "vo": "Why did RCB put the paddle down at ₹23.5 crore?",
+   "visual": "AI still: dark auction hall, single red paddle marked ₹23.5 CR lowering onto a table.",
+   "text_overlay": "Why stop at ₹23.5 cr?",
+   "bridge": "",
+   "why": "Fans asked this exact question in 2024 (bible questions_people_ask). The body answers it in 50 seconds."
+  },
+  {
+   "type": "contrarian",
+   "vo": "RCB's best 2024 auction move was a bid they lost.",
+   "visual": "Creator to camera, red RCB backdrop, auction gavel SFX on 'lost'.",
+   "text_overlay": "Their best bid? A loss.",
+   "bridge": "",
+   "why": "Flips the usual auction story, where winners are the teams that buy the big name."
+  },
+  {
+   "type": "story",
+   "vo": "November 2024. RCB are at ₹23.5 crore for one batter.",
+   "visual": "Auction-day b-roll still of the RCB table in Jeddah (image search: RCB auction table Jeddah 2024 Mo Bobat Andy Flower), ticking clock SFX.",
+   "text_overlay": "Jeddah. ₹23.5 cr. One player.",
+   "bridge": "Jeddah mega auction. RCB have ₹83 crore, and the batter is Venkatesh Iyer.",
+   "why": "Drops the viewer mid-bidding war with a live number on the clock."
+  },
+  {
+   "type": "visual",
+   "vo": "Watch RCB put this paddle down.",
+   "visual": "Close-up: creator raises a paddle reading ₹23.5 CR, holds a beat, then drops it flat on the desk. Gavel hit.",
+   "text_overlay": "₹23.5 cr. Paddle down.",
+   "bridge": "",
+   "why": "A physical action in frame 1 and a clear promise: you will see what happened next."
+  },
+  {
+   "type": "callout",
+   "vo": "If you think the biggest bid wins auctions, watch this.",
+   "visual": "Creator points at camera, then at an on-screen paddle graphic reading ₹23.5 CR.",
+   "text_overlay": "Biggest bid wins?",
+   "bridge": "",
+   "why": "Calls out every fan who rated teams by star signings on auction day."
+  }
+ ],
+ "recommended_hook": 0,
+ "body": [
+  {
+   "t": "3-11s",
+   "vo": "Jeddah mega auction, November 2024. RCB walk in with ₹83 crore. Venkatesh Iyer comes up. They bid all the way to 23.5.",
+   "visual": "Bold Diaries EP 1 b-roll (YouTube sp_1FyLQ_TE) of the RCB planning room, cut to Venkatesh Iyer Commons photo (Venkatesh_Iyer.png) with a paddle counter ticking up to ₹23.5 CR.",
+   "text_overlay": "Purse: ₹83 cr"
+  },
+  {
+   "t": "11-18s",
+   "vo": "Then they stop. KKR take him at 23.75. Robin Uthappa said he \"genuinely\" did not understand RCB's day.",
+   "visual": "Paddle counter freezes, KKR wins at ₹23.75 CR. Quote card: \"I genuinely do not understand...\" Robin Uthappa, Day 1, Nov 2024.",
+   "text_overlay": "KKR: ₹23.75 cr"
+  },
+  {
+   "t": "18-30s",
+   "vo": "Director of cricket Mo Bobat had a rule. Don't overspend on any one player. So RCB split that money. Phil Salt to open at 11.5. Josh Hazlewood at 12.5. Bhuvi at 10.75.",
+   "visual": "Mo Bobat clip from 'Mo Bobat explains RCB's auction strategy' (YouTube P8K_QJKF6ps), then three cards slam in: 2_02_Phil_Salt.jpg, 5_03_Josh_Hazlewood.jpg, Bhuvneshwar Kumar cropped Commons photo, each with its price paddle.",
+   "text_overlay": "Salt 11.5 · Hazlewood 12.5 · Bhuvi 10.75"
+  },
+  {
+   "t": "30-35s",
+   "vo": "ESPNcricinfo's Abhinav Mukund says with Iyer, RCB likely couldn't have bought those three.",
+   "visual": "ESPNcricinfo article screenshot with the 'likely would not have been able to acquire' line highlighted.",
+   "text_overlay": "No Iyer = Salt + Hazlewood + Bhuvi"
+  },
+  {
+   "t": "35-43s",
+   "vo": "Hazlewood took 22 wickets in the 2025 title run. Bhuvi took 28 when RCB defended the title in 2026. Kohli's runs mattered too.",
+   "visual": "Wicket counters over Josh_Hazlewood_bowling.jpg (22) and Bhuvi photo (28), two gold trophy icons 2025 and 2026. Brief Kohli Commons photo (Virat_Kohli_IPL.jpg).",
+   "text_overlay": "22 wkts (2025) · 28 wkts (2026)"
+  },
+  {
+   "t": "43-52s",
+   "vo": "December 2025, mini auction. Same player. RCB buy Venkatesh Iyer for ₹7 crore. That's 16.5 crore under their own old bid.",
+   "visual": "Sports Yaari reaction clip title card 'VENKATESH IYER TO RCB - 7CR' (YouTube 5rCzbzaBIJ8) as a 1s flash, then the AI paddle still: ₹23.5 CR crossed out, ₹7 CR glowing gold.",
+   "text_overlay": "Same man. ₹16.5 cr cheaper."
+  },
+  {
+   "t": "52-56s",
+   "vo": "Which player should your team have walked away from?",
+   "visual": "Creator to camera holding the 7 paddle.",
+   "text_overlay": "Name the walk-away 👇"
+  }
+ ],
+ "full_vo": "RCB lost him at ₹23.5 crore. Then bought him for 7. Jeddah mega auction, November 2024. RCB walk in with ₹83 crore. Venkatesh Iyer comes up. They bid all the way to 23.5. Then they stop. KKR take him at 23.75. Robin Uthappa said he \"genuinely\" did not understand RCB's day. Director of cricket Mo Bobat had a rule. Don't overspend on any one player. So RCB split that money. Phil Salt to open at 11.5. Josh Hazlewood at 12.5. Bhuvi at 10.75. ESPNcricinfo's Abhinav Mukund says with Iyer, RCB likely couldn't have bought those three. Hazlewood took 22 wickets in the 2025 title run. Bhuvi took 28 when RCB defended the title in 2026. Kohli's runs mattered too. December 2025, mini auction. Same player. RCB buy Venkatesh Iyer for ₹7 crore. That's 16.5 crore under their own old bid. Which player should your team have walked away from?",
+ "cta": "Which player should your team have walked away from?",
+ "caption": "Nov 2024: RCB stop bidding for Venkatesh Iyer at ₹23.5 cr. KKR pay ₹23.75 cr. Dec 2025: RCB buy him for ₹7 cr. In between, that money went on Salt, Hazlewood and Bhuvi, and RCB won the IPL twice. Which bid should your team have dropped? #RCB #IPLAuction #IPL2027 #VenkateshIyer #MoBobat #CricketExplained",
+ "fact_check": [
+  {
+   "claim": "RCB entered the Jeddah mega auction (24-25 Nov 2024) with ₹83 crore",
+   "source_url": "https://en.wikipedia.org/wiki/2025_Royal_Challengers_Bengaluru_season",
+   "confidence": "solid"
+  },
+  {
+   "claim": "RCB dropped out at ₹23.5 cr for Venkatesh Iyer; KKR paid ₹23.75 cr",
+   "source_url": "https://www.mykhel.com/cricket/ipl-2026-auction-from-23-75-cr-to-7-cr-venkatesh-iyer-sold-to-rcb-gets-70-per-cent-pay-cut-402115.html",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Uthappa after Day 1: \"I genuinely do not understand how you have the second-biggest purse...\"",
+   "source_url": "https://cricxtasy.com/indian-premier-league-ipl/rcb-let-their-fans-down-robin-uthappa-after-day-1-of-ipl-2025-auction",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Bobat: \"We actually didn't want to overspend on any one individual\"",
+   "source_url": "https://global.espn.com/cricket/story/_/id/43051450/winning-ipl-our-target-way-play-our-obsession",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Salt ₹11.5 cr, Hazlewood ₹12.5 cr, Bhuvneshwar ₹10.75 cr",
+   "source_url": "https://www.mykhel.com/cricket/rcb-ipl-2025-squad-royal-challengers-bengaluru-players-list-auction-buys-with-price-purse-322563.html",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Mukund: RCB \"likely would not have been able to acquire Salt, Bhuvneshwar Kumar and Josh Hazlewood had they secured Iyer\"",
+   "source_url": "https://africa.espn.com/cricket/story/_/id/48982422/did-csk-lose-year-ipl-auction-table",
+   "confidence": "reported"
+  },
+  {
+   "claim": "Hazlewood 22 wickets in IPL 2025; RCB won 2025 final",
+   "source_url": "https://en.wikipedia.org/wiki/2025_Royal_Challengers_Bengaluru_season",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Bhuvneshwar 28 wickets in IPL 2026",
+   "source_url": "https://www.crictracker.com/cricket-news/enjoy-responsibility-contributing-well-bhuvneshwar-kumar-28-wickets-ipl-2026-rcb/?amp=1",
+   "confidence": "solid"
+  },
+  {
+   "claim": "RCB defended the title in 2026 (beat GT in final)",
+   "source_url": "https://www.cricket.com.au/news/4512147/royal-challengers-bengaluru-beat-gujarat-titans-ipl-2026-final-virat-kohli-75-runs-josh-hazlewood-tim-david-sooryavanshi-mvp",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Dec 2025 mini auction: RCB bought Venkatesh Iyer for ₹7 cr (₹16.5 cr below their 2024 bid)",
+   "source_url": "https://www.indiatvnews.com/sports/cricket/royal-challengers-bengalurus-full-squad-after-ipl-2026-auction-check-defending-champions-complete-team-2025-12-16-1021999",
+   "confidence": "solid"
+  }
+ ],
+ "shoot_notes": [
+  "Post before the 16 Dec 2026 Goa auction (5 days out). After it, add a one-line update or turn it into Part 2 grading RCB's Goa buys.",
+  "Print one double-sided paddle: 23.5 on the front, 7 on the back. Shoot hook and end card with it.",
+  "Say the ESPNcricinfo line with 'likely'. It is Mukund's judgement, not a fact. Keep 'Kohli's runs mattered too' in: the bible says the auction built the base, not the whole title.",
+  "Use RCB's own YouTube uploads (sp_1FyLQ_TE, P8K_QJKF6ps) and Commons stills. Keep any Star Sports auction footage to 1-2 seconds, or skip it.",
+  "No 4 June 2025 celebration or parade footage as b-roll (11 people died in the crush). Use dressing-room or match stills for trophy beats."
+ ]
+}

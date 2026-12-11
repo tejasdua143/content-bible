@@ -1,0 +1,2066 @@
+{
+ "id": "i19-ahead-app",
+ "tab": "Infotainment",
+ "title": "This is the coolest app to track your workouts - talk about Ahead",
+ "one_liner": "Ahead is a 2026 Argentine indie gym app that stops being a logbook and starts being a coach: it reads your last session, tells you what to lift today, and ranks you in leagues from your real strength.",
+ "premise_check": {
+  "verdict": "partly holds",
+  "note": "There IS a 2026 workout tracker called Ahead: 'Ahead Training: AI Gym Coach' (App Store id 6753819031) by solo developer Agustin Sandoval, launched 13 Jan 2026, v1.10.0 on 17 Oct 2026. It is real, actively shipped (22 versions in 10 months) and visibly well designed. But 'the coolest app' is not backed by any public buzz: it has 3 ratings on the US App Store and 18 in Argentina, no Product Hunt launch, no YouTube reviews, nothing on X that search could surface, and its Google Play page now returns 404. Candidates checked: (1) Ahead Training: AI Gym Coach, the workout tracker, best match. (2) Ahead: Emotional Intelligence / Emotions Coach by ahead Solutions GmbH (ahead-app.com), 22,522 US ratings, 2024 Apple Design Award finalist, still an emotions app with no pivot to fitness. (3) gymAhead by Kwame Ofori (June 2026, 0 ratings), an AI workout generator. (4) Ahead Fitness, the app of a Nigerian gym chain (23 ratings). (5) MilesAhead: Step Challenges (Dec 2026, 2 ratings). Build the reel around Ahead Training, frame it as a discovery ('an app almost nobody has found yet') rather than a famous app, and confirm with the creator that this is the app they saw. Its US pricing on the listing ($9.99/month, $34.99/year) conflicts with a search snippet that showed $24.99/$59.99/$199.99, so price must be checked on the creator's own phone in India before quoting."
+ },
+ "backstory": "Ahead Training is a gym app from Argentina that launched on the App Store on 13 January 2026. The developer account belongs to one person, Agustin Sandoval, and the founder's own name shows up in the store screenshots: the home screen greets '¡Hola, Agustín!'. The app's website, aheadtraining.app, is written in Argentine Spanish ('Reclamá tu semana gratis') and pitches it as a 24/7 coach for 'the price of two coffees a month'. The app ships in English, Spanish, Portuguese and French, and its biggest pocket of users is Argentina, where it has 18 ratings at 5.0 against 3 in the US.\n\nThe pitch is simple and it is the reason a designer would notice it. Most gym trackers (Strong, Hevy) are logbooks: you enter sets and reps and they draw charts. Ahead says the logbook is the boring half. After every session it writes a short analysis: what improved, where volume dropped, what to change next time. Every Monday it sends a weekly report and every month it flags muscle groups you have been skipping. The store description ends with the line 'Other apps plan your workout. Ahead is the app that tells you if you are actually improving.'\n\nThe design is where it earns the 'coolest' tag. The UI is near-black with one electric blue accent and soft glowing gradients on the AI coach card. The workout screen is a horizontal card carousel of exercises, each with a looping form video and a bold yellow cue ('Empujar con codos a 45 grados', push with elbows at 45 degrees), and under it the set row shows last time's numbers next to today's suggested weight in green pill buttons. The progress tab has a body map that lights up the muscles you trained (39 percent of stimulus went to triceps in the demo), and a GitHub-style consistency grid (36 percent adherence, 7 weeks in a row). Since October 2026 there is a community tab with leagues: 15 tiers from the bottom up to 'Ahead Masters', ranked by strength relative to bodyweight and sex, not by how often you open the app. Level-up screens, shareable workout stories and 'Oro III' style badges make every PR feel like a game rank-up.\n\nThe changelog shows how fast one developer is shipping. AI routine generation arrived in April (v1.5.0), the chat coach on 23 April (v1.5.3), Live Activities so your set and rest timer sit on the lock screen in May (v1.5.6 and v1.6.0), drag-and-drop exercise reordering and Apple Watch reliability fixes in August (v1.7.0), Ahead Level ranks and a 12-week strength projection on 6 August (v1.8.0), shareable stories on 28 August, the community and leagues on 1 October (v1.9.0), and mid-workout exercise swaps on 17 October (v1.10.0). That is 22 releases in about ten months. The listing says it runs on iPhone, Apple Watch (watchOS 10.6+), Apple silicon Macs and Vision Pro. An Argentine user in May still asked for Apple Watch integration, so the Watch side appears to have matured later.\n\nPricing on the US listing is Ahead Plus at $9.99 a month, $14.99 a quarter or $34.99 a year with a 7-day trial on the annual plan. A different search snapshot showed $24.99, $59.99 and $199.99, and AppGoblin's Android record mentions $7.99 a month, so prices vary by storefront and over time. The Android app (com.agusandoval.ahead) went live on 6 April 2026, but its Play Store page now returns 404.\n\nThe name causes confusion. The famous 'Ahead' is a Berlin-based emotions coach by ahead Solutions GmbH, with 22,522 US ratings, which was a Social Impact finalist at the 2024 Apple Design Awards. The winner in that same category was Gentler Streak, a fitness tracker. So the best-known 'Ahead' lost an Apple design prize to a workout app, and two years later a different 'Ahead' became a workout app. The giants Ahead is up against are Hevy (4.92 from 108,012 ratings), Strong (4.86 from 108,581), Fitbod (4.81 from 292,084), Ladder (4.95 from 233,202), Bevel (4.85 from 18,773) and Gentler Streak (4.71 from 8,940). Apple's own Fitness app sits at 2.86. Ahead is the unknown against these giants, which is the honest and more interesting story.",
+ "key_facts": [
+  {
+   "fact": "'Ahead Training: AI Gym Coach' (App Store id 6753819031) is published by Agustin Sandoval; first release 13 Jan 2026, Health & Fitness category.",
+   "source": "iTunes Lookup API",
+   "url": "https://itunes.apple.com/lookup?id=6753819031&country=us",
+   "date": "2026-01"
+  },
+  {
+   "fact": "Current version is 1.10.0, released 17 Oct 2026: swap exercises mid-workout, 'Previous' history view, coach changes previewed before applying.",
+   "source": "Apple App Store",
+   "url": "https://apps.apple.com/us/app/ahead-training-ai-gym-coach/id6753819031",
+   "date": "2026-10"
+  },
+  {
+   "fact": "US App Store rating is 5.0 from just 3 ratings; Argentina storefront shows 5.0 from 18 ratings under the title 'Ahead Training: Gym y Rutinas'.",
+   "source": "iTunes Lookup API",
+   "url": "https://itunes.apple.com/lookup?id=6753819031&country=ar",
+   "date": "2026-12"
+  },
+  {
+   "fact": "US in-app purchases: Monthly Plus $9.99, Ahead Plus Quarterly $14.99, Ahead Plus Yearly $34.99; annual plan has a 7-day free trial.",
+   "source": "Apple App Store",
+   "url": "https://apps.apple.com/us/app/ahead-training-ai-gym-coach/id6753819031",
+   "date": "2026-12"
+  },
+  {
+   "fact": "A search-engine snapshot of the same listing showed Monthly Plus $24.99, Quarterly $59.99, Yearly $199.99. Conflicts with the live US page; price likely varies by storefront or changed.",
+   "source": "Apple App Store (search snippet)",
+   "url": "https://apps.apple.com/app/id6753819031",
+   "date": "2026"
+  },
+  {
+   "fact": "After every session the app writes an analysis of what improved, where volume dropped and what to adjust; weekly reports every Monday and monthly pattern reports flag lagging or overtrained muscle groups.",
+   "source": "Apple App Store description",
+   "url": "https://apps.apple.com/us/app/ahead-training-ai-gym-coach/id6753819031",
+   "date": "2026"
+  },
+  {
+   "fact": "AI coach chat that knows your full logged history arrived in v1.5.3 (23 Apr 2026); AI routine generation in v1.5.0 (3 Apr 2026).",
+   "source": "Apple App Store version history",
+   "url": "https://apps.apple.com/us/app/ahead-training-ai-gym-coach/id6753819031",
+   "date": "2026-04"
+  },
+  {
+   "fact": "Live Activities (lock screen workout tracking) shipped in v1.5.6 (1 May) and v1.6.0 (24 May 2026).",
+   "source": "Apple App Store version history",
+   "url": "https://apps.apple.com/us/app/ahead-training-ai-gym-coach/id6753819031",
+   "date": "2026-05"
+  },
+  {
+   "fact": "'Ahead Level' ranks, training reminders and a 12-week projection arrived in v1.8.0 (6 Aug 2026); community tab, rankings and leagues in v1.9.0 (1 Oct 2026).",
+   "source": "Apple App Store version history",
+   "url": "https://apps.apple.com/us/app/ahead-training-ai-gym-coach/id6753819031",
+   "date": "2026-10"
+  },
+  {
+   "fact": "Leagues are based on strength relative to bodyweight; App Store screenshot copy: 'Your rank comes from what you lift, not from opening the app. 15 leagues, all the way to Ahead Masters.'",
+   "source": "Apple App Store screenshots",
+   "url": "https://apps.apple.com/us/app/ahead-training-ai-gym-coach/id6753819031",
+   "date": "2026"
+  },
+  {
+   "fact": "Listing supports iPhone (iOS 16.4+), Apple Watch (watchOS 10.6+), Apple silicon Mac and Vision Pro; languages English, French, Portuguese, Spanish.",
+   "source": "Apple App Store",
+   "url": "https://apps.apple.com/us/app/ahead-training-ai-gym-coach/id6753819031",
+   "date": "2026"
+  },
+  {
+   "fact": "Website aheadtraining.app is Spanish-first, offers a free first week and positions Ahead Plus as a 24/7 coach for about the price of two coffees a month; features weekly plan, muscle map, technique video classes and auto-adjusted weights.",
+   "source": "aheadtraining.app",
+   "url": "https://aheadtraining.app",
+   "date": "2026"
+  },
+  {
+   "fact": "Android version 'AHead: Gym Workout & AI Coach' (com.agusandoval.ahead) first released 6 Apr 2026; its Google Play page returned 404 on 10 Dec 2026.",
+   "source": "AppGoblin",
+   "url": "https://appgoblin.info/apps/com.agusandoval.ahead",
+   "date": "2026-04"
+  },
+  {
+   "fact": "The other, older 'Ahead' (ahead Solutions GmbH, ahead-app.com) is an emotions coach launched 30 Nov 2021 with 22,522 US ratings averaging 4.73; it calls itself 'The Duolingo for your emotional intelligence' and shows no move into fitness.",
+   "source": "iTunes Search API / ahead-app.com",
+   "url": "https://ahead-app.com",
+   "date": "2026-12"
+  },
+  {
+   "fact": "Ahead: Emotions Coach was a 2024 Apple Design Award finalist in Social Impact; the winner was Gentler Streak Fitness Tracker, praised for 'individual progression rather than comparison against others'.",
+   "source": "Apple Newsroom",
+   "url": "https://www.apple.com/in/newsroom/2024/06/apple-announces-winners-of-the-2024-apple-design-awards/",
+   "date": "2024-06"
+  },
+  {
+   "fact": "Hevy: 4.92 from 108,012 US ratings; Strong: 4.86 from 108,581; Fitbod: 4.81 from 292,084; LADDER: 4.95 from 233,202; Bevel: 4.85 from 18,773; Gentler Streak: 4.71 from 8,940; Apple Fitness app: 2.86 from 11,788.",
+   "source": "iTunes Search API",
+   "url": "https://itunes.apple.com/search?term=hevy&entity=software&country=us",
+   "date": "2026-12"
+  },
+  {
+   "fact": "Hevy Pro is $2.99/month or $23.99/year; Strong Pro is $4.99/month or $29.99/year (per Hevy's own comparison page, so promotional framing).",
+   "source": "Hevy",
+   "url": "https://www.hevyapp.com/compare/strong/",
+   "date": "2026"
+  },
+  {
+   "fact": "Fitbod is cited at $15.99/month or $95.99/year; some reviews cite $79.99/year.",
+   "source": "SensAI blog",
+   "url": "https://www.sensai.fit/blog/fitness-app-pricing-free-tier-comparison",
+   "date": "2026"
+  },
+  {
+   "fact": "Bevel Pro is $99.99/year or $14.99/month; most Bevel features became free in Dec 2025, with AI 'Bevel Intelligence' kept paid.",
+   "source": "Bevel Help Center",
+   "url": "https://help.bevel.health/en/articles/11583937",
+   "date": "2026"
+  },
+  {
+   "fact": "Apple added 'Workout Buddy', an Apple Intelligence voice coach in the Apple Watch Workout app, with watchOS 26 (announced June 2025).",
+   "source": "MacRumors",
+   "url": "https://www.macrumors.com/2025/06/09/ai-powered-workout-buddy-coming-to-apple-watch/",
+   "date": "2025-06"
+  },
+  {
+   "fact": "gymAhead (Kwame Ofori, released 2 Jun 2026, 0 ratings) is a different AI workout generator sold by 'workout generations'; not the same app.",
+   "source": "iTunes Lookup API",
+   "url": "https://itunes.apple.com/lookup?id=6759555258&country=us",
+   "date": "2026-06"
+  },
+  {
+   "fact": "Ahead Fitness (Ahead Fitness Limited, aheadfitness.ng) is a Nigerian gym chain's class-booking app, 4.48 from 23 ratings; not a general workout tracker.",
+   "source": "iTunes Lookup API",
+   "url": "https://itunes.apple.com/lookup?id=6749767378&country=us",
+   "date": "2026-10"
+  }
+ ],
+ "numbers": [
+  {
+   "value": "3",
+   "label": "US App Store ratings for Ahead Training (5.0 average)",
+   "context": "Hevy has 108,012. Ahead is a pre-discovery app, which is your hook.",
+   "url": "https://itunes.apple.com/lookup?id=6753819031&country=us"
+  },
+  {
+   "value": "18",
+   "label": "Argentina App Store ratings (5.0)",
+   "context": "Six times its US count: this is an Argentine product finding its home market first",
+   "url": "https://itunes.apple.com/lookup?id=6753819031&country=ar"
+  },
+  {
+   "value": "22",
+   "label": "releases between 13 Jan and 17 Oct 2026",
+   "context": "Roughly one update every 13 days from a single named developer",
+   "url": "https://apps.apple.com/us/app/ahead-training-ai-gym-coach/id6753819031"
+  },
+  {
+   "value": "$34.99/yr",
+   "label": "Ahead Plus yearly, US storefront",
+   "context": "Hevy Pro $23.99, Strong $29.99, Fitbod $95.99, Bevel Pro $99.99. Ahead sits near the cheap loggers while selling AI coaching. Another snapshot showed $199.99, so verify.",
+   "url": "https://apps.apple.com/us/app/ahead-training-ai-gym-coach/id6753819031"
+  },
+  {
+   "value": "15",
+   "label": "leagues in Ahead's ranking ladder, up to 'Ahead Masters'",
+   "context": "Ranked by strength relative to bodyweight, not streaks or app opens",
+   "url": "https://apps.apple.com/us/app/ahead-training-ai-gym-coach/id6753819031"
+  },
+  {
+   "value": "39%",
+   "label": "share of stimulus going to triceps in the demo muscle map",
+   "context": "Shows the app tells you which muscle you over-train, not just what you lifted",
+   "url": "https://apps.apple.com/us/app/ahead-training-ai-gym-coach/id6753819031"
+  },
+  {
+   "value": "36% / 7 weeks",
+   "label": "consistency score and streak in the demo progress screen",
+   "context": "GitHub-style grid of trained vs planned days",
+   "url": "https://apps.apple.com/us/app/ahead-training-ai-gym-coach/id6753819031"
+  },
+  {
+   "value": "22,522",
+   "label": "US ratings for the OTHER Ahead (emotions coach)",
+   "context": "Why googling 'Ahead app' shows the wrong app",
+   "url": "https://itunes.apple.com/search?term=ahead&entity=software&country=us"
+  },
+  {
+   "value": "292,084",
+   "label": "US ratings for Fitbod, the biggest AI-workout incumbent",
+   "context": "Ahead is attacking Fitbod's 'AI plans your workout' turf at about a third of the price",
+   "url": "https://itunes.apple.com/lookup?id=1041517543&country=us"
+  },
+  {
+   "value": "2.86",
+   "label": "US App Store rating of Apple's own Fitness app (11,788 ratings)",
+   "context": "The default app is the lowest rated in the whole category",
+   "url": "https://itunes.apple.com/lookup?id=1208224953&country=us"
+  },
+  {
+   "value": "120.7 MB",
+   "label": "Ahead Training app size",
+   "context": "Hevy and Strong users often praise lightweight speed; Ahead bundles form videos",
+   "url": "https://apps.apple.com/us/app/ahead-training-ai-gym-coach/id6753819031"
+  }
+ ],
+ "timeline": [
+  {
+   "date": "2021-11-30",
+   "event": "The original 'Ahead' (emotions coach by ahead Solutions GmbH) launches on the App Store."
+  },
+  {
+   "date": "2024-05-28",
+   "event": "Ahead: Emotions Coach named an Apple Design Award finalist (Social Impact), alongside Gentler Streak."
+  },
+  {
+   "date": "2024-06",
+   "event": "Gentler Streak, a fitness tracker, wins the Social Impact ADA; Ahead does not."
+  },
+  {
+   "date": "2025-06-09",
+   "event": "Apple announces Workout Buddy for watchOS 26, putting an AI coach inside the default Workout app."
+  },
+  {
+   "date": "2025-12",
+   "event": "Bevel makes most features free, keeping only AI 'Bevel Intelligence' paid."
+  },
+  {
+   "date": "2026-01-13",
+   "event": "Ahead Training v1.0.0 launches on iOS."
+  },
+  {
+   "date": "2026-03-23",
+   "event": "v1.4.0 introduces the paid 'Plus' tier and premium routine generation."
+  },
+  {
+   "date": "2026-04-06",
+   "event": "Android version (com.agusandoval.ahead) first released, per AppGoblin."
+  },
+  {
+   "date": "2026-04-23",
+   "event": "v1.5.3 adds the AI coach chat and muscle balance analytics."
+  },
+  {
+   "date": "2026-05-24",
+   "event": "v1.6.0 ships Live Activities, offline support and the activity heatmap."
+  },
+  {
+   "date": "2026-08-06",
+   "event": "v1.8.0 adds Ahead Level ranks and a 12-week projection."
+  },
+  {
+   "date": "2026-08-28",
+   "event": "v1.8.1 adds shareable workout stories and a level-up screen."
+  },
+  {
+   "date": "2026-10-01",
+   "event": "v1.9.0 adds the Community tab, rankings and leagues."
+  },
+  {
+   "date": "2026-10-17",
+   "event": "v1.10.0 adds mid-workout exercise swaps and coach change previews."
+  },
+  {
+   "date": "2026-12-10",
+   "event": "Google Play page for the Android build returns 404; iOS app still live."
+  }
+ ],
+ "people": [
+  {
+   "name": "Agustin Sandoval",
+   "role": "Developer and publisher of Ahead Training; appears as 'Agustín' in the app's own screenshots",
+   "why_matters": "A solo-named Argentine maker shipping every two weeks is the human story. No interviews or press found, so reach out on the app's contact email (contact@aheadtraining.app) before claiming anything about him."
+  },
+  {
+   "name": "ahead Solutions GmbH",
+   "role": "Maker of the older Ahead: Emotions Coach",
+   "why_matters": "Source of the name confusion; their ADA 2024 finalist run makes a fun side note."
+  },
+  {
+   "name": "Gentler Stories (Gentler Streak)",
+   "role": "Croatian studio behind Gentler Streak, ADA 2024 Social Impact winner",
+   "why_matters": "The design benchmark for a 'kind' fitness app; opposite philosophy to Ahead's leagues and rankings."
+  },
+  {
+   "name": "Hevy Studios",
+   "role": "Maker of Hevy, the social workout logger",
+   "why_matters": "The default answer to 'best gym tracker' in comments; Ahead must be framed against it."
+  },
+  {
+   "name": "Bevel (Starlight Tech)",
+   "role": "Apple Watch health/strain/strength app",
+   "why_matters": "Shows the playbook of a small, design-led team winning by free tier plus AI upsell."
+  },
+  {
+   "name": "Fitbod Inc.",
+   "role": "AI workout planner incumbent",
+   "why_matters": "Closest feature match to Ahead's AI routine generation, at about $96 a year."
+  }
+ ],
+ "audience_talk": {
+  "summary": "Nobody is talking about Ahead Training in public yet: four App Store reviews, all Spanish, all five stars, praising the per-exercise videos, the 'trainer is with you' feeling and Live Activities, and one asking for Apple Watch. So the real audience voice comes from the category. In gym-app comment sections the biggest fight is about money: 'free' apps that paywall everything, 3-routine limits on Hevy's free tier, Gentler Streak's 160 euro lifetime price, Bevel being 'excellent but far too high'. The second argument is social vs private: one camp wants Strong's quiet spreadsheet and says Twitter and TikTok are enough, another camp of beginners picks Hevy for the community. The newest thread is AI: lots of lifters say ChatGPT, Gemini, Grok or Claude already designed their split and tracks overload, while skeptics joke it 'kicked my ass' or call it psychosis. Apple Watch sync and widgets are cited as the reason people switch. Small design-led teams get loud loyalty (Bevel's free move drew 'someone is being acquired by Apple' with 945 likes). Indian viewers write in Hinglish asking for one app that works at home, for girls, for fat loss, and Android users keep asking to be included.",
+  "themes": [
+   {
+    "theme": "Paywalls and 'free' that is not free",
+    "share": "dominant",
+    "what_they_say": "The loudest anger in the category is apps marketed as free that lock basics behind subscriptions, and pricing that costs more than supplements.",
+    "quotes": [
+     {
+      "text": "Just lying through his teeth, all behind paywalls",
+      "platform": "YouTube",
+      "likes": 566,
+      "url": "https://www.youtube.com/watch?v=DD5AdBErOiQ"
+     },
+     {
+      "text": "Why would you leave out the part that only the app is free to download but to actually use it you need to pay? SMH",
+      "platform": "YouTube",
+      "likes": 100,
+      "url": "https://www.youtube.com/watch?v=DD5AdBErOiQ"
+     },
+     {
+      "text": "I don’t mind paying for good products. It just shouldn’t cost more than my supplements",
+      "platform": "YouTube",
+      "likes": 0,
+      "url": "https://www.youtube.com/watch?v=DD5AdBErOiQ"
+     },
+     {
+      "text": "The free version only allows you to save 3 workouts. I love the app but I do PPL so it makes a lot of sense for me and it would for someone else doing an Upper Lower split. However, the moment you have more than three routines for your split the apps limitations start showing. Obviously you can build the routine as you go or used a pre built routine from your notes and just use the app for tracking but the convenience is lost. Overall still a good app for what it is\n\nEdit it's 4 routines not 3",
+      "platform": "YouTube",
+      "likes": 7,
+      "url": "https://www.youtube.com/watch?v=tkQ048kZROQ"
+     },
+     {
+      "text": "Love the app it’s excellent BUT the price is far to high. If it was half the price I’d definitely pay. Lower the price for a few year to get a solid customer base.",
+      "platform": "YouTube",
+      "likes": 1,
+      "url": "https://www.youtube.com/watch?v=gjGuLdnlv0c"
+     },
+     {
+      "text": "160€ for a lifetime purchase is just a joke!!!",
+      "platform": "YouTube",
+      "likes": 4,
+      "url": "https://www.youtube.com/watch?v=VwGLJYbAdpM"
+     }
+    ]
+   },
+   {
+    "theme": "Social feed: motivation vs noise",
+    "share": "common",
+    "what_they_say": "Hevy's social layer splits people. Some want a private spreadsheet; beginners like the community. This is exactly the bet Ahead made with leagues.",
+    "quotes": [
+     {
+      "text": "Strong seems better, I don't care for the social media aspect of Hevy. It's bad enough we have twitter and facebook, tiktok, etc. Don't need it in a workout tracking app as well.",
+      "platform": "YouTube",
+      "likes": 150,
+      "url": "https://www.youtube.com/watch?v=FeGGOe_p1PA"
+     },
+     {
+      "text": "We are new to lifting and social media was a big deal for us so we went with Hevy.",
+      "platform": "YouTube",
+      "likes": 3,
+      "url": "https://www.youtube.com/watch?v=FeGGOe_p1PA"
+     },
+     {
+      "text": "Hevy has been updated to include the features you mentioned are missing. They also added the option to not share your profile and workout data with the community. I am not affiliated with Hevy in any way. I'm just a fan and avid user.",
+      "platform": "YouTube",
+      "likes": 4,
+      "url": "https://www.youtube.com/watch?v=FeGGOe_p1PA"
+     }
+    ]
+   },
+   {
+    "theme": "ChatGPT is already my coach",
+    "share": "common",
+    "what_they_say": "Many lifters already use ChatGPT, Gemini, Grok or Claude to plan splits and track overload. An AI coach app has to beat a free chatbot.",
+    "quotes": [
+     {
+      "text": "Chat gpt literally designed my whole split tbh and it works",
+      "platform": "YouTube",
+      "likes": 146,
+      "url": "https://www.youtube.com/watch?v=zJucjuC-XeM"
+     },
+     {
+      "text": "I started using chat to help me track my workouts to make sure I’m progressively overloading. Been working great for that but I would say you get out what you put in for sure",
+      "platform": "YouTube",
+      "likes": 22,
+      "url": "https://www.youtube.com/watch?v=zJucjuC-XeM"
+     },
+     {
+      "text": "GPT kicked my ass with my bench focused workout program . It definitely didn’t care about my recovery.",
+      "platform": "YouTube",
+      "likes": 5,
+      "url": "https://www.youtube.com/watch?v=zJucjuC-XeM"
+     },
+     {
+      "text": "You get the results with the effort you put in. I lost 35lbs and currently on a body recomp with the help of Claude. I knew nothing of fitness or nutrition before just telling it my stats and goals. It’s not a bad tool tbf",
+      "platform": "YouTube",
+      "likes": 1,
+      "url": "https://www.youtube.com/watch?v=zJucjuC-XeM"
+     },
+     {
+      "text": "I think this is a form of psychosis",
+      "platform": "YouTube",
+      "likes": 1,
+      "url": "https://www.youtube.com/watch?v=zJucjuC-XeM"
+     }
+    ]
+   },
+   {
+    "theme": "Apple Watch and widgets as deal-makers",
+    "share": "common",
+    "what_they_say": "Watch sync and home-screen widgets get specific praise; people pick apps on them.",
+    "quotes": [
+     {
+      "text": "Hevy is SO GOOD on the apple watch, 10/10 recommend",
+      "platform": "YouTube",
+      "likes": 23,
+      "url": "https://www.youtube.com/watch?v=FeGGOe_p1PA"
+     },
+     {
+      "text": "I just now switched from Strong to Hevy and blown away with the features! Apple Watch Sync is really great and the photo logging your workouts is amazing! The exercise collection is very vast! Strong doesn’t even have farmers walk! I gonna sub for Hevy",
+      "platform": "YouTube",
+      "likes": 30,
+      "url": "https://www.youtube.com/watch?v=FeGGOe_p1PA"
+     },
+     {
+      "text": "Also the widget is really cool cause it displays your total volume lifted and a few more metrics and also a colander on the days that you worked out!",
+      "platform": "YouTube",
+      "likes": 6,
+      "url": "https://www.youtube.com/watch?v=tkQ048kZROQ"
+     }
+    ]
+   },
+   {
+    "theme": "Small teams win love; Android users left out",
+    "share": "common",
+    "what_they_say": "Design-led indie apps (Bevel, Ladder) get fierce loyalty, plus constant 'please make Android' requests. Relevant for an Indian audience.",
+    "quotes": [
+     {
+      "text": "I’m honestly not even upset that I paid for it and it got free. I’m happy that I gave my money to right people who are not greedy, and that more people can use it who couldn’t before. Keep it up!",
+      "platform": "YouTube",
+      "likes": 250,
+      "url": "https://www.youtube.com/watch?v=gjGuLdnlv0c"
+     },
+     {
+      "text": "Please make an Android version! Especially now that you've integrated with the Garmin API so beautifully. Want my friends and family to be able to use it, but it only being on iOS is so sad. Love you guys - would also so love a breakdown on how you design your features. As a product designer, it would be amazing to see behind the scenes on how you design your app",
+      "platform": "YouTube",
+      "likes": 140,
+      "url": "https://www.youtube.com/watch?v=gjGuLdnlv0c"
+     },
+     {
+      "text": "looks like someone is being acquired by Apple :)))",
+      "platform": "YouTube",
+      "likes": 945,
+      "url": "https://www.youtube.com/watch?v=gjGuLdnlv0c"
+     },
+     {
+      "text": "So no Android",
+      "platform": "YouTube",
+      "likes": 2,
+      "url": "https://www.youtube.com/watch?v=L6ZN0ugdoP8"
+     },
+     {
+      "text": "Its actually unfortunate how this video was made 3 years ago when I started using Strong and the iOS app looks better here than my android app does today.",
+      "platform": "YouTube",
+      "likes": 1,
+      "url": "https://www.youtube.com/watch?v=FeGGOe_p1PA"
+     }
+    ]
+   },
+   {
+    "theme": "Repetition and structure beat novelty",
+    "share": "niche",
+    "what_they_say": "Experienced lifters defend boring progressive programs; a coach app that just varies workouts gets called out.",
+    "quotes": [
+     {
+      "text": "I know people complain about the repetitiveness but that’s is literally how you will see results… doing random workouts everyday isn’t going to do much",
+      "platform": "YouTube",
+      "likes": 179,
+      "url": "https://www.youtube.com/watch?v=L6ZN0ugdoP8"
+     },
+     {
+      "text": "Hey,i have a qtion. Does it recommend the weight or the app just show the workout. Coz i think its also important to show the starting weight n slowly increasing weights especially for those gym beginners?",
+      "platform": "YouTube",
+      "likes": 0,
+      "url": "https://www.youtube.com/watch?v=tkQ048kZROQ"
+     }
+    ]
+   },
+   {
+    "theme": "Indian beginners: which ONE app?",
+    "share": "common",
+    "what_they_say": "Hinglish comments ask for a single recommended app, often for home workouts, and for options for girls.",
+    "quotes": [
+     {
+      "text": "Bhai koi ek app suggest kro jo har chig se perfect hai hamare body ke liye mujhe abhi gym nhi Jana Ghar pe he start kr rha hu \nso koi ek  app btao kon sa app use kru",
+      "platform": "YouTube",
+      "likes": 0,
+      "url": "https://www.youtube.com/watch?v=jaZXMlH_W-E"
+     },
+     {
+      "text": "Can you recommend for girls also",
+      "platform": "YouTube",
+      "likes": 1,
+      "url": "https://www.youtube.com/watch?v=jaZXMlH_W-E"
+     },
+     {
+      "text": "To be honest, I used 3 apps but I quit bcz my hands were shaking during writing. I know it's normal but for a student who writes too much, it's not that good.",
+      "platform": "YouTube",
+      "likes": 36,
+      "url": "https://www.youtube.com/watch?v=jaZXMlH_W-E"
+     },
+     {
+      "text": "I want to fat lose and abs so which app should i use",
+      "platform": "YouTube",
+      "likes": 0,
+      "url": "https://www.youtube.com/watch?v=jaZXMlH_W-E"
+     }
+    ]
+   },
+   {
+    "theme": "Early Ahead users (App Store reviews)",
+    "share": "niche",
+    "what_they_say": "The few public Ahead reviews, all 5 stars and in Spanish, praise the exercise videos, the trainer feeling and Live Activities, and ask for Apple Watch.",
+    "quotes": [
+     {
+      "text": "Excelente aplicación: Un gran desarrollo para sentir que estás con tu entrenador presente. Muy completa y con las actuaciones se integra con facilidad a actividades en vivo. Me imagino que las próximas actualizaciones van a ser igual de sorprendentes, no veo la hora de ver integración con Apple Watch. Sigan así.",
+      "platform": "App Store (Argentina)",
+      "likes": 0,
+      "url": "https://itunes.apple.com/ar/rss/customerreviews/id=6753819031/sortby=mostrecent/json"
+     },
+     {
+      "text": "Excelente app !: La uso periódicamente para seguir el plan de entrenamiento. Algo que ayuda mucho es que cada ejercicio tenga un video asociado con indicaciones y guías.",
+      "platform": "App Store (Argentina)",
+      "likes": 0,
+      "url": "https://itunes.apple.com/ar/rss/customerreviews/id=6753819031/sortby=mostrecent/json"
+     },
+     {
+      "text": "Muy funcional: Aparte de mi plan necesitaba explicación detallada de los ejercicios y esta app me brindó eso y más . Muy recomendable",
+      "platform": "App Store (Argentina)",
+      "likes": 0,
+      "url": "https://itunes.apple.com/ar/rss/customerreviews/id=6753819031/sortby=mostrecent/json"
+     },
+     {
+      "text": "Completa: Me gusta la app en general, bastante completa para llevar un control de lo q hacés. La seguiré usando un tiempo para ver q ondaaa",
+      "platform": "App Store (US)",
+      "likes": 0,
+      "url": "https://apps.apple.com/us/app/ahead-training-ai-gym-coach/id6753819031"
+     }
+    ]
+   }
+  ],
+  "questions_people_ask": [
+   "Which ONE app should I use if I am starting at home? (Hinglish: 'koi ek app suggest kro')",
+   "Is it actually free or only free to download?",
+   "Does it recommend the weight I should lift, or just record it?",
+   "Does it work on Android?",
+   "Does it track reps automatically on Apple Watch or do I enter them?",
+   "Is the AI coach better than just using ChatGPT?",
+   "Hevy or Strong?",
+   "Does it count warm-up sets in total volume?",
+   "Does it show form/posture for each exercise?",
+   "Is there a version for girls / fat loss?"
+  ],
+  "search_and_trend_notes": "Search for 'Ahead app' returns the emotions coach and 'Dead Ahead' zombie games, not the gym app, so discoverability is near zero (good for a 'hidden gem' reel). Category-level trends: 'Hevy vs Strong' videos are evergreen (212,874 views on AJ Faith & Fitness's comparison); 'AI personal trainer' tests are the 2026 growth format (Charlie Gillar's 'I Tested an AI Personal Trainer' at 296,085 views); Bevel's 'now free' video hit 188,097. Running jokes: Hevy's volume comparisons ('you lifted a shark'), David Goggins cameo jokes, 'free app' title clickbait. In India, Uday Sharma's Hinglish 'I Ranked Every Workout App on Play Store' has 461,442 views, proof that app-ranking content travels here."
+ },
+ "perception": {
+  "mainstream_view": "Gym apps are logbooks: Hevy if you want free and social, Strong if you want simple, Fitbod if you want AI to plan. Most people have never heard of Ahead, and if they search it they land on the emotions app.",
+  "camps": [
+   {
+    "name": "Spreadsheet purists",
+    "believes": "A tracker should log sets fast and stay out of the way; social and AI are bloat.",
+    "who": "Strong users, intermediate lifters"
+   },
+   {
+    "name": "Community motivators",
+    "believes": "Seeing friends lift and getting likes keeps you consistent.",
+    "who": "Hevy users, beginners"
+   },
+   {
+    "name": "ChatGPT is enough",
+    "believes": "A free chatbot with your logs already gives coaching; paying for an AI app is silly.",
+    "who": "AI-savvy lifters in YouTube comments"
+   },
+   {
+    "name": "Design-first switchers",
+    "believes": "Beautiful, native-feeling apps with Watch, widgets and Live Activities are worth paying for and supporting.",
+    "who": "iPhone and Apple Watch users, designers, Bevel and Gentler Streak fans"
+   },
+   {
+    "name": "Gentle not competitive",
+    "believes": "Fitness apps should avoid comparison and streak pressure (Apple rewarded Gentler Streak for this).",
+    "who": "Wellness-minded users, Apple's ADA jury"
+   }
+  ],
+  "myths": [
+   {
+    "myth": "'Ahead' is the emotions coaching app.",
+    "reality": "There are two: the 2021 emotions coach (ahead Solutions GmbH) and the 2026 gym coach Ahead Training by Agustin Sandoval.",
+    "url": "https://itunes.apple.com/lookup?id=6753819031&country=us"
+   },
+   {
+    "myth": "AI gym apps are expensive like Fitbod.",
+    "reality": "Ahead Plus lists at $34.99/year in the US, close to Hevy Pro ($23.99) and Strong ($29.99), far below Fitbod ($95.99) and Bevel Pro ($99.99). Prices vary by storefront.",
+    "url": "https://apps.apple.com/us/app/ahead-training-ai-gym-coach/id6753819031"
+   },
+   {
+    "myth": "Leaderboards reward whoever opens the app most.",
+    "reality": "Ahead ranks by strength relative to bodyweight and sex, explicitly 'not from opening the app'.",
+    "url": "https://apps.apple.com/us/app/ahead-training-ai-gym-coach/id6753819031"
+   },
+   {
+    "myth": "Apple's own Fitness app is the best because it is built in.",
+    "reality": "Apple Fitness rates 2.86 from 11,788 US ratings, the lowest in this comparison.",
+    "url": "https://itunes.apple.com/lookup?id=1208224953&country=us"
+   }
+  ],
+  "what_nobody_is_saying": [
+   "The coach is the product, the logbook is the commodity: Ahead's analysis-after-every-session is the UX shift, and no reviewer has covered it.",
+   "Ranking by bodyweight-relative strength is fairer than streaks and quietly fixes the 'gym influencer flex' problem.",
+   "A Latin American solo developer is out-shipping funded apps (22 releases in 10 months) and nobody in English or Indian media has noticed.",
+   "The Ahead vs Gentler Streak contrast: leagues and rank-ups vs Apple's award-winning 'no comparison' philosophy. Which is right for motivation?",
+   "Indian lifters ask for one app for home workouts; nobody has tested whether these AI coaches handle Indian gyms, equipment and kg-first users well."
+  ]
+ },
+ "lenses": [
+  {
+   "name": "Hidden gem",
+   "angle": "The best-designed gym app of 2026 has 3 US ratings. Be early.",
+   "hook": "This gym app has three reviews. It deserves three lakh.",
+   "structure": "1) Hook with the rating count 2) 3 quick UI moments (carousel, muscle map, league) 3) why nobody knows it 4) 'save this'",
+   "emotion": "curiosity",
+   "why_it_could_work": "Discovery content gets saves and shares; viewers love being early.",
+   "risk": "If the creator's Indian price is high or Android is gone, half the audience cannot use it.",
+   "fit": "screen recording"
+  },
+  {
+   "name": "Logbook vs coach",
+   "angle": "Hevy and Strong are diaries; Ahead is a coach that reads your diary and tells you what to lift today.",
+   "hook": "Your gym app is a diary. This one is a coach.",
+   "structure": "1) Show Hevy-style log 2) show Ahead's post-workout analysis 3) 'it tells you what to lift today' 4) verdict",
+   "emotion": "curiosity",
+   "why_it_could_work": "One clear idea a beginner understands in 5 seconds.",
+   "risk": "Overclaiming AI quality without testing it for weeks.",
+   "fit": "screen recording"
+  },
+  {
+   "name": "Designer teardown",
+   "angle": "A product designer breaks down 5 interaction details that make Ahead feel premium.",
+   "hook": "5 design details that make this gym app feel expensive.",
+   "structure": "1) Dark UI and single blue accent 2) exercise card carousel with form video 3) green pill set row with last-time numbers 4) muscle heatmap 5) league rank-up screen",
+   "emotion": "awe",
+   "why_it_could_work": "Plays to the creator's credibility as a designer; reusable series format.",
+   "risk": "Design talk can lose non-designers; keep each detail to 5 seconds.",
+   "fit": "screen recording"
+  },
+  {
+   "name": "ChatGPT vs Ahead",
+   "angle": "Can a $35/year AI gym app beat free ChatGPT as a coach? Same workout, two coaches.",
+   "hook": "ChatGPT designed my split. Then this app roasted it.",
+   "structure": "1) Ask ChatGPT for feedback 2) log same session in Ahead 3) compare outputs side by side 4) verdict",
+   "emotion": "humour",
+   "why_it_could_work": "Taps the 'ChatGPT is my coach' camp directly; conflict format.",
+   "risk": "Needs a real test session; results may favour ChatGPT.",
+   "fit": "screen recording"
+  },
+  {
+   "name": "The name mix-up",
+   "angle": "Search 'Ahead app' and you get a feelings coach that lost an Apple award to a fitness app. The gym Ahead is somewhere else.",
+   "hook": "Google 'Ahead app' and you'll get therapy, not triceps.",
+   "structure": "1) Search fail on screen 2) ADA 2024 twist 3) reveal real Ahead 4) one killer feature",
+   "emotion": "humour",
+   "why_it_could_work": "Fun twist and a useful public service; story beats.",
+   "risk": "Could read as mocking the emotions app; keep it light.",
+   "fit": "green screen"
+  },
+  {
+   "name": "Leagues, not streaks",
+   "angle": "Ahead ranks you by real strength per bodyweight. Gentler Streak won Apple's award for refusing comparison. Which motivates you?",
+   "hook": "Would you rather have a streak or a rank?",
+   "structure": "1) Streak anxiety 2) Gentler Streak's no-comparison idea 3) Ahead's 15 leagues 4) ask audience",
+   "emotion": "curiosity",
+   "why_it_could_work": "Opinion question drives comments.",
+   "risk": "Debate may outshine the app.",
+   "fit": "talking head"
+  },
+  {
+   "name": "Price war table",
+   "angle": "Ahead vs Hevy vs Strong vs Fitbod vs Bevel: what you get per rupee.",
+   "hook": "Five gym apps. One costs 4x the others.",
+   "structure": "1) Table build-up 2) free tier limits 3) AI tier comparison 4) pick by persona",
+   "emotion": "curiosity",
+   "why_it_could_work": "Utility content gets saved; price anger is the top audience theme.",
+   "risk": "Prices vary by store and change; show Indian App Store prices on screen with date.",
+   "fit": "data graphic"
+  },
+  {
+   "name": "One-person studio",
+   "angle": "An Argentine developer named Agustín shipped 22 updates in 10 months. Here's what he built.",
+   "hook": "One guy. 22 updates. 10 months. Look at this.",
+   "structure": "1) Changelog scroll 2) feature drops by month 3) his name in the app 4) 'support indies'",
+   "emotion": "pride",
+   "why_it_could_work": "Maker stories resonate with designers and builders.",
+   "risk": "Little is public about him; do not invent bio details, ideally get a DM quote.",
+   "fit": "b-roll VO"
+  },
+  {
+   "name": "Gym-floor POV",
+   "angle": "Use Ahead through one real session in an Indian gym, Live Activity on the lock screen, coach feedback after.",
+   "hook": "I let an app coach my push day.",
+   "structure": "1) Lock screen Live Activity between sets 2) form video cue 3) post-session analysis 4) next-day weight suggestion",
+   "emotion": "humour",
+   "why_it_could_work": "Real-life footage beats pure screen recording for reach.",
+   "risk": "Needs filming permission in gym; app may be US/LatAm oriented.",
+   "fit": "talking head"
+  }
+ ],
+ "hooks": [
+  {
+   "line": "This gym app has 3 reviews. It deserves 3 lakh.",
+   "type": "stat"
+  },
+  {
+   "line": "Your gym app is a diary. This one is a coach.",
+   "type": "contrarian"
+  },
+  {
+   "line": "Google 'Ahead app' and you'll get therapy, not triceps.",
+   "type": "visual"
+  },
+  {
+   "line": "This app tells you how much to lift today.",
+   "type": "visual"
+  },
+  {
+   "line": "Hevy users, don't watch this.",
+   "type": "contrarian"
+  },
+  {
+   "line": "I'm a product designer. This is the best gym UI I've seen this year.",
+   "type": "story"
+  },
+  {
+   "line": "One guy from Argentina built this in 10 months.",
+   "type": "story"
+  },
+  {
+   "line": "Would you rather have a streak or a rank?",
+   "type": "question"
+  },
+  {
+   "line": "Your app knows you skipped legs. This one says it out loud.",
+   "type": "visual"
+  },
+  {
+   "line": "ChatGPT made my split. This app roasted it.",
+   "type": "story"
+  },
+  {
+   "line": "Rank up like a game, but only if you actually get stronger.",
+   "type": "visual"
+  },
+  {
+   "line": "Fitbod costs 96 dollars a year. This costs about 35.",
+   "type": "stat"
+  },
+  {
+   "line": "Apple's own Fitness app is rated 2.86. Here's what to use instead.",
+   "type": "stat"
+  },
+  {
+   "line": "Lock screen pe rest timer. Gym bro tech level max.",
+   "type": "visual"
+  },
+  {
+   "line": "Is this the coolest workout tracker nobody has heard of?",
+   "type": "question"
+  },
+  {
+   "line": "5 design details that make this gym app feel premium.",
+   "type": "visual"
+  },
+  {
+   "line": "39 percent of my training was triceps. I had no idea.",
+   "type": "stat"
+  }
+ ],
+ "scripts": [
+  {
+   "lens": "Designer teardown",
+   "length_sec": 60,
+   "beats": [
+    {
+     "t": "0-3s",
+     "vo": "Five design details that make this gym app feel expensive.",
+     "visual": "Phone in hand, Ahead home screen glowing in dark gym lighting",
+     "text_overlay": "5 details. 1 gym app."
+    },
+    {
+     "t": "3-12s",
+     "vo": "One: it's dark, with just one electric blue accent. Every number you need pops, nothing else fights for attention.",
+     "visual": "Screen record home screen, zoom on blue highlighted day and 'En progreso' card",
+     "text_overlay": "1. One accent colour"
+    },
+    {
+     "t": "12-22s",
+     "vo": "Two: every exercise is a card with a looping form video and one big cue. Elbows at 45 degrees. That's it. No YouTube rabbit hole.",
+     "visual": "Swipe the exercise carousel; freeze on yellow cue label",
+     "text_overlay": "2. Form cue on every card"
+    },
+    {
+     "t": "22-32s",
+     "vo": "Three: the set row shows what you lifted last time next to today's target, in green pills. It literally tells you what to lift today.",
+     "visual": "Zoom on 'Anterior 52.5kg x 10' next to '8 reps / 50 kg' pills; tap the check",
+     "text_overlay": "3. Last time vs today"
+    },
+    {
+     "t": "32-42s",
+     "vo": "Four: a muscle map that lights up what you trained. Mine said 39 percent triceps. Leg day, we need to talk.",
+     "visual": "Progress tab muscle map, then consistency heatmap grid",
+     "text_overlay": "4. Muscle heatmap"
+    },
+    {
+     "t": "42-52s",
+     "vo": "Five: leagues. Fifteen tiers, ranked by strength for your bodyweight, not by how often you open the app.",
+     "visual": "Rankings screen, league promotion animation 'Oro III'",
+     "text_overlay": "5. Rank by strength"
+    },
+    {
+     "t": "52-60s",
+     "vo": "It's called Ahead Training, built by one developer in Argentina. Three US reviews. Be early. Which detail did you like most?",
+     "visual": "Talking head with App Store page behind (green screen)",
+     "text_overlay": "Ahead Training. Comment 1-5"
+    }
+   ]
+  },
+  {
+   "lens": "Hidden gem / logbook vs coach",
+   "length_sec": 45,
+   "beats": [
+    {
+     "t": "0-3s",
+     "vo": "Your gym app is a diary. This one is a coach.",
+     "visual": "Split screen: generic log list vs Ahead post-workout analysis",
+     "text_overlay": "Diary vs Coach"
+    },
+    {
+     "t": "3-12s",
+     "vo": "Most trackers record sets and draw charts. Then silence. You never know if you're actually improving.",
+     "visual": "Scroll a plain log; overlay '...now what?'",
+     "text_overlay": "Log. Chart. Silence."
+    },
+    {
+     "t": "12-24s",
+     "vo": "Ahead reads your last session and pre-fills today's weight. After you finish, it writes what improved, where volume dropped, and what to change.",
+     "visual": "Screen record finishing a session, analysis card animating in",
+     "text_overlay": "It tells you what to change"
+    },
+    {
+     "t": "24-34s",
+     "vo": "Every Monday a weekly report. If one muscle falls behind, it flags it. And you can ask the coach anything mid-workout.",
+     "visual": "Coach chat: '¿Hay progreso en mi rutina?' style prompts in English",
+     "text_overlay": "Weekly report + AI chat"
+    },
+    {
+     "t": "34-45s",
+     "vo": "It has three ratings on the US App Store. Hevy has a hundred thousand. Find it before everyone does: Ahead Training. Save this for leg day.",
+     "visual": "App Store rating count vs Hevy count graphic",
+     "text_overlay": "3 vs 108,012. Save it."
+    }
+   ]
+  }
+ ],
+ "visuals": {
+  "direction": "Match Ahead's own look: near-black (#0B0B0F) backgrounds, one electric blue accent (the app's highlight blue) and green for 'done' states, yellow only for form cues. Big bold grotesk type (Inter/SF Pro Display Heavy) with highlighted words like the App Store screenshots ('lift', 'league'). Fast pace: a new UI detail every 5-8 seconds, with screen recordings in a floating iPhone 17 Pro mockup on a dark gradient, slow push-ins on the detail being discussed. Cut to real gym B-roll between beats. Reference style: App Breakdown's teardown framing, Bevel's own launch videos, Mobbin-style feature zooms.",
+  "images": [
+   {
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d8/65/f2/d865f2f3-d02f-2920-07c3-cf04d787a928/01-a-personal-coach-on-your-iphone-1.jpg/600x1300bb.jpg",
+    "page": "https://apps.apple.com/us/app/ahead-training-ai-gym-coach/id6753819031",
+    "caption": "Ahead Training App Store screenshot 1: 'A personal coach on your iPhone', dark home screen greeting Agustín, calendar and in-progress Monday card",
+    "credit": "Agustin Sandoval / Ahead Training, App Store marketing screenshot (editorial use)",
+    "use": "Hook / opening frame"
+   },
+   {
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/27/fd/d8/27fdd8d0-a03d-8171-38e8-eb0075de6c32/02-a-personal-coach-on-your-iphone-2.jpg/600x1300bb.jpg",
+    "page": "https://apps.apple.com/us/app/ahead-training-ai-gym-coach/id6753819031",
+    "caption": "Screenshot 2: home screen continuation with Ahead Coach card",
+    "credit": "Agustin Sandoval / Ahead Training, App Store marketing screenshot (editorial use)",
+    "use": "B-roll"
+   },
+   {
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/52/b3/ef/52b3ef71-0376-7acf-e9a7-dd3c3b3fc2bd/03-it-tells-you-how-much-to-lift-today.jpg/600x1300bb.jpg",
+    "page": "https://apps.apple.com/us/app/ahead-training-ai-gym-coach/id6753819031",
+    "caption": "Screenshot 3: 'It tells you how much to lift today' workout carousel with last-time vs today set pills",
+    "credit": "Agustin Sandoval / Ahead Training, App Store marketing screenshot (editorial use)",
+    "use": "Beat: what to lift today"
+   },
+   {
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/89/2e/6f/892e6fcf-e824-1b40-ffc5-182dd929c6e9/04-stop-searching-youtube.jpg/600x1300bb.jpg",
+    "page": "https://apps.apple.com/us/app/ahead-training-ai-gym-coach/id6753819031",
+    "caption": "Screenshot 4: 'Stop searching YouTube' form video with yellow cue 'Empujar con codos a 45 grados'",
+    "credit": "Agustin Sandoval / Ahead Training, App Store marketing screenshot (editorial use)",
+    "use": "Beat: form cue"
+   },
+   {
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a0/77/83/a07783da-03cf-94ad-3e50-f2d36703f889/05-move-up-a-league-with-every-pr.jpg/600x1300bb.jpg",
+    "page": "https://apps.apple.com/us/app/ahead-training-ai-gym-coach/id6753819031",
+    "caption": "Screenshot 5: 'Move up a league with every PR' rankings with podium and 15 leagues copy",
+    "credit": "Agustin Sandoval / Ahead Training, App Store marketing screenshot (editorial use)",
+    "use": "Beat: leagues"
+   },
+   {
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/46/47/0f/46470f2b-2504-3995-a5ed-52e8ff0187fe/06-train-with-your-crew.jpg/600x1300bb.jpg",
+    "page": "https://apps.apple.com/us/app/ahead-training-ai-gym-coach/id6753819031",
+    "caption": "Screenshot 6: 'Train with your crew' community feed with Oro III promotion",
+    "credit": "Agustin Sandoval / Ahead Training, App Store marketing screenshot (editorial use)",
+    "use": "Beat: social"
+   },
+   {
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/53/ca/56/53ca5618-0e6b-cd60-eef1-2be98648e948/07-a-coach-in-every-single-workout.jpg/600x1300bb.jpg",
+    "page": "https://apps.apple.com/us/app/ahead-training-ai-gym-coach/id6753819031",
+    "caption": "Screenshot 7: 'A coach in every single workout' AI coach chat with glowing gradient card",
+    "credit": "Agustin Sandoval / Ahead Training, App Store marketing screenshot (editorial use)",
+    "use": "Beat: AI coach"
+   },
+   {
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cd/a2/a9/cda2a9b3-460e-2df8-cb28-948ce1ff98ee/08-it-shows-which-exercise-you-ve-been-skip.jpg/600x1300bb.jpg",
+    "page": "https://apps.apple.com/us/app/ahead-training-ai-gym-coach/id6753819031",
+    "caption": "Screenshot 8: 'It shows which exercise you've been skipping' muscle map, 39% triceps",
+    "credit": "Agustin Sandoval / Ahead Training, App Store marketing screenshot (editorial use)",
+    "use": "Beat: muscle map"
+   },
+   {
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3e/de/ff/3edefff2-2d17-f591-5d19-39622930fd64/09-build-consistency.jpg/600x1300bb.jpg",
+    "page": "https://apps.apple.com/us/app/ahead-training-ai-gym-coach/id6753819031",
+    "caption": "Screenshot 9: 'Build consistency' adherence heatmap, 36%, 7 weeks in a row",
+    "credit": "Agustin Sandoval / Ahead Training, App Store marketing screenshot (editorial use)",
+    "use": "Beat: consistency"
+   },
+   {
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c2/4e/18/c24e18f8-fe4a-f301-b0fc-81c5795482c0/10-learn-how-to-train.jpg/600x1300bb.jpg",
+    "page": "https://apps.apple.com/us/app/ahead-training-ai-gym-coach/id6753819031",
+    "caption": "Screenshot 10: 'Learn how to train' in-app video classes",
+    "credit": "Agustin Sandoval / Ahead Training, App Store marketing screenshot (editorial use)",
+    "use": "Beat: lessons"
+   },
+   {
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/19/4e/40/194e40c8-af40-e938-307d-25c158469af5/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+    "page": "https://apps.apple.com/us/app/ahead-training-ai-gym-coach/id6753819031",
+    "caption": "Ahead Training app icon",
+    "credit": "Ahead Training, App Store (editorial use)",
+    "use": "End card / lower third"
+   },
+   {
+    "url": "https://aheadtraining.app/v2/screens/home.webp",
+    "page": "https://aheadtraining.app",
+    "caption": "Website mockup: home screen",
+    "credit": "Ahead Training website (editorial use)",
+    "use": "Alternate clean screen for zoom-ins"
+   },
+   {
+    "url": "https://aheadtraining.app/v2/screens/detalle-dia.webp",
+    "page": "https://aheadtraining.app",
+    "caption": "Website mockup: day detail",
+    "credit": "Ahead Training website (editorial use)",
+    "use": "Alternate clean screen for zoom-ins"
+   },
+   {
+    "url": "https://aheadtraining.app/v2/screens/heatmap.webp",
+    "page": "https://aheadtraining.app",
+    "caption": "Website mockup: muscle heatmap",
+    "credit": "Ahead Training website (editorial use)",
+    "use": "Alternate clean screen for zoom-ins"
+   },
+   {
+    "url": "https://aheadtraining.app/v2/screens/clases.webp",
+    "page": "https://aheadtraining.app",
+    "caption": "Website mockup: video classes",
+    "credit": "Ahead Training website (editorial use)",
+    "use": "Alternate clean screen for zoom-ins"
+   },
+   {
+    "url": "https://aheadtraining.app/v2/screens/progreso.webp",
+    "page": "https://aheadtraining.app",
+    "caption": "Website mockup: progress screen",
+    "credit": "Ahead Training website (editorial use)",
+    "use": "Alternate clean screen for zoom-ins"
+   },
+   {
+    "url": "https://aheadtraining.app/icons/ahead-white-transparent.png",
+    "page": "https://aheadtraining.app",
+    "caption": "Ahead white logo on transparent background",
+    "credit": "Ahead Training website (editorial use)",
+    "use": "Overlay logo"
+   },
+   {
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3c/9c/cc/3c9ccc5d-eedd-3577-58b7-0345bba60460/4f85acc6-9488-4d7b-bbc5-96ef1b35a303_screenshot0__U00281_U0029.png/392x696bb.png",
+    "page": "https://apps.apple.com/us/app/id1458862350",
+    "caption": "Hevy screenshot 1",
+    "credit": "App Store marketing asset of the respective developer (editorial use)",
+    "use": "Comparison grid"
+   },
+   {
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b0/9a/c3/b09ac35e-6470-9d13-7766-4cecbf1e9f12/a66b427f-5742-4ef6-9f1f-7fb2aeb5f927_screenshot1.png/392x696bb.png",
+    "page": "https://apps.apple.com/us/app/id1458862350",
+    "caption": "Hevy screenshot 2",
+    "credit": "App Store marketing asset of the respective developer (editorial use)",
+    "use": "Comparison grid"
+   },
+   {
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/16/46/7c/16467c58-03e5-1997-fc61-c89ea5b8af67/AppIcon-0-0-1x_U007emarketing-0-7-0-sRGB-85-220.png/512x512bb.jpg\nStrong Workout Tracker Gym Log | Free | 6.6.1 2026-12-08\n[",
+    "page": "https://apps.apple.com/us/app/id1458862350",
+    "caption": "Hevy icon",
+    "credit": "App Store marketing asset of the respective developer (editorial use)",
+    "use": "Comparison grid"
+   },
+   {
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1e/11/95/1e11958f-697e-56f2-afad-aadf3b2b52b6/261be85e-403c-46b2-a7b9-fffcf72fde11_three-million-small-dis.png/392x696bb.png",
+    "page": "https://apps.apple.com/us/app/id464254577",
+    "caption": "Strong screenshot 1",
+    "credit": "App Store marketing asset of the respective developer (editorial use)",
+    "use": "Comparison grid"
+   },
+   {
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1c/7f/1e/1c7f1e91-708e-606b-bfb0-c010610945e2/mzl.qtzamdcd.png/392x696bb.png",
+    "page": "https://apps.apple.com/us/app/id464254577",
+    "caption": "Strong screenshot 2",
+    "credit": "App Store marketing asset of the respective developer (editorial use)",
+    "use": "Comparison grid"
+   },
+   {
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7a/de/1b/7ade1b01-82c0-3cdb-dd6b-47406201457e/AppIcon_PROD-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/512x512bb.jpg\nFitbod: Workout & Gym Planner | Free | 8.41.0 2026-12-08\n[",
+    "page": "https://apps.apple.com/us/app/id464254577",
+    "caption": "Strong icon",
+    "credit": "App Store marketing asset of the respective developer (editorial use)",
+    "use": "Comparison grid"
+   },
+   {
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e0/83/4b/e0834b03-efef-a419-82cb-8ae76132539d/41b79018-e13d-4d60-94bf-5c77bdb8d205_Page_1_5_SIZE.png/392x696bb.png",
+    "page": "https://apps.apple.com/us/app/id1041517543",
+    "caption": "Fitbod screenshot 1",
+    "credit": "App Store marketing asset of the respective developer (editorial use)",
+    "use": "Comparison grid"
+   },
+   {
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/92/9f/cd/929fcdf1-3af8-3473-9729-ba489049f2b0/Page_2_5_SIZE.jpg/392x696bb.jpg",
+    "page": "https://apps.apple.com/us/app/id1041517543",
+    "caption": "Fitbod screenshot 2",
+    "credit": "App Store marketing asset of the respective developer (editorial use)",
+    "use": "Comparison grid"
+   },
+   {
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/28/15/d4/2815d498-7e5b-e628-753a-4f58fe5fae5c/AppIcon-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/512x512bb.jpg\nGentler Streak Workout Tracker | Free | 6.1 2026-12-07\n[",
+    "page": "https://apps.apple.com/us/app/id1041517543",
+    "caption": "Fitbod icon",
+    "credit": "App Store marketing asset of the respective developer (editorial use)",
+    "use": "Comparison grid"
+   },
+   {
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f6/63/30/f66330b7-70f0-94d8-b1bf-a8594d5abab2/product_page_alt_1_iphone_1@3x.png/320x480bb.jpg",
+    "page": "https://apps.apple.com/us/app/id1576857102",
+    "caption": "Gentler Streak screenshot 1",
+    "credit": "App Store marketing asset of the respective developer (editorial use)",
+    "use": "Comparison grid"
+   },
+   {
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6c/56/a8/6c56a889-f5f4-fa26-7cca-39921f1a65a4/product_page_alt_1_iphone_2@3x.png/320x480bb.jpg",
+    "page": "https://apps.apple.com/us/app/id1576857102",
+    "caption": "Gentler Streak screenshot 2",
+    "credit": "App Store marketing asset of the respective developer (editorial use)",
+    "use": "Comparison grid"
+   },
+   {
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/dd/67/2f/dd672f20-a9ad-143d-3941-9ccd2b796053/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-85-220.png/512x512bb.jpg\nBevel: AI Health Coach | Free | 3.3.3 2026-12-09\n[",
+    "page": "https://apps.apple.com/us/app/id1576857102",
+    "caption": "Gentler Streak icon",
+    "credit": "App Store marketing asset of the respective developer (editorial use)",
+    "use": "Comparison grid"
+   },
+   {
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/46/fa/41/46fa41ef-5b53-3140-b791-f41730bc6176/1_EN.jpg/320x480bb.jpg",
+    "page": "https://apps.apple.com/us/app/id6456176249",
+    "caption": "Bevel screenshot 1",
+    "credit": "App Store marketing asset of the respective developer (editorial use)",
+    "use": "Comparison grid"
+   },
+   {
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/18/9e/ec/189eec95-d39d-9b52-4962-51aa8beee497/12.png/320x480bb.jpg",
+    "page": "https://apps.apple.com/us/app/id6456176249",
+    "caption": "Bevel screenshot 2",
+    "credit": "App Store marketing asset of the respective developer (editorial use)",
+    "use": "Comparison grid"
+   },
+   {
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fa/57/09/fa5709f2-919d-5c9d-a7d9-a468075eb468/AppIconFlatAuto-0-0-1x_U007ephone-0-0-0-1-0-0-85-220.png/512x512bb.jpg\nLADDER Strength Training Plans | Free | 4.17.0 2026-12-04\n[",
+    "page": "https://apps.apple.com/us/app/id6456176249",
+    "caption": "Bevel icon",
+    "credit": "App Store marketing asset of the respective developer (editorial use)",
+    "use": "Comparison grid"
+   },
+   {
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ff/b6/b4/ffb6b4a1-218e-bab2-8f01-bbaf96a3fc0b/5414f832-8c65-4d50-8ce1-2a7079298f1f_1st__1242_x_2208_pixels.png/392x696bb.png",
+    "page": "https://apps.apple.com/us/app/id1502936453",
+    "caption": "Ladder screenshot 1",
+    "credit": "App Store marketing asset of the respective developer (editorial use)",
+    "use": "Comparison grid"
+   },
+   {
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ef/d5/88/efd588fa-688a-a03c-169f-712d4da3c884/b46a22db-6090-4fb3-ba8e-506a715eaea8_2nd__1242_x_2208_pixels.png/392x696bb.png",
+    "page": "https://apps.apple.com/us/app/id1502936453",
+    "caption": "Ladder screenshot 2",
+    "credit": "App Store marketing asset of the respective developer (editorial use)",
+    "use": "Comparison grid"
+   },
+   {
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6b/d5/46/6bd546d3-a8ed-59eb-40fe-f6173683b686/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/512x512bb.jpg\nApple Fitness | Free | 8.5 2026-09-14\n[",
+    "page": "https://apps.apple.com/us/app/id1502936453",
+    "caption": "Ladder icon",
+    "credit": "App Store marketing asset of the respective developer (editorial use)",
+    "use": "Comparison grid"
+   },
+   {
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a0/e0/ad/a0e0ad1b-f65e-9134-9b7d-dca428d14346/Fitness-iPhone6p9-LuckC-USEN-Wrapper1.png/320x480bb.jpg",
+    "page": "https://apps.apple.com/us/app/id1208224953",
+    "caption": "Apple Fitness screenshot 1",
+    "credit": "App Store marketing asset of the respective developer (editorial use)",
+    "use": "Comparison grid"
+   },
+   {
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/44/ee/fb/44eefbf3-b4e8-404d-d0a4-f9d805d69956/Fitness-iPhone6p9-LuckC-USEN-Wrapper2.png/320x480bb.jpg",
+    "page": "https://apps.apple.com/us/app/id1208224953",
+    "caption": "Apple Fitness screenshot 2",
+    "credit": "App Store marketing asset of the respective developer (editorial use)",
+    "use": "Comparison grid"
+   },
+   {
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5b/48/75/5b487566-14e4-804f-609b-1a57e7d69c78/fitnessCalistoga-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg\nAhead: Emotional Intelligence | Free | 1.60.32 2026-12-07\n[",
+    "page": "https://apps.apple.com/us/app/id1208224953",
+    "caption": "Apple Fitness icon",
+    "credit": "App Store marketing asset of the respective developer (editorial use)",
+    "use": "Comparison grid"
+   },
+   {
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9d/6a/0b/9d6a0b98-a16c-b9ee-7203-8d72a6cb154a/Iteration_1_5.5.png/392x696bb.png",
+    "page": "https://apps.apple.com/us/app/id1570430177",
+    "caption": "Ahead: Emotions Coach screenshot 1 (the OTHER Ahead)",
+    "credit": "App Store marketing asset of the respective developer (editorial use)",
+    "use": "Name mix-up beat"
+   },
+   {
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c1/ab/70/c1ab7047-cc21-5f49-164b-0b00960fad59/Iteration_2_5.5.png/392x696bb.png",
+    "page": "https://apps.apple.com/us/app/id1570430177",
+    "caption": "Ahead: Emotions Coach screenshot 2",
+    "credit": "App Store marketing asset of the respective developer (editorial use)",
+    "use": "Name mix-up beat"
+   },
+   {
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/29/26/e1/2926e120-b4a5-ea7e-ce79-7a80e2f2ccfd/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg\n",
+    "page": "https://apps.apple.com/us/app/id1570430177",
+    "caption": "Ahead: Emotions Coach icon",
+    "credit": "App Store marketing asset of the respective developer (editorial use)",
+    "use": "Name mix-up beat"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Bench_Press.jpg/1280px-Bench_Press.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Bench_Press.jpg",
+    "caption": "Bench press in a gym",
+    "credit": "Aditya Oberai, CC BY-SA 4.0",
+    "use": "B-roll background"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Apple_Watch_Series_7%3B_January_2022_%2801%29.jpg/1280px-Apple_Watch_Series_7%3B_January_2022_%2801%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Apple_Watch_Series_7;_January_2022_(01).jpg",
+    "caption": "Apple Watch Series 7 on wrist",
+    "credit": "MIKI Yoshihito, CC BY 2.0",
+    "use": "B-roll background"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Colorful_pile_of_dumbbells_at_the_gym.jpg/1280px-Colorful_pile_of_dumbbells_at_the_gym.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Colorful_pile_of_dumbbells_at_the_gym.jpg",
+    "caption": "Pile of coloured dumbbells",
+    "credit": "Ser Amantio di Nicolao, CC BY-SA 4.0",
+    "use": "B-roll background"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Working_out_at_a_local_gym.jpg/1280px-Working_out_at_a_local_gym.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Working_out_at_a_local_gym.jpg",
+    "caption": "Person working out at a local gym",
+    "credit": "Percy Ng'uni, CC BY-SA 4.0",
+    "use": "B-roll background"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Barbells.jpg/1280px-Barbells.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Barbells.jpg",
+    "caption": "Barbells on a rack",
+    "credit": "SAgbley, CC BY-SA 4.0",
+    "use": "B-roll background"
+   }
+  ],
+  "shot_list": [
+   {
+    "shot": "Unboxing-style App Store search for 'Ahead' showing the wrong apps first",
+    "how": "screen record",
+    "note": "Sets up the name mix-up joke"
+   },
+   {
+    "shot": "Home screen with greeting and calendar, slow push-in",
+    "how": "screen record",
+    "note": "Use iPhone screen recording, then place in mockup"
+   },
+   {
+    "shot": "Swipe through exercise card carousel",
+    "how": "screen record",
+    "note": "Capture the spring motion; slow to 70% in edit"
+   },
+   {
+    "shot": "Tap the green check on a set row",
+    "how": "screen record",
+    "note": "Hold 1s on the success state"
+   },
+   {
+    "shot": "Lock screen Live Activity between sets, phone resting on a bench",
+    "how": "shoot yourself",
+    "note": "Real gym; shows rest timer"
+   },
+   {
+    "shot": "Apple Watch on wrist during a set",
+    "how": "shoot yourself",
+    "note": "Only if Ahead's watch app works for you; otherwise skip and say so"
+   },
+   {
+    "shot": "Post-workout analysis card appearing",
+    "how": "screen record",
+    "note": "Needs a real logged session first"
+   },
+   {
+    "shot": "Muscle heatmap rotation/tap",
+    "how": "screen record",
+    "note": "Highlight the most-trained muscle"
+   },
+   {
+    "shot": "Consistency grid fill",
+    "how": "screen record",
+    "note": "Use a few weeks of real use if possible"
+   },
+   {
+    "shot": "League rankings and promotion animation",
+    "how": "screen record",
+    "note": "The rank-up moment is the payoff shot"
+   },
+   {
+    "shot": "AI coach chat: ask 'what should I change this week?'",
+    "how": "screen record",
+    "note": "Type live, do not fake answers"
+   },
+   {
+    "shot": "Side-by-side Hevy vs Ahead logging the same set",
+    "how": "screen record",
+    "note": "Two phones on desk, top-down"
+   },
+   {
+    "shot": "Creator talking head with phone, gym background",
+    "how": "shoot yourself",
+    "note": "Hook and end card"
+   },
+   {
+    "shot": "Barbell loading close-up, plates clanging",
+    "how": "shoot yourself",
+    "note": "Sound design anchor"
+   },
+   {
+    "shot": "Changelog scroll in App Store version history",
+    "how": "screen record",
+    "note": "For 'one developer, 22 updates' beat"
+   },
+   {
+    "shot": "App Store rating comparison (3 vs 108,012)",
+    "how": "screen record",
+    "note": "Show both listings, Indian storefront"
+   },
+   {
+    "shot": "Dark gradient background with floating iPhone mockup",
+    "how": "AI generate",
+    "note": "For transitions"
+   }
+  ],
+  "graphics": [
+   {
+    "idea": "Ratings comparison bar chart (US App Store, Dec 2026)",
+    "data": "Ahead 3 ratings; Gentler Streak 8,940; Bevel 18,773; Hevy 108,012; Strong 108,581; Ladder 233,202; Fitbod 292,084"
+   },
+   {
+    "idea": "Yearly price comparison card (US list prices)",
+    "data": "Hevy Pro $23.99; Strong $29.99; Ahead Plus $34.99 (another snapshot $199.99, verify); Gentler Streak ~$39.99; Fitbod $95.99; Bevel Pro $99.99"
+   },
+   {
+    "idea": "Feature matrix",
+    "data": "Rows: AI post-workout analysis, AI chat coach, Live Activities, Apple Watch, leagues, form videos, Android. Columns: Ahead, Hevy, Strong, Fitbod, Bevel. Fill only verified cells."
+   },
+   {
+    "idea": "Release timeline ribbon",
+    "data": "Jan 13 launch; Apr 23 AI coach; May 24 Live Activities; Aug 6 ranks; Oct 1 leagues; Oct 17 v1.10.0"
+   },
+   {
+    "idea": "Name mix-up card",
+    "data": "Ahead (emotions, 2021, 22,522 ratings, ADA 2024 finalist) vs Ahead Training (gym, 2026, 3 US ratings)"
+   },
+   {
+    "idea": "Rating of default app",
+    "data": "Apple Fitness app 2.86 from 11,788 US ratings"
+   },
+   {
+    "idea": "League ladder graphic",
+    "data": "15 leagues up to 'Ahead Masters', ranked by strength relative to bodyweight and sex"
+   }
+  ],
+  "image_searches": [
+   {
+    "label": "Ahead app screenshots",
+    "query": "Ahead Training AI Gym Coach app screenshots"
+   },
+   {
+    "label": "Ahead website",
+    "query": "aheadtraining.app"
+   },
+   {
+    "label": "Hevy UI",
+    "query": "Hevy app workout screen dark mode 2026"
+   },
+   {
+    "label": "Strong UI",
+    "query": "Strong workout tracker app screenshot"
+   },
+   {
+    "label": "Fitbod muscle recovery map",
+    "query": "Fitbod muscle recovery heatmap screenshot"
+   },
+   {
+    "label": "Gentler Streak",
+    "query": "Gentler Streak app Apple Design Award 2024"
+   },
+   {
+    "label": "Bevel strength builder",
+    "query": "Bevel app strength builder screenshot"
+   },
+   {
+    "label": "Ladder app",
+    "query": "Ladder strength training app interface"
+   },
+   {
+    "label": "Live Activity workout",
+    "query": "iPhone lock screen live activity workout rest timer"
+   },
+   {
+    "label": "Apple Watch Workout Buddy",
+    "query": "watchOS 26 Workout Buddy Apple Watch screen"
+   },
+   {
+    "label": "Indian gym",
+    "query": "Indian gym interior dumbbells young men workout"
+   },
+   {
+    "label": "Mobbin fitness flows",
+    "query": "Mobbin workout tracker app flow"
+   },
+   {
+    "label": "League badge design",
+    "query": "gamified fitness app league badge UI"
+   }
+  ],
+  "ai_image_prompts": [
+   "Vertical 9:16, floating iPhone 17 Pro in dark space, screen showing a dark gym tracker UI with electric blue highlights, soft volumetric light, cinematic product shot, no logos",
+   "Vertical 9:16, close-up of a lifter's hand holding a phone between sets on a bench, lock screen showing a rest timer widget, moody Indian gym lighting, shallow depth of field",
+   "Vertical 9:16, glowing human muscle anatomy hologram with triceps lit in blue, black background, sci-fi data overlay, clean minimal",
+   "Vertical 9:16, esports-style league ladder of 15 metallic badges from bronze to a glowing 'Masters' crown, dark background, blue rim light",
+   "Vertical 9:16, split screen: left a paper gym diary with handwritten sets, right a sleek AI coach chat bubble on phone, top-down desk shot, high contrast"
+  ],
+  "sound": [
+   "Dark minimal electronic beat at 110-120 BPM with a hard drop on the hook",
+   "UI sfx: soft tick on each set check, whoosh on card swipe, level-up chime on league promotion",
+   "Gym foley: plate clang and barbell rack under the opener",
+   "Trending 'tech reveal' audio type: build-up then silence then reveal",
+   "For the ChatGPT vs Ahead lens, a comedic 'versus' fight-game sting"
+  ]
+ },
+ "videos": [
+  {
+   "id": "FeGGOe_p1PA",
+   "title": "Strong VS Hevy Workout Tracker | Which One Is Better?",
+   "channel": "AJ Faith & Fitness",
+   "views": 212874,
+   "duration_s": 320,
+   "kind": "style reference",
+   "why": "Most-viewed tracker comparison; side-by-side layout and comments define the debate",
+   "moment": "1:35 main difference"
+  },
+  {
+   "id": "jaZXMlH_W-E",
+   "title": "I Ranked Every Workout App on Play Store (So You Don't Have To)",
+   "channel": "Uday Sharma",
+   "views": 461442,
+   "duration_s": 733,
+   "kind": "style reference",
+   "why": "Indian Hinglish app-ranking format that works at scale",
+   "moment": ""
+  },
+  {
+   "id": "zJucjuC-XeM",
+   "title": "I Tested an AI Personal Trainer",
+   "channel": "Charlie Gillar",
+   "views": 296085,
+   "duration_s": 1356,
+   "kind": "style reference",
+   "why": "AI-coach test format and the 'ChatGPT is my coach' audience",
+   "moment": ""
+  },
+  {
+   "id": "gjGuLdnlv0c",
+   "title": "Bevel is now free! (sort of)",
+   "channel": "Bevel",
+   "views": 188097,
+   "duration_s": 178,
+   "kind": "style reference",
+   "why": "Small team announcing pricing with founder-on-camera honesty; model for indie storytelling",
+   "moment": ""
+  },
+  {
+   "id": "DD5AdBErOiQ",
+   "title": "Top 5 FREE Fitness Apps in 2026",
+   "channel": "Dr. Marc Morris",
+   "views": 522225,
+   "duration_s": 550,
+   "kind": "explainer",
+   "why": "Shows paywall backlash in comments; avoid 'free' clickbait",
+   "moment": ""
+  },
+  {
+   "id": "ZzS5xzd7xJw",
+   "title": "The Fitness App That Won Two App Store Awards | App Breakdown #62",
+   "channel": "App Breakdown",
+   "views": 2937,
+   "duration_s": 1155,
+   "kind": "style reference",
+   "why": "Designer teardown format of Gentler Streak, closest to the creator's angle",
+   "moment": ""
+  },
+  {
+   "id": "l1j7jGHQJaM",
+   "title": "The Outsiders: Apple-Level UI Designed For Building Trust  | App Breakdown #81",
+   "channel": "App Breakdown",
+   "views": 1155,
+   "duration_s": 889,
+   "kind": "style reference",
+   "why": "How to narrate UI decisions",
+   "moment": ""
+  },
+  {
+   "id": "tkQ048kZROQ",
+   "title": "Is This the Best Free Fitness App? | Hevy app Review",
+   "channel": "HelloChen",
+   "views": 84927,
+   "duration_s": 364,
+   "kind": "explainer",
+   "why": "Hevy feature tour pacing, widget mention",
+   "moment": ""
+  },
+  {
+   "id": "TLymssVAaww",
+   "title": "I Tested 8 Fitness Apps—Here's What Works",
+   "channel": "HelloChen",
+   "views": 60464,
+   "duration_s": 382,
+   "kind": "explainer",
+   "why": "Multi-app test structure",
+   "moment": ""
+  },
+  {
+   "id": "P6ScpQf45Ec",
+   "title": "The Best Free and Paid Fitness Apps You Need to Try!",
+   "channel": "HelloChen",
+   "views": 97755,
+   "duration_s": 298,
+   "kind": "explainer",
+   "why": "Free vs paid framing",
+   "moment": ""
+  },
+  {
+   "id": "yyq2JODXmT8",
+   "title": "Hevy vs Strong - Which Workout Tracker & Planner is Better?",
+   "channel": "Digibase Media",
+   "views": 10956,
+   "duration_s": 249,
+   "kind": "explainer",
+   "why": "Screen-recorded comparison cadence",
+   "moment": ""
+  },
+  {
+   "id": "8aaNxEeLROg",
+   "title": "Hevy vs Strong - Which One Is Better?",
+   "channel": "Knowledge By Marcus",
+   "views": 13087,
+   "duration_s": 299,
+   "kind": "explainer",
+   "why": "Alternative comparison take",
+   "moment": ""
+  },
+  {
+   "id": "AjRXz5ApQ2A",
+   "title": "Best Free Workout App in 2026? Boostcamp vs Hevy vs Strong",
+   "channel": "Digibase Media",
+   "views": 2437,
+   "duration_s": 474,
+   "kind": "explainer",
+   "why": "2026 state of free tiers",
+   "moment": ""
+  },
+  {
+   "id": "ZBPvX0pSFkA",
+   "title": "Boostcamp vs. Strong vs. Hevy: Which Gym App Actually Wins?",
+   "channel": "Home Gym Gains",
+   "views": 3306,
+   "duration_s": 945,
+   "kind": "explainer",
+   "why": "Long-form test, quotes on usability",
+   "moment": ""
+  },
+  {
+   "id": "CkYBAlBrAAw",
+   "title": "I Tried Hevy for 7 Days — Is It Actually the Best Gym App?",
+   "channel": "Home Gym Gains",
+   "views": 6702,
+   "duration_s": 752,
+   "kind": "explainer",
+   "why": "7-day test format to copy for Ahead",
+   "moment": ""
+  },
+  {
+   "id": "4Oc1uprqZKs",
+   "title": "Is Hevy the Best App for You?",
+   "channel": "Fit S.O.B.",
+   "views": 5489,
+   "duration_s": 1070,
+   "kind": "explainer",
+   "why": "Trainer view on Hevy",
+   "moment": ""
+  },
+  {
+   "id": "fRFQjPaYaEI",
+   "title": "Fitbod: Is AI Coming for My Job?",
+   "channel": "Fit S.O.B.",
+   "views": 4559,
+   "duration_s": 822,
+   "kind": "explainer",
+   "why": "Trainer reacts to AI programming, useful for Ahead's coach claims",
+   "moment": ""
+  },
+  {
+   "id": "8vW3tInKWsU",
+   "title": "Fitbod App Review 2025 | Pros and Cons – Honest & Unbiased",
+   "channel": "Bytes Media",
+   "views": 22221,
+   "duration_s": 152,
+   "kind": "explainer",
+   "why": "Fitbod feature reference",
+   "moment": ""
+  },
+  {
+   "id": "gTGqrAhrTfU",
+   "title": "Best Fitness App for a Home Gym | FitBod Training App 1 Month Review",
+   "channel": "NoFate247",
+   "views": 68547,
+   "duration_s": 479,
+   "kind": "explainer",
+   "why": "One-month review format",
+   "moment": ""
+  },
+  {
+   "id": "rYjNVEnsZ-0",
+   "title": "Fitbod Review (2026): Is It Worth $96 a Year?",
+   "channel": "TopSetHQ",
+   "views": 158,
+   "duration_s": 248,
+   "kind": "explainer",
+   "why": "Confirms Fitbod ~$96/yr framing",
+   "moment": ""
+  },
+  {
+   "id": "L6ZN0ugdoP8",
+   "title": "My Honest Ladder Fitness App Review: Is It The BEST Strength Training App?",
+   "channel": "All Ways Active",
+   "views": 73201,
+   "duration_s": 1099,
+   "kind": "explainer",
+   "why": "Ladder deep dive and audience on structure",
+   "moment": ""
+  },
+  {
+   "id": "VE1Q0YppQeo",
+   "title": "I Tried the LADDER APP | My First Workout Impressions!",
+   "channel": "KevTheTrainer",
+   "views": 32260,
+   "duration_s": 362,
+   "kind": "explainer",
+   "why": "First-workout impressions format",
+   "moment": ""
+  },
+  {
+   "id": "qnT01T7B1oo",
+   "title": "Hilary Duff Trains on Ladder | Hilary Duff Workout Plan",
+   "channel": "Ladder | Strength Training Plans",
+   "views": 10332048,
+   "duration_s": 61,
+   "kind": "short",
+   "why": "How a fitness app markets in 60s vertical; 10M views",
+   "moment": ""
+  },
+  {
+   "id": "VwGLJYbAdpM",
+   "title": "The MUST HAVE Fitness App: Gentler Streak",
+   "channel": "Gary Jahman Tech & Life",
+   "views": 22543,
+   "duration_s": 294,
+   "kind": "explainer",
+   "why": "Gentler Streak overview; comments criticise sponsored tone",
+   "moment": ""
+  },
+  {
+   "id": "ds1kvoiYhR0",
+   "title": "Gentler Streak Tracker App Review 2026 | Smart Fitness Tracking & Recovery App Explained",
+   "channel": "Bytes Media",
+   "views": 1053,
+   "duration_s": 131,
+   "kind": "explainer",
+   "why": "2026 Gentler Streak state",
+   "moment": ""
+  },
+  {
+   "id": "jT15HG0h0NM",
+   "title": "Make ANY Smartwatch a WHOOP Alternative With This App! (IOS Users!)",
+   "channel": "Chase the Summit",
+   "views": 106419,
+   "duration_s": 836,
+   "kind": "explainer",
+   "why": "Bevel explainer, high views",
+   "moment": ""
+  },
+  {
+   "id": "1bnG9P7g89I",
+   "title": "I Tested Bevel Against WHOOP (The Results Shocked Me)",
+   "channel": "Mekawi",
+   "views": 52391,
+   "duration_s": 546,
+   "kind": "explainer",
+   "why": "Head-to-head test format",
+   "moment": ""
+  },
+  {
+   "id": "ex_OgxvnAHA",
+   "title": "Apple Watch + This App = WHOOP Killer (I'm Switching)",
+   "channel": "Mekawi",
+   "views": 69334,
+   "duration_s": 507,
+   "kind": "explainer",
+   "why": "Strong title pattern for app reveal",
+   "moment": ""
+  },
+  {
+   "id": "JdGMqlBZZt0",
+   "title": "I Replaced My Whoop With Apple Watch + a Free App (Bevel)",
+   "channel": "Ole Stories",
+   "views": 5150,
+   "duration_s": 730,
+   "kind": "explainer",
+   "why": "Switching narrative",
+   "moment": ""
+  },
+  {
+   "id": "1CYhbmS1_oA",
+   "title": "This App Fixed my Apple Watch",
+   "channel": "Ben George",
+   "views": 17912,
+   "duration_s": 570,
+   "kind": "style reference",
+   "why": "'This app fixed X' hook template",
+   "moment": ""
+  },
+  {
+   "id": "V9Y4rwSWB2s",
+   "title": "Ahead: emotions coach - app overview",
+   "channel": "mrhackio",
+   "views": 3381,
+   "duration_s": 272,
+   "kind": "source footage",
+   "why": "Footage of the OTHER Ahead for the name mix-up beat",
+   "moment": ""
+  },
+  {
+   "id": "vA54XORSt6Y",
+   "title": "Ahead App - The pocket coach to stay on top of your emotions",
+   "channel": "Ahead: Emotions Coach",
+   "views": 3592,
+   "duration_s": 105,
+   "kind": "source footage",
+   "why": "Official promo of the emotions Ahead, for contrast",
+   "moment": ""
+  },
+  {
+   "id": "VZk79yCqWsY",
+   "title": "Best Free Workout Apps | Top Gym Workout Apps",
+   "channel": "livfitin Media",
+   "views": 124482,
+   "duration_s": 646,
+   "kind": "explainer",
+   "why": "Indian audience app roundup",
+   "moment": ""
+  },
+  {
+   "id": "UkFCPDX65EQ",
+   "title": "Ep 13 - How I Track Workouts for Real Progress 🧠📱 | Hevy App Guide|90 Days to Single Digit Bodyfat %",
+   "channel": "Rahul Sangoji",
+   "views": 5247,
+   "duration_s": 860,
+   "kind": "explainer",
+   "why": "Indian creator using a tracker in a series",
+   "moment": ""
+  },
+  {
+   "id": "V8Toyil7UZk",
+   "title": "Arm Day Vlog + Beginner’s Guide to Hevy (Track Workouts Like a Pro)",
+   "channel": "Aryan Suren",
+   "views": 17428,
+   "duration_s": 398,
+   "kind": "style reference",
+   "why": "Gym vlog plus app tutorial blend, Indian creator",
+   "moment": ""
+  },
+  {
+   "id": "nFRFRGYrpz0",
+   "title": "5 Best Free Workout Apps Without Subscription",
+   "channel": "How-To-Heroes",
+   "views": 18447,
+   "duration_s": 68,
+   "kind": "short",
+   "why": "Short roundup structure",
+   "moment": ""
+  },
+  {
+   "id": "e6C8Bgo37-o",
+   "title": "Train Like Sung Jinwoo At Home With These APPS (No Gym Needed)",
+   "channel": "Statsmaxxing",
+   "views": 217859,
+   "duration_s": 163,
+   "kind": "short",
+   "why": "Gamified 'level up' framing that fits Ahead's leagues",
+   "moment": ""
+  },
+  {
+   "id": "R99quQulg0o",
+   "title": "Professional Fitness App Promo Video | Showcase Your App with Stunning Motion Design",
+   "channel": "Motion Muse",
+   "views": 1977,
+   "duration_s": 50,
+   "kind": "style reference",
+   "why": "Motion-design app promo template",
+   "moment": ""
+  },
+  {
+   "id": "7Z6CkTVbEC0",
+   "title": "Best 25 Fitness App UI Design | Fitness App UI Design | Fitness App Ideas | UI Inspiration Part 1",
+   "channel": "Hidden Design Ideas",
+   "views": 4595,
+   "duration_s": 337,
+   "kind": "style reference",
+   "why": "Fitness UI reference reel",
+   "moment": ""
+  },
+  {
+   "id": "MaCpunJ9rUA",
+   "title": "Motion Graphics x UI/UX x Prototype - Fitness App",
+   "channel": "Duffle Ken",
+   "views": 87,
+   "duration_s": 19,
+   "kind": "short",
+   "why": "Short UI motion showcase",
+   "moment": ""
+  },
+  {
+   "id": "SLqGycQ44_A",
+   "title": "We Built Our Dream Fitness App With Claude Code",
+   "channel": "RowanTBK",
+   "views": 3378,
+   "duration_s": 215,
+   "kind": "style reference",
+   "why": "Builder story angle for 'one developer' lens",
+   "moment": ""
+  },
+  {
+   "id": "7JwhzzVY5jo",
+   "title": "AI Personal Coach? Does It Work?",
+   "channel": "Insider Physical Therapy",
+   "views": 18599,
+   "duration_s": 315,
+   "kind": "explainer",
+   "why": "Expert skepticism on AI coaching",
+   "moment": ""
+  }
+ ],
+ "creator_refs": [
+  {
+   "name": "App Breakdown",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=ZzS5xzd7xJw",
+   "steal": "Screen-by-screen design teardown with a named principle per screen"
+  },
+  {
+   "name": "Uday Sharma",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=jaZXMlH_W-E",
+   "steal": "Hinglish ranking tier-list of apps; viewers comment their own app"
+  },
+  {
+   "name": "Charlie Gillar",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=zJucjuC-XeM",
+   "steal": "Personal test of an AI trainer with comedic voice and on-screen chat"
+  },
+  {
+   "name": "Bevel",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=gjGuLdnlv0c",
+   "steal": "Founder-style candid pricing announcement; transparency builds trust"
+  },
+  {
+   "name": "AJ Faith & Fitness",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=FeGGOe_p1PA",
+   "steal": "Side-by-side two-phone comparison layout"
+  },
+  {
+   "name": "Mekawi",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=ex_OgxvnAHA",
+   "steal": "'X + this app = Y killer' title formula"
+  },
+  {
+   "name": "Ladder",
+   "platform": "YouTube Shorts",
+   "url": "https://www.youtube.com/watch?v=qnT01T7B1oo",
+   "steal": "60-second vertical that shows the app in real training, not just screens"
+  },
+  {
+   "name": "Statsmaxxing",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=e6C8Bgo37-o",
+   "steal": "Anime 'level up' framing for gamified fitness apps"
+  }
+ ],
+ "format_ideas": [
+  {
+   "format": "Series: 'Apps nobody told you about'",
+   "how": "Weekly design-led hidden-gem app, same template: hook with rating count, 3 details, verdict."
+  },
+  {
+   "format": "Carousel companion",
+   "how": "10-slide Instagram carousel using Ahead's App Store screenshots plus a final price comparison slide."
+  },
+  {
+   "format": "Part 2: 30-day test",
+   "how": "Use Ahead for 30 days, show the monthly report and whether its weight suggestions actually progressed you."
+  },
+  {
+   "format": "Duet/Remix: ChatGPT vs Ahead",
+   "how": "Same session, two coaches, split screen; ask viewers to vote in comments."
+  },
+  {
+   "format": "Design breakdown Stories",
+   "how": "Stories poll per detail ('Would you use leagues?'), feeding comments for the main reel."
+  },
+  {
+   "format": "DM the developer",
+   "how": "Email contact@aheadtraining.app for a 2-line quote or a promo code for viewers; turns the reel into a maker story."
+  }
+ ],
+ "captions_and_cta": {
+  "captions": [
+   "Your gym app logs. Ahead coaches. Built by one developer in Argentina, 3 US reviews so far. Would you switch from Hevy?",
+   "5 design details that make Ahead feel like a premium gym app. Which one is your favourite? 1-5 in the comments.",
+   "Rank up only when you actually get stronger. Leagues by strength-to-bodyweight, not streaks. Save this for leg day."
+  ],
+  "comment_bait": [
+   "Which app do you use right now: Hevy, Strong, notes app, or nothing?",
+   "Streak or rank: which actually gets you to the gym?",
+   "Would you trust an AI to tell you how much to lift today?"
+  ],
+  "hashtags": [
+   "#gymapp",
+   "#workouttracker",
+   "#fitnessapp",
+   "#appdesign",
+   "#uidesign",
+   "#productdesign",
+   "#iosapps",
+   "#hevy",
+   "#gymtok",
+   "#progressiveoverload",
+   "#aicoach",
+   "#applewatch",
+   "#fitnessindia",
+   "#techinhindi"
+  ]
+ },
+ "risks": [
+  {
+   "risk": "Factual: wrong app. 'Ahead' could mean the emotions app or another listing.",
+   "mitigation": "Show the exact App Store name 'Ahead Training: AI Gym Coach' and developer on screen; confirm with the creator which app inspired the idea."
+  },
+  {
+   "risk": "Factual: price and availability in India. US prices are $9.99/$14.99/$34.99 but another snapshot showed $24.99/$59.99/$199.99; Android listing is 404.",
+   "mitigation": "Screen-record the Indian App Store paywall on the day of filming and say 'iPhone only right now' unless Play is back."
+  },
+  {
+   "risk": "Overclaiming 'coolest' or AI accuracy with 3 US ratings and no independent reviews.",
+   "mitigation": "Frame as personal pick and hidden gem; test the coach on a real session before praising it."
+  },
+  {
+   "risk": "Copyright: using App Store screenshots and competitor UIs.",
+   "mitigation": "Prefer your own screen recordings; use marketing screenshots briefly for editorial comparison with credit."
+  },
+  {
+   "risk": "Backlash from Hevy/Strong fans calling it an ad.",
+   "mitigation": "Disclose if there is any deal; include one honest con (tiny community, iOS-first, Spanish-first content)."
+  },
+  {
+   "risk": "Health: AI weight suggestions could push beginners too hard.",
+   "mitigation": "Add a line that app suggestions are not medical advice; the listing itself carries this disclaimer."
+  },
+  {
+   "risk": "Privacy: the App Store privacy label lists data 'used to track you' including purchases and identifiers, and third-party advertising.",
+   "mitigation": "Mention it in a caption or comment if asked; do not claim the app is privacy-first."
+  }
+ ],
+ "sources": [
+  {
+   "title": "Ahead Training: AI Gym Coach (App Store)",
+   "url": "https://apps.apple.com/us/app/ahead-training-ai-gym-coach/id6753819031",
+   "publisher": "Apple"
+  },
+  {
+   "title": "iTunes Lookup: Ahead Training (US)",
+   "url": "https://itunes.apple.com/lookup?id=6753819031&country=us",
+   "publisher": "Apple"
+  },
+  {
+   "title": "iTunes Lookup: Ahead Training (Argentina)",
+   "url": "https://itunes.apple.com/lookup?id=6753819031&country=ar",
+   "publisher": "Apple"
+  },
+  {
+   "title": "Ahead Training customer reviews RSS (Argentina)",
+   "url": "https://itunes.apple.com/ar/rss/customerreviews/id=6753819031/sortby=mostrecent/json",
+   "publisher": "Apple"
+  },
+  {
+   "title": "Ahead Training website",
+   "url": "https://aheadtraining.app",
+   "publisher": "Ahead Training"
+  },
+  {
+   "title": "AHead: Gym Workout & AI Coach (Android record)",
+   "url": "https://appgoblin.info/apps/com.agusandoval.ahead",
+   "publisher": "AppGoblin"
+  },
+  {
+   "title": "Ahead: Emotional Intelligence website",
+   "url": "https://ahead-app.com",
+   "publisher": "ahead Solutions GmbH"
+  },
+  {
+   "title": "Apple announces winners of the 2024 Apple Design Awards",
+   "url": "https://www.apple.com/in/newsroom/2024/06/apple-announces-winners-of-the-2024-apple-design-awards/",
+   "publisher": "Apple Newsroom"
+  },
+  {
+   "title": "Apple Design Award Finalists Announced Ahead of WWDC 2024",
+   "url": "https://www.macrumors.com/2024/05/28/2024-apple-design-award-finalists/",
+   "publisher": "MacRumors"
+  },
+  {
+   "title": "Apple Unveils AI-Powered 'Workout Buddy' for Apple Watch at WWDC",
+   "url": "https://www.macrumors.com/2025/06/09/ai-powered-workout-buddy-coming-to-apple-watch/",
+   "publisher": "MacRumors"
+  },
+  {
+   "title": "Hevy vs Strong comparison",
+   "url": "https://www.hevyapp.com/compare/strong/",
+   "publisher": "Hevy"
+  },
+  {
+   "title": "Fitness App Pricing 2026",
+   "url": "https://www.sensai.fit/blog/fitness-app-pricing-free-tier-comparison",
+   "publisher": "SensAI"
+  },
+  {
+   "title": "How Much Does the Ladder App Cost? 2026",
+   "url": "https://www.sensai.fit/blog/ladder-app-review-2026",
+   "publisher": "SensAI"
+  },
+  {
+   "title": "Bevel Membership & Pricing",
+   "url": "https://help.bevel.health/en/articles/11583937",
+   "publisher": "Bevel"
+  },
+  {
+   "title": "gymAhead (App Store lookup)",
+   "url": "https://itunes.apple.com/lookup?id=6759555258&country=us",
+   "publisher": "Apple"
+  },
+  {
+   "title": "Ahead Fitness (App Store lookup)",
+   "url": "https://itunes.apple.com/lookup?id=6749767378&country=us",
+   "publisher": "Apple"
+  },
+  {
+   "title": "Hevy (App Store)",
+   "url": "https://apps.apple.com/us/app/hevy-workout-tracker-gym-log/id1458862350",
+   "publisher": "Apple"
+  },
+  {
+   "title": "Strong (App Store)",
+   "url": "https://apps.apple.com/us/app/strong-workout-tracker-gym-log/id464254577",
+   "publisher": "Apple"
+  },
+  {
+   "title": "Fitbod (App Store)",
+   "url": "https://apps.apple.com/us/app/fitbod-workout-gym-planner/id1041517543",
+   "publisher": "Apple"
+  },
+  {
+   "title": "Gentler Streak (App Store)",
+   "url": "https://apps.apple.com/us/app/gentler-streak-workout-tracker/id1576857102",
+   "publisher": "Apple"
+  },
+  {
+   "title": "Bevel (App Store)",
+   "url": "https://apps.apple.com/us/app/bevel-ai-health-coach/id6456176249",
+   "publisher": "Apple"
+  },
+  {
+   "title": "LADDER (App Store)",
+   "url": "https://apps.apple.com/us/app/ladder-strength-training-plans/id1502936453",
+   "publisher": "Apple"
+  },
+  {
+   "title": "Apple Fitness (App Store)",
+   "url": "https://apps.apple.com/us/app/apple-fitness/id1208224953",
+   "publisher": "Apple"
+  }
+ ],
+ "gaps": "Could not find any coverage of Ahead Training outside its store listings and website: no Product Hunt launch, no press, no YouTube review, no Reddit thread (Reddit JSON returned 403) and no X posts surfaced via search, so 'coolest app' is the creator's claim, not public consensus. Nothing public on Agustin Sandoval's background. No screenshots of Ahead's Apple Watch app or Live Activity exist in the listing, so those claims rest on the changelog. Indian App Store pricing not checked (US list $9.99/$14.99/$34.99 conflicts with a $24.99/$59.99/$199.99 snapshot and an Android $7.99/month mention). Android availability unclear (Play page 404). Gentler Streak and Ladder prices come from conflicting third-party blogs. No X posts could be quoted verbatim; audience voice is YouTube comments plus 4 App Store reviews. If the creator meant a different 'Ahead' (for example something seen on Instagram), it did not show up in App Store, Play, Product Hunt or web search."
+}

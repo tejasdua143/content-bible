@@ -1,0 +1,1906 @@
+{
+ "id": "i09-tnwtg-why-it-works",
+ "tab": "Infotainment",
+ "title": "India finally has a smart comedy show (The Nation Wants To Guess). Here's why it works.",
+ "one_liner": "A quiz where a funny wrong answer scores double a right one: Khamba took QI's scoring logic, Have I Got News For You's news rounds and a real writers' room, and built the panel show Indian YouTube comedy didn't have.",
+ "premise_check": {
+  "verdict": "partly holds",
+  "note": "What is true: The Nation Wants To Guess (NWTG) is a written, researched comedy quiz hosted by AIB co-founder Gursimran Khamba. It premiered on YouTube on 9 Nov 2025, ran 13 episodes in Season 1 (finale 24 May 2026) and has been in Season 2 since 1 Nov 2026. Its 16 episodes total about 39.9 million YouTube views (yt.py snapshot, 10 Dec 2026), and the comment sections keep calling it smart, well written and better than India's Got Latent. What is not true: 'finally' overstates it. Indian comedians have run quiz and game panels on YouTube for years: Kaneez Surka's The General Fun Game Show (an aggregator dates Season 1 to Feb 2017), Kumar Varun's KVizzing With The Comedians (around 2020, sources conflict), Gaurav Kapoor's Lie Hard and Kaustubh Agarwal's Akal Ke Ghode. NWTG is not the first. It is the most writer-driven and the best-reviewed by its audience. Also note the show bills itself as 'India's most unserious comedy quiz show', so 'smart' is the audience's word, not the brand's. Recent change: Season 2 moved to Fastrack Perfumes as presenting partner and added ticketed live tapings at The Habitat, Mumbai (8 Oct to 16 Nov 2026)."
+ },
+ "backstory": "The Nation Wants To Guess is a YouTube comedy quiz written and hosted by Gursimran Khamba, one of the four founders of All India Bakchod. The title riffs on Arnab Goswami's 'The Nation Wants To Know'. Episode 1 went up on 9 November 2025 with Jose Covaco, Kenny Sebastian and Abish Mathew on the panel, and the description set out the format: chaotic rounds, real-news questions, buzzer wars, points for applause, audience sabotage and a 'ridiculous grand prize'. By Episode 2 the one rule that defines the show was spelled out: a right answer earns 10 points, a funny answer earns 20.\n\nThat rule is the core of the 'smart comedy' argument. Most Indian comedian game shows run on vibes: the format is a loose excuse for riffing. NWTG flips it. Questions come from real, odd news (Bihar thefts, a Delhi food courtroom fight, Sunny Deol's demands as an MP, people queueing for Tihar Jail food), so panellists need knowledge as well as wit. A fan-built pitch demo of the format lays out three rounds: 'True Story' (multiple-choice real news), 'Pick Me Behaviour' (a category grid) and 'Who Am I?' (five clues, three attempts). A final wager decides close games. Behind the host sit sidekick and co-writer Rohan Desai and writer Aman Jotwani, billed on screen as 'chief intern'. IMDb lists Aaditi Hirani and Amaan Shaikh as directors.\n\nThe DNA is British. QI (BBC, 2003) gives points for interesting answers and punishes obvious wrong ones with a klaxon. Have I Got News For You (BBC Two, 1990) built a panel show from the week's headlines. Taskmaster (Dave, 2015) gave the host a deadpan assistant, Alex Horne, who also wrote the show. Rohan Desai plays that role here and has a running 'blood feud' with Anirban Dasgupta. From Indian TV it takes Kaun Banega Crorepati's grammar (four options, the hot seat, the lock-in tension) and drops the reverence. From India's Got Latent it takes almost nothing, which is half the point. Latent ran on roast and shock, and its February 2025 Ranveer Allahbadia episode led to FIRs and Samay Raina pulling every episode from YouTube. NWTG launched nine months later into a scene that wanted comedy which still bites (it does Modi, Pakistan and Bengal politics jokes) but rewards writing over provocation.\n\nThe panel list doubles as a Comicstaan alumni reunion. Comicstaan winners Nishant Suri, Aakash Gupta and Aashish Solanki have all played, as have runners-up Rahul Dua, Raunaq Rajani and Gurleen Pannu, and judges Kenny Sebastian, Biswa Kalyan Rath and Kaneez Surka. The finale on 24 May 2026 was a mini AIB reunion: Rohan Joshi won with 990 points against Kaneez Surka and Abish Mathew. Episode 7 (Anubhav Singh Bassi, Aakash Gupta, Shreeja Chaturvedi) is the peak so far at 6.17 million views.\n\nMoney comes from presenting sponsors woven into the comedy: WOW Skin Science (Episode 3, billed as the hosts' 'first brand integration'), Cashify (Episodes 6 to 9), DaMENSCH (10 to 13) and Fastrack Perfumes (Season 2). Fans turned the sponsors into memes ('Cashify jaha, Ashish waha'), the clearest sign the integrations work. Trade press now names NWTG next to Judge Me If You Can, Akal Ke Ghode and Relationshit Advice as comedy IPs that brands fund directly.\n\nContext a creator must handle with care: Khamba left AIB after a 2018 #MeToo allegation. He denied violating consent, no charges were filed, AIB dissolved in May 2019, and he started Light@27. Most comments celebrate a comeback. Some still ask what happened. Season 2 comments are also full of get-well wishes for Rohan Desai, and some say he is being treated for cancer. No press report confirms this, so do not state it.",
+ "key_facts": [
+  {
+   "fact": "The Nation Wants To Guess premiered on Gursimran Khamba's YouTube channel on 9 Nov 2025 with Jose Covaco, Kenny Sebastian and Abish Mathew.",
+   "source": "YouTube (EP1 upload date) / Sigma Story",
+   "url": "https://www.youtube.com/watch?v=_3UvCy7FMTg",
+   "date": "2025-11"
+  },
+  {
+   "fact": "Scoring rule: right answers get +10, funny answers get +20.",
+   "source": "YouTube EP2 description",
+   "url": "https://www.youtube.com/watch?v=54UQvPPvg0o",
+   "date": "2025-11"
+  },
+  {
+   "fact": "EP1 description lists the mechanics: chaotic rounds, real-news questions, buzzer wars, applause-for-points, audience sabotage and a 'ridiculous grand prize'.",
+   "source": "YouTube EP1 description",
+   "url": "https://www.youtube.com/watch?v=_3UvCy7FMTg",
+   "date": "2025-11"
+  },
+  {
+   "fact": "A pitch demo site for the format lays out three rounds: 'True Story', 'Pick Me Behaviour' and 'Who Am I?' (5 hints, 3 attempts, one guess per hint), with one quizmaster and three guessers.",
+   "source": "thenationwantstoguess.com (pitch demo)",
+   "url": "https://thenationwantstoguess.com/",
+   "date": "2026"
+  },
+  {
+   "fact": "The show bills itself as 'India's most unserious comedy quiz show'.",
+   "source": "YouTube episode descriptions / Instagram bio",
+   "url": "https://www.youtube.com/watch?v=Bvj6lZRLrlc",
+   "date": "2026-01"
+  },
+  {
+   "fact": "Season 1 ran 13 episodes, from 9 Nov 2025 to the finale on 24 May 2026.",
+   "source": "YouTube upload dates",
+   "url": "https://www.youtube.com/watch?v=2pxmtBus3f8",
+   "date": "2026-05"
+  },
+  {
+   "fact": "A fan stats tracker counts 31 panellists and 38 wagers across Season 1. Aashish Solanki leads the all-time board with 1,600 points.",
+   "source": "NWTG leaderboard (fan-run tracker)",
+   "url": "https://www.ismeetkepatikashow.com/leaderboard",
+   "date": "2026"
+  },
+  {
+   "fact": "Season 2 Episode 1 went live on 1 Nov 2026, presented by Fastrack Perfumes.",
+   "source": "YouTube S2E1 description / Bestmediainfo",
+   "url": "https://www.youtube.com/watch?v=R2MK5oikbVI",
+   "date": "2026-11"
+  },
+  {
+   "fact": "Season 2 was taped live at The Habitat, Mumbai (ticketed, 18+), with listings running 8 Oct to 16 Nov 2026 and a 'surprise panel'.",
+   "source": "District by Zomato",
+   "url": "https://www.district.in/events/the-nation-wants-to-guess-live-taping-oct8-2026-buy-tickets",
+   "date": "2026-10"
+  },
+  {
+   "fact": "Sponsors so far: WOW Skin Science (EP3), Cashify (EP6 to EP9), DaMENSCH (EP10 to finale), Fastrack Perfumes (Season 2).",
+   "source": "YouTube descriptions / fan tracker / Bestmediainfo",
+   "url": "https://bestmediainfo.com/special/in-depth/how-brands-are-buying-into-indias-comedy-boom-12842076",
+   "date": "2026-11"
+  },
+  {
+   "fact": "IMDb lists Aaditi Hirani and Amaan Shaikh as directors and Rohan Desai, Aman Jotwani and Gursimran Khamba as writers. User rating 8.3.",
+   "source": "IMDb (via search result)",
+   "url": "https://www.imdb.com/title/tt39314779/",
+   "date": "2025"
+  },
+  {
+   "fact": "QI, which started on 11 Sep 2003, awards points for interesting answers even when wrong and docks points for 'obvious but wrong' answers with a klaxon.",
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/QI",
+   "date": "2003"
+  },
+  {
+   "fact": "Have I Got News For You, a topical news panel quiz, started on BBC Two on 28 Sep 1990 and has run 72 series.",
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Have_I_Got_News_for_You",
+   "date": "1990"
+  },
+  {
+   "fact": "Taskmaster debuted on Dave on 28 Jul 2015. Creator Alex Horne plays the host's assistant on screen.",
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Taskmaster_(TV_series)",
+   "date": "2015"
+  },
+  {
+   "fact": "Would I Lie To You? started on BBC One on 16 Jun 2007 and won the BAFTA for Best Entertainment Programme in 2025.",
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Would_I_Lie_to_You%3F_(British_game_show)",
+   "date": "2007"
+  },
+  {
+   "fact": "India's Got Latent launched on 14 Jun 2024. After the 10 Feb 2025 Ranveer Allahbadia episode, FIRs followed and Samay Raina removed all episodes from YouTube on 12 Feb 2025.",
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/India%27s_Got_Latent",
+   "date": "2025-02"
+  },
+  {
+   "fact": "India's Got Latent Season 2 premiered on Netflix and YouTube together on 20 Jun 2026. A Daily Jagran recap says the humour became 'more controlled' and some jokes were cut in the edit.",
+   "source": "Daily Jagran",
+   "url": "https://www.thedailyjagran.com/entertainment/news/indias-got-latent-season-2-finale-5-things-that-changed-since-samay-rainas-first-season-10336405",
+   "date": "2026-11"
+  },
+  {
+   "fact": "Comicstaan (OML for Amazon Prime Video) premiered on 13 Jul 2018. Winners: Nishant Suri (S1), Aakash Gupta and Samay Raina (S2), Aashish Solanki (S3). All three Hindi-season champions except Samay have played NWTG.",
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Comicstaan",
+   "date": "2018"
+  },
+  {
+   "fact": "Kaun Banega Crorepati, the Hindi version of Who Wants to Be a Millionaire?, first aired on 3 Jul 2000. Season 18 premiered on 10 Aug 2026.",
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Kaun_Banega_Crorepati",
+   "date": "2026-08"
+  },
+  {
+   "fact": "East India Comedy's 'Kaun Banega Trollpati' (2018) used the KBC format as a vehicle for satire.",
+   "source": "Scroll.in",
+   "url": "https://scroll.in/video/869624/scroll_in",
+   "date": "2018"
+  },
+  {
+   "fact": "Khamba left AIB after an Oct 2018 allegation. He denied violating consent, no charges were filed, and AIB dissolved in May 2019.",
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/All_India_Bakchod",
+   "date": "2019-05"
+  },
+  {
+   "fact": "Khamba launched the comedy consultancy Light@27 in May 2019. The name refers to asking for the stage light at minute 27 as a cue for his strongest material.",
+   "source": "Social Samosa",
+   "url": "https://www.socialsamosa.com/2019/05/former-aib-co-founder-gursimran-khamba-launches-comedy-consultancy-light27",
+   "date": "2019-05"
+  },
+  {
+   "fact": "Trade press groups NWTG with Judge Me If You Can, Akal Ke Ghode and Relationshit Advice as recurring comedy formats that brands are entering directly.",
+   "source": "The Reel Stars / exchange4media",
+   "url": "https://www.thereelstars.com/biz/are-comedy-creators-becoming-indias-next-tv-networks/",
+   "date": "2026-09"
+  },
+  {
+   "fact": "Comedy, vlogs, gaming and entertainment earn an estimated Rs 30 to Rs 60 per 1,000 YouTube views. That is why sponsors, not AdSense, fund these shows.",
+   "source": "The Reel Stars",
+   "url": "https://www.thereelstars.com/biz/are-comedy-creators-becoming-indias-next-tv-networks/",
+   "date": "2026-09"
+  }
+ ],
+ "numbers": [
+  {
+   "value": "+10 vs +20",
+   "label": "points for a correct answer vs a funny answer",
+   "context": "The scoring tells you the thesis: a joke is worth twice a fact. QI runs the same idea with its 'interesting' points.",
+   "url": "https://www.youtube.com/watch?v=54UQvPPvg0o"
+  },
+  {
+   "value": "~39.9M",
+   "label": "total YouTube views across 16 episodes (S1 13 + S2 3), yt.py snapshot 10 Dec 2026",
+   "context": "That works out to about 2.5M a show. One Latent S2 episode (EP8) alone shows 83.5M, so NWTG wins on depth, not reach.",
+   "url": "https://www.youtube.com/watch?v=x5cWXEsSsD0"
+  },
+  {
+   "value": "6.17M",
+   "label": "views on EP7 (Bassi, Aakash Gupta, Shreeja Chaturvedi), the most-watched episode",
+   "context": "More than 5x the lowest, EP4 (1.05M), so panel casting moves views more than the format does.",
+   "url": "https://www.youtube.com/watch?v=x5cWXEsSsD0"
+  },
+  {
+   "value": "44 to 102 min",
+   "label": "episode runtime, EP3 (2,641s) vs S2E1 (6,142s)",
+   "context": "The show more than doubled in length while views held, which runs against the 'short attention span' assumption.",
+   "url": "https://www.youtube.com/watch?v=R2MK5oikbVI"
+  },
+  {
+   "value": "12",
+   "label": "different winners across Season 1's 13 episodes (fan tracker). Only Jose Covaco won twice.",
+   "context": "Because jokes outscore facts, the trivia buff doesn't run away with it. Anyone can win.",
+   "url": "https://www.ismeetkepatikashow.com/leaderboard"
+  },
+  {
+   "value": "-1,100",
+   "label": "Raunaq Rajani's wager result in EP3, the worst on the fan tracker",
+   "context": "The wager round lets a funny loser crash spectacularly. The drama is designed in.",
+   "url": "https://www.ismeetkepatikashow.com/leaderboard"
+  },
+  {
+   "value": "53.5K",
+   "label": "Instagram followers of @nationwantstoguess (Dec 2026)",
+   "context": "Small next to YouTube views. The show lives on long-form YouTube, not on Reels.",
+   "url": "https://www.instagram.com/nationwantstoguess/"
+  },
+  {
+   "value": "Rs 30 to 60",
+   "label": "estimated ad earnings per 1,000 views for comedy on YouTube",
+   "context": "At 2.5M views that is roughly Rs 75,000 to 1.5 lakh in ads per episode, which is why every episode has a presenting sponsor.",
+   "url": "https://www.thereelstars.com/biz/are-comedy-creators-becoming-indias-next-tv-networks/"
+  },
+  {
+   "value": "1990 / 2003 / 2015",
+   "label": "launch years of HIGNFY, QI and Taskmaster",
+   "context": "NWTG compresses 35 years of British panel-show evolution into one Indian YouTube format.",
+   "url": "https://en.wikipedia.org/wiki/QI"
+  },
+  {
+   "value": "83.5M",
+   "label": "views on India's Got Latent S2 EP8 (yt.py, Dec 2026)",
+   "context": "Latent is the reach benchmark. NWTG's best episode has about 7% of that.",
+   "url": "https://www.youtube.com/watch?v=Z4aMdO8K0XE"
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1990-09-28",
+   "event": "Have I Got News For You starts on BBC Two: the topical news panel quiz template."
+  },
+  {
+   "date": "2000-07-03",
+   "event": "Kaun Banega Crorepati premieres on Star Plus, making quizzing prime-time Indian entertainment."
+  },
+  {
+   "date": "2003-09-11",
+   "event": "QI launches: points for interesting answers, klaxon for obvious wrong ones."
+  },
+  {
+   "date": "2013",
+   "event": "AIB's YouTube channel launches (Bhat, Khamba, Joshi, Shakya)."
+  },
+  {
+   "date": "2015-07-28",
+   "event": "Taskmaster debuts with creator Alex Horne as the on-screen assistant."
+  },
+  {
+   "date": "2017-02",
+   "event": "Kaneez Surka's The General Fun Game Show Season 1 (date per an aggregator, unverified)."
+  },
+  {
+   "date": "2018-07-13",
+   "event": "Comicstaan premieres on Prime Video, building the comic bench NWTG later casts from."
+  },
+  {
+   "date": "2018-10 to 2019-05",
+   "event": "Allegation against Khamba. AIB suspends him, then dissolves. Khamba launches Light@27."
+  },
+  {
+   "date": "2024-06-14",
+   "event": "India's Got Latent launches on YouTube."
+  },
+  {
+   "date": "2025-02-10 to 12",
+   "event": "Latent's Allahbadia episode sparks FIRs. Samay Raina pulls all episodes."
+  },
+  {
+   "date": "2025-11-05",
+   "event": "NWTG theme song by JayHo (Jaydeep Hora) released on streaming."
+  },
+  {
+   "date": "2025-11-09",
+   "event": "NWTG Episode 1 premieres (Jose Covaco, Kenny Sebastian, Abish Mathew)."
+  },
+  {
+   "date": "2026-01-25",
+   "event": "EP6 opens the Cashify run. Fans coin 'Cashify jaha, Ashish waha'."
+  },
+  {
+   "date": "2026-02-08",
+   "event": "EP7 (Bassi, Aakash, Shreeja) becomes the show's biggest episode, 6.17M views by Dec 2026."
+  },
+  {
+   "date": "2026-05-24",
+   "event": "Season 1 finale, a mini AIB reunion: Rohan Joshi wins against Kaneez Surka and Abish Mathew."
+  },
+  {
+   "date": "2026-06-20",
+   "event": "India's Got Latent S2 returns on Netflix and YouTube in a toned-down form."
+  },
+  {
+   "date": "2026-10-08 to 11-16",
+   "event": "Season 2 live tapings at The Habitat, Mumbai."
+  },
+  {
+   "date": "2026-11-01",
+   "event": "Season 2 premieres with Fastrack Perfumes. S2E1 runs 102 minutes."
+  },
+  {
+   "date": "2026-12-04",
+   "event": "Abish Mathew's 'Journey Of A Joke' publishes a 93-minute making-of with Khamba, Rohan Desai and Aman Jotwani."
+  }
+ ],
+ "people": [
+  {
+   "name": "Gursimran Khamba",
+   "role": "Creator, host, writer; AIB co-founder",
+   "why_matters": "His writing-first instinct from the AIB days is the show's edge. His 2018 exit from AIB is the context viewers keep raising."
+  },
+  {
+   "name": "Rohan Desai",
+   "role": "Sidekick, co-writer; Delhi stand-up billed as 'the world's first truly nervous comedian'",
+   "why_matters": "Plays the Alex Horne role: writes, scores, needles panellists. His feud with Anirban Dasgupta is a running bit."
+  },
+  {
+   "name": "Aman Jotwani",
+   "role": "Writer, on-screen 'chief intern'",
+   "why_matters": "Writes the panel intros fans quote. Comments and on-show jokes link him to panellist Shreeja Chaturvedi ('From Chief Intern to Guest Husband'), but no press confirms it."
+  },
+  {
+   "name": "Aaditi Hirani, Amaan Shaikh",
+   "role": "Directors (IMDb)",
+   "why_matters": "Production credit for a show sold on its 'TV-level' polish."
+  },
+  {
+   "name": "Jose Covaco (Hoezaay)",
+   "role": "Panellist, only two-time Season 1 winner",
+   "why_matters": "Proof that the +20 rule rewards timing over trivia."
+  },
+  {
+   "name": "Anirban Dasgupta",
+   "role": "Panellist (S1E2, S1E9, S2E1)",
+   "why_matters": "'Drunk Anirban' became the show's first fan-made character."
+  },
+  {
+   "name": "Rohan Joshi",
+   "role": "Panellist, S1 finale winner (990 points), AIB co-founder",
+   "why_matters": "The finale win made the show the closest thing to an AIB reunion."
+  },
+  {
+   "name": "Shreeja Chaturvedi",
+   "role": "Panellist (EP7 winner, EP12, S2E1)",
+   "why_matters": "Fans joke that any episode with her runs long. Second on the all-time points board."
+  },
+  {
+   "name": "Alex Horne / Stephen Fry / Ian Hislop",
+   "role": "British panel-show reference points",
+   "why_matters": "The assistant, QI-host and news-quiz archetypes NWTG borrows."
+  },
+  {
+   "name": "Samay Raina",
+   "role": "India's Got Latent creator",
+   "why_matters": "The benchmark and foil. Comments compare NWTG to Latent constantly."
+  }
+ ],
+ "audience_talk": {
+  "summary": "Across ten episodes' top comments the mood is close to devotion. The most-liked comment on EP7 (11K likes) is simply 'Best show on Indian internet right now.' Four arguments recur. First, writing: viewers credit the writers by name (Rohan Desai, Aman Jotwani, researcher Sreemoyee) and say the show works because it is prepared, unlike improv-led panels. Second, Latent: a large share of comments rank NWTG above India's Got Latent, often calling it 'still better than Latent S2'. A few push back that Latent is a different thing. Third, AIB nostalgia: every episode has petitions for a Tanmay, Rohan Joshi and Ashish Shakya panel, and the finale reads as a reunion. Fourth, the sponsors, which fans love to joke about (Cashify, DaMENSCH) rather than skip. Running jokes include 'Drunk Anirban', Shreeja making episodes longer, reading the end credits, 'no Harsh Gujral please, the show has a standard', and 'Generic comment' bait. Irritations are small: long cold-open previews, Khamba's hosting slips, upload gaps, and some fans uneasy with the political jokes ('be safe'). Season 2 comments are full of well-wishes for Rohan Desai's health.",
+  "themes": [
+   {
+    "theme": "Writing is the difference",
+    "share": "dominant",
+    "what_they_say": "The show is funnier because the questions and intros are written. Other panel shows lean on improv and lose rhythm.",
+    "quotes": [
+     {
+      "text": "one thing i hv observed is that other shows works better coz they r unscripted but this one only workout coz of good writing ........well done to the writers",
+      "platform": "YouTube",
+      "likes": 454,
+      "url": "https://www.youtube.com/watch?v=uSfSk7nXY4M"
+     },
+     {
+      "text": "57:57 Nation wants to guess has one of the best rhythms out of all comedy shows on youtube ,many shows like Akal ke ghode ,Latent, Madhur Model ,Lie hard loses rhythm often by the end of their episodes but NWTG keeps the rhythm intact till the very end , Judge me if you can also also has a good rhythm",
+      "platform": "YouTube",
+      "likes": 5,
+      "url": "https://www.youtube.com/watch?v=ML61VmjRYno"
+     },
+     {
+      "text": "This has to be the most smartly written episode ever. Man, every question made me clap for at least a min.",
+      "platform": "YouTube",
+      "likes": 291,
+      "url": "https://www.youtube.com/watch?v=ODR8dCEk4pg"
+     },
+     {
+      "text": "This is the best game show out of all that comedians have made. The writers are the soul of this, would love to see some more gags from Rohan Desai and Aman, between questions.",
+      "platform": "YouTube",
+      "likes": 444,
+      "url": "https://www.youtube.com/watch?v=_3UvCy7FMTg"
+     },
+     {
+      "text": "Watched this twice with my partner and we were laughing so hard I genuinely felt something might happen to us 😂\nTrust Khamba to deliver comedy that’s smart, witty, and has such a high standard. The Indian comedy scene truly needs this voice.",
+      "platform": "YouTube",
+      "likes": 24,
+      "url": "https://www.youtube.com/watch?v=x5cWXEsSsD0"
+     }
+    ]
+   },
+   {
+    "theme": "Better than India's Got Latent",
+    "share": "dominant",
+    "what_they_say": "Direct comparisons, usually ranking NWTG above Latent's second season. A minority defends Latent.",
+    "quotes": [
+     {
+      "text": "Nation wants to guess >>>>>>>>>> india's got latent",
+      "platform": "YouTube",
+      "likes": 2500,
+      "url": "https://www.youtube.com/watch?v=R2MK5oikbVI"
+     },
+     {
+      "text": "Your show has genuinely spoiled my standards. Now India's Got Latent just feels like an unnecessary compromise. 😭",
+      "platform": "YouTube",
+      "likes": 1200,
+      "url": "https://www.youtube.com/watch?v=ODR8dCEk4pg"
+     },
+     {
+      "text": "Fuck it..... this shit is even better than latent\n\n*Edit: Chill the fuck out man!!! I really loved latent as well. My point was to tell how good this show is, if it is outdoing even a show like latent.",
+      "platform": "YouTube",
+      "likes": 3800,
+      "url": "https://www.youtube.com/watch?v=tIjBtIBjaDA"
+     },
+     {
+      "text": "This honestly shows how sharp the AIB members were. I never really connected with India’s Got Latent the humour often felt a bit forced and overly performative rather than organically funny. What stands out here, though, is how naturally engaging this format is\nKhabma, in particular, feels massively underrated. His experience hosting during the AIB days clearly shows the timing, the flow of conversation, and the ability to keep things engaging without relying on loud punchlines…..\nIt’s the kind of content I’ve genuinely missed. It may not be the kind of comedy that makes you burst out laughing every minute, but it keeps you hooked the entire time without ever feeling dull and that, in itself, is a rare skill.",
+      "platform": "YouTube",
+      "likes": 2000,
+      "url": "https://www.youtube.com/watch?v=tIjBtIBjaDA"
+     },
+     {
+      "text": "Still better that latent S2!\nReally appreciate the writers of the show \nKhambha bring ep 2 soon",
+      "platform": "YouTube",
+      "likes": 2100,
+      "url": "https://www.youtube.com/watch?v=R2MK5oikbVI"
+     }
+    ]
+   },
+   {
+    "theme": "Scoring that rewards jokes",
+    "share": "common",
+    "what_they_say": "Fans play along with the +20 system and understand the show is 'never about the correct answers'.",
+    "quotes": [
+     {
+      "text": "The only pannel who understand what show needs . It's never  about the correct answers 😂😂😂😂😂",
+      "platform": "YouTube",
+      "likes": 22,
+      "url": "https://www.youtube.com/watch?v=_3UvCy7FMTg"
+     },
+     {
+      "text": "applause break 👏🏻👏🏻👏🏻 \n\n+20 points to Khamba & Team 🔥",
+      "platform": "YouTube",
+      "likes": 122,
+      "url": "https://www.youtube.com/watch?v=_3UvCy7FMTg"
+     },
+     {
+      "text": "The length of the show directly correlates to how much the comics understood the concept and how many jokes were cracked, insanely fun episode this",
+      "platform": "YouTube",
+      "likes": 425,
+      "url": "https://www.youtube.com/watch?v=iDvobmrf-Ng"
+     },
+     {
+      "text": "If the writers also got applause breaks they would have scored 10000 in this quiz",
+      "platform": "YouTube",
+      "likes": 308,
+      "url": "https://www.youtube.com/watch?v=Qk1N_1Zn_uU"
+     }
+    ]
+   },
+   {
+    "theme": "AIB nostalgia and reunion demand",
+    "share": "dominant",
+    "what_they_say": "The show is read as AIB's spiritual return. Fans demand Tanmay, Rohan and Ashish on one panel.",
+    "quotes": [
+     {
+      "text": "Petition to have the season finale with Ashish, Tanmay and Rohan 🫶\nAIB reunion >>>>>",
+      "platform": "YouTube",
+      "likes": 2000,
+      "url": "https://www.youtube.com/watch?v=_3UvCy7FMTg"
+     },
+     {
+      "text": "I don't know man . This episode feels so comfortable and so intellectually hilarious. Feels like I am back in college picking up references from AIB sketches to show off infront of my friends. Mann I miss that era . Thanks khamba for the reunion ❤",
+      "platform": "YouTube",
+      "likes": 1100,
+      "url": "https://www.youtube.com/watch?v=2pxmtBus3f8"
+     },
+     {
+      "text": "Feels like it's 2016 again. This is what India's comedy scene promised to be.",
+      "platform": "YouTube",
+      "likes": 564,
+      "url": "https://www.youtube.com/watch?v=tIjBtIBjaDA"
+     },
+     {
+      "text": "There was something so oddly cathartic about watching Khamba and Rohan laugh together again on screen",
+      "platform": "YouTube",
+      "likes": 508,
+      "url": "https://www.youtube.com/watch?v=ODR8dCEk4pg"
+     }
+    ]
+   },
+   {
+    "theme": "Format borrowing is a feature",
+    "share": "niche",
+    "what_they_say": "A few viewers name the mix directly: quiz plus roast plus improv plus a sponsor.",
+    "quotes": [
+     {
+      "text": "Basically, Khamba has cracked the code by combining elements of all existing panel shows \nQuiz + Roast + Improv + Cashify",
+      "platform": "YouTube",
+      "likes": 556,
+      "url": "https://www.youtube.com/watch?v=iDvobmrf-Ng"
+     },
+     {
+      "text": "Its like Khamba watched other shows and went, \"I'd make a show purely about comedy.\" Loved it!",
+      "platform": "YouTube",
+      "likes": 105,
+      "url": "https://www.youtube.com/watch?v=_3UvCy7FMTg"
+     },
+     {
+      "text": "Kaneez's General fun game show is back in spirit. I am loving this!!",
+      "platform": "YouTube",
+      "likes": 228,
+      "url": "https://www.youtube.com/watch?v=_3UvCy7FMTg"
+     }
+    ]
+   },
+   {
+    "theme": "Edgy but careful",
+    "share": "common",
+    "what_they_say": "Fans enjoy political and religious jokes but joke about FIRs and govt bodies. The English-first delivery is seen as a shield.",
+    "quotes": [
+     {
+      "text": "POLITICAL jokes in this economy?? hats off. be safe. I will keep supporting",
+      "platform": "YouTube",
+      "likes": 382,
+      "url": "https://www.youtube.com/watch?v=_3UvCy7FMTg"
+     },
+     {
+      "text": "The show is mostly in English... Which is good cuz kuch bhi bakchodi karo offend hone walo ko samajh nahi aayega 😂 Way to go khamba🫡💕",
+      "platform": "YouTube",
+      "likes": 153,
+      "url": "https://www.youtube.com/watch?v=_3UvCy7FMTg"
+     },
+     {
+      "text": "Dear God, if you are hearing me, please save this show from all the potential FIRs for the foreseeable future.\n\nThe best thing on internet today.",
+      "platform": "YouTube",
+      "likes": 356,
+      "url": "https://www.youtube.com/watch?v=2pxmtBus3f8"
+     },
+     {
+      "text": "One of the craziest episodes in the history of NWTG, don’t let any govt body find this video 😭 because we will keep coming back at it for sure 🤣",
+      "platform": "YouTube",
+      "likes": 1100,
+      "url": "https://www.youtube.com/watch?v=R2MK5oikbVI"
+     }
+    ]
+   },
+   {
+    "theme": "Host who shares the stage",
+    "share": "common",
+    "what_they_say": "Khamba is praised for letting panellists shine rather than centring himself.",
+    "quotes": [
+     {
+      "text": "Khamba is such a good host man . Like gives everyone the space to be themselves . Doesn't make the show all about himself . Like it really feels there is a solid community behind the show that really works hard. Very hard to find shows like these nowadays.  True pen men ship",
+      "platform": "YouTube",
+      "likes": 1300,
+      "url": "https://www.youtube.com/watch?v=R2MK5oikbVI"
+     },
+     {
+      "text": "I just like how khamba never owerpowers them or try to be extracool or take over credit for show or anything...he just takes these guys along everywhere and makes sure they shine too. Just love this ❤️💯",
+      "platform": "YouTube",
+      "likes": 0,
+      "url": "https://www.youtube.com/watch?v=ML61VmjRYno"
+     }
+    ]
+   }
+  ],
+  "questions_people_ask": [
+   "Will there be an AIB reunion episode with Tanmay, Rohan Joshi and Ashish Shakya?",
+   "What happened between Khamba and Tanmay?",
+   "Is NWTG better than India's Got Latent?",
+   "How much time do the writers spend on each question?",
+   "How much money goes into making an episode? (asked on Journey Of A Joke)",
+   "Whose idea was the 'Who Am I?' round?",
+   "Why are episodes so long, and should they be shorter?",
+   "Why the long gaps between uploads? Can it be weekly?",
+   "Is Rohan Desai okay?",
+   "Will a liquor brand sponsor the Anirban episodes?"
+  ],
+  "search_and_trend_notes": "Each episode's views peak in the first weeks, then get a second wave from fan reaction videos (Ria Reacts, Blank Slate, Greedy Bloom, The S2 Life). Episodes with Delhi comics or Latent regulars (EP6 Aashish Solanki, EP7 Bassi) overperform. Recurring memes: 'Drunk Anirban', 'Shreeja = longer episode', 'Cashify jaha, Ashish waha', 'read the end credits' (credits carry fake names like 'Intimacy coordinator Jason Huang'), 'Eureka Gupta' (Kaustubh, EP6), 'Reservoir Bank of India' (EP10), Anirban's fractional scores (420.99 points on the tracker). Live-taping buzz spiked in Oct 2026 around The Habitat dates. Search for the show is mostly brand-led ('nation wants to guess') with very little press coverage, so the conversation lives in YouTube comments."
+ },
+ "perception": {
+  "mainstream_view": "Among people who watch Indian YouTube comedy, NWTG is the 'classy' panel show: written, quizzy, AIB-pedigreed, and a palate cleanser after Latent's controversy. Outside that bubble it barely registers; mainstream press has run almost no reviews.",
+  "camps": [
+   {
+    "name": "The writing loyalists",
+    "believes": "NWTG is the best comedy show on Indian YouTube because it is prepared and written.",
+    "who": "Long-time AIB fans, 25 to 35, English-first urban viewers"
+   },
+   {
+    "name": "Latent defenders",
+    "believes": "The comparison is unfair. Latent is talent-show chaos and NWTG is a quiz, and Latent's scale is unmatched.",
+    "who": "Younger Hindi-first Latent audience, Samay Raina fans"
+   },
+   {
+    "name": "Panel fatigue skeptics",
+    "believes": "The same 15 comics rotate across Judge Me If You Can, Akal Ke Ghode, Lie Hard and NWTG, and it is a closed circle.",
+    "who": "Comedy nerds. One comment notes Onkar Yadav played three shows in one week."
+   },
+   {
+    "name": "The AIB-baggage camp",
+    "believes": "Khamba's 2018 exit still matters, and the comeback narrative skips it.",
+    "who": "A minority in comments and on older news clips"
+   }
+  ],
+  "myths": [
+   {
+    "myth": "NWTG is India's first comedy quiz show.",
+    "reality": "KVizzing With The Comedians (Kumar Varun) and Kaneez Surka's General Fun Game Show came earlier. NWTG is the most writer-driven, not the first.",
+    "url": "https://en.wikipedia.org/wiki/Kumar_Varun"
+   },
+   {
+    "myth": "It is an AIB show or an AIB comeback.",
+    "reality": "AIB dissolved in May 2019 and Khamba cut ties. NWTG is his own production that has hosted AIB alumni.",
+    "url": "https://en.wikipedia.org/wiki/All_India_Bakchod"
+   },
+   {
+    "myth": "It's unscripted improv.",
+    "reality": "Questions, intros and bits are written by a room (Khamba, Rohan Desai, Aman Jotwani) and researched. The improv happens on top of that.",
+    "url": "https://www.youtube.com/watch?v=ML61VmjRYno"
+   },
+   {
+    "myth": "It is a parody of KBC.",
+    "reality": "It borrows quiz grammar (multiple choice, wagers, buzzers), but its scoring and news rounds come from British panel shows, not KBC.",
+    "url": "https://en.wikipedia.org/wiki/QI"
+   },
+   {
+    "myth": "Comedy YouTube pays through ads.",
+    "reality": "Comedy earns about Rs 30 to 60 per 1,000 views. Presenting sponsors (Cashify, DaMENSCH, Fastrack) fund shows like this.",
+    "url": "https://www.thereelstars.com/biz/are-comedy-creators-becoming-indias-next-tv-networks/"
+   }
+  ],
+  "what_nobody_is_saying": [
+   "The scoring rule is the editorial policy: by paying more for funny than for right, the show turns comics into writers in real time.",
+   "NWTG is Comicstaan's real afterlife. The bench Amazon trained from 2018 to 2022 now plays on a YouTube show, with no OTT money needed.",
+   "YouTube's multi-channel collab uploads ('Gursimran Khamba and 3 more') push each episode to the guests' subscribers. Khamba's own channel had about 173K subs in July 2026 (aggregator) but episodes pull around 2.5M views.",
+   "The post-Latent chill created the opening: brands wanted comedy with low FIR risk, and a quiz built on news is easier to defend than a roast.",
+   "Indian TV quizzing was reverent (KBC). NWTG is the first big format that treats general knowledge as a setup, not a test."
+  ]
+ },
+ "lenses": [
+  {
+   "name": "The +20 rule",
+   "angle": "One scoring decision, funny answers worth double, explains everything good about the show.",
+   "hook": "In this quiz, a wrong answer can beat the right one.",
+   "structure": "1) Show the +10/+20 card. 2) Clip of a wrong-but-funny answer winning. 3) QI did it in 2003 with a klaxon. 4) Why it turns comics into writers live. 5) Ask: would you play for +10 or +20?",
+   "emotion": "curiosity",
+   "why_it_could_work": "A single, surprising mechanic is easy to explain in 60 seconds and shareable.",
+   "risk": "Clip rights; keep each clip short and add commentary.",
+   "fit": "green screen"
+  },
+  {
+   "name": "British DNA test",
+   "angle": "NWTG is three British panel shows in a trench coat, and that's a compliment.",
+   "hook": "This Indian show is secretly three British shows.",
+   "structure": "1) HIGNFY (news rounds). 2) QI (points for interesting). 3) Taskmaster (sidekick who writes). 4) What's Indian about it: Hinglish, politics, KBC tension. 5) Verdict.",
+   "emotion": "awe",
+   "why_it_could_work": "Comparison reels with split-screens perform well and teach something.",
+   "risk": "Could read as 'copied'. Frame it as remixing, which every format does.",
+   "fit": "data graphic"
+  },
+  {
+   "name": "The anti-Latent",
+   "angle": "After Latent's Feb 2025 controversy, Indian comedy needed a show that still bites but rewards writing over shock. NWTG arrived nine months later.",
+   "hook": "What did Indian comedy do after Latent got pulled?",
+   "structure": "1) Feb 2025 headlines. 2) Brands pull back. 3) Nov 2025: a quiz built on real news. 4) Comments saying 'better than Latent'. 5) Both can exist.",
+   "emotion": "curiosity",
+   "why_it_could_work": "Rides Latent's huge search interest with a fresh angle.",
+   "risk": "Latent fans can turn hostile. Don't trash Samay. Present it as two models.",
+   "fit": "b-roll VO"
+  },
+  {
+   "name": "Writers' room, not vibes",
+   "angle": "Most comedian panel shows are hangouts. NWTG is a scripted product with researchers, PPT slides and a dry run.",
+   "hook": "This comedy show has homework.",
+   "structure": "1) Journey Of A Joke chapters on screen (trial show, PPT slides, dry run). 2) Intros written per panellist. 3) End-credit gags. 4) Comment: 'only workout coz of good writing'. 5) Takeaway for creators.",
+   "emotion": "awe",
+   "why_it_could_work": "Behind-the-scenes process content is evergreen for creator audiences.",
+   "risk": "Needs BTS clips. Use chapter titles and screenshots with credit.",
+   "fit": "screen recording"
+  },
+  {
+   "name": "Comicstaan's afterlife",
+   "angle": "Amazon trained a generation of comics. Khamba gave them a stage where they compete again.",
+   "hook": "Every Comicstaan winner except one has played this show.",
+   "structure": "1) Comicstaan 2018 to 2022 winners grid. 2) The same faces on NWTG. 3) Who scored best (Aashish Solanki 1,600). 4) Why YouTube beat OTT for this bench.",
+   "emotion": "nostalgia",
+   "why_it_could_work": "Tier-list style data plus nostalgia.",
+   "risk": "Make sure to say Samay Raina is the one who hasn't played (as of Dec 2026).",
+   "fit": "data graphic"
+  },
+  {
+   "name": "KBC, but irreverent",
+   "angle": "India learned quizzing from KBC's reverence. NWTG keeps the grammar and drops the respect.",
+   "hook": "Amitabh made quizzing serious. Khamba made it stupid. Both work.",
+   "structure": "1) KBC hot-seat tension. 2) EIC's Trollpati (2018) used the format for satire. 3) NWTG uses real news as the punchline. 4) Same lock-in drama, now with a wager.",
+   "emotion": "nostalgia",
+   "why_it_could_work": "KBC is a universal Indian reference, which widens the reel beyond comedy nerds.",
+   "risk": "Don't imply NWTG is a KBC parody.",
+   "fit": "skit"
+  },
+  {
+   "name": "Sponsors as punchlines",
+   "angle": "The show turned ads into bits, and fans now meme the sponsors. That's the business model working.",
+   "hook": "Fans are buying underwear because of a quiz show.",
+   "structure": "1) WOW, Cashify, DaMENSCH, Fastrack timeline. 2) Fan comments ('bought 3 damensch'). 3) Rs 30 to 60 CPM reality. 4) Why sponsored formats beat ad revenue.",
+   "emotion": "humour",
+   "why_it_could_work": "Business-of-creators content does well with creator and marketing audiences.",
+   "risk": "Avoid sounding like an ad. Disclose if you have any brand ties.",
+   "fit": "talking head"
+  },
+  {
+   "name": "Contrarian: it's not the first",
+   "angle": "'India finally has' is wrong. KVizzing and General Fun Game Show did it first. NWTG just did it best.",
+   "hook": "Sorry, this isn't India's first smart comedy quiz.",
+   "structure": "1) The claim. 2) GFGS (2017) and KVizzing receipts. 3) What NWTG added: a news-first question bank and the +20 rule. 4) Credit where due.",
+   "emotion": "contrarian surprise",
+   "why_it_could_work": "Correction reels drive comments and saves.",
+   "risk": "Fans may see it as hating. Keep the tone admiring.",
+   "fit": "talking head"
+  },
+  {
+   "name": "The audience is the fourth panellist",
+   "angle": "Applause-for-points, audience sabotage and audience rounds make the room part of the scoring.",
+   "hook": "In this quiz, the audience can steal your points.",
+   "structure": "1) Applause-for-points rule. 2) Live taping at The Habitat. 3) Audience round clip. 4) Why live laughter is a scoring signal.",
+   "emotion": "curiosity",
+   "why_it_could_work": "Unusual mechanic, good for live-show FOMO.",
+   "risk": "Thin on hard data. Lean on clips.",
+   "fit": "b-roll VO"
+  }
+ ],
+ "hooks": [
+  {
+   "line": "In this quiz, a wrong answer can beat the right one.",
+   "type": "contrarian"
+  },
+  {
+   "line": "Right answer: 10 points. Funny answer: 20.",
+   "type": "stat"
+  },
+  {
+   "line": "This Indian show is secretly three British shows.",
+   "type": "contrarian"
+  },
+  {
+   "line": "What did Indian comedy do after Latent got pulled?",
+   "type": "question"
+  },
+  {
+   "line": "This comedy show has homework.",
+   "type": "story"
+  },
+  {
+   "line": "6 million people watched comedians fail a GK quiz.",
+   "type": "stat"
+  },
+  {
+   "line": "Every Comicstaan champ but one has played this game.",
+   "type": "stat"
+  },
+  {
+   "line": "Amitabh made quizzing serious. Khamba made it stupid.",
+   "type": "contrarian"
+  },
+  {
+   "line": "Fans are buying underwear because of a quiz show.",
+   "type": "story"
+  },
+  {
+   "line": "Why does an AIB founder host a GK quiz?",
+   "type": "question"
+  },
+  {
+   "line": "Sorry, this isn't India's first smart comedy quiz.",
+   "type": "contrarian"
+  },
+  {
+   "line": "Watch what happens when a funny guy bets 1,100 points.",
+   "type": "visual"
+  },
+  {
+   "line": "The klaxon from QI, the news round from HIGNFY, made in Mumbai.",
+   "type": "visual"
+  },
+  {
+   "line": "Why do people watch a 102-minute quiz in 2026?",
+   "type": "question"
+  },
+  {
+   "line": "The most-liked comment just says: best show on Indian internet.",
+   "type": "stat"
+  },
+  {
+   "line": "The audience can steal your points on this show.",
+   "type": "visual"
+  }
+ ],
+ "scripts": [
+  {
+   "lens": "The +20 rule",
+   "length_sec": 60,
+   "beats": [
+    {
+     "t": "0-3s",
+     "vo": "In this quiz, a wrong answer can beat the right one.",
+     "visual": "Creator in front of a frozen NWTG scoreboard frame (green screen)",
+     "text_overlay": "+10 right / +20 funny"
+    },
+    {
+     "t": "3-12s",
+     "vo": "This is The Nation Wants To Guess, Gursimran Khamba's comedy quiz. Correct answer: ten points. Funny answer: twenty.",
+     "visual": "EP2 thumbnail, then a card with the rule quoted from the episode description",
+     "text_overlay": "Right = 10. Funny = 20."
+    },
+    {
+     "t": "12-24s",
+     "vo": "So the comics aren't playing to be right. They're playing to be funny about being right, which is harder.",
+     "visual": "3-second clip of a panellist getting an applause break (EP1 or EP9)",
+     "text_overlay": "Applause = points"
+    },
+    {
+     "t": "24-36s",
+     "vo": "Britain did this in 2003. QI gives points for interesting answers and punishes obvious wrong ones with a klaxon.",
+     "visual": "Split screen: QI klaxon clip (short) next to NWTG buzzer",
+     "text_overlay": "QI, BBC, 2003"
+    },
+    {
+     "t": "36-48s",
+     "vo": "And the questions come from real news, like Have I Got News For You. So you need knowledge to set up the joke.",
+     "visual": "Headline collage from episode descriptions: Tihar food queue, Sunny Deol MP, Bihar thefts",
+     "text_overlay": "Real news, wrong answers"
+    },
+    {
+     "t": "48-56s",
+     "vo": "Sixteen episodes, about 40 million views, and the top comment on the biggest episode just says: best show on Indian internet.",
+     "visual": "Bar chart of views per episode, EP7 highlighted at 6.17M",
+     "text_overlay": "~39.9M views / 16 eps"
+    },
+    {
+     "t": "56-60s",
+     "vo": "Would you play for ten, or for twenty?",
+     "visual": "Creator holds up two cards, 10 and 20",
+     "text_overlay": "Comment: 10 or 20?"
+    }
+   ]
+  },
+  {
+   "lens": "British DNA test",
+   "length_sec": 75,
+   "beats": [
+    {
+     "t": "0-3s",
+     "vo": "This Indian comedy show is secretly three British shows.",
+     "visual": "Three blurred British logos sliding onto an NWTG frame",
+     "text_overlay": "3 shows in 1?"
+    },
+    {
+     "t": "3-15s",
+     "vo": "Show one: Have I Got News For You, BBC, 1990. Comedians, the week's news, multiple choice. That's NWTG's 'True Story' round.",
+     "visual": "HIGNFY clip, cut to NWTG Round 1 options on screen",
+     "text_overlay": "News quiz: HIGNFY 1990"
+    },
+    {
+     "t": "15-28s",
+     "vo": "Show two: QI, 2003. You get points for being interesting, not right. NWTG goes further: funny is worth double.",
+     "visual": "QI klaxon, then the +10/+20 card",
+     "text_overlay": "Interesting > correct"
+    },
+    {
+     "t": "28-42s",
+     "vo": "Show three: Taskmaster. The host has a deadpan assistant who also writes the show. Meet Rohan Desai, Khamba's Alex Horne.",
+     "visual": "Alex Horne clip, then Rohan Desai on the NWTG set",
+     "text_overlay": "The sidekick who writes"
+    },
+    {
+     "t": "42-58s",
+     "vo": "So what's Indian? KBC-style lock-ins and a final wager, Hinglish, and jokes about Pakistan, Modi and Bengal politics that British panels would never touch.",
+     "visual": "KBC hot-seat reference, then NWTG wager board",
+     "text_overlay": "+ KBC tension + desi news"
+    },
+    {
+     "t": "58-70s",
+     "vo": "Every great format is a remix. What made this one work is the writing room behind it.",
+     "visual": "Journey Of A Joke thumbnail with chapter list",
+     "text_overlay": "Remix + writers' room"
+    },
+    {
+     "t": "70-75s",
+     "vo": "Which British show should India steal next?",
+     "visual": "Creator to camera",
+     "text_overlay": "Comment your pick"
+    }
+   ]
+  }
+ ],
+ "visuals": {
+  "direction": "Quiz-show graphics: deep navy and buzzer red with a warm yellow highlight, chunky condensed sans (Anton or Bebas) for scores, and a monospace font for 'source' captions. Fast pace, 1.5 to 2s cuts in comparison beats. Mimic a lower-third scoreboard for every stat. Reference style: Johnny Harris-style explainer cards crossed with a game-show HUD. Keep clips of the show to 3 to 5 seconds each with visible commentary.",
+  "images": [
+   {
+    "url": "https://i.ytimg.com/vi/54UQvPPvg0o/hqdefault.jpg",
+    "page": "https://www.youtube.com/watch?v=54UQvPPvg0o",
+    "caption": "NWTG EP2 thumbnail, the episode whose description states +10/+20",
+    "credit": "YouTube thumbnail, (c) Gursimran Khamba. Reference/commentary use only",
+    "use": "Scoring-rule beat"
+   },
+   {
+    "url": "https://i.ytimg.com/vi/x5cWXEsSsD0/hqdefault.jpg",
+    "page": "https://www.youtube.com/watch?v=x5cWXEsSsD0",
+    "caption": "NWTG EP7 thumbnail, most-viewed episode",
+    "credit": "YouTube thumbnail, (c) Gursimran Khamba. Reference/commentary use only",
+    "use": "Numbers beat"
+   },
+   {
+    "url": "https://i.ytimg.com/vi/_3UvCy7FMTg/hqdefault.jpg",
+    "page": "https://www.youtube.com/watch?v=_3UvCy7FMTg",
+    "caption": "NWTG EP1 thumbnail",
+    "credit": "YouTube thumbnail, (c) Gursimran Khamba. Reference/commentary use only",
+    "use": "Origin beat"
+   },
+   {
+    "url": "https://i.ytimg.com/vi/2pxmtBus3f8/hqdefault.jpg",
+    "page": "https://www.youtube.com/watch?v=2pxmtBus3f8",
+    "caption": "NWTG Season 1 finale thumbnail (AIB mini-reunion)",
+    "credit": "YouTube thumbnail, (c) Gursimran Khamba. Reference/commentary use only",
+    "use": "AIB beat"
+   },
+   {
+    "url": "https://i.ytimg.com/vi/ML61VmjRYno/hqdefault.jpg",
+    "page": "https://www.youtube.com/watch?v=ML61VmjRYno",
+    "caption": "Journey Of A Joke making-of thumbnail",
+    "credit": "YouTube thumbnail, (c) Son Of Abish. Reference/commentary use only",
+    "use": "Writers' room lens"
+   },
+   {
+    "url": "https://i.ytimg.com/vi/94Eu_-CpE8g/hqdefault.jpg",
+    "page": "https://www.youtube.com/watch?v=94Eu_-CpE8g",
+    "caption": "QI klaxon explainer thumbnail",
+    "credit": "YouTube thumbnail, (c) QI. Reference/commentary use only",
+    "use": "QI beat"
+   },
+   {
+    "url": "https://i.ytimg.com/vi/cpwWe58uv98/hqdefault.jpg",
+    "page": "https://www.youtube.com/watch?v=cpwWe58uv98",
+    "caption": "HIGNFY greatest moments thumbnail",
+    "credit": "YouTube thumbnail, (c) Hat Trick. Reference/commentary use only",
+    "use": "News-quiz beat"
+   },
+   {
+    "url": "https://i.ytimg.com/vi/v4YhsooE5xY/hqdefault.jpg",
+    "page": "https://www.youtube.com/watch?v=v4YhsooE5xY",
+    "caption": "Taskmaster S1E1 thumbnail",
+    "credit": "YouTube thumbnail, (c) Taskmaster. Reference/commentary use only",
+    "use": "Taskmaster beat"
+   },
+   {
+    "url": "https://i.ytimg.com/vi/Z4aMdO8K0XE/hqdefault.jpg",
+    "page": "https://www.youtube.com/watch?v=Z4aMdO8K0XE",
+    "caption": "India's Got Latent S2 EP8 thumbnail",
+    "credit": "YouTube thumbnail, (c) Samay Raina. Reference/commentary use only",
+    "use": "Latent comparison"
+   },
+   {
+    "url": "https://i.ytimg.com/vi/_3LEutdxpfY/hqdefault.jpg",
+    "page": "https://www.youtube.com/watch?v=_3LEutdxpfY",
+    "caption": "EIC 'Kaun Banega Trollpati' thumbnail",
+    "credit": "YouTube thumbnail, (c) East India Comedy. Reference/commentary use only",
+    "use": "KBC lens"
+   },
+   {
+    "url": "https://i.ytimg.com/vi/sJ7-3rmp1vA/hqdefault.jpg",
+    "page": "https://www.youtube.com/watch?v=sJ7-3rmp1vA",
+    "caption": "General Fun Game Show S1 finale thumbnail",
+    "credit": "YouTube thumbnail, (c) Kaneez Surka. Reference/commentary use only",
+    "use": "Contrarian 'not first' lens"
+   },
+   {
+    "url": "https://i.ytimg.com/vi/5gcy7quGQ-k/hqdefault.jpg",
+    "page": "https://www.youtube.com/watch?v=5gcy7quGQ-k",
+    "caption": "KVizzing All Stars thumbnail",
+    "credit": "YouTube thumbnail, (c) KVizzing with Kumar Varun. Reference/commentary use only",
+    "use": "Contrarian 'not first' lens"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Sir_Stephen_Fry.jpg/1280px-Sir_Stephen_Fry.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Sir_Stephen_Fry.jpg",
+    "caption": "Stephen Fry, original QI host",
+    "credit": "Sports Fan, CC0",
+    "use": "QI beat"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Alan_Davies_and_Sandi_Toksvig_on_set_of_QI_hugging_2025_%28cropped%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Alan_Davies_and_Sandi_Toksvig_on_set_of_QI_hugging_2025_(cropped).jpg",
+    "caption": "Alan Davies and Sandi Toksvig on the QI set, 2025",
+    "credit": "Hank Green, CC BY 3.0",
+    "use": "QI beat"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/HIGNFY_Studio_2019.jpg/1280px-HIGNFY_Studio_2019.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:HIGNFY_Studio_2019.jpg",
+    "caption": "Have I Got News For You studio, 2019",
+    "credit": "Smurfy, CC0",
+    "use": "News-quiz ancestor beat"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Alex_Horne_20181206.jpg/1280px-Alex_Horne_20181206.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Alex_Horne_20181206.jpg",
+    "caption": "Alex Horne, Taskmaster creator and on-screen assistant",
+    "credit": "Edwardx, CC BY-SA 4.0",
+    "use": "Sidekick parallel"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/GREG_DAVIES_%286991367670%29.jpg/1280px-GREG_DAVIES_%286991367670%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:GREG_DAVIES_(6991367670).jpg",
+    "caption": "Greg Davies, Taskmaster host",
+    "credit": "NAPARAZZI, CC BY-SA 2.0",
+    "use": "Taskmaster beat"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Brydon.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Brydon.jpg",
+    "caption": "Rob Brydon, Would I Lie To You? host",
+    "credit": "EG Focus, CC BY 2.0",
+    "use": "WILTY beat"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/David_mitchell.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:David_mitchell.jpg",
+    "caption": "David Mitchell, WILTY team captain",
+    "credit": "Pinkboy at English Wikipedia, CC BY-SA 3.0",
+    "use": "WILTY beat"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Lee_Mack_Soccer_Aid_for_UNICEF_2024.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Lee_Mack_Soccer_Aid_for_UNICEF_2024.jpg",
+    "caption": "Lee Mack, WILTY team captain",
+    "credit": "Soccer Aid for UNICEF, CC BY 3.0",
+    "use": "WILTY beat"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Amitabh_Bachchan_KBC5_Press.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Amitabh_Bachchan_KBC5_Press.jpg",
+    "caption": "Amitabh Bachchan at the KBC-5 press meet",
+    "credit": "Bollywood Hungama, CC BY 3.0",
+    "use": "KBC lens"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/KBC_8A_2014.jpg/1280px-KBC_8A_2014.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:KBC_8A_2014.jpg",
+    "caption": "KBC season 8 (2014)",
+    "credit": "Ashvin29, CC BY-SA 4.0",
+    "use": "KBC hot-seat reference"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/All_India_Bakchod.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:All_India_Bakchod.jpg",
+    "caption": "All India Bakchod group image",
+    "credit": "All India Bakchod, Public domain",
+    "use": "AIB backstory beat"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Samay_Raina_at_the_premiere_of_Fateh.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Samay_Raina_at_the_premiere_of_Fateh.jpg",
+    "caption": "Samay Raina at the premiere of Fateh",
+    "credit": "Bollywood Hungama, CC BY 3.0",
+    "use": "Latent comparison beat"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/en/7/78/India%27s_Got_Latent_logo.jpg",
+    "page": "https://en.wikipedia.org/wiki/File:India%27s_Got_Latent_logo.jpg",
+    "caption": "India's Got Latent logo",
+    "credit": "Fair use (Wikipedia), commentary only",
+    "use": "Latent comparison"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/en/4/46/Comicstaan_poster.jpg",
+    "page": "https://en.wikipedia.org/wiki/File:Comicstaan_poster.jpg",
+    "caption": "Comicstaan poster",
+    "credit": "Amazon Video, fair use (Wikipedia), commentary only",
+    "use": "Comicstaan lens"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Kenny_2016.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Kenny_2016.jpg",
+    "caption": "Kenny Sebastian performing at N2O, Oasis 2016",
+    "credit": "Vidhishah121, CC BY-SA 4.0",
+    "use": "EP1 panel / Comicstaan judge"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Arayashiki_Japanese_Quiz_buzzer.jpg/1280px-Arayashiki_Japanese_Quiz_buzzer.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Arayashiki_Japanese_Quiz_buzzer.jpg",
+    "caption": "Quiz buzzer system",
+    "credit": "舌先現象になります, CC BY-SA 4.0",
+    "use": "Transitions / buzzer stings"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Kanan_Gill_trailer_launch_Noor.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Kanan_Gill_trailer_launch_Noor.jpg",
+    "caption": "Kanan Gill, Comicstaan judge",
+    "credit": "Bollywood Hungama, CC BY 3.0",
+    "use": "Comicstaan lens / fan-requested panel"
+   }
+  ],
+  "shot_list": [
+   {
+    "shot": "Creator at a desk with a tap bell or buzzer, scoreboard behind",
+    "how": "shoot yourself",
+    "note": "Use for the hook and the CTA."
+   },
+   {
+    "shot": "Close-up: hand hitting a buzzer",
+    "how": "shoot yourself",
+    "note": "Transition sting between comparison beats."
+   },
+   {
+    "shot": "+10 / +20 scorecards held up",
+    "how": "shoot yourself",
+    "note": "Handwritten cards feel more native than graphics."
+   },
+   {
+    "shot": "NWTG EP2 description text highlighting '+10' and '+20'",
+    "how": "screen record",
+    "note": "Primary source on screen builds trust."
+   },
+   {
+    "shot": "3-second applause-break clip from NWTG",
+    "how": "screen record",
+    "note": "Fair-use commentary length only."
+   },
+   {
+    "shot": "QI klaxon moment",
+    "how": "screen record",
+    "note": "From the official QI channel clip 'How To Survive The QI Klaxon'."
+   },
+   {
+    "shot": "HIGNFY panel wide shot",
+    "how": "screen record",
+    "note": "Official Hat Trick upload."
+   },
+   {
+    "shot": "Alex Horne next to Greg Davies",
+    "how": "screen record",
+    "note": "Use to set up the Rohan Desai parallel."
+   },
+   {
+    "shot": "Rohan Desai on the NWTG set",
+    "how": "screen record",
+    "note": "From EP1 or the Journey Of A Joke video."
+   },
+   {
+    "shot": "Latent controversy headlines Feb 2025",
+    "how": "archive",
+    "note": "News screenshots only. No clips of the deleted episode."
+   },
+   {
+    "shot": "Comicstaan winners grid",
+    "how": "AI generate",
+    "note": "Or use thumbnails from Prime Video India clips with credit."
+   },
+   {
+    "shot": "Views-per-episode bar chart",
+    "how": "AI generate",
+    "note": "Build in Figma or Canva from the numbers block."
+   },
+   {
+    "shot": "Journey Of A Joke chapter list scrolling",
+    "how": "screen record",
+    "note": "Shows 'trial show', 'PPT slides', 'dry run'."
+   },
+   {
+    "shot": "Phone scrolling top comments ('Best show on Indian internet')",
+    "how": "screen record",
+    "note": "Blur usernames."
+   },
+   {
+    "shot": "KBC-style hot-seat lighting on creator",
+    "how": "shoot yourself",
+    "note": "Blue gel plus spotlight for the KBC lens."
+   },
+   {
+    "shot": "Sponsor logos timeline (WOW, Cashify, DaMENSCH, Fastrack)",
+    "how": "AI generate",
+    "note": "Text-only treatment to avoid trademark misuse."
+   },
+   {
+    "shot": "The Habitat Mumbai exterior/queue",
+    "how": "stock",
+    "note": "For the live-taping beat. Check availability."
+   }
+  ],
+  "graphics": [
+   {
+    "idea": "Scoring card",
+    "data": "Correct = +10, Funny = +20, Wager = up to all points, Applause = points (per EP1/EP2 descriptions)"
+   },
+   {
+    "idea": "Format family tree",
+    "data": "HIGNFY 1990 (news rounds) + QI 2003 (interesting > correct) + Taskmaster 2015 (writer-sidekick) + KBC 2000 (lock-in tension) = NWTG 2025"
+   },
+   {
+    "idea": "Views per episode bar chart",
+    "data": "EP1 1.96M, EP2 1.86M, EP3 1.48M, EP4 1.05M, EP5 2.34M, EP6 3.79M, EP7 6.17M, EP8 1.86M, EP9 2.23M, EP10 2.94M, EP11 2.42M, EP12 1.90M, Finale 2.40M, S2E1 3.19M, S2E2 2.20M, S2E3 2.15M"
+   },
+   {
+    "idea": "NWTG vs Latent comparison",
+    "data": "NWTG best ep 6.17M vs Latent S2 EP8 83.5M; NWTG avg ~2.5M; NWTG runtime 44 to 102 min vs Latent ~50 to 54 min"
+   },
+   {
+    "idea": "Comicstaan to NWTG map",
+    "data": "S1 winner Nishant Suri (S2E3), runner-up Rahul Dua (EP11 winner); S2 winner Aakash Gupta (EP7), runner-up Raunaq Rajani (EP3); S3 winner Aashish Solanki (EP6 winner, 1,600 pts), runner-up Gurleen Pannu (EP3, EP11)"
+   },
+   {
+    "idea": "Sponsor timeline",
+    "data": "EP3 WOW Skin Science; EP6 to EP9 Cashify; EP10 to Finale DaMENSCH; S2 Fastrack Perfumes"
+   },
+   {
+    "idea": "Episode runtime creep line chart",
+    "data": "EP3 44 min, EP1 75 min, EP9 84 min, Finale 90 min, S2E1 102 min"
+   }
+  ],
+  "image_searches": [
+   {
+    "label": "Khamba on NWTG set",
+    "query": "Gursimran Khamba Nation Wants To Guess host"
+   },
+   {
+    "label": "Rohan Desai sidekick",
+    "query": "Rohan Desai comedian Nation Wants to Guess"
+   },
+   {
+    "label": "QI klaxon",
+    "query": "QI klaxon Stephen Fry panel"
+   },
+   {
+    "label": "HIGNFY set",
+    "query": "Have I Got News For You panel set Hislop Merton"
+   },
+   {
+    "label": "Taskmaster duo",
+    "query": "Greg Davies Alex Horne Taskmaster"
+   },
+   {
+    "label": "WILTY panel",
+    "query": "Would I Lie To You Rob Brydon David Mitchell Lee Mack"
+   },
+   {
+    "label": "Latent controversy",
+    "query": "India's Got Latent controversy February 2025 Samay Raina"
+   },
+   {
+    "label": "Comicstaan judges",
+    "query": "Comicstaan season 1 judges panel"
+   },
+   {
+    "label": "KBC hot seat",
+    "query": "Kaun Banega Crorepati hot seat Amitabh Bachchan set"
+   },
+   {
+    "label": "AIB founders",
+    "query": "AIB Tanmay Bhat Gursimran Khamba Rohan Joshi Ashish Shakya 2015"
+   },
+   {
+    "label": "Habitat Mumbai",
+    "query": "The Habitat comedy club Khar Mumbai stage"
+   },
+   {
+    "label": "Kaun Banega Trollpati",
+    "query": "East India Comedy Kaun Banega Trollpati"
+   },
+   {
+    "label": "Quiz buzzer",
+    "query": "game show buzzer red button close up"
+   }
+  ],
+  "ai_image_prompts": [
+   "Vertical 9:16, Indian comedy quiz show set, three comedians behind glowing podiums with red buzzers, host at center desk, navy and warm yellow lighting, live studio audience silhouettes, cinematic, shallow depth of field, no text",
+   "Vertical 9:16 infographic background, retro British TV studio fused with Mumbai comedy club, neon 'QUIZ' sign, grain, 1990s broadcast look, empty space at top for headline, no text",
+   "Vertical 9:16, giant scoreboard showing two columns of points with confetti, dark blue backdrop, game-show HUD style, flat illustration, no logos, no text",
+   "Vertical 9:16, a hand slamming a red quiz buzzer in slow motion, sparks of light, black background, high contrast, product-photo style",
+   "Vertical 9:16, illustrated family tree of TV formats as old CRT televisions connected by cables converging into one modern smartphone, warm palette, editorial illustration, no text",
+   "Vertical 9:16, writers' room at night, whiteboard covered in sticky notes and question cards, laptop with slide deck, coffee cups, documentary photo style, no faces, no text"
+  ],
+  "sound": [
+   "Quiz bed: ticking tension cue (KBC-style clock) under the hook, cut on the reveal",
+   "Buzzer and ding SFX on every stat; klaxon SFX for the QI beat",
+   "Light studio-audience laughter and applause swell on the '+20' beat",
+   "Trending Instagram audio type: 'explainer lo-fi beat' or 'news jingle' remix for comparison beats",
+   "The official NWTG theme by JayHo is on streaming; check licensing before use, or only reference it"
+  ]
+ },
+ "videos": [
+  {
+   "id": "54UQvPPvg0o",
+   "title": "The Nation Wants To Guess with Gursimran Khamba |  EP 2 @KaruneshTalwar @AnirbanDasgupta5 Shamik",
+   "channel": "Gursimran Khamba",
+   "views": 1858941,
+   "duration_s": 3445,
+   "kind": "source footage",
+   "why": "Description states the +10/+20 scoring; the rule is shown in-episode.",
+   "moment": "Opening rules explanation"
+  },
+  {
+   "id": "_3UvCy7FMTg",
+   "title": "The Nation Wants To Guess with Gursimran Khamba | EP 1 @Hoezaay @KennySebastian @sonofabish",
+   "channel": "Gursimran Khamba",
+   "views": 1957703,
+   "duration_s": 4485,
+   "kind": "source footage",
+   "why": "Episode 1: format introduced, buzzer wars and applause-for-points.",
+   "moment": "Cold open and Round 1"
+  },
+  {
+   "id": "x5cWXEsSsD0",
+   "title": "Nation Wants To Guess with Khamba | EP7 ft @AnubhavSinghBassi @AakashGupta @ShreejaChaturvedi",
+   "channel": "Gursimran Khamba",
+   "views": 6166948,
+   "duration_s": 4449,
+   "kind": "source footage",
+   "why": "Most-viewed episode (6.17M). Use to show peak reach.",
+   "moment": "50:14 Tripti Dimri joke; 1:07:52 Bassi and Aakash clap bit (per comments)"
+  },
+  {
+   "id": "iDvobmrf-Ng",
+   "title": "Nation Wants To Guess with Khamba | EP6 ft. @ashishsolanki_1 @RajatSood @ComicKaustubhAgarwal",
+   "channel": "Gursimran Khamba",
+   "views": 3793284,
+   "duration_s": 4655,
+   "kind": "source footage",
+   "why": "Cashify run begins. Comments call it the highest joke density.",
+   "moment": "52:00 'Eureka Gupta'"
+  },
+  {
+   "id": "tIjBtIBjaDA",
+   "title": "Nation Wants To Guess with Khamba | EP9 @AnirbanDasgupta5 @yokalyanyo @PrashastiSinghStandup",
+   "channel": "Gursimran Khamba",
+   "views": 2230908,
+   "duration_s": 5014,
+   "kind": "source footage",
+   "why": "Biswa's deductive 'Who Am I?' guesses show the 'smart' side.",
+   "moment": "1:06:29 Biswa's guess (per comments)"
+  },
+  {
+   "id": "2pxmtBus3f8",
+   "title": "Nation Wants to Guess with Khamba | Finale ft. @kaneezsurka007 @sonofabish @rohanjoshi8016",
+   "channel": "Gursimran Khamba",
+   "views": 2400503,
+   "duration_s": 5416,
+   "kind": "source footage",
+   "why": "Finale, mini AIB reunion, Rohan Joshi's 250-point sportsmanship wager.",
+   "moment": "Who Am I round, Stephen Hawking on second clue"
+  },
+  {
+   "id": "R2MK5oikbVI",
+   "title": "Nation Wants To Guess S2 | EP1 @AnirbanDasgupta5 @ShreejaChaturvedi @RahulSubramanian ",
+   "channel": "Gursimran Khamba",
+   "views": 3190176,
+   "duration_s": 6143,
+   "kind": "source footage",
+   "why": "Season 2 opener, 102 minutes, Fastrack integration.",
+   "moment": "1:41:30 'Vin Ethanol' bit"
+  },
+  {
+   "id": "ODR8dCEk4pg",
+   "title": "Nation Wants To Guess S2 | EP2 feat @Hoezaay @rohanjoshi8016 @TarangHardikar",
+   "channel": "Gursimran Khamba",
+   "views": 2200073,
+   "duration_s": 4578,
+   "kind": "source footage",
+   "why": "Comments call it the 'most smartly written episode'.",
+   "moment": "Cold-open sketch"
+  },
+  {
+   "id": "Qk1N_1Zn_uU",
+   "title": "Nation Wants To Guess S2 | Episode 3 ft. @ashishsolanki_1 @NishantSuri11 @Shubhamgaur09",
+   "channel": "Gursimran Khamba",
+   "views": 2147581,
+   "duration_s": 4520,
+   "kind": "source footage",
+   "why": "Comicstaan S1 winner Nishant Suri plays. Supports the Comicstaan lens.",
+   "moment": ""
+  },
+  {
+   "id": "uSfSk7nXY4M",
+   "title": "Nation Wants To Guess with Khamba | EP10 @ashishsolanki_1 @shreyapriyam83 @boi_onkar",
+   "channel": "Gursimran Khamba",
+   "views": 2936691,
+   "duration_s": 4581,
+   "kind": "source footage",
+   "why": "'Reservoir Bank of India' joke. Comments praise the writing over improv.",
+   "moment": "44:28 cockroach hint"
+  },
+  {
+   "id": "ML61VmjRYno",
+   "title": "Journey Of A Joke Feat Nation Wants To Guess | @GursimranKhamba @rohubhai @amanjcomedy",
+   "channel": "Son Of Abish",
+   "views": 291187,
+   "duration_s": 5568,
+   "kind": "interview",
+   "why": "Making-of: trial show, PPT slides, dry run, budget, who came up with 'Who Am I?'.",
+   "moment": "04:34 How NWTG started; 23:19 writing room; 46:28 rewarding improvisation; 1:09:48 money spent"
+  },
+  {
+   "id": "IpfePAnNpQk",
+   "title": "Gursimran Khamba | Rang De Basanti, Gormint, Diljit, AIB, TVF & Irrfan | The Longest Interview S4",
+   "channel": "Chalchitra Talks",
+   "views": 256241,
+   "duration_s": 10937,
+   "kind": "interview",
+   "why": "Khamba's three-hour career interview: AIB, Gormint, writing influences.",
+   "moment": ""
+  },
+  {
+   "id": "nqNHoU3dAh4",
+   "title": "Gursimran Khamba on His Inspiration Behind AIB",
+   "channel": "Chalchitra Clips",
+   "views": 35861,
+   "duration_s": 469,
+   "kind": "short",
+   "why": "Khamba on what inspired AIB. Background for the writing-first thesis.",
+   "moment": ""
+  },
+  {
+   "id": "94Eu_-CpE8g",
+   "title": "QI | How To Survive The QI Klaxon",
+   "channel": "QI",
+   "views": 1327270,
+   "duration_s": 447,
+   "kind": "style reference",
+   "why": "Official QI klaxon explainer. Shows the 'interesting > correct' ancestor.",
+   "moment": ""
+  },
+  {
+   "id": "QaCUKGaHnSo",
+   "title": "QI | David Mitchell Versus The Klaxon",
+   "channel": "QI",
+   "views": 372945,
+   "duration_s": 80,
+   "kind": "short",
+   "why": "Short QI klaxon clip for a split screen.",
+   "moment": ""
+  },
+  {
+   "id": "0Msg99PwP_k",
+   "title": "QI | Stephen Lays A Klaxon Trap",
+   "channel": "QI",
+   "views": 238355,
+   "duration_s": 219,
+   "kind": "short",
+   "why": "Host laying a klaxon trap, the same trick NWTG's options play.",
+   "moment": ""
+  },
+  {
+   "id": "cpwWe58uv98",
+   "title": "Have I Got News For You Greatest Moments! | 2025",
+   "channel": "Have I Got News for You UK and Hat Trick Comedy",
+   "views": 405492,
+   "duration_s": 860,
+   "kind": "style reference",
+   "why": "HIGNFY official best-of. The news-quiz ancestor.",
+   "moment": ""
+  },
+  {
+   "id": "madoL-eCnYc",
+   "title": "Top 10 Most Viewed HIGNFY Clips! Funny Rounds and Moments",
+   "channel": "Versus",
+   "views": 599931,
+   "duration_s": 1534,
+   "kind": "style reference",
+   "why": "Top HIGNFY rounds, including the 'odd one out' and headline formats.",
+   "moment": ""
+  },
+  {
+   "id": "v4YhsooE5xY",
+   "title": "Series 1, Episode 1 - 'Melon buffet.' | Full Episode | Taskmaster",
+   "channel": "Taskmaster",
+   "views": 6816508,
+   "duration_s": 2690,
+   "kind": "style reference",
+   "why": "Taskmaster S1E1. Watch Alex Horne's assistant role.",
+   "moment": ""
+  },
+  {
+   "id": "QLOKIFpmKuY",
+   "title": "Alex Horne is Fed Up of Playing Second Fiddle | The Horne Section TV Show | Taskmaster",
+   "channel": "Taskmaster",
+   "views": 349601,
+   "duration_s": 192,
+   "kind": "short",
+   "why": "Alex Horne 'second fiddle' clip for the Rohan Desai parallel.",
+   "moment": ""
+  },
+  {
+   "id": "31IfUiqAf1c",
+   "title": "Would I Lie to You? Mega Mix | Best of Would I Lie to You? | Banijay Comedy",
+   "channel": "The Laugh Track",
+   "views": 2662609,
+   "duration_s": 9322,
+   "kind": "style reference",
+   "why": "WILTY mega-mix: the panel-banter rhythm.",
+   "moment": ""
+  },
+  {
+   "id": "A1G3XlOzrQo",
+   "title": "A Selection From The WILTY Hall of Fame 😝 | Would I Lie To You?",
+   "channel": "Would I Lie To You?",
+   "views": 1556883,
+   "duration_s": 6068,
+   "kind": "style reference",
+   "why": "WILTY hall of fame, for B-roll.",
+   "moment": ""
+  },
+  {
+   "id": "Z4aMdO8K0XE",
+   "title": "INDIA’S GOT LATENT S2 EP8 ft. MC Stan, Tanmay Bhat, Madhur Virli, Arpit Bala",
+   "channel": "Samay Raina",
+   "views": 83504408,
+   "duration_s": 3007,
+   "kind": "source footage",
+   "why": "Latent S2 benchmark (83.5M views).",
+   "moment": ""
+  },
+  {
+   "id": "rkKZIMPecRA",
+   "title": "INDIA’S GOT LATENT S2 EP7 ft. Nawazuddin Siddiqui, Bhuvan Bam, Mukesh Chhabra, Kaustubh Agarwal",
+   "channel": "Samay Raina",
+   "views": 70533589,
+   "duration_s": 3207,
+   "kind": "source footage",
+   "why": "Latent S2 EP7 with Kaustubh Agarwal, who also played NWTG.",
+   "moment": ""
+  },
+  {
+   "id": "CcDFEngYlhk",
+   "title": "INDIA’s GOT LATENT BTS with Krushna Abhishek ft. @SamayRainaOfficial, Huma Qureshi, @ashishsolanki_1",
+   "channel": "Krushna Abhishek",
+   "views": 7472724,
+   "duration_s": 720,
+   "kind": "short",
+   "why": "Latent BTS with Aashish Solanki. Shows the cast overlap.",
+   "moment": ""
+  },
+  {
+   "id": "3umAFqj6EBg",
+   "title": "Questions Battle With @kaneezsurka007  | Stand Up Comedy | Amazon Prime Video",
+   "channel": "Prime Video India",
+   "views": 5045849,
+   "duration_s": 231,
+   "kind": "short",
+   "why": "Comicstaan clip with Kaneez Surka for the Comicstaan lens.",
+   "moment": ""
+  },
+  {
+   "id": "CYFcwiCgRYE",
+   "title": "'Aao Aao Natak Dekho' - Gurleen Pannu and Shreya Priyam‘s Comedy Sketch | Comicstaan | Prime Video",
+   "channel": "Prime Video India",
+   "views": 2703736,
+   "duration_s": 368,
+   "kind": "short",
+   "why": "Comicstaan sketch with Gurleen Pannu and Shreya Priyam, both later NWTG panellists.",
+   "moment": ""
+  },
+  {
+   "id": "_3LEutdxpfY",
+   "title": "EIC: Kaun Banega Trollpati",
+   "channel": "East India Comedy",
+   "views": 1797896,
+   "duration_s": 496,
+   "kind": "style reference",
+   "why": "EIC's 'Kaun Banega Trollpati': an earlier comic use of the KBC format.",
+   "moment": ""
+  },
+  {
+   "id": "RiVywaiEfL8",
+   "title": "KBC S17 | Ep. 66 | Full Episode | अजनबी से अपने होने तक की यात्रा!",
+   "channel": "KBC India",
+   "views": 59630,
+   "duration_s": 3930,
+   "kind": "source footage",
+   "why": "KBC S17 full episode for hot-seat reference.",
+   "moment": ""
+  },
+  {
+   "id": "sJ7-3rmp1vA",
+   "title": "The General Fun Game Show with Kaneez Surka | S1 Finale | PART 1",
+   "channel": "Kaneez Surka",
+   "views": 1529434,
+   "duration_s": 2125,
+   "kind": "style reference",
+   "why": "Kaneez Surka's General Fun Game Show S1 finale. Shows a predecessor exists.",
+   "moment": ""
+  },
+  {
+   "id": "5gcy7quGQ-k",
+   "title": "KVizzing All Stars | Episode 1 feat. @tanmaybhat @oaktreesports @ThatsSoViraj @sahibabalii",
+   "channel": "KVizzing with Kumar Varun",
+   "views": 359253,
+   "duration_s": 3603,
+   "kind": "style reference",
+   "why": "KVizzing All Stars, a comedian quiz predecessor.",
+   "moment": ""
+  },
+  {
+   "id": "QWj5__vCuso",
+   "title": "KVizzing With The Comedians 7th Edition QF1: Anirban, Mallika, Rahul & Siddharth",
+   "channel": "KVizzing with Kumar Varun",
+   "views": 79599,
+   "duration_s": 3474,
+   "kind": "style reference",
+   "why": "KVizzing 7th edition with Anirban and Rahul (both NWTG regulars).",
+   "moment": ""
+  },
+  {
+   "id": "dsL4d7rN0NY",
+   "title": "LIE HARD S3. Ep 01 ft. @RahulSubramanian @KennySebastian @GursimranKhamba",
+   "channel": "Gaurav Kapoor",
+   "views": null,
+   "duration_s": 5841,
+   "kind": "style reference",
+   "why": "Lie Hard S3 with Khamba as a guest: a sibling format.",
+   "moment": ""
+  },
+  {
+   "id": "yf-ltQG8388",
+   "title": "Judge Me If You Can Ep.11 ft @GursimranKhamba @JaspreetSinghComedy",
+   "channel": "Aashish Solanki",
+   "views": null,
+   "duration_s": 3255,
+   "kind": "style reference",
+   "why": "Judge Me If You Can with Khamba: the same comic circuit.",
+   "moment": ""
+  },
+  {
+   "id": "KW4BB3G-NUc",
+   "title": "Reacting On Nation Wants To Guess with Khamba | EP7 ft ‪@AnubhavSinghBassi‬ ‪@AakashGupta‬ ‪",
+   "channel": "Greedy Bloom",
+   "views": 2387,
+   "duration_s": 7001,
+   "kind": "style reference",
+   "why": "Fan reaction to EP7. Shows the reaction economy around the show.",
+   "moment": ""
+  },
+  {
+   "id": "KgNTd9cbdCE",
+   "title": "AIB Knockout - Best of Gursimran khamba",
+   "channel": "hello i fall in hate with you",
+   "views": 1081587,
+   "duration_s": 295,
+   "kind": "short",
+   "why": "AIB Knockout era Khamba for the 'then vs now' beat.",
+   "moment": ""
+  }
+ ],
+ "creator_refs": [
+  {
+   "name": "Johnny Harris",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/@johnnyharris",
+   "steal": "Map and document overlays with a hand-annotated feel for format family trees."
+  },
+  {
+   "name": "Dhruv Rathee",
+   "platform": "YouTube/Instagram",
+   "url": "https://www.youtube.com/@dhruvrathee",
+   "steal": "Hindi-English explainer pacing with on-screen sources for each claim."
+  },
+  {
+   "name": "Versus (HIGNFY/QI compilations)",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=madoL-eCnYc",
+   "steal": "Countdown structure for 'top moments' comparisons."
+  },
+  {
+   "name": "Son Of Abish (Journey Of A Joke)",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=ML61VmjRYno",
+   "steal": "Breaking down one joke at a time with the writers present."
+  },
+  {
+   "name": "The S2 Life / Ria Reacts",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=1K4IF-U10Qk",
+   "steal": "Reaction framing that rides each new NWTG upload."
+  },
+  {
+   "name": "Taskmaster official channel",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=QLOKIFpmKuY",
+   "steal": "Short, title-led clips that work as standalone jokes."
+  },
+  {
+   "name": "KVizzing with Kumar Varun",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=5gcy7quGQ-k",
+   "steal": "On-screen question cards that let viewers play along before the comic answers."
+  }
+ ],
+ "format_ideas": [
+  {
+   "format": "Series: 'Format DNA'",
+   "how": "Weekly reel tracing one Indian show to its foreign template (NWTG to QI/HIGNFY, Latent to Kill Tony, Shark Tank India to Dragons' Den)."
+  },
+  {
+   "format": "Carousel companion",
+   "how": "6 slides: the rule, the rounds, the British parents, the sponsor timeline, the views chart, your verdict."
+  },
+  {
+   "format": "Play-along reel",
+   "how": "Run a 'Who Am I?' round on camera with five clues about a news figure, and ask viewers to guess in comments before the reveal."
+  },
+  {
+   "format": "Part 2: the money",
+   "how": "Follow-up on how comedy panel shows earn: CPM math vs presenting sponsors, using Cashify and DaMENSCH as cases."
+  },
+  {
+   "format": "Duet/Remix bait",
+   "how": "Post a 'funny wrong answer' prompt (+20 if your answer makes me laugh) and stitch the best replies."
+  }
+ ],
+ "captions_and_cta": {
+  "captions": [
+   "A wrong answer worth double a right one. That's why The Nation Wants To Guess works. Ten or twenty, what are you playing for?",
+   "QI + Have I Got News For You + a Taskmaster-style sidekick, written in Mumbai. Here's the format DNA of India's best-reviewed comedy quiz.",
+   "After Latent got pulled, Indian comedy needed a show that still bites. Khamba built a quiz. Here's why it works."
+  ],
+  "comment_bait": [
+   "Would you play for +10 (right) or +20 (funny)?",
+   "Better than Latent, or not even the same sport?",
+   "Which British panel show should Indian comics copy next?"
+  ],
+  "hashtags": [
+   "#NationWantsToGuess",
+   "#NWTG",
+   "#GursimranKhamba",
+   "#IndianComedy",
+   "#StandUpComedy",
+   "#PanelShow",
+   "#QuizShow",
+   "#IndiasGotLatent",
+   "#Comicstaan",
+   "#AIB",
+   "#Taskmaster",
+   "#QI",
+   "#ComedyIndia",
+   "#Infotainment"
+  ]
+ },
+ "risks": [
+  {
+   "risk": "copyright: using show clips",
+   "mitigation": "Keep each clip to a few seconds, add commentary over it, credit the channel, and prefer screenshots of descriptions or comments."
+  },
+  {
+   "risk": "backlash: Khamba's 2018 allegation",
+   "mitigation": "If raised, state the documented facts only (allegation Oct 2018, he denied violating consent, no charges, exit from AIB) with the source. Don't call it a 'comeback from cancel culture' and don't editorialise."
+  },
+  {
+   "risk": "sensitive: Rohan Desai's health",
+   "mitigation": "Comments suggest he is unwell. No press confirms it. Don't mention a diagnosis; at most, 'wishing Rohan well'."
+  },
+  {
+   "risk": "factual: 'first' or 'finally' claims",
+   "mitigation": "Say 'the most-watched writer-led comedy quiz' rather than 'first'. Name General Fun Game Show and KVizzing as predecessors."
+  },
+  {
+   "risk": "fan-war backlash (Latent fans)",
+   "mitigation": "Frame it as two models, not a ranking. Use fan quotes as attributed opinion, not your own verdict."
+  },
+  {
+   "risk": "data: fan-run leaderboard",
+   "mitigation": "Label points and winner data as from a fan-run tracker, not the show."
+  },
+  {
+   "risk": "legal: political jokes",
+   "mitigation": "Don't re-clip jokes about named politicians or religions out of context; stick to format analysis."
+  }
+ ],
+ "sources": [
+  {
+   "title": "NWTG EP1 (YouTube)",
+   "url": "https://www.youtube.com/watch?v=_3UvCy7FMTg",
+   "publisher": "Gursimran Khamba / YouTube"
+  },
+  {
+   "title": "NWTG EP2 description with scoring rule",
+   "url": "https://www.youtube.com/watch?v=54UQvPPvg0o",
+   "publisher": "YouTube"
+  },
+  {
+   "title": "NWTG Finale",
+   "url": "https://www.youtube.com/watch?v=2pxmtBus3f8",
+   "publisher": "YouTube"
+  },
+  {
+   "title": "NWTG S2 EP1",
+   "url": "https://www.youtube.com/watch?v=R2MK5oikbVI",
+   "publisher": "YouTube"
+  },
+  {
+   "title": "Journey Of A Joke feat. NWTG",
+   "url": "https://www.youtube.com/watch?v=ML61VmjRYno",
+   "publisher": "Son Of Abish / YouTube"
+  },
+  {
+   "title": "Gursimran Khamba makes a comeback with The Nation Wants To Guess",
+   "url": "https://sigmastory.in/gursimran-khamba-makes-comeback-with-the-nation-wants-to-guess-aib-co-founder-reignites-indias-comedy-scene/",
+   "publisher": "Sigma Story"
+  },
+  {
+   "title": "The Nation Wants to Guess: Live Taping",
+   "url": "https://www.district.in/events/the-nation-wants-to-guess-live-taping-oct8-2026-buy-tickets",
+   "publisher": "District"
+  },
+  {
+   "title": "NWTG all-time leaderboard (fan tracker)",
+   "url": "https://www.ismeetkepatikashow.com/leaderboard",
+   "publisher": "ismeetkepatikashow.com"
+  },
+  {
+   "title": "The Nation Wants to Guess, Pitch Demo",
+   "url": "https://thenationwantstoguess.com/",
+   "publisher": "thenationwantstoguess.com"
+  },
+  {
+   "title": "How brands are buying into India's comedy boom",
+   "url": "https://bestmediainfo.com/special/in-depth/how-brands-are-buying-into-indias-comedy-boom-12842076",
+   "publisher": "Bestmediainfo"
+  },
+  {
+   "title": "Are comedy creators becoming India's next TV networks?",
+   "url": "https://www.thereelstars.com/biz/are-comedy-creators-becoming-indias-next-tv-networks/",
+   "publisher": "The Reel Stars"
+  },
+  {
+   "title": "Comedy creator IPs emerge as new media properties for brands",
+   "url": "https://www.exchange4media.com/influence-zone-news/comedy-creator-ips-emerge-as-new-media-properties-for-brands-157822.html",
+   "publisher": "exchange4media (search snippet only, page blocked)"
+  },
+  {
+   "title": "Are you using sell-out comics to sell your brand?",
+   "url": "https://rioconn.in/are-you-using-sell-out-comics-to-sell-your-products/",
+   "publisher": "Rioconn"
+  },
+  {
+   "title": "All India Bakchod",
+   "url": "https://en.wikipedia.org/wiki/All_India_Bakchod",
+   "publisher": "Wikipedia"
+  },
+  {
+   "title": "India's Got Latent",
+   "url": "https://en.wikipedia.org/wiki/India%27s_Got_Latent",
+   "publisher": "Wikipedia"
+  },
+  {
+   "title": "India's Got Latent Season 2 finale: 5 things that changed",
+   "url": "https://www.thedailyjagran.com/entertainment/news/indias-got-latent-season-2-finale-5-things-that-changed-since-samay-rainas-first-season-10336405",
+   "publisher": "Daily Jagran"
+  },
+  {
+   "title": "QI",
+   "url": "https://en.wikipedia.org/wiki/QI",
+   "publisher": "Wikipedia"
+  },
+  {
+   "title": "Taskmaster (TV series)",
+   "url": "https://en.wikipedia.org/wiki/Taskmaster_(TV_series)",
+   "publisher": "Wikipedia"
+  },
+  {
+   "title": "Have I Got News for You",
+   "url": "https://en.wikipedia.org/wiki/Have_I_Got_News_for_You",
+   "publisher": "Wikipedia"
+  },
+  {
+   "title": "Would I Lie to You?",
+   "url": "https://en.wikipedia.org/wiki/Would_I_Lie_to_You%3F_(British_game_show)",
+   "publisher": "Wikipedia"
+  },
+  {
+   "title": "Comicstaan",
+   "url": "https://en.wikipedia.org/wiki/Comicstaan",
+   "publisher": "Wikipedia"
+  },
+  {
+   "title": "Kaun Banega Crorepati",
+   "url": "https://en.wikipedia.org/wiki/Kaun_Banega_Crorepati",
+   "publisher": "Wikipedia"
+  },
+  {
+   "title": "Kaun Banega Trollpati",
+   "url": "https://scroll.in/video/869624/scroll_in",
+   "publisher": "Scroll.in"
+  },
+  {
+   "title": "Khamba launches Light@27",
+   "url": "https://www.socialsamosa.com/2019/05/former-aib-co-founder-gursimran-khamba-launches-comedy-consultancy-light27",
+   "publisher": "Social Samosa"
+  },
+  {
+   "title": "Kumar Varun (KVizzing)",
+   "url": "https://en.wikipedia.org/wiki/Kumar_Varun",
+   "publisher": "Wikipedia"
+  },
+  {
+   "title": "The Nation Wants to Guess with Gursimran Khamba",
+   "url": "https://www.imdb.com/title/tt39314779/",
+   "publisher": "IMDb"
+  }
+ ],
+ "gaps": "0) Images: all URLs come from tools/img.py output or i.ytimg.com thumbnails. The YouTube thumbnails and most Commons files returned 206 on check; a few Commons files (e.g. Kenny_2016, Sir_Stephen_Fry, Biswa_Kalyan_Rath, Brydon, Lee_Mack, KBC5 press, Kanan Gill, Aakash Gupta) hit Wikimedia 429 rate limits during verification, so re-run img.py check before use. YouTube thumbnails are copyrighted: reference or commentary use only. 1) No mainstream review of NWTG exists. Coverage is one promotional article (Sigma Story) plus trade pieces that mention it in passing. 2) The episode winners and points come from a fan-run tracker (ismeetkepatikashow.com), not the show. 3) I could not open the exchange4media article (Cloudflare block) or IMDb (403); details come from search snippets. 4) Reddit was unreachable (blocked), so audience voice is YouTube comments only (pulled through an Invidious mirror because YouTube rate-limited yt-dlp). No X or Instagram comments. 5) Predecessor dates are soft: General Fun Game Show 2017 comes from an aggregator, and KVizzing's start year conflicts (2020 vs 2022). 6) I could not confirm whether Khamba has talked publicly about British panel shows as an influence, so the 'borrows from QI/HIGNFY/Taskmaster' framing is analysis, not his stated intent. 7) Khamba's channel subscriber count (173K, Jul 2026) is from an aggregator. 8) Rohan Desai's health is unverified."
+}

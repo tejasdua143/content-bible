@@ -1,0 +1,160 @@
+{
+ "id": "i14-nation-wants-to-guess",
+ "working_title": "The Nation Wants To Guess, by the numbers",
+ "lens": "The numbers (the show told through its own scoreboard)",
+ "why_this_lens": "i09 argues why the format works (scoring, British roots, writers' room), so this reel stays on the show itself: who's on it, what it pulled, and what fans track. The bible flags the episode data and fan tracker as original material nobody has turned into a reel, and the bible's own scripts went Top 5 and tier list.",
+ "length_sec": 56,
+ "word_count": 135,
+ "hooks": [
+  {
+   "type": "stat",
+   "vo": "Its clips get 20,000 views. Its full episodes get two million.",
+   "visual": "Two YouTube cards side by side: 'NATION WANTS JOSE!' clip (KjIyWoWItuk) at 20.5K and the Finale (2pxmtBus3f8) at 2.4M. The small number shrinks, the big one pulses.",
+   "text_overlay": "20K vs 2M",
+   "bridge": "",
+   "why": "It flips the rule every creator believes (short beats long), so the viewer wants to know which show breaks it."
+  },
+  {
+   "type": "question",
+   "vo": "Same quiz, same host. Why did one episode get 6x views?",
+   "visual": "Bar chart: EP7 (x5cWXEsSsD0) 6.17M towering over EP4 (r0nG0-18pu4) 1.05M, thumbnails at the base.",
+   "text_overlay": "6.17M vs 1.05M. Why?",
+   "bridge": "",
+   "why": "A visible 6x gap on the same show is a puzzle with a promised answer."
+  },
+  {
+   "type": "contrarian",
+   "vo": "Forget short videos. This comedy quiz runs up to 102 minutes.",
+   "visual": "Talking head; a red quiz buzzer on the desk. Hit it on '102' as the S2E1 runtime (R2MK5oikbVI) flashes on screen.",
+   "text_overlay": "102 minutes. A quiz.",
+   "bridge": "The Nation Wants To Guess. Gursimran Khamba hosts, three stand-ups compete, on YouTube only.",
+   "why": "It goes against everything a Reels viewer believes about attention, so they wait to see who watches it."
+  },
+  {
+   "type": "story",
+   "vo": "Episode 3. Raunaq Rajani bets big on the last question.",
+   "visual": "EP3 thumbnail (hMuyfGbwwZE), then a scoreboard that starts to roll downward and freezes.",
+   "text_overlay": "EP3. The final wager.",
+   "bridge": "He loses 1,100 points and ends on zero. That's The Nation Wants To Guess, Gursimran Khamba's comedy quiz on YouTube.",
+   "why": "A bet with a visible scoreboard is instant tension; the viewer waits for the number."
+  },
+  {
+   "type": "visual",
+   "vo": "Sixteen episodes. One chart. Watch which bar breaks out.",
+   "visual": "Bar chart of all 16 episodes builds left to right in time with the VO; EP7 shoots off the top on 'breaks out'.",
+   "text_overlay": "16 episodes, 1 outlier",
+   "bridge": "",
+   "why": "A moving chart reads on mute and makes the viewer guess the outlier before it lands."
+  },
+  {
+   "type": "callout",
+   "vo": "If you skip anything longer than a reel, read this number.",
+   "visual": "Talking head; the S2E1 runtime '1:42:23' (R2MK5oikbVI) zooms in behind you.",
+   "text_overlay": "102 minutes. 3.19M views.",
+   "bridge": "",
+   "why": "Calls out the short-attention viewer directly and dares them with a runtime they would never watch."
+  }
+ ],
+ "recommended_hook": 1,
+ "body": [
+  {
+   "t": "3-9s",
+   "vo": "The Nation Wants To Guess. Gursimran Khamba hosts, three stand-ups compete, on YouTube only.",
+   "visual": "EP1 thumbnail (_3UvCy7FMTg) and Instagram bio screen-record: 'India's most un-serious comedy quiz show'.",
+   "text_overlay": "The Nation Wants To Guess"
+  },
+  {
+   "t": "9-14s",
+   "vo": "Sixteen episodes since November 2025. About 40 million views.",
+   "visual": "16-tile episode grid fills in, a running total counts to 39.9M. Stamp: 'as of 10 Dec 2026'.",
+   "text_overlay": "16 eps, ~39.9M views"
+  },
+  {
+   "t": "14-24s",
+   "vo": "The biggest is Episode 7, with Bassi, Aakash Gupta and Shreeja Chaturvedi: 6.17 million. Episode 4 did 1.05. Same host, same format. The panel moved the number.",
+   "visual": "Bar chart of all 16 episodes, EP7 (x5cWXEsSsD0) in yellow, EP4 (r0nG0-18pu4) in grey.",
+   "text_overlay": "Same show. 6x gap."
+  },
+  {
+   "t": "24-33s",
+   "vo": "The episodes got longer, too. Episode 3 ran 44 minutes. Season 2 opened at 102. Views per episode stayed around 2.5 million.",
+   "visual": "Runtime line climbing 44 to 102 min, with a flat views line under it.",
+   "text_overlay": "44 min to 102 min"
+  },
+  {
+   "t": "33-43s",
+   "vo": "Fans track it like a cricket league. A fan-run site logs every wager. Aashish Solanki leads all-time with 1,600 points. Raunaq Rajani lost 1,100 in one bet.",
+   "visual": "Screen-record of the fan leaderboard (labelled 'fan-run'), then a scoreboard rolling down to 0 for Raunaq.",
+   "text_overlay": "Per fan tracker"
+  },
+  {
+   "t": "43-51s",
+   "vo": "The official clip compilations? About 20,000 views each. On this show, viewers pick the long version.",
+   "visual": "'NATION WANTS KENNY!' (l4Uy5WDFlPs) at 21K next to the Finale (2pxmtBus3f8) at 2.4M.",
+   "text_overlay": "Clips: ~20K. Episodes: ~2M+"
+  },
+  {
+   "t": "51-56s",
+   "vo": "So book Season 2's next panel. Three names. Go.",
+   "visual": "Three empty podiums with question marks; you point at camera.",
+   "text_overlay": "Your dream panel: 3 names"
+  }
+ ],
+ "full_vo": "Same quiz, same host. Why did one episode get 6x views? The Nation Wants To Guess. Gursimran Khamba hosts, three stand-ups compete, on YouTube only. Sixteen episodes since November 2025. About 40 million views. The biggest is Episode 7, with Bassi, Aakash Gupta and Shreeja Chaturvedi: 6.17 million. Episode 4 did 1.05. Same host, same format. The panel moved the number. The episodes got longer, too. Episode 3 ran 44 minutes. Season 2 opened at 102. Views per episode stayed around 2.5 million. Fans track it like a cricket league. A fan-run site logs every wager. Aashish Solanki leads all-time with 1,600 points. Raunaq Rajani lost 1,100 in one bet. The official clip compilations? About 20,000 views each. On this show, viewers pick the long version. So book Season 2's next panel. Three names. Go.",
+ "cta": "Book Season 2's next panel. Three names. Go.",
+ "caption": "16 episodes. About 40 million views. Episodes up to 102 minutes, views steady at ~2.5M each, and a fan-run site that logs every wager like a cricket league. The Nation Wants To Guess with Gursimran Khamba, in numbers (as of 10 Dec 2026; points per the fan tracker).\n\n#NationWantsToGuess #NWTG #GursimranKhamba #IndianComedy #StandUpComedy #QuizShow #PanelShow #ComedyIndia",
+ "fact_check": [
+  {
+   "claim": "YouTube comedy quiz created, written and hosted by Gursimran Khamba; YouTube only",
+   "source_url": "https://www.youtube.com/watch?v=_3UvCy7FMTg",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Each episode has three stand-up panellists (see per-episode panels)",
+   "source_url": "https://www.youtube.com/watch?v=54UQvPPvg0o",
+   "confidence": "solid"
+  },
+  {
+   "claim": "16 episodes since 9 Nov 2025, ~39.9M total views (snapshot 10 Dec 2026)",
+   "source_url": "https://www.youtube.com/watch?v=R2MK5oikbVI",
+   "confidence": "solid"
+  },
+  {
+   "claim": "EP7 (Bassi, Aakash Gupta, Shreeja Chaturvedi) 6.17M views; EP4 1.05M",
+   "source_url": "https://www.youtube.com/watch?v=x5cWXEsSsD0",
+   "confidence": "solid"
+  },
+  {
+   "claim": "EP3 runtime 44 min; S2E1 102 min",
+   "source_url": "https://www.youtube.com/watch?v=R2MK5oikbVI",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Season averages ~2.49M (S1) and ~2.51M (S2) views per episode",
+   "source_url": "https://www.youtube.com/watch?v=R2MK5oikbVI",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Aashish Solanki leads all-time with 1,600 points; Raunaq Rajani's EP3 wager lost 1,100",
+   "source_url": "https://www.ismeetkepatikashow.com/leaderboard",
+   "confidence": "reported"
+  },
+  {
+   "claim": "Official clip compilations draw ~20K views (Jose 20,564; Kenny 21,291)",
+   "source_url": "https://www.youtube.com/watch?v=KjIyWoWItuk",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Instagram bio: 'India's most un-serious comedy quiz show'",
+   "source_url": "https://www.instagram.com/nationwantstoguess/",
+   "confidence": "solid"
+  }
+ ],
+ "shoot_notes": [
+  "Re-pull all 16 view counts and runtimes on posting day; update the bar chart and the 39.9M total. Stamp 'as of <date>' on every number card.",
+  "Label points and wagers 'per fan tracker' on screen; the leaderboard is fan-run, not official.",
+  "Keep episode clips to 3-5s with commentary over them; credit Gursimran Khamba's channel. Prefer thumbnails and charts.",
+  "Stay off the scoring rule, the British-panel-show comparison and the writers' room: those carry i09. Do not mention Rohan Desai's health or Khamba's 2018 allegation in this cut.",
+  "Recommended hook is the 6x question; the stat hook (clips vs episodes) works too but repeats the beat-6 payoff, so cut beat 6 to its second sentence if you use it."
+ ]
+}

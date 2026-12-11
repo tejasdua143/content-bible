@@ -1,0 +1,2483 @@
+{
+ "id": "q03-ipl-team-personality",
+ "tab": "Cricket - quick",
+ "title": "Which IPL team are you, based on your personality?",
+ "one_liner": "Ten IPL teams, ten friends you already have: tag the one who is still saying 'ee sala cup namde' even though RCB have now won it twice.",
+ "premise_check": {
+  "verdict": "holds",
+  "note": "The format works and the creator's update is correct: RCB won IPL 2025 (beat PBKS by 6 runs, 3 June 2025) and IPL 2026 (beat GT by 5 wickets in Ahmedabad, 31 May 2026), so the old 'loyal sufferer' RCB stereotype is now outdated and has flipped into 'the newly rich friend who won't stop talking about it'. Several other stereotypes also changed in the 2026 off-season and the reel must reflect them: MS Dhoni retired as a CSK player on 17 Nov 2026 and is now mentor; Hardik Pandya was traded from MI to PBKS on 11 Nov 2026 (Arshdeep Singh went the other way); Rishabh Pant went back from LSG to DC on 23 June 2026 (Kuldeep Yadav to LSG); KKR have no captain after Ajinkya Rahane retired from all cricket on 30 July 2026; RCB has new owners (Aditya Birla-led consortium, about $1.78bn, March 2026) and RR is moving to the Mittal family (75%) plus Adar Poonawalla (reported May 2026, completion not confirmed in my sources). LSG finished 10th and MI 9th in 2026, both on 8 points. Who leads MI in 2027 is still reported, not confirmed (one outlet says Rohit Sharma). The IPL 2027 mini-auction is on 16 Dec 2026 in Goa, so a captain or squad joke can go stale within a week: re-check before posting."
+ },
+ "backstory": "The 'which X are you' format is old internet. BuzzFeed's quizzes took over Facebook feeds in early 2014 (Slate, Jan 2014) because a result is a tiny identity badge: people share it to say something about themselves, and they tag friends to say something about them. Psychologists quoted at the time point to narrative identity (we like being told our story), external validation (a quiz feels like an official verdict) and self-disclosure being rewarding. Accuracy barely matters. On Instagram today the same instinct maps straight onto the signal Adam Mosseri keeps naming: sends per reach, meaning how many viewers DM the post to a friend. A team-personality reel is built for sends: 'this is so you' is the whole caption.\n\nCricket and football already prove it. A US creator's 'Clueless American's Guide to Picking a Premier League Team' has 157K views and comments like 'warned me not to be a Tottenham fan. I did not listen.' TSB TV's 'Every IPL team explained by an Idiot' (347K) gave each franchise a personality and its top comment compares RCB fans to Ferrari F1 fans. ScoopWhoop ran a 'which IPL team you really belong to' quiz in 2022. What has not been done well is the 2026 version, because the stereotypes moved.\n\nHere is where all ten stand in December 2026. RCB: two-time champions in a row after 17 years of 'ee sala cup namde' jokes; Kohli was Player of the Match in the 2026 final with 75 not out off 42 (one award list names Sooryavanshi as Player of the Final instead, so check). The 2025 title also carries a tragedy: 11 people died in a crush outside Chinnaswamy on 4 June 2025 during the celebration. Do not joke near it. CSK: five titles, ten finals, and now no Dhoni on the field; he retired as a player on 17 Nov 2026 and stays as mentor, with Ruturaj Gaikwad captain and Sanju Samson in yellow after the 2026 trade. CSK finished 8th. MI: five titles, then a 4-10 season in 2026 (9th), and they traded captain Hardik Pandya to Punjab for Arshdeep. The 'final boss' team is now the friend going through a rebuild.\n\nKKR won in 2024, finished 7th in 2026 and lost their captain when Rahane retired; they kept Cameron Green (Rs 25.20 cr) and have Rs 41.65 cr to spend. SRH hold the highest IPL total ever (287/3 v RCB, April 2024), finished 3rd in 2026 and lost the Eliminator to RR by 47 runs; Travis Head is released for the Ashes. RR were the first champions (2008), have Riyan Parag as captain, and have the best story of 2026: 15-year-old Vaibhav Sooryavanshi won the Orange Cap with 776 runs. They lost Qualifier 2 to a Shubman Gill hundred. GT, the youngest franchise, won in 2022, reached finals in 2023 and 2026 and are the quiet overachiever. PBKS lost the 2025 final to RCB, finished 5th in 2026, have never won, and now have both Shreyas Iyer and Hardik Pandya. DC have never won either; they finished 6th and bought back their old flame Rishabh Pant at a pay cut (Rs 27 cr to Rs 15 cr). LSG finished last with four wins, their owner Sanjiv Goenka is still remembered for the 2024 boundary-rope chat with KL Rahul, and their Rs 27 cr captain has gone back to Delhi.\n\nThe reel is the same joke ten times with fast cuts, so the craft is in picking one sharp, current, team-level trait per franchise and keeping every joke about results, owners, jerseys and fan behaviour, never about the city or the people of a state.",
+ "key_facts": [
+  {
+   "fact": "RCB won IPL 2026, beating Gujarat Titans by 5 wickets in the final in Ahmedabad (161/5 chasing 155/8), their second title in a row.",
+   "source": "Sky Sports / The Statesman",
+   "url": "https://www.thestatesman.com/sports/rcb-vs-gt-live-score-ipl-2026-final-updates-royal-challengers-bengaluru-vs-gujarat-titans-ahmedabad-1503600354.html",
+   "date": "2026-05"
+  },
+  {
+   "fact": "Virat Kohli scored 75 not out off 42 balls in the 2026 final. Sources conflict on Player of the Final: Drishti credits Kohli, Outlook names Sooryavanshi.",
+   "source": "cricket.com.au / Outlook",
+   "url": "https://www.cricket.com.au/news/4512147/royal-challengers-bengaluru-beat-gujarat-titans-ipl-2026-final-virat-kohli-75-runs-josh-hazlewood-tim-david-sooryavanshi-mvp",
+   "date": "2026-05"
+  },
+  {
+   "fact": "RCB won their first IPL title on 3 June 2025, beating Punjab Kings by 6 runs (190/9 v 184/7), ending an 18-season wait.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/sports/2025/6/3/ipl-final-2025-rcb-punjab-kings",
+   "date": "2025-06"
+  },
+  {
+   "fact": "Eleven people died in a crush outside M. Chinnaswamy Stadium on 4 June 2025 during RCB's title celebration.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2025/6/4/several-feared-dead-in-stampede-outside-cricket-stadium-in-india",
+   "date": "2025-06"
+  },
+  {
+   "fact": "Final IPL 2026 league table: RCB 18 pts, GT 18, SRH 18, RR 16, PBKS 14, DC 14, KKR 13, CSK 12, MI 8, LSG 8 (LSG last on net run rate).",
+   "source": "Wisden",
+   "url": "https://www.wisden.com/series/ipl-2026/cricket-news/ipl-2026-points-table-after-league-stage-latest-standings-and-net-run-rate-after-rr-beat-mi-and-dc-beat-kkr",
+   "date": "2026-05"
+  },
+  {
+   "fact": "RR beat SRH by 47 runs in the 2026 Eliminator (Sooryavanshi 97 off 29); GT beat RR by 7 wickets in Qualifier 2 behind Shubman Gill's 104 off 53.",
+   "source": "Outlook India",
+   "url": "https://www.outlookindia.com/sports/cricket/gt-vs-rr-ipl-match-report-who-won-yesterday-in-indian-premier-league-2026-qualifier-2-check-result",
+   "date": "2026-05"
+  },
+  {
+   "fact": "Vaibhav Sooryavanshi (RR) won the 2026 Orange Cap with 776 runs at age 15 years 65 days, the youngest ever, plus MVP and Emerging Player.",
+   "source": "Onmanorama",
+   "url": "https://www.onmanorama.com/sports/cricket/2026/06/01/vaibhav-sooryavanshi-caps-dream-ipl-season-with-orange-cap-and-records.html",
+   "date": "2026-06"
+  },
+  {
+   "fact": "MS Dhoni retired as an IPL player on 17 Nov 2026 and becomes CSK mentor from the 2027 season.",
+   "source": "The Week",
+   "url": "https://www.theweek.in/news/sports/2026/11/17/dhoni-retires-ahead-of-ipl-2027-retention-deadline-to-mentor-csk.amp.html",
+   "date": "2026-11"
+  },
+  {
+   "fact": "MI traded captain Hardik Pandya to Punjab Kings for Arshdeep Singh on 11 Nov 2026; Pandya moves at Rs 18 crore.",
+   "source": "Onmanorama / YourStory",
+   "url": "https://yourstory.com/2026/11/pandya-moves-to-punjab-for-rs-18-cr-arshdeep-heads-to-mi-in-high-profile-ipl-trade",
+   "date": "2026-11"
+  },
+  {
+   "fact": "Rishabh Pant returned from LSG to Delhi Capitals on 23 June 2026 at Rs 15 crore (down from Rs 27 crore); Kuldeep Yadav went to LSG.",
+   "source": "IPLT20.com / Business Today",
+   "url": "https://www.businesstoday.in/sports/story/ipls-costliest-player-rishabh-pant-takes-44-pay-cut-returns-to-delhi-capitals-538707-2026-06-23",
+   "date": "2026-06"
+  },
+  {
+   "fact": "Ajinkya Rahane retired from all cricket on 30 July 2026, leaving KKR without a captain; Rinku Singh is the reported frontrunner.",
+   "source": "WION",
+   "url": "https://www.wionews.com/sports/who-will-captain-kkr-ipl-2027-rinku-singh-sunil-narine-ajinkya-rahane-retirement-1785425805522",
+   "date": "2026-07"
+  },
+  {
+   "fact": "A consortium led by Aditya Birla Group (with Times of India Group, Blackstone, Bolt Ventures) bought RCB from Diageo's United Spirits for about $1.78bn / Rs 16,600 cr; USL board approved 24 March 2026.",
+   "source": "Outlook Business",
+   "url": "https://www.outlookbusiness.com/corporate/rcb-sale-finally-done-aditya-birla-others-seal-16600-cr-for-bengalurus-beloved-ipl-franchise",
+   "date": "2026-03"
+  },
+  {
+   "fact": "After a Kal Somani-led deal collapsed, the Mittal family agreed to buy 75% of Rajasthan Royals with Adar Poonawalla (about 18%) at about $1.65bn; completion expected Q3 2026, not confirmed in my sources.",
+   "source": "ThePrint",
+   "url": "https://theprint.in/sport/mittal-family-buys-75-pc-stake-in-rajasthan-royals-for-usd-1-65-billion-somani-deal-falls-through/2920699/",
+   "date": "2026-05"
+  },
+  {
+   "fact": "IPL 2026 was the first season with all ten teams led by Indian captains.",
+   "source": "Open Magazine",
+   "url": "https://openthemagazine.com/sports/ipl-2026-first-time-all-10-teams-led-by-indian-captains",
+   "date": "2026-03"
+  },
+  {
+   "fact": "MI finished 9th in 2026 with 4 wins and 10 losses; batting coach Kieron Pollard said Pandya's captaincy 'has not gone as well'.",
+   "source": "India TV",
+   "url": "https://www.indiatvnews.com/sports/cricket/hardik-pandyas-captaincy-at-mi-at-risk-kieron-pollard-makes-honest-admission-after-horror-ipl-2026-2026-05-25-1042348",
+   "date": "2026-05"
+  },
+  {
+   "fact": "LSG finished last in 2026; Pant had lost 18 of 28 games as LSG captain since 2025 and director Tom Moody talked of a 'reset'.",
+   "source": "Outlook India",
+   "url": "https://www.outlookindia.com/sports/cricket/ipl-2026-lucknow-super-giants-rishabh-pant-what-has-gone-wrong-analysis",
+   "date": "2026-05"
+  },
+  {
+   "fact": "LSG owner Sanjiv Goenka's animated boundary-rope chat with captain KL Rahul after a 10-wicket loss to SRH (8 May 2024) went viral and became a running owner meme.",
+   "source": "Wisden",
+   "url": "https://wisden.com/ipl-2024-2/watch-lsg-owner-has-animated-on-field-chat-with-kl-rahul-following-big-defeat",
+   "date": "2024-05"
+  },
+  {
+   "fact": "SRH's 287/3 v RCB on 15 April 2024 is the highest total in IPL history; the match aggregate was 549.",
+   "source": "ESPNcricinfo",
+   "url": "https://www.espncricinfo.com/ci/engine/match/1426268.html",
+   "date": "2024-04"
+  },
+  {
+   "fact": "All-time titles after 2026: CSK 5 (5 runner-up), MI 5, KKR 3, RCB 2 (3 runner-up), RR 1, SRH 1, GT 1, Deccan Chargers 1; PBKS and DC 0.",
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/List_of_Indian_Premier_League_seasons_and_results",
+   "date": "2026"
+  },
+  {
+   "fact": "IPL 2027 mini-auction: 16 Dec 2026 in Goa. Purses: LSG Rs 47.45 cr (most), KKR 41.65, SRH 40.15, DC 39.50, MI 32.60, CSK 28.05, RR 27.05, PBKS 18.60, RCB 14.15, GT 8.75.",
+   "source": "Esquire India",
+   "url": "https://www.esquireindia.co.in/culture/sports/ipl-2027-retention-list-retained-released-players-remaining-purse-ms-dhoni-csk-mitchell-starc-dc-travis-head-srh-ajinkya-rahane-kkr-ipl-auction",
+   "date": "2026-11"
+  },
+  {
+   "fact": "Notable 2027 releases: DC let go Mitchell Starc; SRH released Travis Head (Ashes); KKR released Pathirana, Rachin Ravindra, Umran Malik; KKR kept Cameron Green (Rs 25.20 cr).",
+   "source": "Esquire India",
+   "url": "https://www.esquireindia.co.in/culture/sports/ipl-2027-retention-list-retained-released-players-remaining-purse-ms-dhoni-csk-mitchell-starc-dc-travis-head-srh-ajinkya-rahane-kkr-ipl-auction",
+   "date": "2026-11"
+  },
+  {
+   "fact": "Captains going into 2027 per MyKhel: RCB Patidar, CSK Gaikwad, RR Parag, PBKS Iyer, SRH Cummins; KKR, LSG need one; DC unsettled (Axar v Pant); MI reportedly back to Rohit Sharma (not confirmed).",
+   "source": "MyKhel",
+   "url": "https://www.mykhel.com/cricket/ipl-2027-auction-kkr-to-mi-which-teams-need-to-find-a-captain-ahead-of-new-season-459353.html",
+   "date": "2026-11"
+  },
+  {
+   "fact": "Instagram head Adam Mosseri names sends per reach (how many viewers DM a post to a friend) as a top ranking signal alongside watch time and likes.",
+   "source": "Social Media Today",
+   "url": "https://www.socialmediatoday.com/news/instagram-shares-algorithm-2025/738034/",
+   "date": "2025"
+  },
+  {
+   "fact": "Personality quizzes spread because they give external validation and a story about yourself; people share results to signal identity.",
+   "source": "Northeastern / Slate",
+   "url": "https://www.slate.com/articles/life/culturebox/2014/01/buzzfeed_quizzes_taking_over_facebook_feeds_what_makes_them_so_shareable.html",
+   "date": "2014-01"
+  },
+  {
+   "fact": "ScoopWhoop already ran a 'which IPL team you really belong to' personality quiz (2022), so the format is known; the 2026 refresh is the angle.",
+   "source": "ScoopWhoop",
+   "url": "https://scoopwhoop.com/tech/answer-these-fun-questions-about-yourself-we-ll-tell-you-which-ipl-team-you-really-belong-to/",
+   "date": "2022-05"
+  }
+ ],
+ "numbers": [
+  {
+   "value": "2 in 2",
+   "label": "RCB titles in 2025 and 2026",
+   "context": "After 0 titles in their first 17 seasons and 3 lost finals (2009, 2011, 2016)",
+   "url": "https://en.wikipedia.org/wiki/List_of_Indian_Premier_League_seasons_and_results"
+  },
+  {
+   "value": "5 and 10",
+   "label": "CSK titles and finals",
+   "context": "Five titles plus five runner-up finishes: no other team is close on finals",
+   "url": "https://en.wikipedia.org/wiki/List_of_Indian_Premier_League_seasons_and_results"
+  },
+  {
+   "value": "4-10",
+   "label": "MI's 2026 record",
+   "context": "Five-time champions finished 9th, then traded their captain",
+   "url": "https://www.outlookindia.com/sports/cricket/mi-at-ipl-2026-season-review-what-went-wrong-for-mumbai-indians-and-hardik-pandya"
+  },
+  {
+   "value": "776",
+   "label": "Sooryavanshi's runs in IPL 2026",
+   "context": "Orange Cap at 15 years 65 days; SR 237.30. Sixes count conflicts across outlets (63 v 72)",
+   "url": "https://www.onmanorama.com/sports/cricket/2026/06/01/vaibhav-sooryavanshi-caps-dream-ipl-season-with-orange-cap-and-records.html"
+  },
+  {
+   "value": "287/3",
+   "label": "SRH's record IPL total",
+   "context": "v RCB, 15 April 2024; RCB replied 262/7 in a 549-run match",
+   "url": "https://www.espncricinfo.com/ci/engine/match/1426268.html"
+  },
+  {
+   "value": "Rs 27 cr to Rs 15 cr",
+   "label": "Rishabh Pant's fee, LSG to DC",
+   "context": "A 44% pay cut to go back to his old team",
+   "url": "https://www.businesstoday.in/sports/story/ipls-costliest-player-rishabh-pant-takes-44-pay-cut-returns-to-delhi-capitals-538707-2026-06-23"
+  },
+  {
+   "value": "$1.78bn (about Rs 16,600 cr)",
+   "label": "Price of RCB sale",
+   "context": "RCB sold weeks before winning their second title",
+   "url": "https://www.outlookbusiness.com/corporate/rcb-sale-finally-done-aditya-birla-others-seal-16600-cr-for-bengalurus-beloved-ipl-franchise"
+  },
+  {
+   "value": "$1.65bn",
+   "label": "Reported value of Mittal-Poonawalla RR deal",
+   "context": "Mittals 75%, Poonawalla about 18%, existing investors 7%",
+   "url": "https://theprint.in/sport/mittal-family-buys-75-pc-stake-in-rajasthan-royals-for-usd-1-65-billion-somani-deal-falls-through/2920699/"
+  },
+  {
+   "value": "Rs 47.45 cr v Rs 8.75 cr",
+   "label": "Biggest and smallest auction purses (LSG v GT)",
+   "context": "The team that finished last has the most money; the finalist has the least",
+   "url": "https://www.esquireindia.co.in/culture/sports/ipl-2027-retention-list-retained-released-players-remaining-purse-ms-dhoni-csk-mitchell-starc-dc-travis-head-srh-ajinkya-rahane-kkr-ipl-auction"
+  },
+  {
+   "value": "0",
+   "label": "Titles for PBKS and DC",
+   "context": "The only two original 2008 teams still without a trophy, now RCB have two",
+   "url": "https://en.wikipedia.org/wiki/List_of_Indian_Premier_League_seasons_and_results"
+  },
+  {
+   "value": "11",
+   "label": "Deaths in the 4 June 2025 Chinnaswamy crush",
+   "context": "Context only; never part of a joke",
+   "url": "https://www.aljazeera.com/news/2025/6/4/several-feared-dead-in-stampede-outside-cricket-stadium-in-india"
+  }
+ ],
+ "timeline": [
+  {
+   "date": "2008",
+   "event": "Rajasthan Royals win the first IPL, beating CSK in the final."
+  },
+  {
+   "date": "2009-2016",
+   "event": "RCB lose three finals (2009, 2011, 2016); 'Ee sala cup namde' becomes the league's longest-running joke."
+  },
+  {
+   "date": "2022",
+   "event": "Gujarat Titans win the title in their debut season."
+  },
+  {
+   "date": "15 Apr 2024",
+   "event": "SRH make 287/3 v RCB, the highest IPL total."
+  },
+  {
+   "date": "8 May 2024",
+   "event": "Sanjiv Goenka's on-field chat with KL Rahul after LSG's 10-wicket loss goes viral."
+  },
+  {
+   "date": "26 May 2024",
+   "event": "KKR win their third title, beating SRH."
+  },
+  {
+   "date": "3 Jun 2025",
+   "event": "RCB win their first title, beating PBKS by 6 runs."
+  },
+  {
+   "date": "4 Jun 2025",
+   "event": "Eleven people die in a crush outside Chinnaswamy during the celebration."
+  },
+  {
+   "date": "Nov 2025",
+   "event": "Diageo starts a review of RCB; Sanju Samson traded to CSK, Jadeja to RR; Riyan Parag later named RR captain."
+  },
+  {
+   "date": "24-25 Mar 2026",
+   "event": "Aditya Birla-led consortium buys RCB for about $1.78bn."
+  },
+  {
+   "date": "3 May 2026",
+   "event": "Mittal family and Adar Poonawalla agree to buy control of RR after the Somani deal falls through."
+  },
+  {
+   "date": "24 May 2026",
+   "event": "League stage ends: RCB top, MI 9th, LSG 10th."
+  },
+  {
+   "date": "29 May 2026",
+   "event": "Gill's 104 knocks RR out in Qualifier 2."
+  },
+  {
+   "date": "31 May 2026",
+   "event": "RCB beat GT in Ahmedabad for back-to-back titles; Sooryavanshi wins Orange Cap at 15."
+  },
+  {
+   "date": "23 Jun 2026",
+   "event": "Pant goes back to DC, Kuldeep to LSG."
+  },
+  {
+   "date": "30 Jul 2026",
+   "event": "Rahane retires; KKR need a captain."
+  },
+  {
+   "date": "11 Nov 2026",
+   "event": "Hardik Pandya traded from MI to PBKS for Arshdeep Singh."
+  },
+  {
+   "date": "17 Nov 2026",
+   "event": "Dhoni retires as a player, becomes CSK mentor; retention lists published."
+  },
+  {
+   "date": "16 Dec 2026",
+   "event": "IPL 2027 mini-auction in Goa."
+  }
+ ],
+ "people": [
+  {
+   "name": "Royal Challengers Bengaluru (RCB)",
+   "role": "Team: back-to-back champions 2025, 2026",
+   "why_matters": "The stereotype flip is the hook of the whole reel: from loyal sufferer to the friend who just got rich."
+  },
+  {
+   "name": "Chennai Super Kings (CSK)",
+   "role": "Team: 5 titles, 10 finals, 8th in 2026",
+   "why_matters": "Calm elder sibling losing their dad figure: Dhoni now mentor, not player."
+  },
+  {
+   "name": "Mumbai Indians (MI)",
+   "role": "Team: 5 titles, 9th in 2026",
+   "why_matters": "Former topper in a rebuild; traded their captain to Punjab."
+  },
+  {
+   "name": "Kolkata Knight Riders (KKR)",
+   "role": "Team: 3 titles (2012, 2014, 2024), 7th in 2026",
+   "why_matters": "Mood-swing team with celebrity owner and no captain right now."
+  },
+  {
+   "name": "Sunrisers Hyderabad (SRH)",
+   "role": "Team: 2016 champions, 3rd in 2026",
+   "why_matters": "All-gas batting identity (287/3) and the most-memed owner reaction shots."
+  },
+  {
+   "name": "Rajasthan Royals (RR)",
+   "role": "Team: 2008 champions, 4th in 2026",
+   "why_matters": "Underdog with the 15-year-old Orange Cap and a new billionaire owner."
+  },
+  {
+   "name": "Gujarat Titans (GT)",
+   "role": "Team: 2022 champions, runners-up 2023 and 2026",
+   "why_matters": "Quiet overachiever: three finals in five seasons, smallest purse."
+  },
+  {
+   "name": "Punjab Kings (PBKS)",
+   "role": "Team: 0 titles, 2014 and 2025 runners-up, 5th in 2026",
+   "why_matters": "Chaos and near-misses; now have two captains' worth of ego (Iyer and Hardik)."
+  },
+  {
+   "name": "Delhi Capitals (DC)",
+   "role": "Team: 0 titles, 2020 runners-up, 6th in 2026",
+   "why_matters": "The friend who got back with their ex (Pant)."
+  },
+  {
+   "name": "Lucknow Super Giants (LSG)",
+   "role": "Team: last in 2026",
+   "why_matters": "Owner-drama team; biggest purse, no captain, Rs 27 cr signing gone."
+  },
+  {
+   "name": "Virat Kohli",
+   "role": "RCB batter",
+   "why_matters": "75* in the 2026 final; face of the RCB identity flip."
+  },
+  {
+   "name": "MS Dhoni",
+   "role": "CSK mentor (retired as player Nov 2026)",
+   "why_matters": "CSK's personality is built on him; the 'Thala for a reason' meme."
+  },
+  {
+   "name": "Hardik Pandya",
+   "role": "Now PBKS",
+   "why_matters": "Booed at MI in 2024, traded out in 2026: the walking plot twist."
+  },
+  {
+   "name": "Rishabh Pant",
+   "role": "Now DC",
+   "why_matters": "Rs 27 cr at LSG, back to Delhi at Rs 15 cr: ex-came-back energy."
+  },
+  {
+   "name": "Vaibhav Sooryavanshi",
+   "role": "RR opener, 15",
+   "why_matters": "Orange Cap at 15: the class topper who is younger than everyone."
+  },
+  {
+   "name": "Sanjiv Goenka",
+   "role": "LSG owner",
+   "why_matters": "Boundary-rope chat with KL Rahul (2024) is the template for 'boss who reviews you in public'."
+  },
+  {
+   "name": "Kavya Maran",
+   "role": "SRH CEO",
+   "why_matters": "Her stand reactions are a meme format of their own (official SRH Short 14.7M views)."
+  },
+  {
+   "name": "Shah Rukh Khan",
+   "role": "KKR co-owner",
+   "why_matters": "KKR's personality is partly his: drama, dance, star power."
+  }
+ ],
+ "teams": [
+  {
+   "team": "Royal Challengers Bengaluru (RCB)",
+   "colours_hex": {
+    "red": "#D11D26",
+    "black": "#1A1A1A",
+    "gold": "#C9A13B",
+    "note": "approximate, eyedrop from official 2026 kit before use"
+   },
+   "status_2026": "Champions (2nd in a row). League 1st, 18 pts. Captain Rajat Patidar. New owners: Aditya Birla-led consortium.",
+   "archetypes": [
+    "The friend who suffered for 17 years, finally got the job, and now puts it in every conversation",
+    "The ex-underdog who now acts like they were always the favourite",
+    "The friend whose loyalty is admired and also a bit exhausting",
+    "The one who already says 'hat-trick loading' in December"
+   ],
+   "evidence": [
+    "Lost finals 2009, 2011, 2016",
+    "Won 2025 (v PBKS by 6 runs) and 2026 (v GT by 5 wkts)",
+    "Kohli 75* off 42 in the 2026 final",
+    "Conceded the record 287/3 to SRH in 2024"
+   ],
+   "memes": [
+    "Ee sala cup namde (now said sincerely)",
+    "Ferrari F1 fan comparison",
+    "'RCB = ReCycle Bin' (retired joke, use as 'remember when')",
+    "Burnol to rivals",
+    "Hat-trick loading"
+   ],
+   "mapping": {
+    "zodiac": "Taurus: stubborn loyalty that finally paid off",
+    "mbti": "ENFP",
+    "office": "The intern who became VP and changed their LinkedIn banner the same day",
+    "friend_group": "The one who now picks the restaurant"
+   },
+   "sample_lines": [
+    "RCB: suffered 17 years, now won't let anyone else speak.",
+    "You are RCB if your toxic trait is loyalty and your new toxic trait is winning.",
+    "Ee sala cup namde. Ee sala bhi. Aur agle saal bhi, apparently."
+   ]
+  },
+  {
+   "team": "Chennai Super Kings (CSK)",
+   "colours_hex": {
+    "yellow": "#FDB913",
+    "blue": "#1C4A9C",
+    "note": "approximate"
+   },
+   "status_2026": "8th, 12 pts. Captain Ruturaj Gaikwad. Dhoni retired as player 17 Nov 2026, now mentor. Sanju Samson in squad.",
+   "archetypes": [
+    "The calm one who never panics and still somehow wins",
+    "The friend who only trusts people over 35",
+    "The one who brings up their trophies at every family function",
+    "The friend who cried at Dhoni's retirement post and won't admit it"
+   ],
+   "evidence": [
+    "5 titles, 10 finals",
+    "Historically picked experienced players ('Dad's Army' tag)",
+    "Dhoni's retirement announced 17 Nov 2026"
+   ],
+   "memes": [
+    "Thala for a reason",
+    "Adds a star to the jersey and calls it a redesign",
+    "Whistle Podu",
+    "Definitely not retired (now actually retired)"
+   ],
+   "mapping": {
+    "zodiac": "Capricorn",
+    "mbti": "ISTJ",
+    "office": "The senior manager who has seen five reorgs and survived them all",
+    "friend_group": "The one who remembers everyone's birthday and every final score"
+   },
+   "sample_lines": [
+    "CSK: calm, experienced, 10 finals, and currently missing their dad.",
+    "You are CSK if you finish tasks in the last 5 minutes and still win.",
+    "Thala retired. The group chat has not recovered."
+   ]
+  },
+  {
+   "team": "Mumbai Indians (MI)",
+   "colours_hex": {
+    "blue": "#004BA0",
+    "gold": "#D1AB3E",
+    "note": "approximate"
+   },
+   "status_2026": "9th, 4-10. Traded captain Hardik Pandya to PBKS for Arshdeep. Captain for 2027 reportedly Rohit Sharma (unconfirmed).",
+   "archetypes": [
+    "The class topper who got a C and is now 'focusing on themselves'",
+    "The friend who starts every season slow and expects the finish to save them",
+    "The one with the rich family and the most expensive setup",
+    "The friend who had a messy breakup and wants their old partner back"
+   ],
+   "evidence": [
+    "5 titles 2013-2020",
+    "4-10 in 2026",
+    "Hardik booed at Wankhede in 2024 after replacing Rohit",
+    "Hardik traded out 11 Nov 2026"
+   ],
+   "memes": [
+    "Final boss entry",
+    "Slow start, we've seen this before",
+    "Rohit perform, Bumrah perform, MI lost",
+    "Zabardasti ka captain (2024)"
+   ],
+   "mapping": {
+    "zodiac": "Leo",
+    "mbti": "ENTJ",
+    "office": "The ex-star performer on a PIP who still talks about 2020",
+    "friend_group": "The friend with the best gaming setup and the worst current form"
+   },
+   "sample_lines": [
+    "MI: five trophies, one bad year, zero chill.",
+    "You are MI if you peaked in 2020 and still bring it up.",
+    "Traded the captain, kept the ego."
+   ]
+  },
+  {
+   "team": "Kolkata Knight Riders (KKR)",
+   "colours_hex": {
+    "purple": "#3A225D",
+    "gold": "#B3A123",
+    "note": "approximate"
+   },
+   "status_2026": "7th, 13 pts. No captain after Rahane retired 30 Jul 2026; Rinku Singh the reported frontrunner. Rs 41.65 cr purse.",
+   "archetypes": [
+    "The friend who is either a legend or a disaster, no middle",
+    "The one with a famous parent who turns up at every function",
+    "The friend with the best dance moves and worst planning",
+    "The one who always has drama but somehow tops the 2024 board"
+   ],
+   "evidence": [
+    "Titles 2012, 2014, 2024",
+    "8th in 2025, 7th in 2026",
+    "Owner Shah Rukh Khan",
+    "Captainless going into the 2027 auction"
+   ],
+   "memes": [
+    "Korbo Lorbo Jeetbo Re",
+    "SRK in the stands",
+    "Atleast hum cup mein chai pite hain",
+    "Narine opening and nobody knows why it works"
+   ],
+   "mapping": {
+    "zodiac": "Gemini",
+    "mbti": "ESFP",
+    "office": "The creative lead with one brilliant campaign every three years",
+    "friend_group": "The main-character one who plans the trip and forgets the tickets"
+   },
+   "sample_lines": [
+    "KKR: champion or chaos, rarely in between.",
+    "You are KKR if your vibe is SRK and your planning is 'dekh lenge'.",
+    "Currently hiring: one captain."
+   ]
+  },
+  {
+   "team": "Sunrisers Hyderabad (SRH)",
+   "colours_hex": {
+    "orange": "#F26522",
+    "black": "#000000",
+    "note": "approximate"
+   },
+   "status_2026": "3rd, 18 pts. Lost Eliminator to RR by 47 runs. Captain Pat Cummins. Released Travis Head (Ashes).",
+   "archetypes": [
+    "The friend who only has one gear: full send",
+    "The one who orders 287 things and finishes them",
+    "The friend who goes viral for their reaction, not their result",
+    "The friend who peaks in the league stage and vanishes in the knockouts"
+   ],
+   "evidence": [
+    "287/3 v RCB, 15 Apr 2024",
+    "Lost 2024 final to KKR",
+    "Lost 2026 Eliminator by 47 runs",
+    "Kavya Maran reaction clips (SRH Short 14.7M views)"
+   ],
+   "memes": [
+    "Kavya Maran reaction cam",
+    "250 is the new par",
+    "Abhishek Sharma fan club",
+    "RCB's biggest bully (fan comment)"
+   ],
+   "mapping": {
+    "zodiac": "Aries",
+    "mbti": "ESTP",
+    "office": "The sales guy who hits 300% of target and forgets the client meeting",
+    "friend_group": "The one who says 'one more' at 2am"
+   },
+   "sample_lines": [
+    "SRH: no brakes, only 287.",
+    "You are SRH if your idea of a plan is 'hit it harder'.",
+    "League stage legends, knockout tourists."
+   ]
+  },
+  {
+   "team": "Rajasthan Royals (RR)",
+   "colours_hex": {
+    "pink": "#EA1A85",
+    "blue": "#254AA5",
+    "note": "approximate"
+   },
+   "status_2026": "4th, 16 pts. Lost Qualifier 2 to GT. Captain Riyan Parag. Sooryavanshi Orange Cap at 15. Owner moving to Mittal family.",
+   "archetypes": [
+    "The underdog who backs the youngest kid in class and is proven right",
+    "The OG who won first and has been 'rebuilding' since",
+    "The friend with the pink phone cover who doesn't care what you think",
+    "The one with a tiny but extremely online fan club"
+   ],
+   "evidence": [
+    "Won the first IPL (2008)",
+    "2022 runners-up",
+    "Sooryavanshi 776 runs at 15",
+    "Ownership deal about $1.65bn"
+   ],
+   "memes": [
+    "RR has 13 fans (then the pink jersey)",
+    "Halla Bol",
+    "15-year-old outbatting your favourite",
+    "Tewatia miracle chases"
+   ],
+   "mapping": {
+    "zodiac": "Aquarius",
+    "mbti": "INFP",
+    "office": "The startup intern who ships the feature the whole company uses",
+    "friend_group": "The indie-music friend who was right first"
+   },
+   "sample_lines": [
+    "RR: won it first, then became everybody's second team.",
+    "You are RR if you back a 15-year-old and he gets the Orange Cap.",
+    "Pink jersey, small fan club, big main character energy."
+   ]
+  },
+  {
+   "team": "Gujarat Titans (GT)",
+   "colours_hex": {
+    "navy": "#1B2133",
+    "gold": "#C5A15A",
+    "note": "approximate"
+   },
+   "status_2026": "2nd, 18 pts; lost final to RCB. Captain Shubman Gill. Smallest auction purse Rs 8.75 cr.",
+   "archetypes": [
+    "The quiet topper nobody talks about until results day",
+    "The new kid who won in their first year",
+    "The friend with a spreadsheet for the trip",
+    "The one who always makes the final and loses to the story team"
+   ],
+   "evidence": [
+    "Won 2022 in debut season",
+    "Runners-up 2023 and 2026",
+    "Gill 104 in Qualifier 2 2026"
+   ],
+   "memes": [
+    "Ashish Nehra with notes and nariyal paani",
+    "GT will not qualify (they always qualify)",
+    "Gill in finals"
+   ],
+   "mapping": {
+    "zodiac": "Virgo",
+    "mbti": "INTJ",
+    "office": "The analyst whose dashboard the CEO quietly copies",
+    "friend_group": "The one who splits the bill on Splitwise to the paisa"
+   },
+   "sample_lines": [
+    "GT: three finals in five years and still nobody's main team.",
+    "You are GT if you do the work and RCB gets the reel.",
+    "Nehra's notebook > your whole strategy."
+   ]
+  },
+  {
+   "team": "Punjab Kings (PBKS)",
+   "colours_hex": {
+    "red": "#DD1F2D",
+    "silver": "#A7A9AC",
+    "note": "approximate"
+   },
+   "status_2026": "5th, 14 pts. Captain Shreyas Iyer. Got Hardik Pandya by trade, Nov 2026. Lost 2025 final to RCB by 6 runs.",
+   "archetypes": [
+    "The friend who gets close every time and blames luck",
+    "The one who copies their best friend's moves (RCB) and then loses to them",
+    "The party friend with the loudest speaker",
+    "The one who changes their whole personality every season"
+   ],
+   "evidence": [
+    "Runners-up 2014 and 2025",
+    "0 titles",
+    "Two big-name captains now in one squad",
+    "Renamed from Kings XI Punjab to Punjab Kings in 2021"
+   ],
+   "memes": [
+    "RCB's BFF who copies everything",
+    "Ab tun rulo",
+    "New season, new squad, same result",
+    "Punching bag for out-of-form batters (fan comment)"
+   ],
+   "mapping": {
+    "zodiac": "Sagittarius",
+    "mbti": "ENFJ",
+    "office": "The team that rebrands every quarter",
+    "friend_group": "The one who says 'iss baar pakka' about everything"
+   },
+   "sample_lines": [
+    "PBKS: so close, so often, so loud.",
+    "You are PBKS if you copied RCB's homework and RCB still topped.",
+    "Two captains, one trophy cabinet: empty."
+   ]
+  },
+  {
+   "team": "Delhi Capitals (DC)",
+   "colours_hex": {
+    "blue": "#17479E",
+    "red": "#EF1B23",
+    "note": "approximate"
+   },
+   "status_2026": "6th, 14 pts, NRR -0.704. Pant back from LSG at Rs 15 cr. Released Mitchell Starc. Captaincy unsettled (Axar or Pant).",
+   "archetypes": [
+    "The friend who got back with their ex (and took a pay cut to do it)",
+    "The one who starts the season top of the table and fades by May",
+    "The friend who renames themselves to start fresh",
+    "The one with good players and no trophy to show"
+   ],
+   "evidence": [
+    "0 titles; 2020 runners-up",
+    "Renamed from Delhi Daredevils (2019)",
+    "Pant traded back 23 Jun 2026"
+   ],
+   "memes": [
+    "Ex is back",
+    "First half table toppers",
+    "DD nostalgia",
+    "Starc released"
+   ],
+   "mapping": {
+    "zodiac": "Libra",
+    "mbti": "ENFP",
+    "office": "The employee who quit, joined a competitor, and boomeranged back",
+    "friend_group": "The one whose relationship status is 'it's complicated'"
+   },
+   "sample_lines": [
+    "DC: never won, but did get the ex back.",
+    "You are DC if your 2027 plan is 'same as 2016 but with more money'.",
+    "Top of the table in April, top of the memes in May."
+   ]
+  },
+  {
+   "team": "Lucknow Super Giants (LSG)",
+   "colours_hex": {
+    "blue": "#0057E2",
+    "orange": "#F28B00",
+    "note": "approximate"
+   },
+   "status_2026": "10th, 4-10. Pant traded to DC, Kuldeep in. Needs a captain. Biggest purse Rs 47.45 cr.",
+   "archetypes": [
+    "The friend whose boss reviews their work in front of everyone",
+    "The one with the most money and the least to show",
+    "The friend who buys the most expensive thing and returns it",
+    "The team that keeps a new captain on a one-season contract"
+   ],
+   "evidence": [
+    "Goenka-Rahul chat 8 May 2024",
+    "Rs 27 cr for Pant (2025), traded back for Rs 15 cr",
+    "Last in 2026",
+    "Most money at the 2027 auction"
+   ],
+   "memes": [
+    "Goenka boundary-rope chat",
+    "The only thing stopping them from getting an L is SG himself (fan comment)",
+    "Captain rotation",
+    "LSG jersey takes"
+   ],
+   "mapping": {
+    "zodiac": "Scorpio",
+    "mbti": "ESTJ",
+    "office": "The startup with a big funding round and a new CEO every year",
+    "friend_group": "The one with the strict parent who checks the scorecard"
+   },
+   "sample_lines": [
+    "LSG: biggest wallet, shortest captaincies.",
+    "You are LSG if your manager gives feedback on the boundary rope.",
+    "Rs 27 crore, one season, return to sender."
+   ]
+  }
+ ],
+ "audience_talk": {
+  "summary": "The loudest conversation is about RCB. For years the comment-section joke was 'ee sala cup namde' as a punchline; after 2025 and 2026 it is said sincerely, and RCB fans now post 'hat-trick loading' while rivals reply with 'burnol'. Old roast videos are being re-read with 'he predicted it' comments (the PBKS-RCB 'BFF' bit landed when they met in the 2025 final). MI talk is Rohit nostalgia versus Hardik jokes, and the 2026 slump plus his trade to Punjab gives the 'former topper' angle. CSK sections turned into tribute walls after Dhoni's retirement; even rival fans write 'always respect DHONI'. KKR is described as all-or-nothing, SRH as the team that bullies RCB with the bat, LSG through its owner. RR, GT and DC get less airtime: RR fans self-roast about being few, GT fans point at their qualification rate. People enjoy stereotype roasts and openly say they are '80% trolling', but complain when a team is left out ('where is SRH?', 'where's RCB?') or when a creator's own bias shows. Leaving a team out is the fastest way to collect angry comments, which also drives engagement.",
+  "themes": [
+   {
+    "theme": "RCB's identity flip: from sufferers to show-offs",
+    "share": "dominant",
+    "what_they_say": "The loyal-sufferer joke was the IPL's biggest running bit; fans now celebrate, rivals answer with 'burnol', and even old roast comment sections are being rewritten after the two titles.",
+    "quotes": [
+     {
+      "text": "Honestly I think Ferrari f1 fans and Rcb fans have grown up in the same household",
+      "platform": "YouTube",
+      "likes": 1200,
+      "url": "https://www.youtube.com/watch?v=JomxHaeYzxU"
+     },
+     {
+      "text": "\"Have you heard the world is on the brink of a nuclear war?\"\n\"Nahhh bro iss saal cup nammde\"",
+      "platform": "YouTube",
+      "likes": 1000,
+      "url": "https://www.youtube.com/watch?v=JomxHaeYzxU"
+     },
+     {
+      "text": "It's common tradition here to rename the recycle bin to RCB. It is, after all, its contraction! ReCycle Bin -> RCB 😂😂😂😂😂",
+      "platform": "YouTube",
+      "likes": 17,
+      "url": "https://www.youtube.com/watch?v=JomxHaeYzxU"
+     },
+     {
+      "text": "Bro we are on hatrick RCB RCB RCB 🏆🏆🏆",
+      "platform": "YouTube",
+      "likes": 7,
+      "url": "https://www.youtube.com/watch?v=glkBBu06SU0"
+     },
+     {
+      "text": "Hattrick trophy 🏆🏆🏆 loading 😎",
+      "platform": "YouTube",
+      "likes": 4,
+      "url": "https://www.youtube.com/watch?v=6Dc_4Ut7nmg"
+     },
+     {
+      "text": "Burnol kharid ke do bhai is red shirt bale ko😂😂😂",
+      "platform": "YouTube",
+      "likes": 41,
+      "url": "https://www.youtube.com/watch?v=dgq792vWdK4"
+     },
+     {
+      "text": "Just FYI guys this original video that he is reacting to was created an year ago BEFORE RCB won the ipl",
+      "platform": "YouTube",
+      "likes": 0,
+      "url": "https://www.youtube.com/watch?v=s5keB710GyU"
+     }
+    ]
+   },
+   {
+    "theme": "PBKS as RCB's copycat best friend",
+    "share": "common",
+    "what_they_say": "The 2025 final made the 'PBKS and RCB are BFFs who copy each other' joke feel prophetic. Punjab fans swing between pride and self-roast.",
+    "quotes": [
+     {
+      "text": "You roasted RCB & PBKS so hard that Fate itself had to pit them in the finals; it's even more funny that you compared them as BFFs where one copies the other.",
+      "platform": "YouTube",
+      "likes": 793,
+      "url": "https://www.youtube.com/watch?v=JomxHaeYzxU"
+     },
+     {
+      "text": "Punjab Kings copies his bff RCB so hard that now they both are in the IPL finals 😂😂😂",
+      "platform": "YouTube",
+      "likes": 15,
+      "url": "https://www.youtube.com/watch?v=JomxHaeYzxU"
+     },
+     {
+      "text": "Yeh pbks ka home ground thaa...par fans RCB ke the 😮😂",
+      "platform": "YouTube",
+      "likes": 7,
+      "url": "https://www.youtube.com/watch?v=7cwt5g2PTEY"
+     },
+     {
+      "text": "PBKS is one team where one player of the opposition whose form is deserting gets his form back…. They are the Pubching bag of IPL.",
+      "platform": "YouTube",
+      "likes": 0,
+      "url": "https://www.youtube.com/watch?v=7cwt5g2PTEY"
+     }
+    ]
+   },
+   {
+    "theme": "MI: from final boss to rebuild",
+    "share": "common",
+    "what_they_say": "MI comments split between Rohit loyalty and Hardik jokes; the 'final boss' image is now nostalgia.",
+    "quotes": [
+     {
+      "text": "Rohit perform ✅ Bumrah perform ✅ Mi lost match ✅ Mission successful ✅",
+      "platform": "YouTube",
+      "likes": 665,
+      "url": "https://www.youtube.com/watch?v=HMCP-7prhYY"
+     },
+     {
+      "text": "'Zabardasti ka Captain' was epic😂😂",
+      "platform": "YouTube",
+      "likes": 347,
+      "url": "https://www.youtube.com/watch?v=HMCP-7prhYY"
+     },
+     {
+      "text": "Mumbai Indians enters in to the finals like a final boss every time.",
+      "platform": "YouTube",
+      "likes": 27,
+      "url": "https://www.youtube.com/watch?v=s5keB710GyU"
+     },
+     {
+      "text": "Hit like if you support MI but heart beats for DHONI🔥😂🤣",
+      "platform": "YouTube",
+      "likes": 174,
+      "url": "https://www.youtube.com/watch?v=C7BQ9qDttJU"
+     }
+    ]
+   },
+   {
+    "theme": "CSK aura and Dhoni grief",
+    "share": "common",
+    "what_they_say": "CSK identity is fused with Dhoni; his retirement turned comment sections into tribute walls, and rivals still concede respect.",
+    "quotes": [
+     {
+      "text": "Forever my Captain cool mahi 🫡🥹😞😓",
+      "platform": "YouTube",
+      "likes": 40,
+      "url": "https://www.youtube.com/watch?v=8aC5GXr59Hk"
+     },
+     {
+      "text": "No matter aap kiske fan ho (including myself) but always respect DHONI",
+      "platform": "YouTube",
+      "likes": 2,
+      "url": "https://www.youtube.com/watch?v=8aC5GXr59Hk"
+     },
+     {
+      "text": "10 finals CSK 🐐💛",
+      "platform": "YouTube",
+      "likes": 104,
+      "url": "https://www.youtube.com/watch?v=S3MIcrtoeMI"
+     },
+     {
+      "text": "Half of them are like against CSK",
+      "platform": "YouTube",
+      "likes": 201,
+      "url": "https://www.youtube.com/watch?v=S3MIcrtoeMI"
+     }
+    ]
+   },
+   {
+    "theme": "Chaos teams: KKR, SRH, LSG",
+    "share": "common",
+    "what_they_say": "Fans describe KKR as all-or-nothing, SRH as the bully with the bat, and LSG through its owner.",
+    "quotes": [
+     {
+      "text": "K.K.R. is like that. Either plays the best that it becomes a Historical Legend or plays the Worst.",
+      "platform": "YouTube",
+      "likes": 54,
+      "url": "https://www.youtube.com/watch?v=JomxHaeYzxU"
+     },
+     {
+      "text": "Haa jis kkr ka naam bolte hue apne muh banaya wohi kkr IPL champions h 😌💜 Atleast hum cup mein chai pite h 😂",
+      "platform": "YouTube",
+      "likes": 8,
+      "url": "https://www.youtube.com/watch?v=hy3uPFY2Z4k"
+     },
+     {
+      "text": "\"The only thing stopping them from getting an L is the SG himself\" ABSOLUTELY AMAZING ✍️ 🔥",
+      "platform": "YouTube",
+      "likes": 424,
+      "url": "https://www.youtube.com/watch?v=JomxHaeYzxU"
+     },
+     {
+      "text": "If RCB is the Spurs, SRH is the Arsenal. Cause I havent seen any team that plays against RCB with so much vigour like SRH",
+      "platform": "YouTube",
+      "likes": 13,
+      "url": "https://www.youtube.com/watch?v=JomxHaeYzxU"
+     },
+     {
+      "text": "Srh has one more stregth, attracting fangirls gushing over abhishek sharma 🤘🏻",
+      "platform": "YouTube",
+      "likes": 16,
+      "url": "https://www.youtube.com/watch?v=s5keB710GyU"
+     }
+    ]
+   },
+   {
+    "theme": "The overlooked middle: RR, GT, DC",
+    "share": "niche",
+    "what_they_say": "RR fans joke about their small numbers, GT fans point at results, and everyone forgets DC.",
+    "quotes": [
+     {
+      "text": "RR used to have 13 fans but then they made their jersey pink",
+      "platform": "YouTube",
+      "likes": 39,
+      "url": "https://www.youtube.com/watch?v=JomxHaeYzxU"
+     },
+     {
+      "text": "The 12th RR fan here, also just Halla bol would have been fine for the tag line 😅",
+      "platform": "YouTube",
+      "likes": 16,
+      "url": "https://www.youtube.com/watch?v=JomxHaeYzxU"
+     },
+     {
+      "text": "GUJARAT TITANS,,,has the highest play off qualifying rate..GT",
+      "platform": "YouTube",
+      "likes": 24,
+      "url": "https://www.youtube.com/watch?v=s5keB710GyU"
+     },
+     {
+      "text": "Pahul's prediction- GT will **NOT* Qualify Meanwhile Ashish Nehra with his nariyal Pani and paper 🗞️🥥- Kyu, Hawa Nikal Gayi? 😂🎉",
+      "platform": "YouTube",
+      "likes": 140,
+      "url": "https://www.youtube.com/watch?v=HMCP-7prhYY"
+     },
+     {
+      "text": "Why You Guy's Hate Royals Sm😭😭",
+      "platform": "YouTube",
+      "likes": 0,
+      "url": "https://www.youtube.com/watch?v=g75JH7LU5oM"
+     }
+    ]
+   },
+   {
+    "theme": "The format itself: people love being typed (and argue about it)",
+    "share": "common",
+    "what_they_say": "In football 'what your team says about you' videos, fans adopt the label as identity. In cricket, people accept stereotype roasts as long as they feel 'trolling', not hate.",
+    "quotes": [
+     {
+      "text": "You want mild satisfaction and disappointment when you attain 2nd place, support a big six club, you want a rollercoaster, a journey, support Aston Villa",
+      "platform": "YouTube",
+      "likes": 495,
+      "url": "https://www.youtube.com/watch?v=1Dry1jM51Gw"
+     },
+     {
+      "text": "FatAsian got me into prem league football like 2 years ago and warned me not to be a Tottenham fan. I did not listen.",
+      "platform": "YouTube",
+      "likes": 363,
+      "url": "https://www.youtube.com/watch?v=1Dry1jM51Gw"
+     },
+     {
+      "text": "I picked Tottenham because I'm a Mariners fan for MLB and tottenham's history of getting close enough to make you hope only to disappoint you feels like home",
+      "platform": "YouTube",
+      "likes": 54,
+      "url": "https://www.youtube.com/watch?v=1Dry1jM51Gw"
+     },
+     {
+      "text": "Bro this person is telling 20% truth but 80% random things he is just trolling on the stereotypes of all the teams.",
+      "platform": "YouTube",
+      "likes": 423,
+      "url": "https://www.youtube.com/watch?v=s5keB710GyU"
+     },
+     {
+      "text": "Petition to make this guy the official commentator for IPL 2026. Imagine Ravi Shastri reacting to this 😂",
+      "platform": "YouTube",
+      "likes": 719,
+      "url": "https://www.youtube.com/watch?v=JomxHaeYzxU"
+     }
+    ]
+   }
+  ],
+  "questions_people_ask": [
+   "Is RCB's back-to-back title real or a fluke?",
+   "Who will captain KKR in 2027?",
+   "Will Rohit Sharma captain MI again?",
+   "Is Dhoni retired from all cricket or only IPL?",
+   "Who will captain LSG after Pant left?",
+   "Why did Pant take a pay cut to go back to Delhi?",
+   "Can Hardik win Punjab their first title?",
+   "Is Sooryavanshi playing for India?",
+   "Which team has never won the IPL?",
+   "Where is SRH / RR in this video?"
+  ],
+  "search_and_trend_notes": "Interest spikes at the auction (16 Dec 2026), retention day (17 Nov), and the March-May season. Running jokes to use: 'Ee sala cup namde' (now flipped), 'Thala for a reason', 'Burnol', Kavya Maran reaction cam, Goenka boundary chat, 'RR has 13 fans', 'hat-trick loading'. Retired jokes to avoid using straight: 'RCB never won', 'ReCycle Bin', '49 all out' as current insults; they only work as 'remember when'."
+ },
+ "perception": {
+  "mainstream_view": "Fans believe every franchise has a fixed personality (CSK calm, MI rich and clinical, RCB loyal sufferers, KKR filmi, PBKS chaotic) and that your team choice says something about you.",
+  "camps": [
+   {
+    "name": "Stereotype lovers",
+    "believes": "Team personalities are real and fun; roast them all equally.",
+    "who": "Casual fans, meme pages, reel audiences"
+   },
+   {
+    "name": "Stats purists",
+    "believes": "Stereotypes are lazy; results say GT and SRH are as good as the big three.",
+    "who": "Analytics fans, GT/RR supporters"
+   },
+   {
+    "name": "Loyalists who take it personally",
+    "believes": "Any joke about my team is hate; any left-out team is disrespect.",
+    "who": "Hardcore fans of every franchise, especially RCB, CSK, MI"
+   },
+   {
+    "name": "Player-first fans",
+    "believes": "They follow Kohli, Dhoni or Rohit, not teams; team personality equals star personality.",
+    "who": "Majority of casual Indian viewers per comment patterns ('I support csk and rcb for virat and dhoni')"
+   }
+  ],
+  "myths": [
+   {
+    "myth": "RCB has never won the IPL.",
+    "reality": "RCB won in 2025 and 2026.",
+    "url": "https://en.wikipedia.org/wiki/List_of_Indian_Premier_League_seasons_and_results"
+   },
+   {
+    "myth": "Dhoni is still playing for CSK.",
+    "reality": "He retired as a player on 17 Nov 2026 and is now mentor.",
+    "url": "https://www.theweek.in/news/sports/2026/11/17/dhoni-retires-ahead-of-ipl-2027-retention-deadline-to-mentor-csk.amp.html"
+   },
+   {
+    "myth": "Hardik is MI captain.",
+    "reality": "He was traded to PBKS on 11 Nov 2026.",
+    "url": "https://yourstory.com/2026/11/pandya-moves-to-punjab-for-rs-18-cr-arshdeep-heads-to-mi-in-high-profile-ipl-trade"
+   },
+   {
+    "myth": "Pant is LSG's captain.",
+    "reality": "He returned to DC in June 2026.",
+    "url": "https://www.businesstoday.in/sports/story/ipls-costliest-player-rishabh-pant-takes-44-pay-cut-returns-to-delhi-capitals-538707-2026-06-23"
+   },
+   {
+    "myth": "MI and CSK always make the playoffs.",
+    "reality": "In 2026 they finished 9th and 8th.",
+    "url": "https://www.wisden.com/series/ipl-2026/cricket-news/ipl-2026-points-table-after-league-stage-latest-standings-and-net-run-rate-after-rr-beat-mi-and-dc-beat-kkr"
+   }
+  ],
+  "what_nobody_is_saying": [
+   "The underdog label has moved: PBKS and DC are now the only original teams without a title, so the 'loyal sufferer' archetype belongs to them.",
+   "Two of the 'most stable' teams are now unstable: CSK without Dhoni on the field, MI without the captain they fought fans to keep.",
+   "The team that finished last (LSG) has the most money, and the finalist (GT) has the least: a perfect 'rich but lost' v 'broke but winning' friend pair.",
+   "RCB and RR both have new billionaire owners in 2026; the 'new money' joke can be about ownership, not fans.",
+   "A 15-year-old won the Orange Cap: 'the kid in your class who's better than you at everything' is RR's new personality."
+  ]
+ },
+ "lenses": [
+  {
+   "name": "Friend group",
+   "angle": "Every friend group has all ten IPL teams in it.",
+   "hook": "Your friend group is secretly an IPL auction.",
+   "structure": "Hook > 10 rapid 'the friend who...' cards > reveal 'which one are you?' > tag CTA",
+   "emotion": "humour",
+   "why_it_could_work": "Tag-a-friend is the highest-send mechanic; every card has a face the viewer already knows.",
+   "risk": "Ten cards in 45s is dense; needs tight text.",
+   "fit": "talking head"
+  },
+  {
+   "name": "Office roles",
+   "angle": "Your office org chart is the IPL table.",
+   "hook": "Every office has these ten IPL teams.",
+   "structure": "Office setting > intern RCB, manager CSK, PIP MI, boomerang DC > 'which colleague are you sending this to?'",
+   "emotion": "humour",
+   "why_it_could_work": "LinkedIn-crossover; gets shared to work groups.",
+   "risk": "Office jokes may feel generic if not cricket-specific.",
+   "fit": "skit"
+  },
+  {
+   "name": "Exes",
+   "angle": "IPL teams as your exes.",
+   "hook": "Rate your exes, IPL edition.",
+   "structure": "DC 'got back with the ex' > LSG 'expensive, left after one season' > RCB 'finally committed after 17 years' > PBKS 'always almost'",
+   "emotion": "humour",
+   "why_it_could_work": "Pant and Hardik trades make it topical; relationship content travels.",
+   "risk": "Keep it PG; avoid real players' private lives.",
+   "fit": "talking head"
+  },
+  {
+   "name": "Students in a class",
+   "angle": "The IPL is a classroom and results day just came out.",
+   "hook": "IPL 2026 results day: who passed?",
+   "structure": "Topper RCB > quiet ranker GT > backbencher LSG > ex-topper MI with a C > new kid RR's 15-year-old",
+   "emotion": "nostalgia",
+   "why_it_could_work": "Every Indian viewer has the classroom template in their head.",
+   "risk": "Overlaps with the friend-group lens; differentiate with report-card visuals.",
+   "fit": "data graphic"
+  },
+  {
+   "name": "WhatsApp family group",
+   "angle": "The ten teams as relatives in the family group.",
+   "hook": "If IPL teams were in your family WhatsApp group.",
+   "structure": "Screen-recorded fake chat: RCB uncle posting trophy pics, CSK dadaji forwarding Dhoni tributes, MI chacha 'left the group'",
+   "emotion": "humour",
+   "why_it_could_work": "Chat-screen format is easy to read on mute and very shareable.",
+   "risk": "Must be clearly fictional; no real numbers or names of private people.",
+   "fit": "screen recording"
+  },
+  {
+   "name": "Zodiac",
+   "angle": "Each team as a star sign.",
+   "hook": "Your IPL team is basically your star sign.",
+   "structure": "Zodiac wheel > 10 sign-team pairs > 'comment your sign and team, I'll tell you if it's toxic'",
+   "emotion": "curiosity",
+   "why_it_could_work": "Astrology content gets comments from non-cricket audiences.",
+   "risk": "12 signs v 10 teams; two signs left over (joke about it).",
+   "fit": "green screen"
+  },
+  {
+   "name": "Tap-to-choose quiz",
+   "angle": "Answer 4 questions, pause to find your team.",
+   "hook": "Pause on the answer and I'll tell you your IPL team.",
+   "structure": "4 multiple-choice questions > tally screen > 10 result cards > 'screenshot your result'",
+   "emotion": "curiosity",
+   "why_it_could_work": "Drives rewatches, pauses, saves and comment declarations.",
+   "risk": "Logic must be simple or viewers drop.",
+   "fit": "data graphic"
+  },
+  {
+   "name": "POV skits",
+   "angle": "POV: you are a fan of each team in December 2026.",
+   "hook": "POV: you support an IPL team in December 2026.",
+   "structure": "10 micro-skits, 4s each: RCB fan booking a hat-trick parade, CSK fan watching Dhoni's mentor reel, MI fan pretending 2026 didn't happen",
+   "emotion": "humour",
+   "why_it_could_work": "Acting sells it; topical off-season hooks.",
+   "risk": "Needs one actor, many costume changes; time cost.",
+   "fit": "skit"
+  },
+  {
+   "name": "Red flags by IPL team",
+   "angle": "Every team's red flag, as a dating app warning.",
+   "hook": "Red flags, ranked by IPL team.",
+   "structure": "Dating-app card per team with one red flag and one green flag > 'which red flag do you date?'",
+   "emotion": "humour",
+   "why_it_could_work": "Red-flag format is a proven Reels trend; invites debate.",
+   "risk": "Flags must be about team behaviour, not fan communities.",
+   "fit": "data graphic"
+  },
+  {
+   "name": "Stereotype update 2026",
+   "angle": "Your IPL stereotypes are outdated; here is the 2026 patch.",
+   "hook": "Your IPL stereotypes are two seasons old.",
+   "structure": "Old stereotype card > strike-through > new one (RCB, CSK, MI, LSG, DC) > 'which update hurts most?'",
+   "emotion": "curiosity",
+   "why_it_could_work": "Uses the fact that most people still run the old jokes; feels smart, not just funny.",
+   "risk": "Needs facts to stay current through the 16 Dec auction.",
+   "fit": "talking head"
+  }
+ ],
+ "hooks": [
+  {
+   "line": "Your friend group is secretly an IPL auction.",
+   "type": "story"
+  },
+  {
+   "line": "Tag the friend who is basically RCB now.",
+   "type": "visual"
+  },
+  {
+   "line": "RCB fans stopped suffering. So who took over?",
+   "type": "question"
+  },
+  {
+   "line": "Your IPL stereotypes are two seasons old.",
+   "type": "contrarian"
+  },
+  {
+   "line": "Pause on the answer and I'll tell you your team.",
+   "type": "question"
+  },
+  {
+   "line": "Red flags, ranked by IPL team.",
+   "type": "visual"
+  },
+  {
+   "line": "If you still say 'RCB never won', you are MI.",
+   "type": "contrarian"
+  },
+  {
+   "line": "Two titles in a row. RCB fans will never be humble again.",
+   "type": "stat"
+  },
+  {
+   "line": "A 15-year-old won the Orange Cap. Which team are you?",
+   "type": "stat"
+  },
+  {
+   "line": "Every office has these ten IPL teams.",
+   "type": "story"
+  },
+  {
+   "line": "Which IPL team would your ex be?",
+   "type": "question"
+  },
+  {
+   "line": "Dhoni retired. CSK fans, which personality now?",
+   "type": "question"
+  },
+  {
+   "line": "Last place, biggest wallet. Are you LSG?",
+   "type": "stat"
+  },
+  {
+   "line": "Delhi got back with their ex. Are you DC?",
+   "type": "story"
+  },
+  {
+   "line": "Comment your zodiac, I'll tell you your IPL team.",
+   "type": "question"
+  },
+  {
+   "line": "Punjab copied RCB's homework and still failed.",
+   "type": "contrarian"
+  }
+ ],
+ "scripts": [
+  {
+   "lens": "Friend group (rapid-fire 10 teams)",
+   "length_sec": 50,
+   "beats": [
+    {
+     "t": "0-3s",
+     "vo": "Your friend group is secretly an IPL auction. Tag them.",
+     "visual": "Creator to camera, phone in hand, auction paddle",
+     "text_overlay": "WHICH IPL TEAM ARE YOU? (2026 update)"
+    },
+    {
+     "t": "3-7s",
+     "vo": "RCB: suffered seventeen years, won twice, and now won't let anyone else speak.",
+     "visual": "Red card slams in; trophy emoji x2; Chinnaswamy panorama",
+     "text_overlay": "RCB = newly rich, never humble"
+    },
+    {
+     "t": "7-11s",
+     "vo": "CSK: calm, ten finals, and currently processing Thala retiring.",
+     "visual": "Yellow card; Chepauk night shot",
+     "text_overlay": "CSK = calm, slightly grieving"
+    },
+    {
+     "t": "11-15s",
+     "vo": "MI: five trophies, one terrible year, and they traded the captain.",
+     "visual": "Blue card; Wankhede; '4-10' stamp",
+     "text_overlay": "MI = ex-topper, 'focusing on myself'"
+    },
+    {
+     "t": "15-19s",
+     "vo": "KKR: either legend or disaster. Currently hiring a captain.",
+     "visual": "Purple card; Eden Gardens bell",
+     "text_overlay": "KKR = all or nothing"
+    },
+    {
+     "t": "19-23s",
+     "vo": "SRH: one gear, full send. Ordered 287 and finished it.",
+     "visual": "Orange card; 287/3 scoreboard graphic",
+     "text_overlay": "SRH = no brakes"
+    },
+    {
+     "t": "23-27s",
+     "vo": "RR: backed the fifteen-year-old. He won the Orange Cap.",
+     "visual": "Pink card; '776 runs, age 15' text",
+     "text_overlay": "RR = right before everyone"
+    },
+    {
+     "t": "27-31s",
+     "vo": "GT: three finals in five years and still nobody's main team.",
+     "visual": "Navy card; Motera aerial",
+     "text_overlay": "GT = quiet topper"
+    },
+    {
+     "t": "31-35s",
+     "vo": "PBKS: copied RCB's homework, lost to RCB, now has two captains.",
+     "visual": "Red-silver card; 'iss baar pakka' sticker",
+     "text_overlay": "PBKS = so close, so loud"
+    },
+    {
+     "t": "35-39s",
+     "vo": "DC: never won, but did get back with the ex.",
+     "visual": "Blue-red card; Kotla; '27 cr > 15 cr' arrow",
+     "text_overlay": "DC = boomerang relationship"
+    },
+    {
+     "t": "39-44s",
+     "vo": "LSG: biggest wallet, last place, and the boss reviews you on the boundary rope.",
+     "visual": "Blue-orange card; wallet emoji; 'Rs 47.45 cr' text",
+     "text_overlay": "LSG = rich, confused"
+    },
+    {
+     "t": "44-50s",
+     "vo": "Now tag the RCB in your group. And tell me which one you are.",
+     "visual": "Grid of all 10 cards, creator points",
+     "text_overlay": "Tag your RCB friend. Comment your team."
+    }
+   ]
+  },
+  {
+   "lens": "Tap-to-choose quiz",
+   "length_sec": 60,
+   "beats": [
+    {
+     "t": "0-3s",
+     "vo": "Pause on your answers and I'll tell you your IPL team.",
+     "visual": "Creator with quiz show buzzer",
+     "text_overlay": "PAUSE TO PLAY"
+    },
+    {
+     "t": "3-12s",
+     "vo": "Question one: it's 2am, a deadline's at 9. A: done already. B: start now, finish at 8:59. C: order food first. D: blame the manager.",
+     "visual": "Four coloured answer tiles A-D",
+     "text_overlay": "Q1: Deadline at 9am"
+    },
+    {
+     "t": "12-21s",
+     "vo": "Question two: your ex texts. A: ignore. B: reply 'hmm'. C: get back together. D: post a story about it.",
+     "visual": "Phone notification mock-up",
+     "text_overlay": "Q2: Your ex texts"
+    },
+    {
+     "t": "21-30s",
+     "vo": "Question three: in a group trip you are. A: the planner. B: the one with the speaker. C: the one paying. D: the one who got lost.",
+     "visual": "Trip montage tiles",
+     "text_overlay": "Q3: Group trip role"
+    },
+    {
+     "t": "30-38s",
+     "vo": "Question four: your motto. A: process over results. B: hit it harder. C: iss baar pakka. D: we were great in 2020.",
+     "visual": "Four motto cards",
+     "text_overlay": "Q4: Your motto"
+    },
+    {
+     "t": "38-46s",
+     "vo": "Mostly A: GT or CSK, the quiet winners. Mostly B: SRH or KKR, chaos merchants.",
+     "visual": "Result cards slide in with team colours",
+     "text_overlay": "Mostly A: GT / CSK. Mostly B: SRH / KKR"
+    },
+    {
+     "t": "46-54s",
+     "vo": "Mostly C: PBKS or DC, always almost, sometimes with the ex. Mostly D: MI or LSG, rich, loud, rebuilding. All mixed? You're RR: unpredictable and right.",
+     "visual": "Remaining result cards",
+     "text_overlay": "Mostly C: PBKS / DC. Mostly D: MI / LSG. Mixed: RR"
+    },
+    {
+     "t": "54-60s",
+     "vo": "And if you didn't play but still said 'my team is RCB', yes, you're RCB. Comment your result.",
+     "visual": "Creator laughs, RCB red card pops",
+     "text_overlay": "Comment your team. Screenshot and send."
+    }
+   ]
+  }
+ ],
+ "visuals": {
+  "direction": "Fast trading-card style: one full-bleed card per team in its kit colours, team name in heavy condensed sans (Bebas Neue / Anton), one-line archetype in a white rounded label. 1.5 to 4 seconds per card, hard cuts on beat, whoosh between cards. Creator stays in a corner bubble reacting. Reference: TSB TV's 'Every IPL team explained' for tone, trading-card and zodiac-wheel templates for graphics. Avoid using official logos as the main visual; use colours, stadiums and creator props.",
+  "images": [
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Chinnaswamy_Stadium.jpg/1280px-Chinnaswamy_Stadium.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Chinnaswamy_Stadium.jpg",
+    "caption": "Chinnaswamy Stadium, Bengaluru during a Test",
+    "credit": "Aniket Suryavanshi, CC BY 2.0",
+    "use": "RCB card background"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Chinnaswamy_Stadium_panoramic_view2.jpg/1280px-Chinnaswamy_Stadium_panoramic_view2.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Chinnaswamy_Stadium_panoramic_view2.jpg",
+    "caption": "Chinnaswamy panorama from P2 stand",
+    "credit": "Indrashis, CC BY-SA 4.0",
+    "use": "RCB card alt"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Chinnawamy_Stadium_panorama.jpg/1280px-Chinnawamy_Stadium_panorama.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Chinnawamy_Stadium_panorama.jpg",
+    "caption": "Chinnaswamy panorama during RCB v SRH match",
+    "credit": "Indrashis, CC BY-SA 4.0",
+    "use": "RCB v SRH bully joke"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Royal_challengers_bangalore.JPG/1280px-Royal_challengers_bangalore.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Royal_challengers_bangalore.JPG",
+    "caption": "RCB players practising at home ground",
+    "credit": "Schumrossi, public domain",
+    "use": "RCB 'before' era"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/2015_CWC_I_v_UAE_02-28_Kohli_%2803%29_%28cropped%29.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:2015_CWC_I_v_UAE_02-28_Kohli_(03)_(cropped).JPG",
+    "caption": "Virat Kohli batting (India v UAE, 2015)",
+    "credit": "Bahnfrend, CC BY-SA 4.0",
+    "use": "RCB card face"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/India_Vs_New_zealand_One_day_International%2C_10_December_2010_%286159922053%29_%28cropped%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:India_Vs_New_zealand_One_day_International,_10_December_2010_(6159922053)_(cropped).jpg",
+    "caption": "Young Virat Kohli, 2010",
+    "credit": "Chubby Chandru, CC BY 2.0",
+    "use": "'17 years of suffering' throwback"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Virat_Kohli%27s_bat_at_Blades_of_Glory_Cricket_Museum%2C_Pune.jpg/1280px-Virat_Kohli%27s_bat_at_Blades_of_Glory_Cricket_Museum%2C_Pune.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Virat_Kohli%27s_bat_at_Blades_of_Glory_Cricket_Museum,_Pune.jpg",
+    "caption": "Kohli's bat in a museum",
+    "credit": "DesiBoy101, CC BY 4.0",
+    "use": "B-roll for loyalty line"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/MA_Chidambaram_Stadium_In_the_Night_during_a_CSK_Game.jpg/1280px-MA_Chidambaram_Stadium_In_the_Night_during_a_CSK_Game.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:MA_Chidambaram_Stadium_In_the_Night_during_a_CSK_Game.jpg",
+    "caption": "Chepauk at night during a CSK game",
+    "credit": "BCCI/Sportzpics, CC BY-SA 3.0",
+    "use": "CSK card"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/M.A.Chidambaram_Stadium_before_IND_vs_AUS_3rd_ODI_2023.jpg/1280px-M.A.Chidambaram_Stadium_before_IND_vs_AUS_3rd_ODI_2023.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:M.A.Chidambaram_Stadium_before_IND_vs_AUS_3rd_ODI_2023.jpg",
+    "caption": "Chepauk general view 2023",
+    "credit": "Faheem Hussain / SPORTZPICS for BCCI, CC BY-SA 3.0",
+    "use": "CSK card alt"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/MS_Dhoni_%28Prabhav_%2723_-_RiGI_2023%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:MS_Dhoni_(Prabhav_%2723_-_RiGI_2023).jpg",
+    "caption": "MS Dhoni speaking at a panel, 2023",
+    "credit": "RIGI, CC BY 3.0",
+    "use": "'Mentor Dhoni' beat"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/MS_Dhoni_in_2011.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:MS_Dhoni_in_2011.jpg",
+    "caption": "MS Dhoni in 2011",
+    "credit": "Bollywood Hungama, CC BY 3.0",
+    "use": "CSK nostalgia"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Chennai_Super_Kings.jpg/1280px-Chennai_Super_Kings.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Chennai_Super_Kings.jpg",
+    "caption": "CSK celebrate win v Kings XI Punjab at Wankhede, c.2008",
+    "credit": "Ashwin John, CC BY-SA 2.0",
+    "use": "CSK aura card"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Wankhede_Stadium.jpg/1280px-Wankhede_Stadium.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Wankhede_Stadium.jpg",
+    "caption": "Wankhede during 2011 World Cup final",
+    "credit": "G patkar, CC BY-SA 3.0",
+    "use": "MI card"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Wankhede_Stadium_%28239030782%29.jpg/1280px-Wankhede_Stadium_%28239030782%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Wankhede_Stadium_(239030782).jpg",
+    "caption": "Wankhede seen from a local train",
+    "credit": "Rakesh from Bangalore, CC BY-SA 2.0",
+    "use": "MI card alt"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Rohit_Sharma_tight_crop.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Rohit_Sharma_tight_crop.png",
+    "caption": "Rohit Sharma, 2015",
+    "credit": "Bollywood Hungama, CC BY 3.0",
+    "use": "'MI wants the ex back' beat"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Mumbai_Indians_colours.svg/1280px-Mumbai_Indians_colours.svg.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Mumbai_Indians_colours.svg",
+    "caption": "MI kit colours diagram",
+    "credit": "Juwe (en.wikipedia), CC BY-SA 3.0",
+    "use": "Colour reference"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Bell_at_eden_gardens.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Bell_at_eden_gardens.jpg",
+    "caption": "The bell at Eden Gardens",
+    "credit": "JokerDurden, CC BY-SA 4.0",
+    "use": "KKR card"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Eden_Gardens%2C_Kolkata_%2805%29.jpg/1280px-Eden_Gardens%2C_Kolkata_%2805%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Eden_Gardens,_Kolkata_(05).jpg",
+    "caption": "Eden Gardens",
+    "credit": "Nahid Sultan, CC BY-SA 4.0",
+    "use": "KKR card alt"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Rajiv_Gandhi_International_Cricket_Stadium-_DC_vs_KKR.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Rajiv_Gandhi_International_Cricket_Stadium-_DC_vs_KKR.jpg",
+    "caption": "Fans in Hyderabad cheering Deccan Chargers",
+    "credit": "Bssasidhar, CC BY 3.0",
+    "use": "SRH card / 'your father Deccan Chargers' joke"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Rajiv_Gandhi_Cricket_Stadium_in_Uppal.jpg/1280px-Rajiv_Gandhi_Cricket_Stadium_in_Uppal.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Rajiv_Gandhi_Cricket_Stadium_in_Uppal.jpg",
+    "caption": "Rajiv Gandhi Stadium, Uppal",
+    "credit": "iMahesh, CC BY-SA 4.0",
+    "use": "SRH card"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Sawai-Mansingh-Stadium-Jaipur.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Sawai-Mansingh-Stadium-Jaipur.jpg",
+    "caption": "Sawai Mansingh Stadium during IPL 2013",
+    "credit": "Bholi Aman, CC0",
+    "use": "RR card"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Aerial_view_of_Narendra_Modi_Stadium.jpg/1280px-Aerial_view_of_Narendra_Modi_Stadium.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Narendra_Modi_Stadium.jpg",
+    "caption": "Aerial view of Narendra Modi Stadium, Ahmedabad",
+    "credit": "Brihaspati, CC BY-SA 4.0",
+    "use": "GT card / venue of both RCB finals"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Narendra_Modi_Stadium_view_from_the_gallery.jpg/1280px-Narendra_Modi_Stadium_view_from_the_gallery.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Narendra_Modi_Stadium_view_from_the_gallery.jpg",
+    "caption": "Motera from the gallery",
+    "credit": "A Cricket Premi, CC BY-SA 4.0",
+    "use": "GT card alt"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/FerozShah_Kotla_IPL2017.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:FerozShah_Kotla_IPL2017.jpg",
+    "caption": "Feroz Shah Kotla during an IPL 2017 match",
+    "credit": "Paramgoel, CC BY-SA 4.0",
+    "use": "DC card"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Arun_Jaitley_Stadium_during_India_vs_Australia_2019_ODI.jpg/1280px-Arun_Jaitley_Stadium_during_India_vs_Australia_2019_ODI.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Arun_Jaitley_Stadium_during_India_vs_Australia_2019_ODI.jpg",
+    "caption": "Arun Jaitley Stadium, 2019",
+    "credit": "Paramgoel, CC BY-SA 4.0",
+    "use": "DC card alt"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Mehdi_Rahmati_celebrationg_IPL_title_with_Esteghlal.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Mehdi_Rahmati_celebrationg_IPL_title_with_Esteghlal.jpg",
+    "caption": "NOT CRICKET: Iranian football 'IPL' trophy",
+    "credit": "Reza Saeidi pour, CC BY 4.0",
+    "use": "Do not use; listed so nobody grabs it by mistake from a Commons 'IPL trophy' search"
+   }
+  ],
+  "shot_list": [
+   {
+    "shot": "Creator holding an auction paddle, saying the hook",
+    "how": "shoot yourself",
+    "note": "Paddle with '?' on it"
+   },
+   {
+    "shot": "Ten team cards flipping like trading cards",
+    "how": "AI generate",
+    "note": "Use hex palette in teams[]"
+   },
+   {
+    "shot": "Creator wearing a red scarf smugly sipping chai (RCB)",
+    "how": "shoot yourself",
+    "note": "Costume swap per team"
+   },
+   {
+    "shot": "Yellow-shirt creator staring at a 'mentor' badge (CSK)",
+    "how": "shoot yourself",
+    "note": "Dhoni retirement beat, gentle tone"
+   },
+   {
+    "shot": "Blue-shirt creator packing a box labelled 'captain' (MI)",
+    "how": "shoot yourself",
+    "note": "Trade joke"
+   },
+   {
+    "shot": "Purple-shirt creator holding 'HIRING: CAPTAIN' sign (KKR)",
+    "how": "shoot yourself",
+    "note": ""
+   },
+   {
+    "shot": "Orange-shirt creator ordering at a dhaba 'sab kuch, 287 baar' (SRH)",
+    "how": "shoot yourself",
+    "note": ""
+   },
+   {
+    "shot": "Pink card with '15' stamped big (RR)",
+    "how": "AI generate",
+    "note": "Do not use Sooryavanshi likeness without licence"
+   },
+   {
+    "shot": "Creator with a notebook and coconut water (GT/Nehra nod)",
+    "how": "shoot yourself",
+    "note": ""
+   },
+   {
+    "shot": "Creator copying a friend's homework (PBKS)",
+    "how": "shoot yourself",
+    "note": "Second person in red"
+   },
+   {
+    "shot": "Phone screen: ex texting 'back to Delhi?' (DC)",
+    "how": "screen record",
+    "note": "Fake chat app template"
+   },
+   {
+    "shot": "Creator getting scolded by a 'boss' at a boundary rope / tape line (LSG)",
+    "how": "shoot yourself",
+    "note": "Recreate the vibe, not the people"
+   },
+   {
+    "shot": "Points table 2026 animating",
+    "how": "AI generate",
+    "note": "Use the Wisden table numbers"
+   },
+   {
+    "shot": "Stadium establishing shots per team",
+    "how": "archive",
+    "note": "Commons images in visuals.images"
+   },
+   {
+    "shot": "Quiz tiles A-D with countdown",
+    "how": "AI generate",
+    "note": "For quiz script"
+   },
+   {
+    "shot": "End grid of ten cards, creator points to camera",
+    "how": "shoot yourself",
+    "note": "CTA beat"
+   },
+   {
+    "shot": "Fake WhatsApp family group chat",
+    "how": "screen record",
+    "note": "For WhatsApp lens"
+   }
+  ],
+  "graphics": [
+   {
+    "idea": "Titles table",
+    "data": "CSK 5, MI 5, KKR 3, RCB 2, RR 1, SRH 1, GT 1, PBKS 0, DC 0, LSG 0"
+   },
+   {
+    "idea": "2026 final standings bar",
+    "data": "RCB 18, GT 18, SRH 18, RR 16, PBKS 14, DC 14, KKR 13, CSK 12, MI 8, LSG 8"
+   },
+   {
+    "idea": "Auction purse 'rich v winning' comparison",
+    "data": "LSG Rs 47.45 cr (10th) v GT Rs 8.75 cr (runner-up)"
+   },
+   {
+    "idea": "Pant price arrow",
+    "data": "Rs 27 cr (LSG 2025) to Rs 15 cr (DC 2027)"
+   },
+   {
+    "idea": "RCB timeline strip",
+    "data": "Finals lost 2009, 2011, 2016; won 2025, 2026"
+   },
+   {
+    "idea": "Sooryavanshi stat card",
+    "data": "776 runs, age 15 years 65 days, SR 237.30"
+   },
+   {
+    "idea": "SRH scoreboard",
+    "data": "287/3 v RCB, 15 Apr 2024"
+   },
+   {
+    "idea": "Zodiac wheel",
+    "data": "Taurus RCB, Capricorn CSK, Leo MI, Gemini KKR, Aries SRH, Aquarius RR, Virgo GT, Sagittarius PBKS, Libra DC, Scorpio LSG"
+   }
+  ],
+  "image_searches": [
+   {
+    "label": "RCB 2026 trophy lift",
+    "query": "RCB IPL 2026 final trophy celebration Kohli Patidar Getty"
+   },
+   {
+    "label": "Kohli 2026 final",
+    "query": "Virat Kohli 75 IPL 2026 final Ahmedabad"
+   },
+   {
+    "label": "Dhoni retirement",
+    "query": "MS Dhoni CSK mentor November 2026"
+   },
+   {
+    "label": "Hardik PBKS jersey",
+    "query": "Hardik Pandya Punjab Kings jersey 2027"
+   },
+   {
+    "label": "Pant DC return",
+    "query": "Rishabh Pant Delhi Capitals return 2026"
+   },
+   {
+    "label": "Sooryavanshi Orange Cap",
+    "query": "Vaibhav Sooryavanshi Orange Cap IPL 2026"
+   },
+   {
+    "label": "Kavya Maran reaction",
+    "query": "Kavya Maran reaction SRH stands"
+   },
+   {
+    "label": "Goenka Rahul",
+    "query": "Sanjiv Goenka KL Rahul boundary chat 2024"
+   },
+   {
+    "label": "SRK KKR",
+    "query": "Shah Rukh Khan Eden Gardens KKR 2026"
+   },
+   {
+    "label": "Nehra notes",
+    "query": "Ashish Nehra notebook dugout Gujarat Titans"
+   },
+   {
+    "label": "RR pink jersey",
+    "query": "Rajasthan Royals pink jersey match"
+   },
+   {
+    "label": "IPL 2026 points table",
+    "query": "IPL 2026 final points table graphic"
+   },
+   {
+    "label": "IPL captains 2026 photoshoot",
+    "query": "IPL 2026 captains photoshoot Mumbai all 10"
+   },
+   {
+    "label": "Trading card template",
+    "query": "sports trading card template vertical 9:16"
+   }
+  ],
+  "ai_image_prompts": [
+   "Vertical 9:16 trading card, deep red and black, gold foil border, a generic cricket helmet with two small trophies on a shelf behind it, bold condensed text space at top, no logos, no real faces, studio lighting",
+   "Vertical 9:16 illustration of ten cartoon friends on a sofa each wearing a plain jersey in a different colour (red-black, yellow, blue-gold, purple-gold, orange-black, pink-blue, navy-gold, red-silver, blue-red, blue-orange), watching TV, flat vector style, no logos",
+   "Vertical 9:16 zodiac wheel made of cricket balls, each segment coloured in an IPL-style team palette, dark navy background, clean infographic look",
+   "Vertical 9:16 fake dating-app profile card for a cricket team mascot with a red flag icon and green flag icon, playful UI, no real brand logos",
+   "Vertical 9:16 classroom results board with ten names written as team colours, chalkboard style, one gold star next to the red one, nostalgic Indian school vibe",
+   "Vertical 9:16 auction paddle held up in a dim hall with spotlights, number replaced by a question mark, cinematic"
+  ],
+  "sound": [
+   "Fast, punchy trending beat with clear hits for each card (100-120 bpm)",
+   "'Ee sala cup namde' chant snippet under the RCB card (check licence)",
+   "Whistle sfx for CSK, conch or dhol for KKR, crowd roar for SRH",
+   "Record-scratch on 'outdated' stereotype beats",
+   "Quiz-show ticking clock and buzzer for the quiz version"
+  ]
+ },
+ "videos": [
+  {
+   "id": "JomxHaeYzxU",
+   "title": "Every IPL team explained by an Idiot",
+   "channel": "TSB TV.",
+   "views": 346875,
+   "duration_s": 907,
+   "kind": "style reference",
+   "why": "Gold-standard tone for team personalities; top comments are reel lines.",
+   "moment": "0:47 onward, team-by-team"
+  },
+  {
+   "id": "s5keB710GyU",
+   "title": "Every IPL team explained by an Idiot to an idiot",
+   "channel": "T HUBS 22",
+   "views": 160660,
+   "duration_s": 1110,
+   "kind": "style reference",
+   "why": "Reaction to TSB; comments show post-2025 re-reading",
+   "moment": ""
+  },
+  {
+   "id": "NPk4PHqdQiM",
+   "title": "Every IPL Cricket Team Explained in 23 Minutes",
+   "channel": "Cricket Culture",
+   "views": 70414,
+   "duration_s": 1389,
+   "kind": "explainer",
+   "why": "Team histories for fact checks",
+   "moment": ""
+  },
+  {
+   "id": "pv6Le-ZHlp8",
+   "title": "Reacting to Every IPL team explained | CSK, RCB, MI, KKR, GT, DC, PK, RR, LSG, SRH",
+   "channel": "Javon Turner",
+   "views": 1358,
+   "duration_s": 1419,
+   "kind": "style reference",
+   "why": "Outsider reaction framing",
+   "moment": ""
+  },
+  {
+   "id": "agWZqJAECiI",
+   "title": "Every IPL Season Explained in 34 Minutes",
+   "channel": "Cricket Culture",
+   "views": 44748,
+   "duration_s": 2056,
+   "kind": "explainer",
+   "why": "Season history",
+   "moment": ""
+  },
+  {
+   "id": "cfINn8UMNHQ",
+   "title": "Every IPL Winner Explained In 14 Minutes",
+   "channel": "The Cricket Explainer",
+   "views": 65391,
+   "duration_s": 867,
+   "kind": "explainer",
+   "why": "Winners list context",
+   "moment": ""
+  },
+  {
+   "id": "g75JH7LU5oM",
+   "title": "Every IPL Fanbase Explained in 7 Minutes and Who’s the Most Toxic?",
+   "channel": "Cricket Explained",
+   "views": 7712,
+   "duration_s": 403,
+   "kind": "style reference",
+   "why": "Fanbase-as-personality structure; comments show left-out-team anger",
+   "moment": ""
+  },
+  {
+   "id": "4SQeckG83rI",
+   "title": "Every IPL Rivalry Explained In 11 Minutes",
+   "channel": "The Cricket Explainer",
+   "views": 64157,
+   "duration_s": 698,
+   "kind": "explainer",
+   "why": "Rivalry material for pairs (RCB v SRH, MI v CSK)",
+   "moment": ""
+  },
+  {
+   "id": "vYuimu-V2bs",
+   "title": "Every Cricket Team Fanbase Explained (The TRUTH)",
+   "channel": "Cricket Explained",
+   "views": 101136,
+   "duration_s": 418,
+   "kind": "style reference",
+   "why": "International version of the format; shows omission backlash (Sri Lanka)",
+   "moment": ""
+  },
+  {
+   "id": "S3MIcrtoeMI",
+   "title": "Ranking All IPL Finals By Memes",
+   "channel": "Meme Rater",
+   "views": 102642,
+   "duration_s": 137,
+   "kind": "short",
+   "why": "Meme-per-team pacing",
+   "moment": ""
+  },
+  {
+   "id": "ZsVW_UoFEXg",
+   "title": "Ranking Performance Of MI In All IPL Seasons By Memes",
+   "channel": "Meme Rater",
+   "views": 2268,
+   "duration_s": 131,
+   "kind": "short",
+   "why": "MI meme vocabulary",
+   "moment": ""
+  },
+  {
+   "id": "C7BQ9qDttJU",
+   "title": "Types of IPL Fans | Raw Characters",
+   "channel": "Raw Characters",
+   "views": 480577,
+   "duration_s": 583,
+   "kind": "style reference",
+   "why": "Skit format for fan types",
+   "moment": ""
+  },
+  {
+   "id": "XC2sP40nOg0",
+   "title": "IPL Addiction: Life of IPL Fans ft. @lakshaychaudhary",
+   "channel": "Vikanshu Tomar",
+   "views": 291642,
+   "duration_s": 520,
+   "kind": "style reference",
+   "why": "Hindi skit pacing",
+   "moment": ""
+  },
+  {
+   "id": "4xd3dytC2Wc",
+   "title": "The Ultimate IPL Know-It-All | Types Of People Watching IPL | IPL Special",
+   "channel": "Be Good",
+   "views": 6749,
+   "duration_s": 442,
+   "kind": "style reference",
+   "why": "'Types of people' skit",
+   "moment": ""
+  },
+  {
+   "id": "hy3uPFY2Z4k",
+   "title": "IPL 2024 ROAST! FT HARDIK PANDYA & KKR",
+   "channel": "Thugesh",
+   "views": 1422521,
+   "duration_s": 791,
+   "kind": "style reference",
+   "why": "Roast tone that stays about teams",
+   "moment": ""
+  },
+  {
+   "id": "HMCP-7prhYY",
+   "title": "THIS IS CINEMA! 🤌🏼 - Hardik BOOED by crowd 💀 | Rohit fielding 😒 | MI vs GT",
+   "channel": "Pahul Walia",
+   "views": 607857,
+   "duration_s": 559,
+   "kind": "source footage",
+   "why": "MI captaincy drama and fan voice",
+   "moment": ""
+  },
+  {
+   "id": "glkBBu06SU0",
+   "title": "RCB WON 2ND IPL TROPHY TROLL 🏆குஜிலிமஸ்த்து 🔥 RCB vs GT IPL 2026 Final Memes 😂",
+   "channel": "Kavin Memes Time",
+   "views": 25874,
+   "duration_s": 624,
+   "kind": "style reference",
+   "why": "Tamil meme reaction to RCB's second title",
+   "moment": ""
+  },
+  {
+   "id": "i3oATI_Yt6g",
+   "title": "RCB WINS IPL 2026😍 RCB vs GT IPL FINAL 2026 MEMES😂",
+   "channel": "Deadman Says",
+   "views": 41156,
+   "duration_s": 677,
+   "kind": "style reference",
+   "why": "Meme edit vocabulary for 2026 final",
+   "moment": ""
+  },
+  {
+   "id": "7hkbk3keazs",
+   "title": "RCB are IPL 2026 CHAMPIONS😍 RCB vs GT IPL FINAL 2026 MEMES Pt.2😂",
+   "channel": "Deadman Says",
+   "views": 23371,
+   "duration_s": 614,
+   "kind": "style reference",
+   "why": "Part 2 memes",
+   "moment": ""
+  },
+  {
+   "id": "6Dc_4Ut7nmg",
+   "title": "YEARS OF TROLLING... NOW RCB HAVE 2 IPL TITLES",
+   "channel": "Game Changers",
+   "views": 13725,
+   "duration_s": 502,
+   "kind": "news",
+   "why": "Exactly the identity-flip angle",
+   "moment": ""
+  },
+  {
+   "id": "VXxBgA0fK9Q",
+   "title": "RCB RULE THE IPL! BACK-TO-BACK TITLES & KOHLI'S ICONIC FINISH",
+   "channel": "Game Changers",
+   "views": 20728,
+   "duration_s": 1118,
+   "kind": "news",
+   "why": "Final recap",
+   "moment": ""
+  },
+  {
+   "id": "dgq792vWdK4",
+   "title": "RCB IPL 2026 Final जीती, Virat Kohli के फ़ैन्स और हेटर्स में झगड़ा हो गया|Rajat Patidar |Bhuvneshwar",
+   "channel": "The Lallantop and Lallantop Sports",
+   "views": 21095,
+   "duration_s": 797,
+   "kind": "podcast clip",
+   "why": "Hindi debate; burnol comment wave",
+   "moment": ""
+  },
+  {
+   "id": "NSULs4KfKCw",
+   "title": "RCB VS GT FINAL : WE ARE CHAMPIONS AGAIN - VLOG 155",
+   "channel": "Snax Gaming",
+   "views": 750496,
+   "duration_s": 1669,
+   "kind": "source footage",
+   "why": "Fan POV of final",
+   "moment": ""
+  },
+  {
+   "id": "UyhnvD-ODM0",
+   "title": "RCB Victory Reactions: Emotional Fan Reactions as RCB Become IPL 2026 Champions",
+   "channel": "KhelKood ",
+   "views": 7603,
+   "duration_s": 276,
+   "kind": "source footage",
+   "why": "Vox pops",
+   "moment": ""
+  },
+  {
+   "id": "AqaKTxu3OkQ",
+   "title": "RCB Fan Girls Reaction On RCB' IPL 2026 Win: आरसीबी की पर क्या बोलीं फैन गर्ल्स? | SportsNext",
+   "channel": "SportsNext",
+   "views": 7554,
+   "duration_s": 204,
+   "kind": "source footage",
+   "why": "Vox pops",
+   "moment": ""
+  },
+  {
+   "id": "Fl7RXiorm3A",
+   "title": "Patidar ne Peet Diya 😈 RCB Thrashed Gujarat to be in Final! 🥵 RCB vs GT Q1 Highlights 2026",
+   "channel": "Cric Point",
+   "views": 136220,
+   "duration_s": 816,
+   "kind": "news",
+   "why": "Qualifier 1 context",
+   "moment": ""
+  },
+  {
+   "id": "8aC5GXr59Hk",
+   "title": "MS Dhoni IPL Retirement Edits Reaction 💔 | React Pro",
+   "channel": "React Pro",
+   "views": 61498,
+   "duration_s": 1167,
+   "kind": "style reference",
+   "why": "CSK grief tone",
+   "moment": ""
+  },
+  {
+   "id": "6pDVTG6asMU",
+   "title": "MS Dhoni Retirement Reactions: धोनी के संन्यास पर क्या बोले Cricketers? | Virat | Rohit | Irfan",
+   "channel": "SportsNext",
+   "views": 379127,
+   "duration_s": 400,
+   "kind": "news",
+   "why": "Dhoni retirement reactions",
+   "moment": ""
+  },
+  {
+   "id": "7cwt5g2PTEY",
+   "title": "PBKS vs RCB IPL 2026 Fans Reaction: Punjab Kings की लगातार छठी हार, फैंस के निकले आंसू! | SportsNext",
+   "channel": "SportsNext",
+   "views": 8670,
+   "duration_s": 245,
+   "kind": "source footage",
+   "why": "PBKS fan heartbreak",
+   "moment": ""
+  },
+  {
+   "id": "DvMNLuPT9vo",
+   "title": "Lucknow Super Giants owner Sanjiv Goenka angry on KL RAHUL. #srhvslsg #lsg #srh #klrahul",
+   "channel": "Jayanta",
+   "views": 66927,
+   "duration_s": 61,
+   "kind": "short",
+   "why": "LSG owner meme source",
+   "moment": ""
+  },
+  {
+   "id": "kx6zlGEMP1I",
+   "title": "Amit Mishra Shares Inside Story Of KL Rahul-Sanjiv Goenka Clash In IPL 2024 |Amit Mishra",
+   "channel": "Unplugged Shubhankar",
+   "views": 266248,
+   "duration_s": 363,
+   "kind": "podcast clip",
+   "why": "Inside view of LSG drama",
+   "moment": ""
+  },
+  {
+   "id": "Xm102DE-XLk",
+   "title": "\"You’ve made us proud.\" 🧡 - Kaviya Maran | SunRisers Hyderabad",
+   "channel": "SunrisersIPL",
+   "views": 14693253,
+   "duration_s": 54,
+   "kind": "short",
+   "why": "Official SRH; Kavya Maran persona",
+   "moment": ""
+  },
+  {
+   "id": "o6HZYvPPNGo",
+   "title": "Official Song of Kolkata Knight Riders in Full HD - Korbo Lorbo Jeetbo Re Ft. Shahrukh Khan",
+   "channel": "Pop Chartbusters",
+   "views": 7232554,
+   "duration_s": 234,
+   "kind": "source footage",
+   "why": "KKR anthem reference (licence before use)",
+   "moment": ""
+  },
+  {
+   "id": "qoMlSco_P78",
+   "title": "Rinku Singh as KKR Captain in IPL 2027? Shah Rukh Khan's Big Plan! 🔥",
+   "channel": "MkBFacts ",
+   "views": 1048,
+   "duration_s": 449,
+   "kind": "news",
+   "why": "KKR captaincy speculation",
+   "moment": ""
+  },
+  {
+   "id": "Qo2c2Mg6n7A",
+   "title": "Ishan Kishan & Rishabh Pant lead the #CaptainsDay charge | #TATAIPL 2026 begins soon!",
+   "channel": "Star Sports",
+   "views": 737442,
+   "duration_s": 165,
+   "kind": "short",
+   "why": "Official captains content",
+   "moment": ""
+  },
+  {
+   "id": "UOzFWCPN_gs",
+   "title": "RCB 49 All Out 🤡🔥 | Funny IPL Rap Song / New 2026",
+   "channel": "TASHIF KHAN",
+   "views": 35687,
+   "duration_s": 60,
+   "kind": "short",
+   "why": "Old RCB troll format still being made in 2026",
+   "moment": ""
+  },
+  {
+   "id": "a7FERnlx_x8",
+   "title": "RATING EVERY IPL 2026 JERSEY",
+   "channel": "Cricket with BABA",
+   "views": 77040,
+   "duration_s": 1030,
+   "kind": "style reference",
+   "why": "Kit colours for cards",
+   "moment": ""
+  },
+  {
+   "id": "1HF8TLgSJr8",
+   "title": "Which ipl team are you? Quiz game.| Mr.P-Perfect",
+   "channel": "ASSET WALA",
+   "views": 7284,
+   "duration_s": 175,
+   "kind": "style reference",
+   "why": "Direct precedent: low production, small views; room to do it better",
+   "moment": ""
+  },
+  {
+   "id": "444gYtSyyps",
+   "title": "Which Player Do You Prefer - Make Your IPL TEAM | IPL Quiz | IPL 2024",
+   "channel": "Quizzing Hour and Quizzing Minute",
+   "views": 480106,
+   "duration_s": 503,
+   "kind": "style reference",
+   "why": "Choice-based interactive cricket format",
+   "moment": ""
+  },
+  {
+   "id": "wK5kuw_0UgQ",
+   "title": "Which PREMIER LEAGUE FOOTBALL PLAYER Are You? Football Quiz // Premier League Quiz",
+   "channel": "Epic Football Quiz",
+   "views": 818314,
+   "duration_s": 482,
+   "kind": "style reference",
+   "why": "Football 'which are you' quiz at scale",
+   "moment": ""
+  },
+  {
+   "id": "1Dry1jM51Gw",
+   "title": "Clueless American's Guide to Picking a Premier League Team (2025 Edition)",
+   "channel": "The Fat Asian",
+   "views": 157111,
+   "duration_s": 1117,
+   "kind": "style reference",
+   "why": "Team-as-personality in football; strong comments",
+   "moment": ""
+  },
+  {
+   "id": "bs1TO_G8lNM",
+   "title": "What Your Premier League Team Says About You",
+   "channel": "Funny Old Game",
+   "views": 15551,
+   "duration_s": 547,
+   "kind": "style reference",
+   "why": "Exact football analog",
+   "moment": ""
+  },
+  {
+   "id": "ylL6hCpIcI4",
+   "title": "7 cities which deserve an IPL team!",
+   "channel": "SportsGully with Vedant",
+   "views": 900806,
+   "duration_s": 503,
+   "kind": "explainer",
+   "why": "Hinglish explainer pacing",
+   "moment": ""
+  }
+ ],
+ "creator_refs": [
+  {
+   "name": "TSB TV.",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=JomxHaeYzxU",
+   "steal": "One absurd metaphor per team plus a quick regional-language line, delivered deadpan"
+  },
+  {
+   "name": "The Fat Asian",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=1Dry1jM51Gw",
+   "steal": "'If you want X, support Y' sentence structure; perfect for a team-picker"
+  },
+  {
+   "name": "Thugesh",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=hy3uPFY2Z4k",
+   "steal": "Roast every team equally so no fan base feels singled out"
+  },
+  {
+   "name": "Pahul Walia",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=HMCP-7prhYY",
+   "steal": "Cinematic meme inserts and nicknames that become comment-section catchphrases"
+  },
+  {
+   "name": "Meme Rater",
+   "platform": "YouTube Shorts",
+   "url": "https://www.youtube.com/watch?v=S3MIcrtoeMI",
+   "steal": "One meme per item, sub-3-second cuts, ranking frame"
+  },
+  {
+   "name": "Raw Characters",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=C7BQ9qDttJU",
+   "steal": "Costume-swap 'types of fans' skit format"
+  },
+  {
+   "name": "Epic Football Quiz",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=wK5kuw_0UgQ",
+   "steal": "Answer tiles plus tally screen for the interactive version"
+  }
+ ],
+ "format_ideas": [
+  {
+   "format": "Carousel companion",
+   "how": "10 slides, one team card each with archetype, zodiac, office role; slide 11 'send to your RCB friend'. Built for saves and sends."
+  },
+  {
+   "format": "Part 2: auction update",
+   "how": "Post right after 16 Dec auction: 'your team's personality just changed' using who KKR and LSG pick as captain."
+  },
+  {
+   "format": "Series: IPL teams as...",
+   "how": "Weekly: exes, WhatsApp family, red flags, office roles. Same card system, new lens each week."
+  },
+  {
+   "format": "Comment-reply skits",
+   "how": "Reply to top 'you forgot my team' or 'I'm X but feel like Y' comments with a 10-second video."
+  },
+  {
+   "format": "Story poll quiz",
+   "how": "4 Instagram story polls, result revealed in the 5th story; drives profile taps to the reel."
+  },
+  {
+   "format": "Collab with a fan of each team",
+   "how": "Duet/remix with ten friends, each defending their team's stereotype in 3 seconds."
+  }
+ ],
+ "captions_and_cta": {
+  "captions": [
+   "RCB fans have been unbearable since June 2025. Which IPL team is your friend? Tag them.",
+   "IPL personality test, 2026 patch. Stereotypes updated: Dhoni retired, Hardik moved, RCB won twice.",
+   "Pause, answer, find your IPL team. Comment your result (we can all see if you lied)."
+  ],
+  "comment_bait": [
+   "Which team is your best friend? Tag them, no explanations.",
+   "Which stereotype update hurt the most: CSK, MI or RCB?",
+   "Mostly C? Welcome to Punjab. Prove me wrong."
+  ],
+  "hashtags": [
+   "#IPL",
+   "#IPL2027",
+   "#IPLAuction",
+   "#RCB",
+   "#CSK",
+   "#MumbaiIndians",
+   "#KKR",
+   "#SRH",
+   "#RajasthanRoyals",
+   "#GujaratTitans",
+   "#PunjabKings",
+   "#DelhiCapitals",
+   "#LSG",
+   "#CricketMemes",
+   "#WhichTeamAreYou"
+  ]
+ },
+ "risks": [
+  {
+   "risk": "Backlash: regional stereotyping",
+   "mitigation": "Every joke targets team results, owners, trades, kits or fan behaviour online. No jokes about language, food, accents, caste, or 'people from' a city or state. Avoid comments like 'all Patel' style lines that appear in source comments."
+  },
+  {
+   "risk": "Backlash: left-out or harder-roasted team",
+   "mitigation": "Give all ten equal screen time (same seconds per card) and one positive trait each."
+  },
+  {
+   "risk": "Sensitive: 2025 Chinnaswamy crush (11 deaths)",
+   "mitigation": "Never reference celebrations, parades or crowds in RCB jokes; no 'celebration' gags."
+  },
+  {
+   "risk": "Factual: off-season changes (captains, auction 16 Dec)",
+   "mitigation": "Recheck KKR, LSG, MI and DC captains and RR ownership status the day you post; MI-Rohit captaincy is reported, not confirmed."
+  },
+  {
+   "risk": "Factual: conflicting details",
+   "mitigation": "Player of the Final 2026 (Kohli v Sooryavanshi) and Sooryavanshi six count (63 v 72) conflict; avoid stating them, or say 'Kohli 75 not out'."
+  },
+  {
+   "risk": "Copyright: logos, broadcast footage, anthems",
+   "mitigation": "Use colours and own shoots instead of logos; no Star Sports/JioHotstar footage; licence or avoid team anthems."
+  },
+  {
+   "risk": "Personality rights: player likeness",
+   "mitigation": "Commons images are fine for commentary; do not put players' faces on 'red flag' or 'ex' cards in a way that implies personal claims."
+  }
+ ],
+ "sources": [
+  {
+   "title": "IPL 2026 Final: Kohli finishes in style as RCB beat GT to win back-to-back titles",
+   "url": "https://www.thestatesman.com/sports/rcb-vs-gt-live-score-ipl-2026-final-updates-royal-challengers-bengaluru-vs-gujarat-titans-ahmedabad-1503600354.html",
+   "publisher": "The Statesman"
+  },
+  {
+   "title": "RCB beat GT, IPL 2026 final",
+   "url": "https://www.cricket.com.au/news/4512147/royal-challengers-bengaluru-beat-gujarat-titans-ipl-2026-final-virat-kohli-75-runs-josh-hazlewood-tim-david-sooryavanshi-mvp",
+   "publisher": "cricket.com.au"
+  },
+  {
+   "title": "IPL 2026 points table after league stage",
+   "url": "https://www.wisden.com/series/ipl-2026/cricket-news/ipl-2026-points-table-after-league-stage-latest-standings-and-net-run-rate-after-rr-beat-mi-and-dc-beat-kkr",
+   "publisher": "Wisden"
+  },
+  {
+   "title": "GT vs RR Qualifier 2 report",
+   "url": "https://www.outlookindia.com/sports/cricket/gt-vs-rr-ipl-match-report-who-won-yesterday-in-indian-premier-league-2026-qualifier-2-check-result",
+   "publisher": "Outlook India"
+  },
+  {
+   "title": "776 runs: Sooryavanshi caps dream IPL season",
+   "url": "https://www.onmanorama.com/sports/cricket/2026/06/01/vaibhav-sooryavanshi-caps-dream-ipl-season-with-orange-cap-and-records.html",
+   "publisher": "Onmanorama"
+  },
+  {
+   "title": "Dhoni retires ahead of IPL 2027 retention deadline; to mentor CSK",
+   "url": "https://www.theweek.in/news/sports/2026/11/17/dhoni-retires-ahead-of-ipl-2027-retention-deadline-to-mentor-csk.amp.html",
+   "publisher": "The Week"
+  },
+  {
+   "title": "IPL 2027 Retention List",
+   "url": "https://www.esquireindia.co.in/culture/sports/ipl-2027-retention-list-retained-released-players-remaining-purse-ms-dhoni-csk-mitchell-starc-dc-travis-head-srh-ajinkya-rahane-kkr-ipl-auction",
+   "publisher": "Esquire India"
+  },
+  {
+   "title": "IPL 2027 Auction: which teams need a captain",
+   "url": "https://www.mykhel.com/cricket/ipl-2027-auction-kkr-to-mi-which-teams-need-to-find-a-captain-ahead-of-new-season-459353.html",
+   "publisher": "MyKhel"
+  },
+  {
+   "title": "Pandya moves to Punjab for Rs 18 cr, Arshdeep to MI",
+   "url": "https://yourstory.com/2026/11/pandya-moves-to-punjab-for-rs-18-cr-arshdeep-heads-to-mi-in-high-profile-ipl-trade",
+   "publisher": "YourStory"
+  },
+  {
+   "title": "Pant takes 44% pay cut, returns to DC",
+   "url": "https://www.businesstoday.in/sports/story/ipls-costliest-player-rishabh-pant-takes-44-pay-cut-returns-to-delhi-capitals-538707-2026-06-23",
+   "publisher": "Business Today"
+  },
+  {
+   "title": "Who will captain KKR after Rahane's retirement",
+   "url": "https://www.wionews.com/sports/who-will-captain-kkr-ipl-2027-rinku-singh-sunil-narine-ajinkya-rahane-retirement-1785425805522",
+   "publisher": "WION"
+  },
+  {
+   "title": "RCB sale finally done",
+   "url": "https://www.outlookbusiness.com/corporate/rcb-sale-finally-done-aditya-birla-others-seal-16600-cr-for-bengalurus-beloved-ipl-franchise",
+   "publisher": "Outlook Business"
+  },
+  {
+   "title": "Mittal family buys 75% stake in RR",
+   "url": "https://theprint.in/sport/mittal-family-buys-75-pc-stake-in-rajasthan-royals-for-usd-1-65-billion-somani-deal-falls-through/2920699/",
+   "publisher": "ThePrint"
+  },
+  {
+   "title": "Kohli wins first IPL title as RCB beat Punjab Kings",
+   "url": "https://www.aljazeera.com/sports/2025/6/3/ipl-final-2025-rcb-punjab-kings",
+   "publisher": "Al Jazeera"
+  },
+  {
+   "title": "At least 11 dead in stampede outside cricket stadium",
+   "url": "https://www.aljazeera.com/news/2025/6/4/several-feared-dead-in-stampede-outside-cricket-stadium-in-india",
+   "publisher": "Al Jazeera"
+  },
+  {
+   "title": "List of IPL seasons and results",
+   "url": "https://en.wikipedia.org/wiki/List_of_Indian_Premier_League_seasons_and_results",
+   "publisher": "Wikipedia"
+  },
+  {
+   "title": "SRH v RCB scorecard, 15 Apr 2024",
+   "url": "https://www.espncricinfo.com/ci/engine/match/1426268.html",
+   "publisher": "ESPNcricinfo"
+  },
+  {
+   "title": "LSG owner has animated chat with KL Rahul",
+   "url": "https://wisden.com/ipl-2024-2/watch-lsg-owner-has-animated-on-field-chat-with-kl-rahul-following-big-defeat",
+   "publisher": "Wisden"
+  },
+  {
+   "title": "What has gone wrong for Pant as LSG's horror show continues",
+   "url": "https://www.outlookindia.com/sports/cricket/ipl-2026-lucknow-super-giants-rishabh-pant-what-has-gone-wrong-analysis",
+   "publisher": "Outlook India"
+  },
+  {
+   "title": "Pollard admission after MI's horror IPL 2026",
+   "url": "https://www.indiatvnews.com/sports/cricket/hardik-pandyas-captaincy-at-mi-at-risk-kieron-pollard-makes-honest-admission-after-horror-ipl-2026-2026-05-25-1042348",
+   "publisher": "India TV"
+  },
+  {
+   "title": "IPL 2026: first time all 10 teams led by Indian captains",
+   "url": "https://openthemagazine.com/sports/ipl-2026-first-time-all-10-teams-led-by-indian-captains",
+   "publisher": "Open"
+  },
+  {
+   "title": "BuzzFeed quizzes: what makes them so shareable",
+   "url": "https://www.slate.com/articles/life/culturebox/2014/01/buzzfeed_quizzes_taking_over_facebook_feeds_what_makes_them_so_shareable.html",
+   "publisher": "Slate"
+  },
+  {
+   "title": "Why are social media quizzes so popular",
+   "url": "https://news.northeastern.edu/in-the-media/why-are-social-media-quizzes-so-popular/",
+   "publisher": "Northeastern University"
+  },
+  {
+   "title": "Instagram shares algorithm insights 2025",
+   "url": "https://www.socialmediatoday.com/news/instagram-shares-algorithm-2025/738034/",
+   "publisher": "Social Media Today"
+  },
+  {
+   "title": "Which IPL team you really belong to (quiz)",
+   "url": "https://scoopwhoop.com/tech/answer-these-fun-questions-about-yourself-we-ll-tell-you-which-ipl-team-you-really-belong-to/",
+   "publisher": "ScoopWhoop"
+  }
+ ],
+ "gaps": "Reddit was blocked (network policy), so audience voice is YouTube comments only; no Instagram or X quotes. I could not find a viral Instagram 'IPL red flags' or 'IPL zodiac' reel to cite as proof; ScoopWhoop's 2022 quiz and football 'which team are you' videos are the nearest evidence. Official team hex codes were not found (teamcolorcodes has old RCB palette), so the hex values in teams[] are approximations to eyedrop from 2026 kits. Not confirmed: MI's 2027 captain (Rohit reported), KKR and LSG captains, DC captain (Axar v Pant), closing of the RR Mittal deal. Conflicts flagged: Player of the 2026 Final (Kohli v Sooryavanshi), Sooryavanshi six count (63 v 72), Dhoni 'IPL only' v 'all cricket' retirement wording, 2026 final date (31 May per match reports; some summaries say 1 June). Wikimedia rate-limited image searches, so there are no Commons images for Ekana (LSG), Mullanpur (PBKS), Shah Rukh Khan or 2026 match action. No Kavya Maran or Goenka images are licensed; use search queries listed."
+}

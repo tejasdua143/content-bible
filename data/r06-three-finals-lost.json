@@ -1,0 +1,2055 @@
+{
+ "id": "r06-three-finals-lost",
+ "tab": "RCB",
+ "title": "The three finals they lost (2009, 2011, 2016)",
+ "one_liner": "RCB lost three IPL finals by 6 runs, 58 runs and 8 runs, and each one turned on a single over you can show ball by ball: Kumble's 4/16 wasted, Gayle out third ball to Ashwin, and Ben Cutting's 24-run over off Watson.",
+ "premise_check": {
+  "verdict": "partly holds",
+  "note": "The three finals, venues, margins and headline numbers check out: 2009 lost to Deccan Chargers by 6 runs at the Wanderers (Kumble 4/16, Player of the Match in a losing side, Gilchrist b Kumble 0); 2011 lost to CSK by 58 runs at Chepauk (Vijay 95 off 52, Gayle c Dhoni b Ashwin 0); 2016 lost to SRH by 8 runs at the Chinnaswamy chasing 209 after Gayle and Kohli put on 114 in 10.3 overs. Two corrections. (1) RCB did not finish last in 2008: they were 7th of 8 with 4 wins. Deccan Chargers were last in 2008, which makes 2009 the bottom team beating RCB, not RCB rising from the bottom. (2) The 2009 turnaround was mid-season: Kevin Pietersen captained the first games (2 wins in 6), then Kumble took over and RCB won 5 in a row into the final. Also: Gayle's 2011 duck came off 3 balls, not first ball. The 2025 and 2026 results are verified: RCB beat Punjab Kings by 6 runs on 3 June 2025 and Gujarat Titans by 5 wickets on 31 May 2026, both in Ahmedabad, so RCB are now back-to-back champions. Fan \"who was in tears\" claims for 2009 to 2016 could not be pinned to a reliable source; the verified tears are Kohli's in 2025."
+ },
+ "backstory": "RCB reached three IPL finals in eight seasons and lost all three. Each defeat had a different shape: a heist in 2009, a thrashing in 2011, a collapse in 2016.\n\n2009, Johannesburg. The 2009 IPL was played in South Africa. RCB had finished 7th of 8 in 2008 with four wins. Kevin Pietersen started 2009 as captain and won two of the first six games, then Anil Kumble took over and RCB won five straight to reach the final, beating CSK in the semi with Manish Pandey's 48. Their opponents, Deccan Chargers, had finished last in 2008. RCB won the toss and bowled. Kumble bowled Adam Gilchrist for a duck third ball of the match, then took Symonds, Rohit Sharma and Venugopal Rao for 4/16 in four overs. Gibbs batted through for 53* and Deccan made 143/6. RCB were never fluent. Kallis fell for 15, Dravid for 9, Kohli was stumped for 7. Van der Merwe (32 off 21) and Ross Taylor (27) kept it alive, but RCB lost five wickets between 99 and 129. They needed 15 off RP Singh's last over with Robin Uthappa and Kumble in. Kumble took a single off the first ball and Uthappa could not get it away. RCB made 8 and lost by 6. Kumble was named Player of the Match from the losing side, a rarity in IPL finals. Years later he said Praveen Kumar's wides cost them, that 143 should have been chased, and that he still tells Uthappa \"Robs, that six.\"\n\n2011, Chepauk. Chris Gayle had gone unsold at the auction. When Dirk Nannes got injured, RCB called him in, and he scored 102* on debut against KKR, finished with 608 runs and Man of the Tournament. Under Daniel Vettori, RCB topped the table with 19 points and won seven in a row. They lost Qualifier 1 to CSK, beat Mumbai in Qualifier 2, then had to play CSK again in Chennai. Dhoni won the toss and batted. Murali Vijay (95 off 52) and Mike Hussey (63) put on 159 for the first wicket and CSK made 205/5. Dhoni opened the bowling with Ashwin, who bowled slow to Gayle and had him caught by Dhoni for 0 off 3 balls. Ashwin finished 3/16, including Vettori first ball. RCB made 147/8 and lost by 58, the biggest margin of the three.\n\n2016, Chinnaswamy. With seven games left RCB had won two of seven. They needed to win the last four league games and did, finishing second. Kohli made 973 runs at 81.08 with four hundreds, still the IPL season record. The final was moved from Mumbai to Bengaluru because of the Maharashtra drought ruling, so RCB played it at home. Warner hit 69 off 38, then Ben Cutting took 24 off Shane Watson's last over, including a 117-metre six onto the roof, and SRH made 208/7. Gayle and Kohli replied with 114 in 10.3 overs. Then Cutting had Gayle caught for 76, Sran had Kohli inside-edging onto his stumps for 54, Bipul Sharma got de Villiers for 5. RCB needed 18 off Bhuvneshwar's last over and made 9. Lost by 8. Kohli later said the team hotel basement had been set up for an after-party.\n\nThen 2025 and 2026 happened. RCB beat Punjab by 6 runs in Ahmedabad on 3 June 2025, with Bhuvneshwar Kumar, the man who closed out 2016, bowling for them. Kohli knelt in tears and brought Gayle and de Villiers on stage. On 31 May 2026 Kohli made 75* to beat Gujarat. The three finals now read as the first acts of a story that ends in a trophy, not a curse. The 2025 celebration also ended in the Chinnaswamy stampede that killed 11 people, which any reel must handle with care.",
+ "key_facts": [
+  {
+   "fact": "Deccan Chargers beat RCB by 6 runs in the 2009 final at the New Wanderers Stadium, Johannesburg, on 24 May 2009. DC 143/6, RCB 137/9.",
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/2009_Indian_Premier_League_final",
+   "date": "2009-05"
+  },
+  {
+   "fact": "Anil Kumble took 4/16 in four overs in the 2009 final and was Player of the Match despite RCB losing.",
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/2009_Indian_Premier_League_final",
+   "date": "2009-05"
+  },
+  {
+   "fact": "Adam Gilchrist was bowled by Kumble for 0 off 3 balls, with Deccan 0/1.",
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/2009_Indian_Premier_League_final",
+   "date": "2009-05"
+  },
+  {
+   "fact": "RCB needed 15 off RP Singh's final over in 2009 and scored 8.",
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/2009_Indian_Premier_League_final",
+   "date": "2009-05"
+  },
+  {
+   "fact": "RCB won the toss and chose to field in the 2009 final. Attendance was 30,123; umpires Rudi Koertzen and Simon Taufel.",
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/2009_Indian_Premier_League_final",
+   "date": "2009-05"
+  },
+  {
+   "fact": "RCB finished 7th in 2008 with 4 wins from 14; Pietersen was made captain for 2009, won 2 of the first 6, and Kumble took over.",
+   "source": "Sportskeeda",
+   "url": "https://www.sportskeeda.com/cricket/ipl-2009-the-story-of-deccan-chargers-and-royal-challengers-bangalore-s-comebacks",
+   "date": "2009"
+  },
+  {
+   "fact": "Under Kumble RCB won five successive games, including the semi-final against CSK, to reach the 2009 final.",
+   "source": "Sportskeeda",
+   "url": "https://www.sportskeeda.com/cricket/ipl-2009-the-story-of-deccan-chargers-and-royal-challengers-bangalore-s-comebacks",
+   "date": "2009"
+  },
+  {
+   "fact": "In 2009 RCB finished third in the league with 8 wins, 6 losses, 16 points; Kumble took 21 wickets and Kallis made 361 runs.",
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/2009_Royal_Challengers_Bangalore_season",
+   "date": "2009"
+  },
+  {
+   "fact": "Kumble later said: \"Praveen Kumar bowled five wides, which sort of cost us the game\" and \"Whenever I see Robin Uthappa even now, I say Robs, that six.\"",
+   "source": "Cricadium",
+   "url": "https://cricadium.com/anil-kumble-recalls-painful-memory-from-ipl-2009-final-reflects-on-missed-opportunity",
+   "date": "2024-04"
+  },
+  {
+   "fact": "CSK beat RCB by 58 runs in the 2011 final at Chepauk on 28 May 2011. CSK 205/5, RCB 147/8. Attendance 49,637.",
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/2011_Indian_Premier_League_final",
+   "date": "2011-05"
+  },
+  {
+   "fact": "Murali Vijay scored 95 off 52 and was Player of the Match; he and Hussey (63) added 159 for the first wicket.",
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/2011_Indian_Premier_League_final",
+   "date": "2011-05"
+  },
+  {
+   "fact": "Chris Gayle was caught by Dhoni off Ashwin for 0 off 3 balls in the first over of the 2011 chase. Ashwin finished 3/16.",
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/2011_Indian_Premier_League_final",
+   "date": "2011-05"
+  },
+  {
+   "fact": "Ashwin said his plan was \"not to give him any pace as everybody knows what Gayle can do with it.\"",
+   "source": "ESPNcricinfo",
+   "url": "https://africa.espn.com/cricket/story/_/id/22438802/no-pace-gayle-was-key-ashwin",
+   "date": "2011-05"
+  },
+  {
+   "fact": "Gayle went unsold at the 2011 auction and joined RCB as replacement for injured Dirk Nannes; he scored 102* off 55 on debut vs KKR.",
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/2011_Royal_Challengers_Bangalore_season",
+   "date": "2011"
+  },
+  {
+   "fact": "RCB topped the 2011 league with 19 points, won 7 in a row, and Gayle was Man of the Tournament with 608 runs.",
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/2011_Royal_Challengers_Bangalore_season",
+   "date": "2011"
+  },
+  {
+   "fact": "SRH beat RCB by 8 runs in the 2016 final at the Chinnaswamy on 29 May 2016. SRH 208/7, RCB 200/7. Attendance 38,468.",
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/2016_Indian_Premier_League_final",
+   "date": "2016-05"
+  },
+  {
+   "fact": "The 2016 final was moved to Bengaluru from Mumbai after the Supreme Court upheld moving matches out of Maharashtra.",
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/2016_Indian_Premier_League_final",
+   "date": "2016-05"
+  },
+  {
+   "fact": "Gayle and Kohli put on 114 in 10.3 overs; Kohli contributed 32 of them.",
+   "source": "IPLT20.com",
+   "url": "https://www.iplt20.com/news/article/match-report-final-rcb-vs-srh",
+   "date": "2016-05"
+  },
+  {
+   "fact": "Ben Cutting hit 39* off 15 and took 24 off Watson's last over, including a 117-metre six that set a tournament record. Watson finished 0/61.",
+   "source": "ESPNcricinfo",
+   "url": "https://africa.espn.com/cricket/story/_/id/15811740/ben-cutting-sends-one-flying-roof",
+   "date": "2016-05"
+  },
+  {
+   "fact": "RCB lost 4 wickets for 24 runs after Kohli fell and needed 18 off Bhuvneshwar's last over, scoring 9.",
+   "source": "Sky Sports",
+   "url": "https://skysports.com/cricket/news/10298833/ipl-2016-sunrisers-hyderabad-win-first-title-after-beating-rcb",
+   "date": "2016-05"
+  },
+  {
+   "fact": "Kohli scored 973 runs in IPL 2016 at 81.08 and strike rate 152.03 with four hundreds and seven fifties.",
+   "source": "Sportskeeda",
+   "url": "https://www.sportskeeda.com/cricket/ipl-2016-rcb-season-review",
+   "date": "2016"
+  },
+  {
+   "fact": "With four league games left in 2016, RCB had to win all four to qualify, and did, finishing second.",
+   "source": "Sportskeeda",
+   "url": "https://www.sportskeeda.com/cricket/ipl-2016-rcb-season-review",
+   "date": "2016"
+  },
+  {
+   "fact": "Kohli on the RCB Podcast: \"That game, I felt like it was written\" and \"That is one game where I feel like it hurts.\"",
+   "source": "Royal Challengers Bengaluru",
+   "url": "https://royalchallengers.com/rcb-cricket-news/news/that-is-one-game-where-i-feel-like-it-hurts-virat-kohli-on-the-2016-ipl-final",
+   "date": "2022-02"
+  },
+  {
+   "fact": "Kohli: \"The most heartbreaking part was when we reached our team hotel, the basement was completely set up for an after-party.\"",
+   "source": "Sportskeeda",
+   "url": "https://www.sportskeeda.com/cricket/news-i-literally-drained-didn-t-get-room-virat-kohli-opens-biggest-heartbreak-career",
+   "date": "2024-05"
+  },
+  {
+   "fact": "Shane Watson in Bengaluru, 2024: \"I most probably cost RCB winning that IPL.\"",
+   "source": "CricTracker",
+   "url": "https://www.crictracker.com/social-tracker-cricket/watch-shane-watson-apologizes-to-rcb-fans-for-costing-them-ipl-2016-final-video-goes-viral/?amp=1",
+   "date": "2024-05"
+  },
+  {
+   "fact": "RCB won their first IPL title on 3 June 2025, beating Punjab Kings by 6 runs in Ahmedabad (190/9 vs 184/7). Krunal Pandya 2/17 was Player of the Match; Bhuvneshwar Kumar took 2/38 for RCB.",
+   "source": "ESPNcricinfo",
+   "url": "https://africa.espn.com/cricket/series/8048/report/1473511/punjab-kings-vs-royal-challengers-bengaluru-final-ipl",
+   "date": "2025-06"
+  },
+  {
+   "fact": "Kohli dedicated the 2025 title to Gayle and de Villiers: \"We were such a good team ... but we could never cross the line.\"",
+   "source": "Khaleej Times",
+   "url": "https://www.khaleejtimes.com/sports/kohli-dedicates-ipl-title-to-former-rcb-teammates-de-villiers-gayle?amp=1",
+   "date": "2025-06"
+  },
+  {
+   "fact": "11 people died in a stampede outside the Chinnaswamy during RCB's victory celebration on 4 June 2025.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2025/6/4/several-feared-dead-in-stampede-outside-cricket-stadium-in-india",
+   "date": "2025-06"
+  },
+  {
+   "fact": "RCB retained the title on 31 May 2026, beating Gujarat Titans by 5 wickets in Ahmedabad (161/5 chasing 156). Kohli 75* off 42, Player of the Match; Rajat Patidar captain.",
+   "source": "IPLT20.com",
+   "url": "https://www.iplt20.com/news/4377/tata-ipl-2026-final-rcb-v-gt-match-report",
+   "date": "2026-05"
+  },
+  {
+   "fact": "Bhuvneshwar Kumar took 2/29 for RCB in the 2026 final, ten years after defending 18 in the last over against them.",
+   "source": "cricket.com.au",
+   "url": "https://www.cricket.com.au/news/4512147/royal-challengers-bengaluru-beat-gujarat-titans-ipl-2026-final-virat-kohli-75-runs-josh-hazlewood-tim-david-sooryavanshi-mvp",
+   "date": "2026-05"
+  }
+ ],
+ "numbers": [
+  {
+   "value": "6, 58, 8",
+   "label": "RCB's losing margins in the 2009, 2011 and 2016 finals",
+   "context": "72 runs in total across three finals; two were within one over's hitting.",
+   "url": "https://en.wikipedia.org/wiki/2016_Indian_Premier_League_final"
+  },
+  {
+   "value": "4/16",
+   "label": "Kumble's figures in the 2009 final",
+   "context": "Player of the Match from the losing side of a final.",
+   "url": "https://en.wikipedia.org/wiki/2009_Indian_Premier_League_final"
+  },
+  {
+   "value": "15 needed, 8 scored",
+   "label": "RCB's last over in 2009 vs RP Singh",
+   "context": "Seven runs short; two boundaries would have done it.",
+   "url": "https://en.wikipedia.org/wiki/2009_Indian_Premier_League_final"
+  },
+  {
+   "value": "159",
+   "label": "CSK opening stand (Vijay and Hussey) in the 2011 final",
+   "context": "More than RCB's whole innings of 147.",
+   "url": "https://en.wikipedia.org/wiki/2011_Indian_Premier_League_final"
+  },
+  {
+   "value": "0 off 3",
+   "label": "Gayle in the 2011 final, c Dhoni b Ashwin",
+   "context": "The tournament's Man of the Tournament with 608 runs, gone in the first over.",
+   "url": "https://en.wikipedia.org/wiki/2011_Indian_Premier_League_final"
+  },
+  {
+   "value": "114 in 10.3 overs",
+   "label": "Gayle-Kohli opening stand in the 2016 chase of 209",
+   "context": "RCB needed 95 off 57 with 10 wickets in hand and lost.",
+   "url": "https://www.iplt20.com/news/article/match-report-final-rcb-vs-srh"
+  },
+  {
+   "value": "24",
+   "label": "Runs Ben Cutting took off Watson's 20th over, 2016",
+   "context": "Three times the final margin of 8.",
+   "url": "https://africa.espn.com/cricket/story/_/id/15811740/ben-cutting-sends-one-flying-roof"
+  },
+  {
+   "value": "117 m",
+   "label": "Cutting's six onto the Chinnaswamy roof",
+   "context": "Previous longest of the season was 110 m.",
+   "url": "https://africa.espn.com/cricket/story/_/id/15811740/ben-cutting-sends-one-flying-roof"
+  },
+  {
+   "value": "973",
+   "label": "Kohli's runs in IPL 2016",
+   "context": "Still the most in an IPL season; he fell 27 short of 1,000.",
+   "url": "https://www.sportskeeda.com/cricket/ipl-2016-rcb-season-review"
+  },
+  {
+   "value": "4-24",
+   "label": "RCB collapse after Kohli's dismissal in 2016",
+   "context": "Turned a cruise into a chase of 18 off the last over.",
+   "url": "https://skysports.com/cricket/news/10298833/ipl-2016-sunrisers-hyderabad-win-first-title-after-beating-rcb"
+  },
+  {
+   "value": "18 off 6, 9 scored",
+   "label": "RCB's last over in 2016 vs Bhuvneshwar",
+   "context": "Same bowler took 2/38 and 2/29 for RCB in the 2025 and 2026 finals.",
+   "url": "https://www.mykhel.com/cricket/ipl-2016-final-bangalore-vs-hyderabad-match-report-006336.html"
+  },
+  {
+   "value": "18 years",
+   "label": "Wait for RCB's first title, 2008 to 2025",
+   "context": "Then a second title 362 days later.",
+   "url": "https://africa.espn.com/cricket/series/8048/report/1473511/punjab-kings-vs-royal-challengers-bengaluru-final-ipl"
+  },
+  {
+   "value": "11",
+   "label": "Deaths in the Chinnaswamy stampede, 4 June 2025",
+   "context": "Turned the first title celebration into a tragedy.",
+   "url": "https://www.aljazeera.com/news/2025/6/4/several-feared-dead-in-stampede-outside-cricket-stadium-in-india"
+  }
+ ],
+ "timeline": [
+  {
+   "date": "2008",
+   "event": "RCB finish 7th of 8 with 4 wins; Deccan Chargers finish last."
+  },
+  {
+   "date": "Apr-May 2009",
+   "event": "IPL moves to South Africa. Pietersen captains RCB to 2 wins in 6, then Kumble takes over."
+  },
+  {
+   "date": "24 May 2009",
+   "event": "Final 1: Deccan Chargers 143/6 beat RCB 137/9 by 6 runs in Johannesburg. Kumble 4/16."
+  },
+  {
+   "date": "Apr 2011",
+   "event": "Gayle, unsold at auction, replaces injured Dirk Nannes and hits 102* on debut vs KKR."
+  },
+  {
+   "date": "28 May 2011",
+   "event": "Final 2: CSK 205/5 beat RCB 147/8 by 58 runs at Chepauk. Vijay 95, Gayle 0."
+  },
+  {
+   "date": "May 2016",
+   "event": "RCB win their last four league games to qualify second; Kohli ends on 973 runs."
+  },
+  {
+   "date": "29 May 2016",
+   "event": "Final 3: SRH 208/7 beat RCB 200/7 by 8 runs at the Chinnaswamy. Cutting 39* and 2/35."
+  },
+  {
+   "date": "Feb 2022",
+   "event": "Kohli on RCB Podcast: \"That is one game where I feel like it hurts.\""
+  },
+  {
+   "date": "May 2024",
+   "event": "Watson apologises to RCB fans at a Bengaluru university event."
+  },
+  {
+   "date": "3 Jun 2025",
+   "event": "RCB beat Punjab Kings by 6 runs in Ahmedabad for their first title. Kohli in tears; Gayle and de Villiers on stage."
+  },
+  {
+   "date": "4 Jun 2025",
+   "event": "Stampede outside the Chinnaswamy during the victory event kills 11."
+  },
+  {
+   "date": "31 May 2026",
+   "event": "RCB beat Gujarat Titans by 5 wickets to retain the title. Kohli 75*."
+  }
+ ],
+ "people": [
+  {
+   "name": "Anil Kumble",
+   "role": "RCB captain 2009",
+   "why_matters": "Took over mid-season, took 4/16 in the final and lost; Player of the Match in defeat."
+  },
+  {
+   "name": "Adam Gilchrist",
+   "role": "Deccan Chargers captain 2009",
+   "why_matters": "Out for 0 to Kumble, still lifted the trophy; stumped Kohli and van der Merwe."
+  },
+  {
+   "name": "RP Singh",
+   "role": "Deccan Chargers bowler 2009",
+   "why_matters": "Defended 15 in the last over; Purple Cap with 23 wickets."
+  },
+  {
+   "name": "Robin Uthappa",
+   "role": "RCB batter 2009",
+   "why_matters": "17* off 15 at the end; Kumble still teases him about the six that never came."
+  },
+  {
+   "name": "Chris Gayle",
+   "role": "RCB opener 2011-2017",
+   "why_matters": "Unsold in 2011, Man of the Tournament, then 0 in the final; 76 off 38 in 2016."
+  },
+  {
+   "name": "R Ashwin",
+   "role": "CSK off-spinner 2011",
+   "why_matters": "Opened the bowling, removed Gayle for a duck and Vettori first ball; 3/16."
+  },
+  {
+   "name": "Murali Vijay",
+   "role": "CSK opener 2011",
+   "why_matters": "95 off 52, Player of the Match."
+  },
+  {
+   "name": "Daniel Vettori",
+   "role": "RCB captain 2011",
+   "why_matters": "Out first ball to Ashwin in the final."
+  },
+  {
+   "name": "Virat Kohli",
+   "role": "RCB 2008 to now; captain 2016",
+   "why_matters": "973 runs in 2016, 54 in the final; tears in 2025; 75* to win the 2026 final."
+  },
+  {
+   "name": "Ben Cutting",
+   "role": "SRH all-rounder 2016",
+   "why_matters": "39* off 15 and 2/35; Player of the Match, still gets RCB fan messages."
+  },
+  {
+   "name": "Shane Watson",
+   "role": "RCB all-rounder 2016",
+   "why_matters": "Conceded 0/61 including 24 in the last over; apologised to fans in 2024."
+  },
+  {
+   "name": "Bhuvneshwar Kumar",
+   "role": "SRH 2016, RCB 2025-26",
+   "why_matters": "Closed out RCB in 2016; took wickets for RCB in both title-winning finals."
+  },
+  {
+   "name": "David Warner",
+   "role": "SRH captain 2016",
+   "why_matters": "69 off 38 set up 208."
+  },
+  {
+   "name": "AB de Villiers",
+   "role": "RCB 2011-2021",
+   "why_matters": "18 in 2011 final, 5 in 2016 final; on the stage when RCB finally won in 2025."
+  }
+ ],
+ "audience_talk": {
+  "summary": "On YouTube, the 2016 final dominates. RCB fans talk about it as a personal memory: crying that night, not sleeping, \"still hurts\". The blame lands on one over. Watson is the clown emoji, Cutting is \"saved humanity\", and SRH fans still thank him for the 117 m six. Rival fans used all three finals as \"choker\" material, and RCB fans answered with \"RCB forever\" and \"it is an emotion\". Comment sections on the 2009 and 2011 videos are almost entirely about the winners: Gilchrist, Deccan nostalgia, Symonds tributes, Dhoni and Murali Vijay. RCB's story inside those two finals is barely told, so a creator has open space there. A running fan error is that 2009 and 2016 were both 6-run losses to Hyderabad; the 2016 margin was 8. Since 2025, old highlight videos fill up with \"who is here after RCB won back to back\" comments, and a few fans now frame 2016 as the lesson that produced the titles. A smaller set spotted the Bhuvneshwar twist: the bowler who defended 18 against RCB in 2016 took wickets for RCB in both winning finals. Reddit could not be reached (blocked); X and Instagram were not sampled directly.",
+  "themes": [
+   {
+    "theme": "2016 still hurts, years later",
+    "share": "dominant",
+    "what_they_say": "RCB fans describe the 2016 final as the one loss they cannot forget: crying that night, unable to sleep, and the cruelty of Kohli's 973 runs ending in defeat at home.",
+    "quotes": [
+     {
+      "text": "I still remember that night and cant sleep..😭. that loss was heartbreaking💔💔",
+      "platform": "YouTube",
+      "likes": 182,
+      "url": "https://www.youtube.com/watch?v=O3qIhJFRsYo"
+     },
+     {
+      "text": "I still remember I cried a lot that night for rcb 😢",
+      "platform": "YouTube",
+      "likes": 36,
+      "url": "https://www.youtube.com/watch?v=O3qIhJFRsYo"
+     },
+     {
+      "text": "Imagine scoring 973 runs in a ipl season being a captain with a 50+ score in finals which was fittingly held in bangalore and yet falling short. Such are the margins of this game. Such cruel is this game too 💔",
+      "platform": "YouTube",
+      "likes": 97,
+      "url": "https://www.youtube.com/watch?v=xDUCdSgNGSg"
+     },
+     {
+      "text": "2016 final still hurts 😢",
+      "platform": "YouTube",
+      "likes": 23,
+      "url": "https://www.youtube.com/watch?v=xDUCdSgNGSg"
+     },
+     {
+      "text": "I'm RCB fan..it hurts😭...anyways congrats SRH👏🔥",
+      "platform": "YouTube",
+      "likes": 392,
+      "url": "https://www.youtube.com/watch?v=GYTMTcKB9OY"
+     },
+     {
+      "text": "The day which broke my heart.\nRcb🥺",
+      "platform": "YouTube",
+      "likes": 38,
+      "url": "https://www.youtube.com/watch?v=GYTMTcKB9OY"
+     }
+    ]
+   },
+   {
+    "theme": "Blame Watson, credit Cutting",
+    "share": "dominant",
+    "what_they_say": "The single over gets the blame. Watson is the punchline for RCB fans; SRH fans treat Cutting as a cult hero.",
+    "quotes": [
+     {
+      "text": "Shane Watson In Australia : 🔥🔥🔥\nShane Watson In CSK : 🔥🔥🔥\nShane Watson In RCB : 🤡🤡🤡",
+      "platform": "YouTube",
+      "likes": 30,
+      "url": "https://www.youtube.com/watch?v=_5VhFsAD3xs"
+     },
+     {
+      "text": "Ben cutting saved humanity on that day.",
+      "platform": "YouTube",
+      "likes": 28,
+      "url": "https://www.youtube.com/watch?v=_5VhFsAD3xs"
+     },
+     {
+      "text": "Us din watson 4 over mai 60 run nhi khata to .. sayyed 3 trophy hoti aaj rcb ke pas",
+      "platform": "YouTube",
+      "likes": 2,
+      "url": "https://www.youtube.com/watch?v=ahcZaWcau94"
+     },
+     {
+      "text": "As an SRH fan, I can confidently say that we couldn't have won the IPL 2016 final without Ben. He gave us the Cutting edge that we needed. No SRH supporter will ever his last over blitzkreig whacks against Watson including the 117m six  and the bouncer he bowled to get the dangerously well-set Gayle. SRH always misses you Ben. Cheers.",
+      "platform": "YouTube",
+      "likes": 631,
+      "url": "https://www.youtube.com/watch?v=GYTMTcKB9OY"
+     },
+     {
+      "text": "The ☠️ - Bhuvi, Ben cutting, David Warner",
+      "platform": "YouTube",
+      "likes": 52,
+      "url": "https://www.youtube.com/watch?v=ahcZaWcau94"
+     }
+    ]
+   },
+   {
+    "theme": "The \"choker\" label and rival trolling",
+    "share": "common",
+    "what_they_say": "Rival fans used the three finals as proof RCB choke; RCB fans push back with \"emotion\" and loyalty lines.",
+    "quotes": [
+     {
+      "text": "I can see thousands of RCB fans crying & blaming Virat Kohli 😂😂",
+      "platform": "YouTube",
+      "likes": 259,
+      "url": "https://www.youtube.com/watch?v=O3qIhJFRsYo"
+     },
+     {
+      "text": "Any rcb fans here 🤣🤣🤣🤣🤣",
+      "platform": "YouTube",
+      "likes": 136,
+      "url": "https://www.youtube.com/watch?v=mlOS57nw8nk"
+     },
+     {
+      "text": "Idk but whenever I hear the name \"RCB\", I laugh alot. They are like, comedians of IPL 😂",
+      "platform": "YouTube",
+      "likes": 25,
+      "url": "https://www.youtube.com/watch?v=O3qIhJFRsYo"
+     },
+     {
+      "text": "HYDERABAD ALWAYS DOMINATES OVER BANGALORE NO MATTER WHAT IT IS😂",
+      "platform": "YouTube",
+      "likes": 192,
+      "url": "https://www.youtube.com/watch?v=O3qIhJFRsYo"
+     },
+     {
+      "text": "LOSS OR WIN RCB FOREVER ❤❤❤❤❤❤❤❤❤",
+      "platform": "YouTube",
+      "likes": 6,
+      "url": "https://www.youtube.com/watch?v=mlOS57nw8nk"
+     }
+    ]
+   },
+   {
+    "theme": "Hyderabad keeps beating them in finals",
+    "share": "common",
+    "what_they_say": "Fans spot that two of the three losses came against Hyderabad franchises (Deccan Chargers and SRH), and often misremember both margins as 6.",
+    "quotes": [
+     {
+      "text": "Same thing happend with srh vs rcb 😂",
+      "platform": "YouTube",
+      "likes": 47,
+      "url": "https://www.youtube.com/watch?v=PeosKL1yLOI"
+     },
+     {
+      "text": "Did you know that at 2009 RCB loses by 6 runs and at 2016 RCB loses by 6 runs by Hyderabad 😂🤣😂😂😂😂😂😂😂🤣🤣🤣🤣🤣🤣🤣",
+      "platform": "YouTube",
+      "likes": 31,
+      "url": "https://www.youtube.com/watch?v=PeosKL1yLOI"
+     },
+     {
+      "text": "Miss you Deccan chargers but SRH has done same thing in 2016",
+      "platform": "YouTube",
+      "likes": 9,
+      "url": "https://www.youtube.com/watch?v=VlKRXKiaJlQ"
+     },
+     {
+      "text": "6 runs in 2009 8 in 2016",
+      "platform": "YouTube",
+      "likes": 3,
+      "url": "https://www.youtube.com/watch?v=VlKRXKiaJlQ"
+     }
+    ]
+   },
+   {
+    "theme": "Rewatching after the 2025 and 2026 titles",
+    "share": "common",
+    "what_they_say": "Old final videos now collect \"who is here after RCB won\" comments. The pain has turned into a before-and-after story, and some fans tie the 2016 lessons to the later wins.",
+    "quotes": [
+     {
+      "text": "Who are here after rcb won back to back trophies 🎉🎉🎉🎉🎉🎉🎉🎉🎉👿😈💀💀☠☠☠☠☠☠",
+      "platform": "YouTube",
+      "likes": 2,
+      "url": "https://www.youtube.com/watch?v=O3qIhJFRsYo"
+     },
+     {
+      "text": "Who is here after rcb won for the 2 consecutive years",
+      "platform": "YouTube",
+      "likes": 40,
+      "url": "https://www.youtube.com/watch?v=ahcZaWcau94"
+     },
+     {
+      "text": "What RCB learnt from SRH in 2016 finals is what they executed in 2025 and 2026 finals and won 2 trophies",
+      "platform": "YouTube",
+      "likes": 3,
+      "url": "https://www.youtube.com/watch?v=ahcZaWcau94"
+     },
+     {
+      "text": "Who is here after RCB won IPL 2025 ?😅😅😅",
+      "platform": "YouTube",
+      "likes": 96,
+      "url": "https://www.youtube.com/watch?v=GYTMTcKB9OY"
+     },
+     {
+      "text": "chin up king .. we got 2 trophies 😭❤️❤️",
+      "platform": "YouTube",
+      "likes": 20,
+      "url": "https://www.youtube.com/watch?v=xDUCdSgNGSg"
+     },
+     {
+      "text": "Why is this Video recommended to me after RCB reaching their finals after 9 years 😢",
+      "platform": "YouTube",
+      "likes": 227,
+      "url": "https://www.youtube.com/watch?v=GYTMTcKB9OY"
+     }
+    ]
+   },
+   {
+    "theme": "Bhuvi: villain to hero",
+    "share": "niche",
+    "what_they_say": "A small set of fans noticed the bowler who defended 18 against RCB in 2016 helped RCB win in 2025.",
+    "quotes": [
+     {
+      "text": "Jis bhuvi ne RCB se trophy chhini thi wahi bhuvi RCB ko trophy jitwayegi is bar ❤️",
+      "platform": "YouTube",
+      "likes": 0,
+      "url": "https://www.youtube.com/watch?v=ihF2uz3cn54"
+     },
+     {
+      "text": "2016 puvi SRH now RCB 😅",
+      "platform": "YouTube",
+      "likes": 0,
+      "url": "https://www.youtube.com/watch?v=_5VhFsAD3xs"
+     },
+     {
+      "text": "Srh needed \nBhuvi\nNattu",
+      "platform": "YouTube",
+      "likes": 0,
+      "url": "https://www.youtube.com/watch?v=_5VhFsAD3xs"
+     }
+    ]
+   },
+   {
+    "theme": "2009 and 2011 are remembered through the winners",
+    "share": "niche",
+    "what_they_say": "On 2009 and 2011 highlights, comments are about Gilchrist, Deccan nostalgia, Symonds tributes and Dhoni. RCB's side of those finals is barely discussed, which is whitespace.",
+    "quotes": [
+     {
+      "text": "This achievement was all because of legend Adam Gilchrist.",
+      "platform": "YouTube",
+      "likes": 303,
+      "url": "https://www.youtube.com/watch?v=PeosKL1yLOI"
+     },
+     {
+      "text": "Rip Symonds 😓",
+      "platform": "YouTube",
+      "likes": 19,
+      "url": "https://www.youtube.com/watch?v=PeosKL1yLOI"
+     },
+     {
+      "text": "In 2011 : Ashwin dismissed Gayle by 0 runs \nIn 2020 : boult dismissed stoinis by 0 runs",
+      "platform": "YouTube",
+      "likes": 34,
+      "url": "https://www.youtube.com/watch?v=mlOS57nw8nk"
+     },
+     {
+      "text": "Most underrated player Murali Vijay ❤️",
+      "platform": "YouTube",
+      "likes": 16,
+      "url": "https://www.youtube.com/watch?v=mlOS57nw8nk"
+     },
+     {
+      "text": "Bhai 2011 final ka bhi bana video 😂 us me RCB bhi fina me thi CSK sath 😂😂",
+      "platform": "YouTube",
+      "likes": 0,
+      "url": "https://www.youtube.com/watch?v=ihF2uz3cn54"
+     }
+    ]
+   },
+   {
+    "theme": "Inside-edge on 54: fate or failure",
+    "share": "niche",
+    "what_they_say": "Fans replay Kohli's dismissal as bad luck while others say the bowling, not the batting, lost it.",
+    "quotes": [
+     {
+      "text": "ABD In Semi Final : 🔥🔥🔥\nGayle In Final : 🔥🔥🔥\nVirat Was Playing Good In Final And Was At 54(36) But That Inside Edge 💔🥀...",
+      "platform": "YouTube",
+      "likes": 4,
+      "url": "https://www.youtube.com/watch?v=_5VhFsAD3xs"
+     },
+     {
+      "text": "RCB batting in 2016 💀  RCB bowling in 2016 🤡🥱",
+      "platform": "YouTube",
+      "likes": 13,
+      "url": "https://www.youtube.com/watch?v=ihF2uz3cn54"
+     },
+     {
+      "text": "Kahi nahi thi top team below average bowling thi sirf batting exceptional thi 😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂",
+      "platform": "YouTube",
+      "likes": 2,
+      "url": "https://www.youtube.com/watch?v=ihF2uz3cn54"
+     },
+     {
+      "text": "feel sad for rcb but this is the beauty of cricket the team with the better season losing to the runner up is absolutely cinema but sad for rcb fans......",
+      "platform": "YouTube",
+      "likes": 1,
+      "url": "https://www.youtube.com/watch?v=ahcZaWcau94"
+     }
+    ]
+   }
+  ],
+  "questions_people_ask": [
+   "Why did Kumble get Player of the Match if RCB lost the 2009 final?",
+   "How many runs did Watson give in the last over of the 2016 final?",
+   "Was the 2016 final supposed to be in Bangalore?",
+   "Why did Gayle not play from the start of IPL 2011?",
+   "How did RCB lose after 114/0 in 10.3 overs?",
+   "How many finals has RCB lost?",
+   "Did Kohli get 1,000 runs in IPL 2016?",
+   "Who bowled the last over in the 2009 and 2016 finals?",
+   "Can I watch the old IPL finals full match on Hotstar?",
+   "Was Bhuvneshwar Kumar in RCB when they won?"
+  ],
+  "search_and_trend_notes": "Interest spikes every 24 May (2009) and 29 May (2016) anniversary, and every time RCB reach a final (fans commented \"recommended to me after RCB reached the final after 9 years\" in 2025). The 2025 and 2026 titles created a wave of \"who is here after RCB won\" comments on old final videos. Running jokes: Watson clown edits, \"Ben Cutting saved humanity\", \"Ee Sala Cup Namde\" (turned real in 2025 when Kohli made Gayle and de Villiers chant it on air), and the false \"both 6 runs to Hyderabad\" meme. Cutting himself says he keeps getting tagged in RCB edits."
+ },
+ "perception": {
+  "mainstream_view": "RCB were the stacked team that always choked in finals until Kohli finally won in 2025. 2016 is remembered as the big one; 2009 and 2011 are fuzzy.",
+  "camps": [
+   {
+    "name": "Fate camp",
+    "believes": "2016 was \"written\" for RCB and luck went against them; the titles in 2025-26 prove it was a curse that broke.",
+    "who": "Core RCB fans, Kohli himself (\"I felt like it was written\")"
+   },
+   {
+    "name": "Bowling-was-the-problem camp",
+    "believes": "RCB lost all three finals because their attack leaked: Praveen Kumar's wides in 2009, 205 conceded in 2011, Watson's 61 in 2016.",
+    "who": "Analysts, neutral fans, Kumble (\"143 should have been chased\")"
+   },
+   {
+    "name": "Choker camp",
+    "believes": "RCB fold under pressure; three finals, zero titles in 17 years was the proof.",
+    "who": "Rival fanbases (CSK, MI, SRH)"
+   },
+   {
+    "name": "Redemption camp",
+    "believes": "The losses made the 2025 and 2026 wins mean more; the old pain now reads as backstory.",
+    "who": "Post-2025 RCB fans, creators doing \"from heartbreak to history\" videos"
+   }
+  ],
+  "myths": [
+   {
+    "myth": "RCB lost the 2009 and 2016 finals both by 6 runs to Hyderabad.",
+    "reality": "2009 was 6 runs to Deccan Chargers; 2016 was 8 runs to Sunrisers Hyderabad.",
+    "url": "https://en.wikipedia.org/wiki/2016_Indian_Premier_League_final"
+   },
+   {
+    "myth": "RCB came from last place in 2008 to the 2009 final.",
+    "reality": "RCB were 7th of 8 in 2008. Deccan Chargers were last, and they won the 2009 final.",
+    "url": "https://www.sportskeeda.com/cricket/ipl-2009-the-story-of-deccan-chargers-and-royal-challengers-bangalore-s-comebacks"
+   },
+   {
+    "myth": "Gayle was out first ball in the 2011 final.",
+    "reality": "He made 0 off 3 balls, caught by Dhoni off Ashwin in the first over.",
+    "url": "https://en.wikipedia.org/wiki/2011_Indian_Premier_League_final"
+   },
+   {
+    "myth": "Kohli failed in the 2016 final.",
+    "reality": "He made 54 off 35; the 4-24 collapse came after him, and the bowling conceded 208.",
+    "url": "https://en.wikipedia.org/wiki/2016_Indian_Premier_League_final"
+   },
+   {
+    "myth": "Kumble was captain all of 2009.",
+    "reality": "Pietersen captained the first six games (2 wins) before Kumble took over.",
+    "url": "https://www.sportskeeda.com/cricket/ipl-2009-the-story-of-deccan-chargers-and-royal-challengers-bangalore-s-comebacks"
+   }
+  ],
+  "what_nobody_is_saying": [
+   "Bhuvneshwar Kumar closed out RCB in 2016 and then took wickets for RCB in both title-winning finals (2/38 in 2025, 2/29 in 2026).",
+   "Both 2025 and 2026 finals were won by defending or chasing modest totals with bowling. All three lost finals were lost by the bowling, not the batting.",
+   "The 2016 final was only in Bengaluru because of a drought ruling that moved IPL games out of Maharashtra. Home advantage arrived by accident.",
+   "In 2009 the Player of the Match came from the losing side, and almost nobody tells that final from Kumble's side.",
+   "In 2011 RCB played CSK twice in five days in the playoffs and lost both; the final was at CSK's home ground.",
+   "The 2025 title night ended in 11 deaths at the Chinnaswamy, the same ground as the 2016 heartbreak. The redemption story has a dark coda most reels skip."
+  ]
+ },
+ "lenses": [
+  {
+   "name": "Three overs that cost three trophies",
+   "angle": "Each final came down to one over: RP Singh's 2009 last over, Ashwin's first over in 2011, Watson's last over in 2016.",
+   "hook": "Three IPL finals. Three overs. Zero trophies.",
+   "structure": "1) Hook with three scorecards. 2) 2009: 15 needed, 8 scored. 3) 2011: Gayle 0 off 3. 4) 2016: 24 off Watson. 5) Payoff: 2025 final won by 6 runs.",
+   "emotion": "nostalgia",
+   "why_it_could_work": "Tight, visual, scorecard-driven; easy to cut ball by ball.",
+   "risk": "2011 was a 58-run thrashing, so \"one over\" is a stretch there; frame it as the over that killed belief.",
+   "fit": "data graphic"
+  },
+  {
+   "name": "Player of the Match, and lost",
+   "angle": "Tell 2009 only through Kumble: took over a failing side, won five straight, took 4/16 in the final and still lost.",
+   "hook": "He was Player of the Match in a final he lost.",
+   "structure": "1) The award moment. 2) Pietersen era 2 of 6. 3) Kumble's run of five wins. 4) 4/16 incl. Gilchrist for 0. 5) \"Robs, that six.\" 6) The award, from the losing side.",
+   "emotion": "awe",
+   "why_it_could_work": "Under-told, surprising trivia with a human ending.",
+   "risk": "Low-quality 2009 footage; lean on stills and graphics.",
+   "fit": "b-roll VO"
+  },
+  {
+   "name": "The Hyderabad curse that flipped",
+   "angle": "Two of three lost finals came against Hyderabad teams, and the bowler who closed 2016 later helped RCB win.",
+   "hook": "Hyderabad broke RCB twice. Then RCB signed the guy who did it.",
+   "structure": "1) 2009 Deccan. 2) 2016 SRH. 3) Bhuvi defends 18. 4) Bhuvi in red, 2025 and 2026. 5) Twist ending.",
+   "emotion": "curiosity",
+   "why_it_could_work": "Fresh angle almost no one has covered; satisfying twist.",
+   "risk": "Must correct the 6-runs myth on screen or comments will.",
+   "fit": "b-roll VO"
+  },
+  {
+   "name": "114 for 0, then the after-party",
+   "angle": "Ball-by-ball of the 2016 collapse ending with Kohli's line about the hotel basement set for a party.",
+   "hook": "114 for none. The hotel had already set up the party.",
+   "structure": "1) Score bug 114/0 at 10.3. 2) Gayle out. 3) Kohli inside edge. 4) ABD 5. 5) 18 off 6, 9 scored. 6) Kohli quote about the basement.",
+   "emotion": "nostalgia",
+   "why_it_could_work": "Strong cold-open quote, cinematic tension.",
+   "risk": "Over-covered topic; needs the basement quote to feel new.",
+   "fit": "b-roll VO"
+  },
+  {
+   "name": "Watson's apology",
+   "angle": "Eight years later, Watson stood in Bengaluru and apologised. Use his own words over his over.",
+   "hook": "Eight years later, he said sorry to Bengaluru.",
+   "structure": "1) Apology clip audio. 2) The over, 24 runs. 3) 117 m six. 4) Lost by 8. 5) \"It was his chance.\"",
+   "emotion": "humour",
+   "why_it_could_work": "Human, a little funny, shareable.",
+   "risk": "Can feel like piling on Watson; keep it warm.",
+   "fit": "talking head"
+  },
+  {
+   "name": "Before vs after: how 2025-26 rewrote the losses",
+   "angle": "The three finals now read differently. Pain became backstory.",
+   "hook": "These three nights used to be jokes. Not anymore.",
+   "structure": "1) Troll comments on old finals. 2) Kohli on his knees 2025. 3) Gayle and ABD on stage. 4) 2026 Kohli 75*. 5) Comments now: \"who is here after back to back\".",
+   "emotion": "pride",
+   "why_it_could_work": "Uses real comments as visuals; emotional arc.",
+   "risk": "Overlaps with sibling ideas on trolling and loyalty; keep focus on the three matches.",
+   "fit": "screen recording"
+  },
+  {
+   "name": "What if: three alternate scorecards",
+   "angle": "Build the counterfactual for each final: one boundary in 2009, Gayle surviving the first over in 2011, Watson bowling 6 instead of 24 in 2016.",
+   "hook": "Seven runs. One over. Eighteen years.",
+   "structure": "1) 2009: two boundaries off RP Singh. 2) 2011: Gayle survives Ashwin. 3) 2016: Watson concedes 8 not 24. 4) Ask the audience which was cruellest.",
+   "emotion": "curiosity",
+   "why_it_could_work": "Comment bait, simple maths graphics.",
+   "risk": "Counterfactuals are speculation; label them as what-ifs.",
+   "fit": "data graphic"
+  },
+  {
+   "name": "The Gayle arc",
+   "angle": "Unsold in 2011, Man of the Tournament, 0 in the final; 76 off 38 in 2016 and still lost; finally on stage in 2025.",
+   "hook": "Nobody bought him. He nearly won them the IPL.",
+   "structure": "1) 2011 auction unsold. 2) 102* debut. 3) 0 off 3 vs Ashwin. 4) 2016 76 off 38. 5) 2025 chant with Kohli.",
+   "emotion": "nostalgia",
+   "why_it_could_work": "Gayle is a beloved character; clean three-act shape.",
+   "risk": "Drifts away from the \"three finals\" frame if overextended.",
+   "fit": "b-roll VO"
+  },
+  {
+   "name": "Scorecard autopsy",
+   "angle": "Zoom into the three scorecards like a detective and find the same pattern: the bowling leaked.",
+   "hook": "RCB never lost a final because of their batting.",
+   "structure": "1) Contrarian claim. 2) 2009 143 chaseable. 3) 2011 205 conceded. 4) 2016 208 conceded, Watson 0/61. 5) 2025-26: bowling wins finals.",
+   "emotion": "curiosity",
+   "why_it_could_work": "Contrarian, analytic, sparks debate.",
+   "risk": "2009 was a batting failure too (137/9); state that nuance.",
+   "fit": "green screen"
+  }
+ ],
+ "hooks": [
+  {
+   "line": "Three IPL finals. Three overs. Zero trophies.",
+   "type": "stat"
+  },
+  {
+   "line": "He was Player of the Match in a final he lost.",
+   "type": "story"
+  },
+  {
+   "line": "114 for none, and RCB still lost the final.",
+   "type": "stat"
+  },
+  {
+   "line": "Watson bowled one over. RCB waited nine more years.",
+   "type": "contrarian"
+  },
+  {
+   "line": "Nobody bought Chris Gayle in 2011. He almost won them the IPL.",
+   "type": "story"
+  },
+  {
+   "line": "The hotel basement was set up for the after-party.",
+   "type": "story"
+  },
+  {
+   "line": "Hyderabad broke RCB twice. Then RCB signed the man who did it.",
+   "type": "contrarian"
+  },
+  {
+   "line": "Seven runs short in 2009. Eight in 2016.",
+   "type": "stat"
+  },
+  {
+   "line": "Which of these three nights hurt you most?",
+   "type": "question"
+  },
+  {
+   "line": "Gilchrist got a duck and still won the final.",
+   "type": "story"
+  },
+  {
+   "line": "973 runs. One inside edge.",
+   "type": "stat"
+  },
+  {
+   "line": "117 metres. That six cost RCB a trophy.",
+   "type": "visual"
+  },
+  {
+   "line": "RCB never lost a final because of their batting.",
+   "type": "contrarian"
+  },
+  {
+   "line": "Kumble still tells Uthappa: Robs, that six.",
+   "type": "story"
+  },
+  {
+   "line": "Dhoni gave Ashwin the new ball for one reason: Gayle.",
+   "type": "story"
+  },
+  {
+   "line": "These three scorecards explain 18 years of pain.",
+   "type": "visual"
+  },
+  {
+   "line": "What if Watson had bowled a yorker?",
+   "type": "question"
+  }
+ ],
+ "scripts": [
+  {
+   "lens": "Three overs that cost three trophies",
+   "length_sec": 60,
+   "beats": [
+    {
+     "t": "0-3s",
+     "vo": "Three IPL finals. Three overs. Zero trophies.",
+     "visual": "Three scorecard cards slam in: 137/9, 147/8, 200/7, red LOST stamps",
+     "text_overlay": "RCB in finals: 0 for 3"
+    },
+    {
+     "t": "3-15s",
+     "vo": "2009, Johannesburg. Kumble takes 4 for 16 and bowls Gilchrist for a duck. Deccan make just 143. Last over, RCB need 15. RP Singh gives away 8.",
+     "visual": "2009 highlights: Gilchrist bowled, Kumble celebration, last-over clip; ball tracker 1-1-1-... overlay",
+     "text_overlay": "15 needed. 8 scored. Lost by 6."
+    },
+    {
+     "t": "15-27s",
+     "vo": "2011, Chepauk. Vijay smashes 95. CSK make 205. First over of the chase, Dhoni hands Ashwin the ball. Gayle, the man of the tournament, gone for zero.",
+     "visual": "2011 highlights: Vijay boundaries, Ashwin delivery, Dhoni catch",
+     "text_overlay": "Gayle: 0 (3). Lost by 58."
+    },
+    {
+     "t": "27-45s",
+     "vo": "2016, at home. Last over of SRH's innings, Watson. Ben Cutting hits 24, one six lands on the roof. Then Gayle and Kohli put on 114 in ten overs. Gayle goes, Kohli inside edges on 54, and RCB need 18 off the last over. They get 9.",
+     "visual": "Cutting six, 117 m graphic; split-screen 114/0 vs 200/7; Kohli bowled replay",
+     "text_overlay": "114/0 after 10.3. Lost by 8."
+    },
+    {
+     "t": "45-55s",
+     "vo": "It took until 2025. A final in Ahmedabad, won by 6 runs, the same margin as 2009. Kohli on his knees.",
+     "visual": "2025 winning moment, Kohli kneeling",
+     "text_overlay": "2025: Won by 6"
+    },
+    {
+     "t": "55-60s",
+     "vo": "Which of these three nights hurt you most? Comment the year.",
+     "visual": "Three year cards 2009 / 2011 / 2016 pulse",
+     "text_overlay": "2009, 2011 or 2016?"
+    }
+   ]
+  },
+  {
+   "lens": "The Hyderabad curse that flipped",
+   "length_sec": 45,
+   "beats": [
+    {
+     "t": "0-3s",
+     "vo": "Hyderabad broke RCB twice. Then RCB signed the man who did it.",
+     "visual": "Deccan Chargers and SRH logos crack over RCB crest",
+     "text_overlay": "2 finals. 2 Hyderabad teams."
+    },
+    {
+     "t": "3-12s",
+     "vo": "2009: Deccan Chargers, who finished last the year before, beat RCB by 6 runs.",
+     "visual": "2009 trophy lift, Gilchrist",
+     "text_overlay": "Deccan: 8th in 2008. Champions in 2009."
+    },
+    {
+     "t": "12-25s",
+     "vo": "2016: SRH at the Chinnaswamy. RCB need 18 off the last over. The bowler is Bhuvneshwar Kumar. Yorker after yorker. RCB get 9.",
+     "visual": "Bhuvi last over 2016, Sachin Baby last-ball six",
+     "text_overlay": "18 needed. 9 scored."
+    },
+    {
+     "t": "25-38s",
+     "vo": "Nine years later, Bhuvi is wearing red. 2 for 38 in the 2025 final. 2 for 29 in the 2026 final. RCB win both.",
+     "visual": "Bhuvi in RCB kit, 2025 and 2026 final wickets",
+     "text_overlay": "Bhuvi for RCB: 2/38, 2/29. 2 titles."
+    },
+    {
+     "t": "38-45s",
+     "vo": "The man who ended 2016 helped finish the story. Did you notice?",
+     "visual": "Side by side: Bhuvi 2016 orange, 2025 red",
+     "text_overlay": "Villain to champion"
+    }
+   ]
+  }
+ ],
+ "visuals": {
+  "direction": "Broadcast archive look: RCB red and black with gold accents, scorecard cards styled like the 2009/2011/2016 TV score bugs. Fast cuts on wickets, slow-motion on the decisive balls (Gilchrist bowled, Gayle caught by Dhoni, Cutting's roof six, Kohli's inside edge). Condensed bold sans for numbers, typewriter font for year stamps. Grain and VHS tint on 2009 footage, clean HD on 2025-26 for contrast.",
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Anil_Kumble.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Anil_Kumble.jpg",
+    "caption": "Anil Kumble portrait",
+    "credit": "shrivsa from Bangalore, India, CC BY-SA 2.0",
+    "use": "2009 Kumble beat"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Anil_Kumble_-_Boxing_Day.jpg/1280px-Anil_Kumble_-_Boxing_Day.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Anil_Kumble_-_Boxing_Day.jpg",
+    "caption": "Kumble bowling, Boxing Day Test",
+    "credit": "Hugh Macdonald, CC BY 2.0",
+    "use": "Kumble lens cover"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Adam_Gilchrist_of_Australia_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Adam_Gilchrist_of_Australia_(cropped).jpg",
+    "caption": "Adam Gilchrist",
+    "credit": "Luton Anderson, CC BY-SA 2.0",
+    "use": "2009 Gilchrist duck beat"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/The_Wanderers_1.jpg/1280px-The_Wanderers_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Wanderers_1.jpg",
+    "caption": "Wanderers Stadium, Johannesburg",
+    "credit": "Charles from Sandton, South Africa, CC BY-SA 2.0",
+    "use": "2009 venue establishing shot"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Wanderers_Stadium_2024.jpg/1280px-Wanderers_Stadium_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Wanderers_Stadium_2024.jpg",
+    "caption": "Wanderers Stadium panorama 2024",
+    "credit": "TapticInfo, CC BY 4.0",
+    "use": "2009 venue wide"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Chris_Gayle%2C_2010_%281%29.jpg/1280px-Chris_Gayle%2C_2010_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Chris_Gayle,_2010_(1).jpg",
+    "caption": "Chris Gayle batting, 2010",
+    "credit": "paddynapper, CC BY-SA 2.0",
+    "use": "2011 Gayle beat"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Chris_Gayle_fielding%2C_2010.jpg/1280px-Chris_Gayle_fielding%2C_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Chris_Gayle_fielding,_2010.jpg",
+    "caption": "Chris Gayle fielding, 2010",
+    "credit": "paddynapper, CC BY-SA 2.0",
+    "use": "Gayle arc lens"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/AB_de_Villiers_2.jpg/1280px-AB_de_Villiers_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:AB_de_Villiers_2.jpg",
+    "caption": "AB de Villiers",
+    "credit": "paddynapper, CC BY-SA 2.0",
+    "use": "2016 collapse beat"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Murali_Vijay_1_%28cropped%29.jpg/1280px-Murali_Vijay_1_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Murali_Vijay_1_(cropped).jpg",
+    "caption": "Murali Vijay",
+    "credit": "NAPARAZZI, CC BY-SA 2.0",
+    "use": "2011 Vijay 95 beat"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/R_Ashwin_bowling_at_Trent_Bridge_2018_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:R_Ashwin_bowling_at_Trent_Bridge_2018_(cropped).jpg",
+    "caption": "R Ashwin bowling, 2018",
+    "credit": "Dun.can from Leicestershire, UK, CC BY 2.0",
+    "use": "2011 Ashwin first over"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/MA_Chidambaram_Stadium_In_the_Night_during_a_CSK_Game.jpg/1280px-MA_Chidambaram_Stadium_In_the_Night_during_a_CSK_Game.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:MA_Chidambaram_Stadium_In_the_Night_during_a_CSK_Game.jpg",
+    "caption": "Chepauk at night during a CSK game",
+    "credit": "BCCI/Sportzpics, CC BY-SA 3.0",
+    "use": "2011 venue"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Ma_ChidambaramStadium_panorama.jpg/1280px-Ma_ChidambaramStadium_panorama.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Ma_ChidambaramStadium_panorama.jpg",
+    "caption": "Chepauk panorama",
+    "credit": "Prasad1287, CC BY-SA 3.0",
+    "use": "2011 venue wide"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Chinnaswamy_Stadium_MI_vs_RCB.jpg/1280px-Chinnaswamy_Stadium_MI_vs_RCB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Chinnaswamy_Stadium_MI_vs_RCB.jpg",
+    "caption": "Chinnaswamy during MI vs RCB",
+    "credit": "Ashwin Kumar, CC BY-SA 2.0",
+    "use": "2016 venue night"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Chinnaswamy_Cricket_Stadium.jpg/1280px-Chinnaswamy_Cricket_Stadium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Chinnaswamy_Cricket_Stadium.jpg",
+    "caption": "Chinnaswamy panorama",
+    "credit": "Roving-Aye!, CC BY-SA 2.0",
+    "use": "2016 venue panorama banner"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Chinnaswamy_Stadium_May_2014.jpg/1280px-Chinnaswamy_Stadium_May_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Chinnaswamy_Stadium_May_2014.jpg",
+    "caption": "Chinnaswamy, May 2014",
+    "credit": "Visdaviva, CC BY-SA 3.0",
+    "use": "2016 venue"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Shane_Watson_2016_new2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Shane_Watson_2016_new2.jpg",
+    "caption": "Shane Watson, 2016",
+    "credit": "Wikedit109, CC BY-SA 4.0",
+    "use": "Watson apology lens"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Bhuvneshwar_Kumar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Bhuvneshwar_Kumar.jpg",
+    "caption": "Bhuvneshwar Kumar",
+    "credit": "Dee03, CC BY-SA 3.0",
+    "use": "Hyderabad curse lens"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/David_Warner%2C_2016-04-02.jpg/1280px-David_Warner%2C_2016-04-02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:David_Warner,_2016-04-02.jpg",
+    "caption": "David Warner, April 2016",
+    "credit": "Albin Olsson, CC BY-SA 4.0",
+    "use": "2016 Warner 69"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Virat_Kohli_June_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Virat_Kohli_June_2016.jpg",
+    "caption": "Virat Kohli, June 2016",
+    "credit": "Bollywood Hungama, CC BY 3.0",
+    "use": "973-run season beat"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Narendra_Modi_Stadium_Ahmedabad.jpg/1280px-Narendra_Modi_Stadium_Ahmedabad.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Narendra_Modi_Stadium_Ahmedabad.jpg",
+    "caption": "Narendra Modi Stadium, Ahmedabad",
+    "credit": "Ishi6181, CC0",
+    "use": "2025/2026 final venue"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Narendra_modi_stadium_2023_Final_between_India_and_Australia.jpg/1280px-Narendra_modi_stadium_2023_Final_between_India_and_Australia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Narendra_modi_stadium_2023_Final_between_India_and_Australia.jpg",
+    "caption": "Narendra Modi Stadium during a final",
+    "credit": "Ishi6181, CC0",
+    "use": "2025/2026 venue night"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Motera_Stadium_Ahmedabad_Panorama.jpg/1280px-Motera_Stadium_Ahmedabad_Panorama.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Motera_Stadium_Ahmedabad_Panorama.jpg",
+    "caption": "Motera/Narendra Modi Stadium panorama",
+    "credit": "Hardik jadeja, CC BY 3.0",
+    "use": "2025/2026 venue panorama"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Ashish_Reddy_Sunrisers_Hyderabad_vs_Royal_Challengers_2016.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Ashish_Reddy_Sunrisers_Hyderabad_vs_Royal_Challengers_2016.jpg",
+    "caption": "SRH vs RCB 2016 league match, Watson bowling",
+    "credit": "Msnlalithprem, CC0",
+    "use": "Only free photo of an SRH vs RCB 2016 game (league match, Watson bowling)"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Royal_challengers_bangalore.JPG/1280px-Royal_challengers_bangalore.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Royal_challengers_bangalore.JPG",
+    "caption": "RCB players at practice, Chinnaswamy",
+    "credit": "Schumrossi, Public domain",
+    "use": "RCB squad practising at Chinnaswamy"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Rahul_dravid_Bangalore_Royal_Challengers_%28cropped%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Rahul_dravid_Bangalore_Royal_Challengers_(cropped).jpg",
+    "caption": "Rahul Dravid in RCB kit",
+    "credit": "Chubby Chandru, CC BY 2.0",
+    "use": "2009 Dravid"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/RCB_Away_Colours.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:RCB_Away_Colours.jpg",
+    "caption": "RCB away colours",
+    "credit": "Sudhanvahegde, CC0",
+    "use": "Colour reference"
+   }
+  ],
+  "shot_list": [
+   {
+    "shot": "Gilchrist bowled by Kumble, ball 3 of 2009 final",
+    "how": "archive",
+    "note": "From 2009 highlights PeosKL1yLOI / 4tpHOhvAFSE"
+   },
+   {
+    "shot": "RP Singh last over 2009, Uthappa on strike",
+    "how": "archive",
+    "note": "Use with 15-needed overlay"
+   },
+   {
+    "shot": "Kumble receiving Player of the Match on losing side",
+    "how": "archive",
+    "note": "2009 highlights end segment"
+   },
+   {
+    "shot": "Vijay and Hussey boundaries, 2011",
+    "how": "archive",
+    "note": "mlOS57nw8nk"
+   },
+   {
+    "shot": "Ashwin to Gayle, Dhoni catch, 2011 first over",
+    "how": "archive",
+    "note": "Slow-mo; the key 2011 frame"
+   },
+   {
+    "shot": "Cutting's 117 m six onto the Chinnaswamy roof",
+    "how": "archive",
+    "note": "_5VhFsAD3xs, death overs segment"
+   },
+   {
+    "shot": "Gayle caught at third man off Cutting",
+    "how": "archive",
+    "note": "Score bug 114/1"
+   },
+   {
+    "shot": "Kohli inside edge onto stumps off Sran",
+    "how": "archive",
+    "note": "Freeze frame on bails"
+   },
+   {
+    "shot": "Bhuvneshwar last over 2016, Sachin Baby last-ball six",
+    "how": "archive",
+    "note": "O3qIhJFRsYo at about 2:09"
+   },
+   {
+    "shot": "SRH celebration and Warner with trophy",
+    "how": "archive",
+    "note": "GYTMTcKB9OY"
+   },
+   {
+    "shot": "Kohli on his knees, 2025 Ahmedabad",
+    "how": "archive",
+    "note": "kRWQnuPhVy0 or broadcaster clip"
+   },
+   {
+    "shot": "Kohli, Gayle, de Villiers chanting Ee Sala Cup Namdu",
+    "how": "archive",
+    "note": "2025 presentation"
+   },
+   {
+    "shot": "Kohli finishing 2026 chase with a six",
+    "how": "archive",
+    "note": "iGJEGB5TmJE dressing room plus highlights"
+   },
+   {
+    "shot": "Scorecard cards for each final",
+    "how": "AI generate",
+    "note": "Build in After Effects or Canva from the exact numbers in graphics"
+   },
+   {
+    "shot": "Creator reading old troll comments on phone",
+    "how": "shoot yourself",
+    "note": "Screen record YouTube comments on old final videos"
+   },
+   {
+    "shot": "Watson apology at Presidency University",
+    "how": "archive",
+    "note": "eHUMKLx60b0 full event; gOyTxa03uKE short cut"
+   },
+   {
+    "shot": "Empty Chinnaswamy stands at dusk",
+    "how": "shoot yourself",
+    "note": "Exterior only; avoid Gate 3 stampede site imagery unless covering it respectfully"
+   }
+  ],
+  "graphics": [
+   {
+    "idea": "Three scorecards side by side",
+    "data": "2009: DC 143/6 bt RCB 137/9 by 6 runs (Johannesburg). 2011: CSK 205/5 bt RCB 147/8 by 58 runs (Chennai). 2016: SRH 208/7 bt RCB 200/7 by 8 runs (Bengaluru)."
+   },
+   {
+    "idea": "2009 last over ball tracker",
+    "data": "RCB 129/9 after 19, need 15 off 6 vs RP Singh. Over yields 8. Final 137/9. Ball-by-ball not verified; show total only or label as approximate."
+   },
+   {
+    "idea": "2016 worm chart: RCB vs SRH",
+    "data": "RCB 114/0 at 10.3, 120/1 after 11, 140/2 at 12.5, 149/3 after 14, needed 18 off final over, finished 200/7 vs SRH 208/7."
+   },
+   {
+    "idea": "Bowler card: Kumble 2009",
+    "data": "4-0-16-4. Wickets: Gilchrist 0, Symonds 33, Rohit 24, Venugopal Rao 0. Player of the Match in defeat."
+   },
+   {
+    "idea": "Watson vs Cutting over",
+    "data": "Watson 4-0-61-0; 20th over 24 runs; Cutting 39* off 15 (3x4, 4x6); six of 117 m vs previous 2016 best 110 m."
+   },
+   {
+    "idea": "Kohli 2016 season meter",
+    "data": "973 runs, 16 inns, avg 81.08, SR 152.03, 4x100, 7x50; 27 short of 1,000."
+   },
+   {
+    "idea": "Ashwin opening spell 2011",
+    "data": "4-0-16-3. Gayle c Dhoni 0 (3), Agarwal b 10, Vettori c&b 0. RCB 0/1 then 16/2."
+   },
+   {
+    "idea": "Then vs now",
+    "data": "Finals 2009-2016: 0 from 3. Finals 2025-2026: 2 from 2 (bt PBKS by 6 runs; bt GT by 5 wickets). Bhuvneshwar: 2016 final for SRH 4-0-25-0; 2025 for RCB 2/38; 2026 for RCB 2/29."
+   }
+  ],
+  "image_searches": [
+   {
+    "label": "Kumble 2009 final",
+    "query": "Anil Kumble Player of the Match IPL final 2009 Johannesburg"
+   },
+   {
+    "label": "Gilchrist bowled",
+    "query": "Gilchrist bowled Kumble IPL final 2009"
+   },
+   {
+    "label": "Deccan trophy",
+    "query": "Deccan Chargers lift IPL trophy 2009 Wanderers"
+   },
+   {
+    "label": "Gayle duck 2011",
+    "query": "Chris Gayle out Ashwin IPL final 2011 Chepauk"
+   },
+   {
+    "label": "Vijay 95",
+    "query": "Murali Vijay 95 IPL final 2011"
+   },
+   {
+    "label": "Cutting six",
+    "query": "Ben Cutting six IPL final 2016 Chinnaswamy roof"
+   },
+   {
+    "label": "Kohli bowled 2016 final",
+    "query": "Virat Kohli bowled Barinder Sran IPL 2016 final"
+   },
+   {
+    "label": "Dejected RCB 2016",
+    "query": "RCB players dejected IPL final 2016 Getty"
+   },
+   {
+    "label": "SRH champions",
+    "query": "Sunrisers Hyderabad champions 2016 Warner trophy"
+   },
+   {
+    "label": "Kohli kneeling 2025",
+    "query": "Virat Kohli kneeling tears IPL 2025 final Ahmedabad"
+   },
+   {
+    "label": "Trinity 2025",
+    "query": "Kohli Gayle de Villiers trophy IPL 2025 presentation"
+   },
+   {
+    "label": "Kohli 2026 six",
+    "query": "Virat Kohli 75 not out IPL 2026 final winning six"
+   },
+   {
+    "label": "Bhuvi RCB",
+    "query": "Bhuvneshwar Kumar RCB 2025 final wicket"
+   },
+   {
+    "label": "Watson apology",
+    "query": "Shane Watson Presidency University Bengaluru 2024"
+   }
+  ],
+  "ai_image_prompts": [
+   "Vertical 9:16, three vintage TV scoreboards stacked on a dark red stadium background, years 2009, 2011, 2016 in gold stencil, each stamped LOST in faded red ink, film grain, dramatic stadium floodlights",
+   "Vertical 9:16, a lone cricketer in red and gold kit kneeling on a floodlit pitch, head bowed, confetti falling, cinematic backlight, no faces visible, photoreal",
+   "Vertical 9:16, a cricket ball frozen mid-air above a stadium roof at night, motion trail, 117 m distance label, crowd blurred below, broadcast graphic style",
+   "Vertical 9:16, a red and black hotel basement decorated for a party, balloons and empty chairs, lights still on, nobody there, melancholic mood",
+   "Vertical 9:16, split image: left side orange-themed stadium celebration in 2016, right side red-themed celebration in 2025, same bowler silhouette in both, cinematic contrast",
+   "Vertical 9:16, old CRT television showing a cricket score 137/9 in a dim Indian living room, family silhouettes, 2009 era props"
+  ],
+  "sound": [
+   "Slow piano or string build for the 2016 beat, cut to silence on the Kohli inside edge",
+   "Archival commentary audio for each decisive ball (Gilchrist bowled, Gayle caught, roof six)",
+   "Stadium crowd swell for 2025 payoff, Ee Sala Cup Namde chant",
+   "SFX: scoreboard flip ticks, glass crack on each LOST stamp, heartbeat under last-over beats",
+   "Trending emotional cricket edits audio (sad lo-fi reverb) for the \"which hurt most\" version"
+  ]
+ },
+ "videos": [
+  {
+   "id": "PeosKL1yLOI",
+   "title": "IPL 2009 Final -  Royal Challengers Bangalore vs Deccan Chargers  | Full Match Highlights",
+   "channel": "Mayan Sports",
+   "views": 822047,
+   "duration_s": 417,
+   "kind": "source footage",
+   "why": "Main 2009 highlights; description carries the full scorecard. Comments say it has added commentary, check before use.",
+   "moment": "Gilchrist dismissal early; last over near the end"
+  },
+  {
+   "id": "4tpHOhvAFSE",
+   "title": "2009 IPL Finals | RCB vs Deccan Chargers Finals Match",
+   "channel": "SOURPOWER888",
+   "views": 6123,
+   "duration_s": 1588,
+   "kind": "source footage",
+   "why": "Longer 2009 cut for the last-over ball by ball.",
+   "moment": "Final 5 minutes"
+  },
+  {
+   "id": "XuyCM8eoYRY",
+   "title": "RCB Vs DC 2009 Final Match Full Highlights",
+   "channel": "Abdullah World Vlog",
+   "views": 8546,
+   "duration_s": 796,
+   "kind": "source footage",
+   "why": "Alternate 2009 highlights.",
+   "moment": ""
+  },
+  {
+   "id": "4Q6Yk3nnU4Y",
+   "title": "IPL 2009 Final Highlights-Royal Challengers Bangalore Vs Deccan Chargers #rcb #tataipl #ipl2009final",
+   "channel": "Sports Bharatha",
+   "views": 16503,
+   "duration_s": 234,
+   "kind": "source footage",
+   "why": "Short 2009 recap.",
+   "moment": ""
+  },
+  {
+   "id": "VlKRXKiaJlQ",
+   "title": "RCB vs DC || So close , yet so far 💔 || lost by 6 runs || iplfinal 2009 ||",
+   "channel": "chiranth hegde",
+   "views": 23907,
+   "duration_s": 30,
+   "kind": "short",
+   "why": "Fan edit style for a 30s 2009 short.",
+   "moment": ""
+  },
+  {
+   "id": "mzfPEE1KRx8",
+   "title": "IPL 2009 Untolds Ep2: The Only Man Who Won Player Of The Match  In A Final He Lost",
+   "channel": "StaySportsConnected",
+   "views": 51,
+   "duration_s": 447,
+   "kind": "explainer",
+   "why": "Same Kumble angle; low views means room to do it better.",
+   "moment": ""
+  },
+  {
+   "id": "czc16Dq_YoE",
+   "title": "Anil Kumble का वो ‘अनोखा’ Award, जो IPL में किसी को नहीं मिला",
+   "channel": "News Express",
+   "views": 606,
+   "duration_s": 104,
+   "kind": "news",
+   "why": "Hindi framing of the Kumble award.",
+   "moment": ""
+  },
+  {
+   "id": "aCsZaI3CS8g",
+   "title": "Flashback: When Deccan Charges Beat Royal Challengers Bangalore In IPL-2 I News Nation",
+   "channel": "News Nation",
+   "views": 1390,
+   "duration_s": 191,
+   "kind": "news",
+   "why": "Hindi news flashback.",
+   "moment": ""
+  },
+  {
+   "id": "qQsz710r8qk",
+   "title": "IPL 2009 Final! Kumble 4/16, Deccan Ne RCB Ko 6 Run Se Haraya",
+   "channel": "Pitch Pe Bawaal",
+   "views": 38,
+   "duration_s": 101,
+   "kind": "short",
+   "why": "Hinglish recap tone reference.",
+   "moment": ""
+  },
+  {
+   "id": "mlOS57nw8nk",
+   "title": "IPL 2011 Final - Chennai Super Kings vs  Royal Challengers Bangalore | Full Match Highlights",
+   "channel": "Mayan Sports",
+   "views": 1114747,
+   "duration_s": 388,
+   "kind": "source footage",
+   "why": "Main 2011 footage: Vijay, Ashwin to Gayle. Comments note a bowler misnamed at 2:30 (it is Aravind).",
+   "moment": "Ashwin first over"
+  },
+  {
+   "id": "tkjrl4bH9Sk",
+   "title": "RCB vs CSK 2011 Final Highlights | IPL 2011 Final Highlights | Most Thrilling Match in IPL History",
+   "channel": "Omkar's Cricket Zone",
+   "views": 7952,
+   "duration_s": 724,
+   "kind": "source footage",
+   "why": "Longer 2011 cut.",
+   "moment": ""
+  },
+  {
+   "id": "4Yzg7Ek54zM",
+   "title": "When Murali Vijay's blistering 95 guided CSK to second straight IPL title in 2011 | Color Frames",
+   "channel": "Color Frames",
+   "views": 5799,
+   "duration_s": 219,
+   "kind": "explainer",
+   "why": "Vijay 95 focus.",
+   "moment": ""
+  },
+  {
+   "id": "4pJb670mH5Q",
+   "title": "CSK vs RCB IPL Final 2011 🔥 MS Dhoni's Historic Victory | Murali Vijay 95 |  #ipl #dhoni #thala",
+   "channel": "Er Sahu Sports",
+   "views": 1764,
+   "duration_s": 1284,
+   "kind": "source footage",
+   "why": "Extended 2011 footage.",
+   "moment": ""
+  },
+  {
+   "id": "_5VhFsAD3xs",
+   "title": "SRH VS RCB 2016 FINAL IPL HIGHLIGHTS ",
+   "channel": "moive.3",
+   "views": 243609,
+   "duration_s": 809,
+   "kind": "source footage",
+   "why": "Main 2016 highlights: Cutting over, collapse.",
+   "moment": "Cutting over near end of first innings"
+  },
+  {
+   "id": "O3qIhJFRsYo",
+   "title": "RCB vs SRH - IPL Final 2016 | SRH winning moments!!!!!!!",
+   "channel": "Spirnox",
+   "views": 375078,
+   "duration_s": 246,
+   "kind": "source footage",
+   "why": "Last over and winning moment; top fan comments.",
+   "moment": "2:09 last ball"
+  },
+  {
+   "id": "GYTMTcKB9OY",
+   "title": "SRH IPL 2016 Win Celebration",
+   "channel": "SunrisersIPL",
+   "views": 1625245,
+   "duration_s": 96,
+   "kind": "source footage",
+   "why": "Official SRH celebration; Warner with trophy.",
+   "moment": "0:23-0:28 Warner with cup"
+  },
+  {
+   "id": "ttqVJ2Rsof0",
+   "title": "Ipl 2016 Final | Srh vs Rcb Final | Full match Highlight | #rcb #srh #ipl #cricket",
+   "channel": "Bubble Trouble Studios",
+   "views": 1429,
+   "duration_s": 947,
+   "kind": "source footage",
+   "why": "Alternate 2016 cut.",
+   "moment": ""
+  },
+  {
+   "id": "lI5k1nchzFw",
+   "title": "Vivo IPL 2016 || RCB VS SRH 2016 FINAL HIGHLIGHTS || BEN CUTTING SHOW || LAST OVER THRILLER ||",
+   "channel": "Virat Super Fan ",
+   "views": 271,
+   "duration_s": 794,
+   "kind": "source footage",
+   "why": "Cutting focus.",
+   "moment": ""
+  },
+  {
+   "id": "SZ-ty3uksL4",
+   "title": "Ben Cutting__SRH vsRCB 2016_IPL_Final",
+   "channel": "CRICS",
+   "views": 406,
+   "duration_s": 181,
+   "kind": "source footage",
+   "why": "Isolated Cutting innings.",
+   "moment": ""
+  },
+  {
+   "id": "ihF2uz3cn54",
+   "title": "How Rcb CHOKES in 2016 IPL ?",
+   "channel": "Rameshth Neekhra Cricket",
+   "views": 13893,
+   "duration_s": 516,
+   "kind": "explainer",
+   "why": "Hindi explainer of the collapse.",
+   "moment": ""
+  },
+  {
+   "id": "ahcZaWcau94",
+   "title": "Who was the VILLAIN of RCB in 2016?",
+   "channel": "CricAddict by Aadit",
+   "views": 45294,
+   "duration_s": 825,
+   "kind": "explainer",
+   "why": "Villain framing; comments include post-2026 reads.",
+   "moment": ""
+  },
+  {
+   "id": "CZsElmzjjQU",
+   "title": "RCB vs SRH 2016 Final || How Everything Changed in 40 Minutes ||",
+   "channel": "Vision of Cricket",
+   "views": 277,
+   "duration_s": 241,
+   "kind": "explainer",
+   "why": "Collapse timeline angle.",
+   "moment": ""
+  },
+  {
+   "id": "GeutKiY4Qmo",
+   "title": "RCB 2016 sad status 💔 || on this day RCB vs SRH 😢 || #cricket #ipl",
+   "channel": "CricSreels_18",
+   "views": 2425,
+   "duration_s": 38,
+   "kind": "short",
+   "why": "Sad-status edit style.",
+   "moment": ""
+  },
+  {
+   "id": "cTUqtLNR8qA",
+   "title": "ABD, Gayle and Virat in tears… The heartbreaking night of the IPL 2016 Final",
+   "channel": "Cricket T4J",
+   "views": 141,
+   "duration_s": 175,
+   "kind": "short",
+   "why": "Claims tears; not independently verified, do not cite as fact.",
+   "moment": ""
+  },
+  {
+   "id": "gOyTxa03uKE",
+   "title": "Shane Watson Apologises To RCB Fans 😧 For Final Fumble In IPL 2016:",
+   "channel": "CRIC'Corner ",
+   "views": 136,
+   "duration_s": 76,
+   "kind": "news",
+   "why": "Watson apology cut.",
+   "moment": ""
+  },
+  {
+   "id": "eHUMKLx60b0",
+   "title": "Shane Watson at Presidency University",
+   "channel": "Presidency University",
+   "views": 2445,
+   "duration_s": 5680,
+   "kind": "source footage",
+   "why": "Full event with the apology; find timestamp before clipping.",
+   "moment": ""
+  },
+  {
+   "id": "xDUCdSgNGSg",
+   "title": "RCB Podcast: How the IPL Changed My Life ft. Virat Kohli | Full Episode",
+   "channel": "Royal Challengers Bengaluru",
+   "views": 763559,
+   "duration_s": 2788,
+   "kind": "podcast clip",
+   "why": "Kohli on 2016 and on de Villiers and Gayle.",
+   "moment": "about 18:19 and 28:00 per top comments"
+  },
+  {
+   "id": "VhXXLSrL4HI",
+   "title": "Every IPL Final Ranked 2008 to 2025 | TFV-Cricket",
+   "channel": "TFV-Cricket Long and TFV-Cricket",
+   "views": 500681,
+   "duration_s": 1644,
+   "kind": "style reference",
+   "why": "Ranking format covering all three finals.",
+   "moment": ""
+  },
+  {
+   "id": "GlPYxfCyoF8",
+   "title": "RCB Full Documentary | From Rock Bottom to Back-to-Back Champions 🏆",
+   "channel": "TFV-Cricket Long and TFV-Cricket",
+   "views": 286779,
+   "duration_s": 1311,
+   "kind": "documentary",
+   "why": "Three-act RCB doc to differentiate from.",
+   "moment": ""
+  },
+  {
+   "id": "LmTz9Tic8yU",
+   "title": "Biggest Heartbreaks of IPL (Try Not to Cry) | TFV-Cricket",
+   "channel": "TFV-Cricket Long and TFV-Cricket",
+   "views": 248920,
+   "duration_s": 626,
+   "kind": "style reference",
+   "why": "Heartbreak countdown format.",
+   "moment": ""
+  },
+  {
+   "id": "0qbcnjTfKHE",
+   "title": "RCB Team Journey in IPL | Royal Challengers Bangalore | Virat Kohli | ABD | Gayle | Maxwell | Dravid",
+   "channel": "Harsh Nagar",
+   "views": 1613037,
+   "duration_s": 1942,
+   "kind": "explainer",
+   "why": "Hindi long-form RCB history.",
+   "moment": ""
+  },
+  {
+   "id": "keiwFaQ0PJ8",
+   "title": "2 Trophies in 2 Years! Is This The RCB Era In IPL?",
+   "channel": "Tanay Tiwari",
+   "views": 356584,
+   "duration_s": 614,
+   "kind": "explainer",
+   "why": "Post-2026 framing.",
+   "moment": ""
+  },
+  {
+   "id": "WZPY3xVedQc",
+   "title": "Virat Kohli talks about the IPL 2025 win, Rajat Patidar, Jitesh Sharma and more",
+   "channel": "Royal Challengers Bengaluru",
+   "views": 3193094,
+   "duration_s": 187,
+   "kind": "interview",
+   "why": "Kohli post-2025 reflections.",
+   "moment": ""
+  },
+  {
+   "id": "kRWQnuPhVy0",
+   "title": "Kohli Crying Rcb Winning Moment",
+   "channel": "Ok",
+   "views": 633,
+   "duration_s": 34,
+   "kind": "short",
+   "why": "Kohli tears clip for payoff beat.",
+   "moment": ""
+  },
+  {
+   "id": "VUAJGrXkVDM",
+   "title": "I Cried Seeing Virat Kohli Win IPL❤️‍🩹",
+   "channel": "Being Sarthak Vlogs",
+   "views": 1188783,
+   "duration_s": 1029,
+   "kind": "style reference",
+   "why": "Fan emotion angle.",
+   "moment": ""
+  },
+  {
+   "id": "iGJEGB5TmJE",
+   "title": "RCB vs GT, IPL 2026 Final: Dressing Room Chat ft. Head Coach Andy Flower and Virat Kohli ",
+   "channel": "Royal Challengers Bengaluru",
+   "views": 1785552,
+   "duration_s": 316,
+   "kind": "interview",
+   "why": "Official 2026 dressing room footage.",
+   "moment": ""
+  },
+  {
+   "id": "qyoK8ovghRA",
+   "title": "RCB VS GT FINAL MATCH HIGHLIGHTS IPL 2026 || GT VS RCB FINAL HIGHLIGHTS || IPL FINAL 2026",
+   "channel": "Epic Challengers",
+   "views": 5715,
+   "duration_s": 650,
+   "kind": "source footage",
+   "why": "2026 final highlights; verify it is real footage, not a video game.",
+   "moment": ""
+  },
+  {
+   "id": "BJpPc5UEBGQ",
+   "title": "Unravelling Virat Kohli The Legend | Inside Out | TATA IPL | JioCinema",
+   "channel": "JioCinema Sports",
+   "views": 562586,
+   "duration_s": 795,
+   "kind": "interview",
+   "why": "Possible source of Kohli 2016 heartbreak remarks.",
+   "moment": ""
+  },
+  {
+   "id": "66LAAtlXSIs",
+   "title": "RCB Chapter 1: The Wait | Virat Kohli's Loyalty, Pain & The 2016 Heartbreak | Hindi Documentary",
+   "channel": "The Khojistry",
+   "views": 196,
+   "duration_s": 551,
+   "kind": "documentary",
+   "why": "Hindi doc style.",
+   "moment": ""
+  },
+  {
+   "id": "PrXUvQPmVLk",
+   "title": "RCB vs SRH – REVENGE 😳 2016 Final का हिसाब | IPL Rivalry",
+   "channel": "CRICKET KAHANI",
+   "views": 45,
+   "duration_s": 254,
+   "kind": "short",
+   "why": "Revenge framing reference.",
+   "moment": ""
+  }
+ ],
+ "creator_refs": [
+  {
+   "name": "TFV-Cricket",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=VhXXLSrL4HI",
+   "steal": "Ranked countdown of finals with scorecard cards between clips."
+  },
+  {
+   "name": "CricAddict by Aadit",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=ahcZaWcau94",
+   "steal": "\"Who was the villain\" framing that invites comment fights."
+  },
+  {
+   "name": "Rameshth Neekhra Cricket",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=ihF2uz3cn54",
+   "steal": "Hindi ball-by-ball collapse breakdown with blunt titles."
+  },
+  {
+   "name": "Harsh Nagar",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=0qbcnjTfKHE",
+   "steal": "Long-form Hindi storytelling with archive stills and clear chapters."
+  },
+  {
+   "name": "Mayan Sports",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=mlOS57nw8nk",
+   "steal": "Scorecard in description and tight 6-7 minute highlight cuts."
+  },
+  {
+   "name": "Tanay Tiwari",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=keiwFaQ0PJ8",
+   "steal": "Question-led titles about eras and dynasties."
+  },
+  {
+   "name": "Royal Challengers Bengaluru (RCB Podcast)",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=xDUCdSgNGSg",
+   "steal": "First-person player audio over archive footage."
+  }
+ ],
+ "format_ideas": [
+  {
+   "format": "Three-part series",
+   "how": "One reel per final (2009, 2011, 2016), each 45s, then a fourth reel on 2025-26 as the payoff."
+  },
+  {
+   "format": "Carousel companion",
+   "how": "Slide per final with scorecard, turning point and quote; last slide \"then 2025\"."
+  },
+  {
+   "format": "Poll reel",
+   "how": "End with \"which hurt most: 2009, 2011 or 2016\" and pin a comment with the three options."
+  },
+  {
+   "format": "Anniversary drops",
+   "how": "Post the 2009 reel on 24 May and the 2016 reel on 29 May for algorithm lift."
+  },
+  {
+   "format": "Duet/stitch with Watson apology",
+   "how": "React to Watson's 2024 apology clip with the over's numbers on screen."
+  },
+  {
+   "format": "Part 2: the Bhuvi twist",
+   "how": "Short follow-up only on Bhuvneshwar's 2016 to 2025-26 switch."
+  }
+ ],
+ "captions_and_cta": {
+  "captions": [
+   "6 runs. 58 runs. 8 runs. Three finals RCB lost before they finally won. Which night still hurts?",
+   "Kumble was Player of the Match and still lost. Gayle went for 0. Watson went for 24. The full story of RCB's three lost finals.",
+   "2009, 2011, 2016. Three scorecards, three overs, one long wait that ended in 2025."
+  ],
+  "comment_bait": [
+   "2009, 2011 or 2016: which one hurt you most?",
+   "If Watson had bowled 8 instead of 24, would RCB have won in 2016?",
+   "Did you notice Bhuvneshwar was on both sides of this story?"
+  ],
+  "hashtags": [
+   "#RCB",
+   "#IPL",
+   "#ViratKohli",
+   "#EeSalaCupNamde",
+   "#IPLFinal",
+   "#AnilKumble",
+   "#ChrisGayle",
+   "#BenCutting",
+   "#ShaneWatson",
+   "#Bhuvneshwar",
+   "#IPL2016",
+   "#IPL2009",
+   "#IPL2011",
+   "#CricketHistory",
+   "#RoyalChallengersBengaluru"
+  ]
+ },
+ "risks": [
+  {
+   "risk": "copyright",
+   "mitigation": "IPL and broadcaster footage is owned by BCCI/Star/JioStar. Use short clips with commentary and transformation, favour stills, graphics and your own scorecard builds; expect possible claims."
+  },
+  {
+   "risk": "factual",
+   "mitigation": "Do not say RCB finished last in 2008 (they were 7th) or that 2016 was a 6-run loss (it was 8). Gayle's duck was off 3 balls, not first ball."
+  },
+  {
+   "risk": "factual",
+   "mitigation": "Ball-by-ball for the 2009 and 2016 last overs could not be verified from a primary scorecard; show over totals only or label sequences as approximate."
+  },
+  {
+   "risk": "backlash",
+   "mitigation": "The 2025 celebration ended in the Chinnaswamy stampede that killed 11 on 4 June 2025. If the reel shows 2025 celebrations, do not use crowd scenes from 4 June, and consider a one-line acknowledgement. Never make jokes near it."
+  },
+  {
+   "risk": "backlash",
+   "mitigation": "Mocking Watson or \"choker\" jokes can draw RCB fan anger; keep tone affectionate and use his own apology."
+  },
+  {
+   "risk": "factual",
+   "mitigation": "\"Who was in tears\" for 2009-2016 is unverified; only state verified tears (Kohli 2025). Do not repeat the cTUqtLNR8qA claim as fact."
+  }
+ ],
+ "sources": [
+  {
+   "title": "2009 Indian Premier League final",
+   "url": "https://en.wikipedia.org/wiki/2009_Indian_Premier_League_final",
+   "publisher": "Wikipedia"
+  },
+  {
+   "title": "2011 Indian Premier League final",
+   "url": "https://en.wikipedia.org/wiki/2011_Indian_Premier_League_final",
+   "publisher": "Wikipedia"
+  },
+  {
+   "title": "2016 Indian Premier League final",
+   "url": "https://en.wikipedia.org/wiki/2016_Indian_Premier_League_final",
+   "publisher": "Wikipedia"
+  },
+  {
+   "title": "2009 Royal Challengers Bangalore season",
+   "url": "https://en.wikipedia.org/wiki/2009_Royal_Challengers_Bangalore_season",
+   "publisher": "Wikipedia"
+  },
+  {
+   "title": "2011 Royal Challengers Bangalore season",
+   "url": "https://en.wikipedia.org/wiki/2011_Royal_Challengers_Bangalore_season",
+   "publisher": "Wikipedia"
+  },
+  {
+   "title": "IPL 2009: the story of Deccan Chargers and RCB's comebacks",
+   "url": "https://www.sportskeeda.com/cricket/ipl-2009-the-story-of-deccan-chargers-and-royal-challengers-bangalore-s-comebacks",
+   "publisher": "Sportskeeda"
+  },
+  {
+   "title": "Anil Kumble recalls painful memory from IPL 2009 final",
+   "url": "https://cricadium.com/anil-kumble-recalls-painful-memory-from-ipl-2009-final-reflects-on-missed-opportunity",
+   "publisher": "Cricadium"
+  },
+  {
+   "title": "No pace to Gayle was key - Ashwin",
+   "url": "https://africa.espn.com/cricket/story/_/id/22438802/no-pace-gayle-was-key-ashwin",
+   "publisher": "ESPNcricinfo"
+  },
+  {
+   "title": "IPL 2016: Sunrisers Hyderabad win first title after beating RCB",
+   "url": "https://skysports.com/cricket/news/10298833/ipl-2016-sunrisers-hyderabad-win-first-title-after-beating-rcb",
+   "publisher": "Sky Sports"
+  },
+  {
+   "title": "Match report: Final, RCB vs SRH",
+   "url": "https://www.iplt20.com/news/article/match-report-final-rcb-vs-srh",
+   "publisher": "IPLT20.com"
+  },
+  {
+   "title": "IPL 2016 final match report",
+   "url": "https://www.mykhel.com/cricket/ipl-2016-final-bangalore-vs-hyderabad-match-report-006336.html",
+   "publisher": "MyKhel"
+  },
+  {
+   "title": "IPL Final Blog: Gayle's 76 goes in vain",
+   "url": "https://www.thequint.com/amp/story/sports/ipl-final-blog-hyderabad-win-toss-elect-to-bat-vs-bangalore",
+   "publisher": "The Quint"
+  },
+  {
+   "title": "Ben Cutting sends one flying over the roof",
+   "url": "https://africa.espn.com/cricket/story/_/id/15811740/ben-cutting-sends-one-flying-roof",
+   "publisher": "ESPNcricinfo"
+  },
+  {
+   "title": "Ben Cutting will always have Chinnaswamy 2016",
+   "url": "https://www.espn.in/cricket/story/_/id/45262070/ben-cutting-looks-back-2016-ipl-final",
+   "publisher": "ESPNcricinfo"
+  },
+  {
+   "title": "Countless texts on my Instagram: Ben Cutting",
+   "url": "https://www.crictracker.com/cricket-interviews/countless-texts-on-my-instagram-ben-cutting-on-rcb-fan-messages-for-anti-climax-in-2016-ipl-final-exclusive/?amp=1",
+   "publisher": "CricTracker"
+  },
+  {
+   "title": "That is one game where I feel like it hurts: Virat Kohli",
+   "url": "https://royalchallengers.com/rcb-cricket-news/news/that-is-one-game-where-i-feel-like-it-hurts-virat-kohli-on-the-2016-ipl-final",
+   "publisher": "Royal Challengers Bengaluru"
+  },
+  {
+   "title": "KL still takes screenshots from that game",
+   "url": "https://www.crictracker.com/kl-still-takes-screenshots-from-that-game-virat-kohli-on-why-ipl-2016-final-loss-was-heartbreaking/",
+   "publisher": "CricTracker"
+  },
+  {
+   "title": "I was literally drained: Kohli on biggest heartbreaks",
+   "url": "https://www.sportskeeda.com/cricket/news-i-literally-drained-didn-t-get-room-virat-kohli-opens-biggest-heartbreak-career",
+   "publisher": "Sportskeeda"
+  },
+  {
+   "title": "Shane Watson apologizes to RCB fans",
+   "url": "https://www.crictracker.com/social-tracker-cricket/watch-shane-watson-apologizes-to-rcb-fans-for-costing-them-ipl-2016-final-video-goes-viral/?amp=1",
+   "publisher": "CricTracker"
+  },
+  {
+   "title": "It was Virat Kohli's chance to win: Watson",
+   "url": "https://crictracker.com/it-was-virat-kohlis-chance-to-win-shane-watson-recalls-bowling-disastrous-final-over-in-2016-ipl-final",
+   "publisher": "CricTracker"
+  },
+  {
+   "title": "KL Rahul: Kohli and I discussed the 2016 final many times",
+   "url": "https://sportskeeda.com/cricket/news-virat-kohli-i-discussed-2016-ipl-final-many-times-kl-rahul-opens-rcb-s-heartbreak",
+   "publisher": "Sportskeeda"
+  },
+  {
+   "title": "IPL 2016: RCB season review",
+   "url": "https://www.sportskeeda.com/cricket/ipl-2016-rcb-season-review",
+   "publisher": "Sportskeeda"
+  },
+  {
+   "title": "Kohli and RCB are finally IPL champions (PBKS vs RCB final report)",
+   "url": "https://africa.espn.com/cricket/series/8048/report/1473511/punjab-kings-vs-royal-challengers-bengaluru-final-ipl",
+   "publisher": "ESPNcricinfo"
+  },
+  {
+   "title": "Kohli dedicates IPL title to de Villiers, Gayle",
+   "url": "https://www.khaleejtimes.com/sports/kohli-dedicates-ipl-title-to-former-rcb-teammates-de-villiers-gayle?amp=1",
+   "publisher": "Khaleej Times"
+  },
+  {
+   "title": "Virat Kohli breaks down after historic triumph",
+   "url": "https://gulfnews.com/sport/cricket/rcb-vs-pbks-virat-kohli-breaks-down-after-historic-triumph-in-ipl-final-1.500151145",
+   "publisher": "Gulf News"
+  },
+  {
+   "title": "At least 11 dead in stampede outside cricket stadium",
+   "url": "https://www.aljazeera.com/news/2025/6/4/several-feared-dead-in-stampede-outside-cricket-stadium-in-india",
+   "publisher": "Al Jazeera"
+  },
+  {
+   "title": "RCB beat GT in IPL 2026 final",
+   "url": "https://www.cricket.com.au/news/4512147/royal-challengers-bengaluru-beat-gujarat-titans-ipl-2026-final-virat-kohli-75-runs-josh-hazlewood-tim-david-sooryavanshi-mvp",
+   "publisher": "cricket.com.au"
+  },
+  {
+   "title": "TATA IPL 2026 Final: RCB v GT match report",
+   "url": "https://www.iplt20.com/news/4377/tata-ipl-2026-final-rcb-v-gt-match-report",
+   "publisher": "IPLT20.com"
+  },
+  {
+   "title": "Kohli teaches Ee Saala Cup Namdu chant to Gayle, de Villiers",
+   "url": "https://www.crictracker.com/cricket-news/watch-ipl-2025-virat-kohli-teaches-legendary-ee-saala-cup-namdu-chant-to-chris-gayle-ab-de-villers",
+   "publisher": "CricTracker"
+  }
+ ],
+ "gaps": "(1) Exact ball-by-ball of RP Singh's 2009 last over and Watson's and Bhuvneshwar's 2016 overs: ESPNcricinfo commentary pages returned 403, so only over totals are verified (15 needed, 8 scored in 2009; 24 conceded by Watson; 18 needed, 9 scored in 2016). (2) Full 2016 fall-of-wickets after 149/3 not verified. (3) \"Who was in tears\" in 2009, 2011 and 2016 could not be pinned to a reliable source; only Kohli's 2025 tears are verified. (4) Reddit JSON was blocked and no X/Instagram posts were pulled, so audience quotes are YouTube only. (5) Exact source and date of Kohli's \"basement set up for an after-party\" line is not stated in the Sportskeeda piece. (6) Two Commons image URLs (Bhuvneshwar Kumar, RCB away colours) came from img.py but hit 429 on re-check. (7) The 2009 Mayan Sports highlights may carry custom commentary; check before clipping."
+}

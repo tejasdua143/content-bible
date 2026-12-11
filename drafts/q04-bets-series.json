@@ -1,0 +1,144 @@
+{
+  "id": "q04-bets-series",
+  "working_title": "Likh Ke Le Lo, Call #01: Nobody breaks Pant's Rs 27 crore record",
+  "lens": "Likh Ke Le Lo pilot with The Calibrated Fan rule built in: one dated call, the maths behind it, a confidence %, a forfeit, and a results date",
+  "why_this_lens": "The pilot has to sell the series rules and land a real call in one minute. A Vaughan receipt sets up why someone should keep score, and the confidence % gives this show a scoring rule no Hinglish cricket creator uses, so it beats the bible's Stokes pilot on identity and swaps in a call the purse maths can defend.",
+  "length_sec": 56,
+  "word_count": 145,
+  "hooks": [
+    {
+      "type": "story",
+      "vo": "Michael Vaughan said this could be 4-0. India won 2-1.",
+      "visual": "Paper quote card on a navy desk: 'this could be 4-0 for Australia' with 'Michael Vaughan, Dec 2020' in monospace. A red 'AGED LIKE MILK' rubber stamp slams on as he says '2-1'.",
+      "text_overlay": "Vaughan: '4-0'. India: 2-1.",
+      "bridge": "",
+      "why": "Every Indian fan remembers the Gabba series; seeing a famous pundit's miss stamped makes them want to see who gets stamped next."
+    },
+    {
+      "type": "stat",
+      "vo": "One analysis: a paid BBC pundit called about 52% right.",
+      "visual": "A coin spins on the desk; an overlay counter ticks to '52%' and the coin lands.",
+      "text_overlay": "Paid pundit: about 52% right",
+      "bridge": "",
+      "why": "Barely better than a coin flip from a professional; viewers think 'I could beat that', which is the whole series."
+    },
+    {
+      "type": "question",
+      "vo": "Will anyone break Pant's 27 crore record on 16 December?",
+      "visual": "Auction record ladder graphic: Pant Rs 27 cr at the top, Green Rs 25.20 cr, Starc Rs 24.75 cr below; a question mark flashes above Pant.",
+      "text_overlay": "Rs 27 cr record: safe?",
+      "bridge": "Experts get these wrong all the time.",
+      "why": "A clean yes/no with a date five days away; fans already have an opinion before the second beat."
+    },
+    {
+      "type": "contrarian",
+      "vo": "No money. No apps. Only izzat, and a receipt.",
+      "visual": "Creator pushes an empty wallet off the desk and slides a blank paper call card into a clear sleeve labelled 'RECEIPTS'.",
+      "text_overlay": "No money. Only izzat.",
+      "bridge": "",
+      "why": "Cuts against the old tipster and fantasy-app reels and states the series' rule up front, which makes it feel safe to join."
+    },
+    {
+      "type": "visual",
+      "vo": "I open this card on auction night. Win or lose.",
+      "visual": "Close-up: creator thumps a rubber date stamp '16 DEC 2026' onto a paper card marked 'CALL #01', then seals it in the 'RECEIPTS' sleeve.",
+      "text_overlay": "CALL #01. Opens 16 Dec.",
+      "bridge": "",
+      "why": "The stamp thud and the sealed card read on mute and promise a part two."
+    },
+    {
+      "type": "callout",
+      "vo": "If you screenshot pundits' bad calls, screenshot this one.",
+      "visual": "Creator points at the lens; a fake screenshot flash and shutter sound fire over the frame.",
+      "text_overlay": "Screenshot this. Seriously.",
+      "bridge": "",
+      "why": "Speaks to the receipts crowd directly and asks for the exact behaviour the series needs: a saved post."
+    }
+  ],
+  "recommended_hook": 0,
+  "body": [
+    {
+      "t": "3-11s",
+      "vo": "Pundits miss all the time, and nobody keeps score. So I will. One cricket call a week, a date on it, then the receipt: won or lost.",
+      "visual": "Creator to camera at the receipts desk. Paper card with 'WON' (green #1DB954) and 'LOST' (red #E23B3B) stamps laid beside it. Series title card: 'LIKH KE LE LO'.",
+      "text_overlay": "1 call a week. Dated. Receipt."
+    },
+    {
+      "t": "11-19s",
+      "vo": "Call number one. IPL auction, 16 December. Likh ke le lo: nobody breaks Rishabh Pant's 27 crore record.",
+      "visual": "Card 'CALL #01' fills the frame; creator writes 'Rs 27 cr record SURVIVES' in marker. Insert: Commons image 'Rishabh Pant' in a small frame beside the record number.",
+      "text_overlay": "CALL #01: Rs 27 cr record survives"
+    },
+    {
+      "t": "19-31s",
+      "vo": "Ten teams have almost 298 crore for 66 slots. That's about four and a half crore a slot. Even LSG, with 47.45, would have 20 left for six players.",
+      "visual": "Purse bar chart LSG 47.45 down to GT 8.75 (Rs crore). Then LSG bar splits: Rs 27 cr block for one player, Rs 20.45 cr left, '6 slots' label over Ekana Stadium, Lucknow (Commons).",
+      "text_overlay": "Rs 298 cr / 66 slots = Rs 4.5 cr"
+    },
+    {
+      "t": "31-40s",
+      "vo": "Confidence: 75 percent. Not 100. Good forecasters put a number on every call. If I'm 75 percent on four calls, I should miss one.",
+      "visual": "Confidence meter needle swings to 75%. Four small cards appear, three get a green tick, one a red cross.",
+      "text_overlay": "Confidence: 75%"
+    },
+    {
+      "t": "40-47s",
+      "vo": "No money anywhere. If I lose, you pick my forfeit. Rival jersey or a plate of karela. Poll's in my story.",
+      "visual": "Two forfeit option cards: a rival-team jersey (kit colours only, no logo) and a plate of karela. Story poll mock-up with the two options.",
+      "text_overlay": "Lose = forfeit. You vote."
+    },
+    {
+      "t": "47-56s",
+      "vo": "Results on auction night, and the top three comments get pinned. So, record broken or safe?",
+      "visual": "Card slides into the 'RECEIPTS' sleeve; date stamp '16 DEC 2026'. Comment-box mock-up with an arrow.",
+      "text_overlay": "Broken or safe? Comment now."
+    }
+  ],
+  "full_vo": "Michael Vaughan said this could be 4-0. India won 2-1. Pundits miss all the time, and nobody keeps score. So I will. One cricket call a week, a date on it, then the receipt: won or lost. Call number one. IPL auction, 16 December. Likh ke le lo: nobody breaks Rishabh Pant's 27 crore record. Ten teams have almost 298 crore for 66 slots. That's about four and a half crore a slot. Even LSG, with 47.45, would have 20 left for six players. Confidence: 75 percent. Not 100. Good forecasters put a number on every call. If I'm 75 percent on four calls, I should miss one. No money anywhere. If I lose, you pick my forfeit. Rival jersey or a plate of karela. Poll's in my story. Results on auction night, and the top three comments get pinned. So, record broken or safe?",
+  "cta": "Record broken or safe?",
+  "caption": "CALL #01. Likh ke le lo: nobody breaks Pant's Rs 27 crore auction record on 16 Dec. Confidence 75%. No money, only izzat. If I lose, you pick my forfeit (poll in stories). Broken or safe? Comment your call and your costliest-player guess. Top 3 get pinned on auction night.\n\n#IPL2027 #IPLAuction #Cricket #Predictions #AgedLikeMilk #CricketReels #Receipts",
+  "fact_check": [
+    {
+      "claim": "Michael Vaughan said 'this could be 4-0 for Australia' in Dec 2020; India won the series 2-1",
+      "source_url": "https://sportskeeda.com/cricket/news-ind-v-aus-2020-this-4-0-australia-michael-vaughan",
+      "confidence": "solid"
+    },
+    {
+      "claim": "An independent analysis found Mark Lawrenson called about 52% of BBC match results right (worded as 'one analysis', 'about')",
+      "source_url": "https://eightyfivepoints.blogspot.com/2017/07/how-are-lawrenson-and-merson-beating.html",
+      "confidence": "estimate"
+    },
+    {
+      "claim": "IPL 2027 mini-auction on 16 Dec 2026 in Goa",
+      "source_url": "https://www.crictracker.com/cricket-news/ipl-2027-auction-to-be-held-on-december-16-in-goa-7060/",
+      "confidence": "reported"
+    },
+    {
+      "claim": "Pant's Rs 27 crore (LSG, 2025) is the IPL auction record",
+      "source_url": "https://olympics.com/en/news/most-expensive-player-ipl-indian-premier-league-cricket",
+      "confidence": "solid"
+    },
+    {
+      "claim": "Ten teams hold Rs 297.95 crore combined for 66 slots (about Rs 4.5 cr a slot)",
+      "source_url": "https://news24online.com/sports/ipl-2027-auction-team-wise-purse-available-slots-budget-date-venue/954602/",
+      "confidence": "solid"
+    },
+    {
+      "claim": "LSG have the biggest purse, Rs 47.45 cr, for 7 slots",
+      "source_url": "https://news24online.com/sports/ipl-2027-auction-team-wise-purse-available-slots-budget-date-venue/954602/",
+      "confidence": "solid"
+    },
+    {
+      "claim": "Good forecasters state probabilities; of all 75% calls, about 3 in 4 should come true (calibration)",
+      "source_url": "https://aiimpacts.org/?p=1283",
+      "confidence": "solid"
+    }
+  ],
+  "shoot_notes": [
+    "Legal: never say or show 'bet', 'odds', 'bhav', 'lagao', 'sure shot' or 'guaranteed'. On-screen series name is 'LIKH KE LE LO' (or 'CALLS'), not 'Bets'. No app names, logos, links or promo codes, and decline any fantasy or opinion-trading sponsor. Rewards are pins and shoutouts only.",
+    "Post 12-15 Dec. On posting day, check BCCI has confirmed 16 Dec in Goa (Business Standard calls it provisional); if it moves, change the date on the card and in beats 2 and 6. Keep 'provisional' on the card until confirmed.",
+    "Record yourself: the desk, the date stamp thud, writing the call card, sealing it in the 'RECEIPTS' sleeve, the karela plate. Build the purse bar chart and confidence meter as graphics. Keep the physical card: the results episode reuses it.",
+    "Vaughan quote card must show the verbatim line, date and source on screen. Grade the call, not the person. No broadcast footage from the Gabba; use the quote card and Commons stills only.",
+    "Set up the story poll (forfeit) and pin your own comment 'Broken or safe? Reply before 16 Dec, 11 AM' within minutes of posting. Log the top-liked picks in a sheet for the results Reel scoreboard."
+  ]
+}

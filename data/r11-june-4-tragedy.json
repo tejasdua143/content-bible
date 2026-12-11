@@ -1,0 +1,2376 @@
+{
+ "id": "r11-june-4-tragedy",
+ "tab": "RCB",
+ "title": "June 4: when celebration turned to tragedy (handle with care)",
+ "one_liner": "Eleven fans died outside Chinnaswamy on 4 June 2025 after a victory event announced in the morning and staged by evening; by the last court update found (March 2026) no one had been charged, and RCB's second title in 2026 ended with no parade at all.",
+ "premise_check": {
+  "verdict": "holds",
+  "note": "Confirmed: 11 dead on 4 June 2025 near Chinnaswamy during RCB's title celebrations. Injury figures vary by source and date (33, 47, 56, 'over 50', 75); crowd estimates vary from about 50,000 within 1 km (police) to 2.5 lakh (state in court), 2-3 lakh (CM), more than 3 lakh (state status report) and 3-5 lakh (CAT). Blame is contested and partly sub judice: the CAT said RCB was prima facie responsible; the D'Cunha commission blamed RCB, DNA, KSCA and police; the state told the High Court officers acted like 'servants of RCB'; RCB argued the CM invited the public. As of the last report found (28 March 2026), no chargesheet had been filed because the High Court barred it until it decides the quash petitions. I could not find any ruling after April 2026. RCB won again on 31 May 2026 and held no parade. The Crowd Control Bill went to a House committee in September 2025; I found one claim it passed but no confirmation."
+ },
+ "backstory": "On the night of 3 June 2025, Royal Challengers Bengaluru beat Punjab Kings by six runs in Ahmedabad to win their first IPL title after 18 years. Bengaluru partied on the streets until late. About an hour before the final, at 6:30 pm, the event firm DNA Entertainment had sent Cubbon Park police a letter on behalf of a KSCA official flagging a possible celebration. The state later told the High Court this was not a permission request in the prescribed format.\n\nAt 7:01 am on 4 June, RCB posted that a victory parade would run from Vidhana Soudha to Chinnaswamy Stadium. At 8:55 am it posted a video of Virat Kohli saying the team wanted to celebrate with the city that evening. The four posts drew roughly 16 lakh, 4.26 lakh, 7.6 lakh and 17 lakh views. Police had already said no open-bus parade. At 11:56 am traffic police announced there would be no parade, only a felicitation. Crowds kept arriving. At 3:14 pm RCB posted that free passes with limited entry were available online. By then thousands were at the gates.\n\nThe stadium holds about 35,000. Estimates of the crowd outside range from 50,000 within one kilometre to more than 3 lakh. After 3:30 pm crushes broke out at several gates. Indian Express mapped the deaths: four near gate 7 on Link Road, two near gate 6, one near gate 1 and four between gates 17 and 21. People were declared dead on arrival at hospitals between 3:45 pm and 5:15 pm. The government's report says only two ambulances and a fire tender were deployed, and only after local police insisted. The Vidhana Soudha felicitation with the Chief Minister, Deputy CM and Governor went ahead between 4 and 5 pm. The team reached Chinnaswamy around 5:30 pm and a shortened programme took place inside. Police said cancelling it risked a riot.\n\nEleven people died, all aged 14 to 29 per The South First's list, the youngest a 14-year-old girl. Police filed an FIR for culpable homicide not amounting to murder against RCB, DNA and KSCA on 5 June. On 6 June police arrested RCB marketing head Nikhil Sosale at the airport and three DNA staff. The High Court soon granted them interim release, saying there was no material showing personal involvement. KSCA's secretary and treasurer resigned citing moral responsibility while telling the court gate management was not their job. The state suspended Police Commissioner B Dayananda and four others. The Central Administrative Tribunal quashed one officer's suspension on 1 July, saying RCB was prima facie responsible and that police 'are neither God nor magician'. All suspensions were later revoked.\n\nRetired judge John Michael D'Cunha's commission reported on 11 July 2025. It held RCB, DNA, KSCA and police officers responsible and called Chinnaswamy unsuitable and unsafe for mass gatherings. The ICC moved Bengaluru's Women's World Cup games to Navi Mumbai. The state raised compensation to Rs 25 lakh per family; RCB matched Rs 25 lakh on 30 August through 'RCB Cares'; KSCA pledged Rs 5 lakh. A Crowd Control Bill with jail terms for organisers went to a House committee after opposition called it draconian.\n\nThe CID readied a 2,200-page chargesheet by November 2025, but the High Court has barred filing until it decides the quash petitions by RCB, KSCA and DNA. In March 2026 the state cleared Chinnaswamy after safety upgrades, a memorial was unveiled and RCB kept 11 seats empty. When RCB won again on 31 May 2026, there was no parade. Police said: 'We will not allow any public celebrations.'",
+ "key_facts": [
+  {
+   "fact": "RCB beat Punjab Kings by six runs in the IPL 2025 final in Ahmedabad on 3 June 2025, their first title in 18 seasons.",
+   "source": "Wikipedia (citing India Today)",
+   "url": "https://en.wikipedia.org/wiki/2025_Bengaluru_crowd_crush",
+   "date": "2025-06"
+  },
+  {
+   "fact": "At 6:30 pm on 3 June, about an hour before the final, DNA Entertainment sent Cubbon Park police a letter on behalf of a KSCA official flagging a possible celebration. The state said this was not a permission application in the prescribed format.",
+   "source": "The News Minute (state status report)",
+   "url": "https://www.thenewsminute.com/karnataka/bengaluru-stampede-govt-report-blames-rcb-and-kohli-video-for-massive-crowds",
+   "date": "2025-07"
+  },
+  {
+   "fact": "RCB's first post inviting fans went up at 7:01 am on 4 June; a Virat Kohli video inviting the city followed at 8:55 am.",
+   "source": "The News Minute (state status report)",
+   "url": "https://www.thenewsminute.com/karnataka/bengaluru-stampede-govt-report-blames-rcb-and-kohli-video-for-massive-crowds",
+   "date": "2025-07"
+  },
+  {
+   "fact": "Bengaluru Traffic Police announced at 11:56 am on 4 June that there would be no victory parade, only a felicitation at the stadium.",
+   "source": "The Tribune",
+   "url": "https://www.tribuneindia.com/news/india/free-pass-frenzy-small-gates-how-rcbs-victory-celebration-turned-into-deadly-stampede/amp",
+   "date": "2025-06"
+  },
+  {
+   "fact": "At 3:14 pm RCB posted that free passes (limited entry) were available on its shop website, after crowds had already gathered.",
+   "source": "The Tribune / Wikipedia (citing Hindustan Times)",
+   "url": "https://www.tribuneindia.com/news/india/free-pass-frenzy-small-gates-how-rcbs-victory-celebration-turned-into-deadly-stampede/amp",
+   "date": "2025-06"
+  },
+  {
+   "fact": "Chinnaswamy has 21 entry gates but only a few were opened; Gate 7 on Link Road became the deadliest spot.",
+   "source": "Newslaundry",
+   "url": "https://www.newslaundry.com/2025/06/05/miscommunication-poor-plan-social-media-frenzy-piecing-together-the-bengaluru-stampede",
+   "date": "2025-06"
+  },
+  {
+   "fact": "Deaths by location: four near gate 7, two near gate 6, one near gate 1 and four between gates 17 and 21; six died at Bowring & Lady Curzon Hospitals and five at two private hospitals.",
+   "source": "Wikipedia (citing Indian Express, 12 June 2025)",
+   "url": "https://en.wikipedia.org/wiki/2025_Bengaluru_crowd_crush",
+   "date": "2025-06"
+  },
+  {
+   "fact": "Eleven people died; The South First's list gives ages 14 to 29, the youngest a 14-year-old girl from Yelahanka.",
+   "source": "The South First",
+   "url": "https://thesouthfirst.com/karnataka/from-ages-14-to-29-the-eleven-young-lives-cut-short-in-stampede-at-chinnaswamy-stadium/",
+   "date": "2025-06"
+  },
+  {
+   "fact": "The state's status report says only two ambulances and a fire tender were deployed, and only after local police insisted; it found no medical arrangements despite ticket terms promising first aid.",
+   "source": "The News Minute",
+   "url": "https://www.thenewsminute.com/karnataka/bengaluru-stampede-govt-report-blames-rcb-and-kohli-video-for-massive-crowds",
+   "date": "2025-07"
+  },
+  {
+   "fact": "Police chose not to cancel the stadium programme, citing riot risk, and instead shortened it; the report says police prioritised 'overall public safety over immediate event cessation'.",
+   "source": "The News Minute",
+   "url": "https://www.thenewsminute.com/karnataka/bengaluru-stampede-govt-report-blames-rcb-and-kohli-video-for-massive-crowds",
+   "date": "2025-07"
+  },
+  {
+   "fact": "Police arrested RCB marketing head Nikhil Sosale and DNA staff Sunil Mathew, Kiran Kumar and Sumanth on 6 June 2025.",
+   "source": "ThePrint / The South First",
+   "url": "https://theprint.in/india/rcb-marketing-head-3-from-event-firm-that-organised-parade-among-4-held-over-bengaluru-stampede/2649371",
+   "date": "2025-06"
+  },
+  {
+   "fact": "The High Court ordered the four released on interim bail, saying they could not stay in jail without material showing personal involvement, and asked them to surrender passports.",
+   "source": "The Hawk / The South First",
+   "url": "https://www.thehawk.in/news/india/stampede-case-karnataka-hc-orders-release-of-rcb-dna-firm-staffers-asks-them-to-surrender-passports",
+   "date": "2025-06"
+  },
+  {
+   "fact": "Justice SR Krishna Kumar said on 9 June 2025 it was premature to blame RCB's tweet as the primary cause; RCB's counsel argued 'it was the Hon'ble Chief Minister who invited everybody'.",
+   "source": "The News Minute",
+   "url": "https://www.thenewsminute.com/karnataka/premature-to-blame-rcb-tweet-for-stampede-karnataka-high-court",
+   "date": "2025-06"
+  },
+  {
+   "fact": "KSCA secretary A Shankar and treasurer E S Jairam resigned citing moral responsibility; in court KSCA said gate and crowd management were not its responsibility.",
+   "source": "The Tribune",
+   "url": "https://www.tribuneindia.com/news/sports/bengaluru-stampede-ksca-secretary-treasurer-resign-after-emergency-meeting",
+   "date": "2025-06"
+  },
+  {
+   "fact": "The CAT quashed ACP Vikash Kumar Vikash's suspension on 1 July 2025, saying RCB appeared prima facie responsible for a gathering of three to five lakh and that police are 'neither God (Bhagwan) nor Magician'.",
+   "source": "LiveLaw",
+   "url": "https://www.livelaw.in/news-updates/central-administrative-tribunal-quashed-ips-suspension-order-rcb-victory-stampede-case-296152",
+   "date": "2025-07"
+  },
+  {
+   "fact": "The state told the High Court on 17 July 2025 that police officers had acted like 'servants of RCB'.",
+   "source": "Scroll",
+   "url": "https://scroll.in/latest/1084628/bengaluru-stampede-police-officials-acted-like-servants-of-rcb-karnataka-government-tells-hc",
+   "date": "2025-07"
+  },
+  {
+   "fact": "Three IPS officers (B Dayananda, Vikash Kumar Vikash, Shekar Tekkanavar) and two policemen were suspended; all suspensions were later revoked.",
+   "source": "The South First",
+   "url": "https://thesouthfirst.com/karnataka/months-after-11-deaths-ipl-set-for-chinnaswamy-return-accountability-and-safety-questions-remain/",
+   "date": "2026"
+  },
+  {
+   "fact": "The D'Cunha commission submitted its report on 11 July 2025, holding RCB, DNA, KSCA and police officers responsible.",
+   "source": "The News Minute",
+   "url": "https://www.thenewsminute.com/karnataka/bengaluru-stampede-commission-finds-fault-with-police-rcb-organisers",
+   "date": "2025-07"
+  },
+  {
+   "fact": "The commission called Chinnaswamy's 'design and structure' 'unsuitable and unsafe' for large gatherings, citing no queuing areas separated from roads, too few gates and no integrated evacuation plan.",
+   "source": "Khaleej Times (via ESPNcricinfo)",
+   "url": "https://www.khaleejtimes.com/world/asia/india-bengaluru-stampede-m-chinnaswamy-stadium-unsuitable-unsafe-large-scale-events?amp=1",
+   "date": "2025-07"
+  },
+  {
+   "fact": "The ICC moved Bengaluru's five Women's World Cup 2025 matches to DY Patil Stadium, Navi Mumbai, and the opener to Guwahati, after KSCA could not secure police clearance.",
+   "source": "ICC / ESPNcricinfo",
+   "url": "https://www.icc-cricket.com/media-releases/revised-schedule-announced-for-icc-women-s-cricket-world-cup-2025",
+   "date": "2025-08"
+  },
+  {
+   "fact": "The state raised its compensation from Rs 10 lakh to Rs 25 lakh per family.",
+   "source": "All India Radio News",
+   "url": "https://www.newsonair.gov.in/bengaluru-stampede-case-karnataka-govt-hikes-compensation-amount-to-rs-25-lakh",
+   "date": "2025-06"
+  },
+  {
+   "fact": "RCB announced Rs 25 lakh per family through 'RCB Cares' on 30 August 2025, 84 days after the tragedy, up from an initial Rs 10 lakh.",
+   "source": "The News Minute",
+   "url": "https://www.thenewsminute.com/karnataka/rcb-extends-rs-25-lakh-each-to-families-of-11-stampede-victims",
+   "date": "2025-08"
+  },
+  {
+   "fact": "The High Court barred the CID from filing a final report without permission on 8 July 2025; on 3 March 2026 Justice M Nagaprasanna said no chargesheet can be filed until the quash petitions are decided. The matter was posted to 15 April 2026.",
+   "source": "The News Minute",
+   "url": "https://www.thenewsminute.com/karnataka/rcb-remembers-stampede-victims-with-11-empty-seats-at-ipl-but-no-chargesheet-yet",
+   "date": "2026-03"
+  },
+  {
+   "fact": "The CID had readied a chargesheet of over 2,200 pages by November 2025 naming RCB, KSCA and DNA as directly responsible.",
+   "source": "The Hans India",
+   "url": "https://assets.thehansindia.com/karnataka/2200-page-chargesheet-in-chinnaswamy-stampede-case-rcb-ksca-dna-held-responsible-for-11-deaths-1024834",
+   "date": "2025-11"
+  },
+  {
+   "fact": "The Karnataka Crowd Control Bill proposed jail up to three years and a Rs 5 lakh fine for organisers; it was referred to an 11-member House committee after BJP opposition.",
+   "source": "The News Minute / The Hans India",
+   "url": "https://www.thenewsminute.com/karnataka/karnataka-crowd-control-bill-sent-to-house-committee-after-bjp-opposition",
+   "date": "2025-09"
+  },
+  {
+   "fact": "The High Court closed its suo motu PIL on 23 February 2026 after the state pointed to the proposed Crowd Control Bill.",
+   "source": "The News Minute",
+   "url": "https://www.thenewsminute.com/karnataka/rcb-remembers-stampede-victims-with-11-empty-seats-at-ipl-but-no-chargesheet-yet",
+   "date": "2026-03"
+  },
+  {
+   "fact": "The state cleared Chinnaswamy for IPL 2026 on 16 March 2026 after an expert committee led by the Greater Bengaluru Authority chief reviewed safety upgrades.",
+   "source": "The News Minute",
+   "url": "https://www.thenewsminute.com/karnataka/bengalurus-chinnaswamy-stadium-cleared-to-host-rcbs-ipl-2026-matches",
+   "date": "2026-03"
+  },
+  {
+   "fact": "Home Minister G Parameshwara unveiled a memorial to the 11 outside Chinnaswamy on 25 March 2026; RCB keeps 11 seats empty.",
+   "source": "The News Minute",
+   "url": "https://www.thenewsminute.com/karnataka/memorial-for-11-rcb-fans-killed-in-stampede-unveiled-in-bengaluru",
+   "date": "2026-03"
+  },
+  {
+   "fact": "RCB played five 2026 home games at Chinnaswamy and two at Raipur.",
+   "source": "ThePrint",
+   "url": "https://theprint.in/sport/rcb-to-play-five-ipl-2026-home-matches-in-bengaluru-two-in-raipur/2868946",
+   "date": "2026-03"
+  },
+  {
+   "fact": "RCB beat Gujarat Titans by five wickets to win IPL 2026 (reported as Sunday, 31 May 2026). There was no parade; police commissioner Seemanth Kumar Singh said 'We will not allow any public celebrations.'",
+   "source": "Outlook / Deccan Chronicle",
+   "url": "https://www.outlookindia.com/sports/cricket/rcb-ipl-2026-final-no-victory-parade-bengaluru-fans-celebration-crowd-frenzy-stampede",
+   "date": "2026-06"
+  },
+  {
+   "fact": "Virat Kohli's first public statement came on 3 September 2025 with the RCB Cares launch: 'Nothing in life prepares you for a heartbreak like June 4'.",
+   "source": "DT Next / Khaleej Times",
+   "url": "https://www.dtnext.in/news/sports/nothing-in-life-prepares-you-for-a-heartbreak-like-june-4-kohli-on-bengaluru-stampede-845434",
+   "date": "2025-09"
+  },
+  {
+   "fact": "Crowd crush risk rises when density exceeds about five people per square metre; at very high density people are compressed until they cannot breathe.",
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Crowd_collapses_and_crushes",
+   "date": "2025"
+  },
+  {
+   "fact": "G. Keith Still gives 5 people per sq m as the upper limit for standing spaces and 2 per sq m as the typical UK event planning figure.",
+   "source": "G. Keith Still",
+   "url": "https://gkstill.com/Support/crowd-density/CrowdDensity-1.html",
+   "date": "2025"
+  },
+  {
+   "fact": "The Karur rally crush for actor-politician Vijay on 27 September 2025 killed 41.",
+   "source": "The Independent via AOL",
+   "url": "https://www.aol.com/news/death-toll-stampede-indian-actor-100207651.html",
+   "date": "2025-09"
+  },
+  {
+   "fact": "Hillsborough (1989) killed 97; Accra (2001) more than 120; Kanjuruhan, Indonesia (2022) at least 125 to 135 depending on source.",
+   "source": "NPR / Al Jazeera",
+   "url": "https://www.npr.org/2022/10/02/1126457227/indonesia-soccer-riot-stampede-crowd-disasters-history",
+   "date": "2022-10"
+  },
+  {
+   "fact": "Families' words: Ashwini, mother of 14-year-old Divyamshi: 'I did not just lose my daughter but I lost my soul.' Sridhar, brother of Shravan: 'This was a government failure.'",
+   "source": "The South First",
+   "url": "https://thesouthfirst.com/karnataka/months-after-11-deaths-ipl-set-for-chinnaswamy-return-accountability-and-safety-questions-remain/",
+   "date": "2026"
+  },
+  {
+   "fact": "Narayan, father of Divyanshi: 'They did not give first aid properly. She had to be taken in an auto (to the hospital).' Suresh Kumar, father of Manoj: 'Our dreams have died with him.'",
+   "source": "The Quint",
+   "url": "https://www.thequint.com/news/india/rcb-bengaluru-stadium-stampede-vicyims-familes-question-karnataka-govt-security-failure",
+   "date": "2025-06"
+  },
+  {
+   "fact": "RCB's 2026 message to fans: 'The best way to celebrate is with your loved ones.'",
+   "source": "MyKhel",
+   "url": "https://www.mykhel.com/cricket/explained-why-there-is-no-rcb-victory-parade-after-ipl-2026-triumph-436975.html",
+   "date": "2026-06"
+  },
+  {
+   "fact": "One report (The Logical Indian) says the Assembly passed the Crowd Control Bill; others report it was sent to a House committee. No assent or gazette notification found.",
+   "source": "The Logical Indian / The News Minute",
+   "url": "https://thelogicalindian.com/karnataka-passes-indias-first-crowd-control-bill-months-after-bengaluru-stampede-that-killed-11/",
+   "date": "2025"
+  }
+ ],
+ "numbers": [
+  {
+   "value": "11",
+   "label": "people killed",
+   "context": "All aged 14 to 29 per The South First list",
+   "url": "https://thesouthfirst.com/karnataka/from-ages-14-to-29-the-eleven-young-lives-cut-short-in-stampede-at-chinnaswamy-stadium/"
+  },
+  {
+   "value": "33 / 47 / 56 / 75",
+   "label": "injured, by source",
+   "context": "CM said 33; The Hindu reported 56 (51 minor, 2 moderate, 3 serious); others 47 or 75. Show '50+' or cite one source on screen",
+   "url": "https://en.wikipedia.org/wiki/2025_Bengaluru_crowd_crush"
+  },
+  {
+   "value": "35,000",
+   "label": "Chinnaswamy capacity",
+   "context": "CM said 35,000 passes were issued to match it",
+   "url": "https://www.newslaundry.com/2025/06/05/miscommunication-poor-plan-social-media-frenzy-piecing-together-the-bengaluru-stampede"
+  },
+  {
+   "value": "50,000 to 5 lakh",
+   "label": "crowd estimates outside",
+   "context": "Police: ~50,000 within 1 km; state in court: ~2.5 lakh; CM: 2-3 lakh; status report: 3 lakh+; CAT: 3-5 lakh. Flag the range, never pick one silently",
+   "url": "https://www.thenewsminute.com/karnataka/bengaluru-stampede-govt-report-blames-rcb-and-kohli-video-for-massive-crowds"
+  },
+  {
+   "value": "7:01 am to 3:14 pm",
+   "label": "first invite post to first 'limited passes' post",
+   "context": "About eight hours in which the invitation spread before the entry condition was stated",
+   "url": "https://www.thenewsminute.com/karnataka/bengaluru-stampede-govt-report-blames-rcb-and-kohli-video-for-massive-crowds"
+  },
+  {
+   "value": "16 lakh + 4.26 lakh + 7.6 lakh + 17 lakh",
+   "label": "views on RCB's four posts",
+   "context": "Roughly 45 lakh views in total per the state status report",
+   "url": "https://www.thenewsminute.com/karnataka/bengaluru-stampede-govt-report-blames-rcb-and-kohli-video-for-massive-crowds"
+  },
+  {
+   "value": "2",
+   "label": "ambulances deployed",
+   "context": "Plus one fire tender, only after police insisted",
+   "url": "https://www.thenewsminute.com/karnataka/bengaluru-stampede-govt-report-blames-rcb-and-kohli-video-for-massive-crowds"
+  },
+  {
+   "value": "~12 hours",
+   "label": "notice police got",
+   "context": "CAT: police could not be expected to make all arrangements 'within a short time of about 12 hours'",
+   "url": "https://www.livelaw.in/news-updates/central-administrative-tribunal-quashed-ips-suspension-order-rcb-victory-stampede-case-296152"
+  },
+  {
+   "value": "Rs 25 lakh + Rs 25 lakh + Rs 5 lakh",
+   "label": "announced per family: state, RCB, KSCA",
+   "context": "RCB's Rs 25 lakh came 84 days later; one family confirmed receipt",
+   "url": "https://www.thenewsminute.com/karnataka/rcb-extends-rs-25-lakh-each-to-families-of-11-stampede-victims"
+  },
+  {
+   "value": "2,200+ pages",
+   "label": "CID chargesheet length",
+   "context": "Ready since Nov 2025; not filed as of March 2026 under a High Court bar",
+   "url": "https://assets.thehansindia.com/karnataka/2200-page-chargesheet-in-chinnaswamy-stampede-case-rcb-ksca-dna-held-responsible-for-11-deaths-1024834"
+  },
+  {
+   "value": "5 per sq m",
+   "label": "crowd density upper limit for standing",
+   "context": "Event planning uses 2 per sq m; risk of crush rises above 5",
+   "url": "https://gkstill.com/Support/crowd-density/CrowdDensity-1.html"
+  },
+  {
+   "value": "5 + 2",
+   "label": "RCB 2026 home games at Chinnaswamy + Raipur",
+   "context": "Stadium cleared 16 March 2026 after the 'unsafe' finding",
+   "url": "https://theprint.in/sport/rcb-to-play-five-ipl-2026-home-matches-in-bengaluru-two-in-raipur/2868946"
+  },
+  {
+   "value": "11",
+   "label": "seats kept empty at Chinnaswamy",
+   "context": "Plus a memorial unveiled 25 March 2026",
+   "url": "https://www.thenewsminute.com/karnataka/rcb-remembers-stampede-victims-with-11-empty-seats-at-ipl-but-no-chargesheet-yet"
+  }
+ ],
+ "timeline": [
+  {
+   "date": "3 Jun 2025, 6:30 pm",
+   "event": "DNA Entertainment letter to Cubbon Park police flags a possible celebration if RCB wins (not a formal permission application, per the state)."
+  },
+  {
+   "date": "3 Jun 2025, night",
+   "event": "RCB beat Punjab Kings by 6 runs in Ahmedabad. Street celebrations across Bengaluru stretch police overnight."
+  },
+  {
+   "date": "4 Jun, 7:01 am",
+   "event": "RCB posts that a parade will run from Vidhana Soudha to Chinnaswamy (about 1.5 km)."
+  },
+  {
+   "date": "4 Jun, 8:55 am",
+   "event": "RCB posts a Virat Kohli video inviting the city to celebrate that evening."
+  },
+  {
+   "date": "4 Jun, morning",
+   "event": "Police Commissioner B Dayananda's position: no open-bus parade; only felicitations at Vidhana Soudha and Chinnaswamy. Police ask for a later date, possibly Sunday."
+  },
+  {
+   "date": "4 Jun, 11:56 am",
+   "event": "Traffic police announce no victory parade; felicitation 3 pm to 8 pm; use the metro."
+  },
+  {
+   "date": "4 Jun, 1:30 pm",
+   "event": "Team lands at HAL airport; crowds line the route to the Taj West End and Vidhana Soudha."
+  },
+  {
+   "date": "4 Jun, by 2 pm",
+   "event": "Crowds outside Chinnaswamy stall traffic on surrounding roads."
+  },
+  {
+   "date": "4 Jun, 3:14 pm",
+   "event": "RCB posts that free passes (limited entry) are available online, and announces a parade at 5 pm."
+  },
+  {
+   "date": "4 Jun, after 3:30 pm",
+   "event": "Crushes at several gates; gates 1, 2 and 21 forced open; people scale walls. Police use lathis in places."
+  },
+  {
+   "date": "4 Jun, 3:45 to 5:15 pm",
+   "event": "Eleven people brought dead to hospitals."
+  },
+  {
+   "date": "4 Jun, 4 to 5 pm",
+   "event": "Felicitation at Vidhana Soudha with CM, Deputy CM and Governor goes ahead without incident."
+  },
+  {
+   "date": "4 Jun, about 5:30 pm",
+   "event": "Team reaches Chinnaswamy; a shortened programme runs inside. Police say cancelling risked rioting."
+  },
+  {
+   "date": "5 Jun 2025",
+   "event": "FIR against RCB, DNA, KSCA; High Court takes suo motu cognisance; five police officers including the commissioner suspended."
+  },
+  {
+   "date": "6 Jun 2025",
+   "event": "Nikhil Sosale arrested at the airport, with three DNA staff; KSCA officials get interim protection; KSCA secretary and treasurer resign."
+  },
+  {
+   "date": "Jun 2025",
+   "event": "State raises compensation to Rs 25 lakh per family. High Court orders interim release of the four arrested."
+  },
+  {
+   "date": "1 Jul 2025",
+   "event": "CAT quashes ACP Vikash Kumar Vikash's suspension, says RCB prima facie responsible."
+  },
+  {
+   "date": "8 Jul 2025",
+   "event": "High Court bars CID from filing a final report without its permission."
+  },
+  {
+   "date": "11 Jul 2025",
+   "event": "D'Cunha commission report submitted; it later calls the stadium unsafe for mass gatherings."
+  },
+  {
+   "date": "17 Jul 2025",
+   "event": "State status report made public after court refuses sealed cover; state tells court police acted like 'servants of RCB'."
+  },
+  {
+   "date": "24 Jul 2025",
+   "event": "Cabinet approves the commission's findings."
+  },
+  {
+   "date": "Aug 2025",
+   "event": "ICC moves Women's World Cup games out of Bengaluru. Crowd Control Bill tabled (21 Aug)."
+  },
+  {
+   "date": "30 Aug 2025",
+   "event": "RCB announces Rs 25 lakh per family via RCB Cares."
+  },
+  {
+   "date": "3 Sep 2025",
+   "event": "Virat Kohli's first public statement on June 4."
+  },
+  {
+   "date": "Sep 2025",
+   "event": "Crowd Control Bill sent to an 11-member House committee."
+  },
+  {
+   "date": "Nov 2025",
+   "event": "CID readies 2,200-page chargesheet."
+  },
+  {
+   "date": "23 Feb 2026",
+   "event": "High Court closes suo motu PIL."
+  },
+  {
+   "date": "3 Mar 2026",
+   "event": "High Court: no chargesheet until quash petitions decided. RCB confirms 5 home games at Chinnaswamy, 2 at Raipur."
+  },
+  {
+   "date": "16 to 28 Mar 2026",
+   "event": "Stadium cleared (16 Mar); memorial unveiled (25 Mar); IPL returns to Chinnaswamy with 11 empty seats (28 Mar)."
+  },
+  {
+   "date": "31 May 2026",
+   "event": "RCB beat Gujarat Titans for a second straight title. No parade; police ban public celebrations."
+  },
+  {
+   "date": "Apr to Dec 2026",
+   "event": "No later ruling on the quash petitions or chargesheet found in searches (see gaps)."
+  }
+ ],
+ "people": [
+  {
+   "name": "The 11 who died",
+   "role": "Divyamshi BS (14), Akshatha Pai (26), Bhumika (19), Sahana (23), Chinmay Shetty (19), Manoj Kumar (20), Shravan KT (17), Shivu/Shivalinga (17), Poornachandra (20), Kamakshi Devi (29), Prajwal (22), as listed by The South First. Spellings and ages differ across outlets.",
+   "why_matters": "Name them only from one reputable list and say so; never attach a name to an image you cannot verify is that person."
+  },
+  {
+   "name": "Ashwini",
+   "role": "Mother of Divyamshi BS",
+   "why_matters": "'I did not just lose my daughter but I lost my soul.' (The South First)"
+  },
+  {
+   "name": "Sridhar",
+   "role": "Brother of Shravan",
+   "why_matters": "Confirmed RCB's payment, said the promised government job never came, and called it a government failure."
+  },
+  {
+   "name": "Narayan",
+   "role": "Father of Divyanshi (as spelled by The Quint)",
+   "why_matters": "Said first aid was poor and his daughter went to hospital in an auto."
+  },
+  {
+   "name": "Nikhil Sosale",
+   "role": "RCB head of marketing and revenue",
+   "why_matters": "Arrested 6 June 2025, released on interim bail; case not decided. Never call him guilty."
+  },
+  {
+   "name": "DNA Entertainment Networks (Sunil Mathew, Kiran Kumar, Sumanth)",
+   "role": "RCB's event firm and staff arrested",
+   "why_matters": "Accused; challenged the D'Cunha commission in court."
+  },
+  {
+   "name": "A Shankar and E S Jairam",
+   "role": "KSCA secretary and treasurer",
+   "why_matters": "Resigned citing moral responsibility; KSCA denies gate-management duty."
+  },
+  {
+   "name": "B Dayananda",
+   "role": "Bengaluru Police Commissioner in June 2025",
+   "why_matters": "Suspended, later reinstated; named by the commission."
+  },
+  {
+   "name": "Vikash Kumar Vikash",
+   "role": "Additional Commissioner of Police",
+   "why_matters": "His CAT win produced the 'neither God nor magician' order."
+  },
+  {
+   "name": "Justice John Michael D'Cunha",
+   "role": "Retired HC judge, one-man commission",
+   "why_matters": "Found RCB, DNA, KSCA and police responsible; called the stadium unsafe."
+  },
+  {
+   "name": "Siddaramaiah",
+   "role": "Chief Minister in June 2025",
+   "why_matters": "'Nobody had expected so much of a crowd to come.' Hosted the Vidhana Soudha felicitation."
+  },
+  {
+   "name": "D K Shivakumar",
+   "role": "Deputy CM in 2025; sworn in as CM around the 2026 final",
+   "why_matters": "Part of the Vidhana Soudha felicitation in 2025; his 2026 swearing-in was one reason given for no parade."
+  },
+  {
+   "name": "Justice M Nagaprasanna",
+   "role": "Karnataka High Court judge hearing quash petitions",
+   "why_matters": "Barred the chargesheet until he decides the petitions."
+  },
+  {
+   "name": "Virat Kohli",
+   "role": "RCB batter",
+   "why_matters": "Appeared in the 8:55 am invite video; first statement came three months later. Not accused of anything; police clarified no FIR against him."
+  },
+  {
+   "name": "Seemanth Kumar Singh",
+   "role": "Bengaluru Police Commissioner in 2026",
+   "why_matters": "Banned public celebrations after the 2026 title."
+  },
+  {
+   "name": "G Keith Still",
+   "role": "Crowd scientist",
+   "why_matters": "Source for density thresholds and the 'crush not stampede' framing."
+  }
+ ],
+ "audience_talk": {
+  "summary": "Comments on the biggest explainers (Deshbhakt 9.8 lakh views, Mohak Mangal 8.8 lakh, Aye Jude 6.7 lakh, NDTV ground report 5.6 lakh) split into three loud camps. The most-liked lines attack fan culture: 'Unemployment at its peak' (3.7K), 'Celebrity worship culture...' (3.5K), 'Dream 11 / Dead 11' (1.3K). A second camp blames the system and asks the sharpest question in the dataset: if police did not permit it, why were the CM and Deputy CM on stage (1.2K likes). A third camp, often people who say they were there, is defensive of police and blames gate-breaking fans. Anger that the programme continued inside is common, and a few attendees push back that phones did not work and they did not know. Grief is quieter and concentrated on family interviews and RCB's 2026 tribute, where comments thank RCB but also ask why seats instead of yearly money for families. Many split blame three ways (RCB, government, crowd). Recurring comparisons: Kumbh, Pushpa 2 premiere, Durga Puja crowds, Mumbai's 2024 T20 World Cup parade. After the 2026 title, top comments begged the government not to allow a parade. A large off-topic block ('Justice for SSC') floods Mohak Mangal's comments, a reminder that comment sections on tragedy videos get hijacked.",
+  "themes": [
+   {
+    "theme": "Grief and 'this should have been the happiest day'",
+    "share": "common",
+    "what_they_say": "Fans who waited 18 years describe the title as permanently tied to the deaths. RCB's 2026 tribute drew grateful, quiet comments.",
+    "quotes": [
+     {
+      "text": "Absolutely devastated for the fans who lost their lives today. Eighteen years of waiting, only to have it end in such a tragic way due to catastrophic crowd mismanagement, it's beyond heartbreaking. This was supposed to be a moment of joy, not a scene of chaos and loss.",
+      "platform": "YouTube",
+      "likes": 317,
+      "url": "https://www.youtube.com/watch?v=nbSoY4cOykU"
+     },
+     {
+      "text": "As an RCB Fan who was there at the stadium, this was tragic & certainly a day to forget. My heart goes out to the families of the loved ones who passed away that day.",
+      "platform": "YouTube",
+      "likes": 135,
+      "url": "https://www.youtube.com/watch?v=LzkZviZ6Gm8"
+     },
+     {
+      "text": "Man his words break my heart😔 really sorry for your loss uncle… this was never supposed to happen, Om shanti sadgati sigali",
+      "platform": "YouTube",
+      "likes": 138,
+      "url": "https://www.youtube.com/watch?v=vO91bx9fYrk"
+     },
+     {
+      "text": "First tribute to the 11 fans 🥺",
+      "platform": "YouTube",
+      "likes": 293,
+      "url": "https://www.youtube.com/watch?v=HXyL4vI81YY"
+     },
+     {
+      "text": "I am a RCB fan since day 1. my happiness ended in just one day.. THHUU hai aisi trophy par aur RCB ke media management par. 😡😡",
+      "platform": "YouTube",
+      "likes": 5,
+      "url": "https://www.youtube.com/watch?v=LzkZviZ6Gm8"
+     }
+    ]
+   },
+   {
+    "theme": "Anger at organisers and government",
+    "share": "dominant",
+    "what_they_say": "The biggest single question: if police had not permitted it, why were the CM and Deputy CM on stage? Many split blame three ways: RCB management, the state, and the crowd.",
+    "quotes": [
+     {
+      "text": "if karnataka govt didn't give permission for the event, why were the cm and dept. cm attending their celebration?",
+      "platform": "YouTube",
+      "likes": 1200,
+      "url": "https://www.youtube.com/watch?v=LzkZviZ6Gm8"
+     },
+     {
+      "text": "Total of 3 Parties to be blamed for this man made disaster\n1. The RCB management who were in a hurry to conduct the victory parade\n2. The KA govt for permitting the event in such a short notice without any planning \n3. The people who went there without any civic sense.",
+      "platform": "YouTube",
+      "likes": 448,
+      "url": "https://www.youtube.com/watch?v=vO91bx9fYrk"
+     },
+     {
+      "text": "Accountibility Is the Rarest Thing in Our Country 😢",
+      "platform": "YouTube",
+      "likes": 198,
+      "url": "https://www.youtube.com/watch?v=LzkZviZ6Gm8"
+     },
+     {
+      "text": "There is 2x 3x crowd every year in Kolkata during Durga Puja. Bring those Bengaluru police personnel for orientation program to Kolkata so that they can learn how to do crowd management. Today there weren't enough police personnel around chinnaswamy. My office opposite to the stadium and I have seen live. There was a scarcity of police men.",
+      "platform": "YouTube",
+      "likes": 170,
+      "url": "https://www.youtube.com/watch?v=nbSoY4cOykU"
+     },
+     {
+      "text": "The Kangress Gov wanted to take credit if RCB victory and ignored common ppl's safety measures",
+      "platform": "YouTube",
+      "likes": 15,
+      "url": "https://www.youtube.com/watch?v=lIgqeibNBcE"
+     },
+     {
+      "text": "Absolute mismanagement and negligence by the govt. BCCI, IPL and RCB must be equally held accountable.  Such a shameful situation…",
+      "platform": "YouTube",
+      "likes": 7,
+      "url": "https://www.youtube.com/watch?v=nbSoY4cOykU"
+     }
+    ]
+   },
+   {
+    "theme": "Why did the celebration go on inside?",
+    "share": "common",
+    "what_they_say": "People are angry that the programme inside the stadium continued while people were dying at the gates. A minority who were inside say phones barely worked and they did not know.",
+    "quotes": [
+     {
+      "text": "exactly💯celebrations shud have stopped immediately after the news broke out",
+      "platform": "YouTube",
+      "likes": 121,
+      "url": "https://www.youtube.com/watch?v=lIgqeibNBcE"
+     },
+     {
+      "text": "This is the worst thing to happen. A celebration turned into a tragedy and the State Government, Franchise continued with the function. Very insensitive towards the people and fans. Very disappointing.",
+      "platform": "YouTube",
+      "likes": 12,
+      "url": "https://www.youtube.com/watch?v=lIgqeibNBcE"
+     },
+     {
+      "text": "We were at the celebration, except for the mainstream media no one had any idea of what was happening, also there was no proper signal to receive calls or internet. Only once we saw the ambulances move in numbers we got to know that something is wrong and this happened when the players were inside the stadium.",
+      "platform": "YouTube",
+      "likes": 3,
+      "url": "https://www.youtube.com/watch?v=lIgqeibNBcE"
+     },
+     {
+      "text": "RCB's trophy is stained with the blood of a stampede.",
+      "platform": "YouTube",
+      "likes": 183,
+      "url": "https://www.youtube.com/watch?v=LzkZviZ6Gm8"
+     }
+    ]
+   },
+   {
+    "theme": "Blame the crowd / civic sense (defensive camp)",
+    "share": "dominant",
+    "what_they_say": "A large share of top comments blame fans: gate-breaking, bringing children, 'unemployment'. Eyewitnesses who were there are split between 'police did their best' and 'there were no police'.",
+    "quotes": [
+     {
+      "text": "I was there,Police done their best but the crowd was that much…..",
+      "platform": "YouTube",
+      "likes": 1000,
+      "url": "https://www.youtube.com/watch?v=WX3jStkXP5o"
+     },
+     {
+      "text": "The entire city lost its civic sense that night , people failed that day",
+      "platform": "YouTube",
+      "likes": 2000,
+      "url": "https://www.youtube.com/watch?v=LzkZviZ6Gm8"
+     },
+     {
+      "text": "I was there in chinnaswamy stadium from mrng 10clock \n\nAccording to me n my vision all incident happened because of fans over excited n broken the stadium gate n made that life death all those r there mistake \n\nPolice security tried very hard to stop them also they informed in mic that they will open gate at 4 clock to all fans to enter but fans didn't stop themselves n broken gates n make this",
+      "platform": "YouTube",
+      "likes": 474,
+      "url": "https://www.youtube.com/watch?v=U_-rcEMnNx8"
+     },
+     {
+      "text": "Our life- Our responsibility, No govt can do this for us",
+      "platform": "YouTube",
+      "likes": 202,
+      "url": "https://www.youtube.com/watch?v=U_-rcEMnNx8"
+     },
+     {
+      "text": "In a city where it takes 2 hrs to travel 2 kms, during peak traffic time people decided to take their children and attend a crowded celebration in the middle of the city. This is evidence of peak unemployment and lack of common sense\n\nAll the players and owners will go back to their homes,,these fans and their families have lost everything",
+      "platform": "YouTube",
+      "likes": 694,
+      "url": "https://www.youtube.com/watch?v=WX3jStkXP5o"
+     },
+     {
+      "text": "Unemployment at its peak",
+      "platform": "YouTube",
+      "likes": 3700,
+      "url": "https://www.youtube.com/watch?v=nbSoY4cOykU"
+     }
+    ]
+   },
+   {
+    "theme": "Celebrity worship and 'no cricketer is worth dying for'",
+    "share": "dominant",
+    "what_they_say": "The most-liked comments across the big explainers attack fan culture itself, often with sarcasm and the Dream 11 / Dead 11 wordplay.",
+    "quotes": [
+     {
+      "text": "Celebrity worship culture is literally one of the worst thing in our country",
+      "platform": "YouTube",
+      "likes": 3500,
+      "url": "https://www.youtube.com/watch?v=LzkZviZ6Gm8"
+     },
+     {
+      "text": "\"Give them bread and circuses and they will never revolt\"",
+      "platform": "YouTube",
+      "likes": 3500,
+      "url": "https://www.youtube.com/watch?v=nbSoY4cOykU"
+     },
+     {
+      "text": "Dream 11 ❌️\nDead 11✅️",
+      "platform": "YouTube",
+      "likes": 1300,
+      "url": "https://www.youtube.com/watch?v=nbSoY4cOykU"
+     },
+     {
+      "text": "Pat cummins went lonely out of airport to home after winning CWC 23.",
+      "platform": "YouTube",
+      "likes": 1400,
+      "url": "https://www.youtube.com/watch?v=WX3jStkXP5o"
+     },
+     {
+      "text": "Why people give much importance to these players and celebrity and taking such risk",
+      "platform": "YouTube",
+      "likes": 643,
+      "url": "https://www.youtube.com/watch?v=vO91bx9fYrk"
+     }
+    ]
+   },
+   {
+    "theme": "Pushback against victim-blaming and player-hate",
+    "share": "niche",
+    "what_they_say": "Some fans defend the players and say decisions sat with management and government; others call the 'blame the parents' comments cruel.",
+    "quotes": [
+     {
+      "text": "As a RCB fan, totally agreeing on the fact that due to management fault, Government officials greed to take credit , precious human life's are gone and these people should be held accountable also RCB s management as well, but people justifying HATE towards player is not at all acceptable,  these decisions are not in there hand to begin with !!",
+      "platform": "YouTube",
+      "likes": 25,
+      "url": "https://www.youtube.com/watch?v=LzkZviZ6Gm8"
+     },
+     {
+      "text": "Cricketers or fans pe mat dalo, sari galti organizers or management ki hai..",
+      "platform": "YouTube",
+      "likes": 3,
+      "url": "https://www.youtube.com/watch?v=nbSoY4cOykU"
+     },
+     {
+      "text": "my father was traffic police who was in the stadium there were only few police for managing but my told he was mentally disturbed seeing small children dying in front of him . He and few of police struggled to just take injured people police were getting injured trying to save people . please guys come out of drunkenness of blinded faith in cricketers.",
+      "platform": "YouTube",
+      "likes": 29,
+      "url": "https://www.youtube.com/watch?v=nbSoY4cOykU"
+     }
+    ]
+   },
+   {
+    "theme": "Never again: 2026 title and memorial reactions",
+    "share": "common",
+    "what_they_say": "After the 2026 win, top comments asked the government not to permit a parade. Memorial comments ask for money for families over symbolic seats.",
+    "quotes": [
+     {
+      "text": "Humble request to Karnataka government don't give permission to celebrate the rcb ipl victory celebration la st year 11 innocent people died",
+      "platform": "YouTube",
+      "likes": 8,
+      "url": "https://www.youtube.com/watch?v=6D-b7dPRd1c"
+     },
+     {
+      "text": "But use  that 11 seats and give that money to their  families every year it's  useful for those families....😊",
+      "platform": "YouTube",
+      "likes": 4,
+      "url": "https://www.youtube.com/watch?v=HXyL4vI81YY"
+     },
+     {
+      "text": "Just a few question aapne seat reserve ki ok un 11 family ke bache ki future and unke family ko financial support vi kr deti rcb management",
+      "platform": "YouTube",
+      "likes": 1,
+      "url": "https://www.youtube.com/watch?v=HXyL4vI81YY"
+     },
+     {
+      "text": "Great initiative - this will be a permanent memory for generations to avoid such unfortunate incidents again",
+      "platform": "YouTube",
+      "likes": 10,
+      "url": "https://www.youtube.com/watch?v=HXyL4vI81YY"
+     },
+     {
+      "text": "Mumbai Indians did the parade in 2019 in mumbai, the 2024 T20WC parade was held at Wankhede mumbai, I was there no such thing happened there you know why, because it wasnt a last minute call, everything was properly managed, people had civic sense. Only the management and the people themselves were to blame for this",
+      "platform": "YouTube",
+      "likes": 96,
+      "url": "https://www.youtube.com/watch?v=LzkZviZ6Gm8"
+     },
+     {
+      "text": "CPR must be made compulsory in schools and colleges. No excuses. Lets pledge tonight.",
+      "platform": "YouTube",
+      "likes": 240,
+      "url": "https://www.youtube.com/watch?v=WX3jStkXP5o"
+     }
+    ]
+   }
+  ],
+  "questions_people_ask": [
+   "If police had not given permission, why were the CM and Deputy CM at the felicitation?",
+   "Why did the celebration inside the stadium continue while people were dying outside?",
+   "Why was the event held the very next day instead of waiting a few days?",
+   "Who actually invited the public: RCB's posts or the government?",
+   "Has anyone been punished or charged?",
+   "Did the families get the compensation they were promised?",
+   "Why didn't the players say anything that day?",
+   "Why did Mumbai's T20 World Cup parade go off safely and this one didn't?",
+   "Why do stampedes keep happening in India (Kumbh, railway station, Karur)?",
+   "Will RCB ever hold a victory parade again?"
+  ],
+  "search_and_trend_notes": "Interest spikes on 4-6 June 2025, again on 11-25 July 2025 (commission report, status report), 30 Aug to 3 Sep 2025 (RCB Cares and Kohli's statement), late March 2026 (stadium reopening, memorial, 11 empty seats) and 31 May to 1 June 2026 (second title, 'will there be a parade' searches). Expect another spike around 4 June 2027 (two-year mark) and on any High Court ruling. The 'Dream 11 / Dead 11' wordplay and 'trophy stained with blood' lines circulate as dark memes; do not amplify them. Hindi search uses 'bhagdad' (भगदड़); Kannada and Telugu creators covered it heavily."
+ },
+ "perception": {
+  "mainstream_view": "Most people believe RCB rushed a celebration for publicity, the government joined in for credit, police were outnumbered, and fans who broke gates share blame. Many assume people were 'trampled in a stampede' caused by panic.",
+  "camps": [
+   {
+    "name": "System failure",
+    "believes": "Government and police failed: no SOP, too few officers outside the gates, two ambulances, and ministers on stage at an 'unpermitted' event.",
+    "who": "Opposition politicians, many Bengaluru residents, family members such as Sridhar"
+   },
+   {
+    "name": "RCB and organisers caused it",
+    "believes": "RCB's posts and Kohli's video pulled in lakhs; the 3:14 pm passes post came too late; DNA had no crowd plan.",
+    "who": "State government in court, the CAT, CID findings, many commenters"
+   },
+   {
+    "name": "The crowd's own fault",
+    "believes": "Civic sense failed; people broke gates, scaled walls and brought children.",
+    "who": "Top-liked YouTube commenters, some eyewitnesses"
+   },
+   {
+    "name": "Fan culture is the disease",
+    "believes": "Celebrity worship and IPL frenzy make such tragedies inevitable.",
+    "who": "Deshbhakt and Mohak Mangal audiences"
+   },
+   {
+    "name": "Players are being unfairly blamed",
+    "believes": "Players did not plan logistics; hate toward Kohli and the team is misplaced.",
+    "who": "Loyal RCB fans"
+   }
+  ],
+  "myths": [
+   {
+    "myth": "People died because the crowd panicked and stampeded.",
+    "reality": "Crowd scientists say crush deaths are usually from compressive asphyxia in dense, constrained crowds, not panic; people often cannot move at all.",
+    "url": "https://en.wikipedia.org/wiki/Crowd_collapses_and_crushes"
+   },
+   {
+    "myth": "Police formally refused permission, so the event was illegal.",
+    "reality": "Contested. The state says no application in the prescribed format was made; RCB says the event was state-sanctioned and the CM invited the public; government sources told Newslaundry 'oral permission' was reportedly given on 3 June. Courts have not ruled.",
+    "url": "https://www.newslaundry.com/2025/06/05/miscommunication-poor-plan-social-media-frenzy-piecing-together-the-bengaluru-stampede"
+   },
+   {
+    "myth": "RCB executives were convicted.",
+    "reality": "Four people were arrested and released on interim bail; as of March 2026 no chargesheet had been filed and quash petitions were pending.",
+    "url": "https://www.thenewsminute.com/karnataka/rcb-remembers-stampede-victims-with-11-empty-seats-at-ipl-but-no-chargesheet-yet"
+   },
+   {
+    "myth": "Chinnaswamy was banned permanently.",
+    "reality": "The commission called it unsafe for mass gatherings and it lost the Women's World Cup, but the state cleared it for IPL 2026 after upgrades.",
+    "url": "https://www.thenewsminute.com/karnataka/bengalurus-chinnaswamy-stadium-cleared-to-host-rcbs-ipl-2026-matches"
+   },
+   {
+    "myth": "The CM said lakhs were expected.",
+    "reality": "He said 'Nobody had expected so much of a crowd to come.'",
+    "url": "https://www.tribuneindia.com/news/india/free-pass-frenzy-small-gates-how-rcbs-victory-celebration-turned-into-deadly-stampede/amp"
+   }
+  ],
+  "what_nobody_is_saying": [
+   "As of March 2026 no one had been charged, because the chargesheet is frozen pending petitions from the accused themselves. Few people know the case is stuck there.",
+   "The Vidhana Soudha event 1.5 km away drew more than 1 lakh people with no deaths: same city, same day. The difference was venue design and gate management.",
+   "The 3:14 pm post fixed nothing because entry rules have to be set before the invitation spreads, not eight hours after.",
+   "The injured (50+) are almost absent from coverage and from compensation stories.",
+   "The Crowd Control Bill that was promised as the fix was sent to committee, while a July 2025 SOP quietly does the work.",
+   "Karur (41 dead, Sept 2025) followed four months later: India had no national crowd-safety standard either time."
+  ]
+ },
+ "lenses": [
+  {
+   "name": "What went wrong in 10 decisions",
+   "angle": "No single villain: ten separate decisions, each defensible alone, stacked into a disaster.",
+   "hook": "Eleven people died because of ten decisions. Here they are.",
+   "structure": "1) 3 Jun letter, no formal application 2) 7:01 am invite 3) Kohli video 4) no-parade notice at 11:56 5) passes at 3:14 6) few gates open 7) 2 ambulances 8) Vidhana Soudha goes ahead 9) inside event continues 10) next-day timing. Close: what each should have been.",
+   "emotion": "sober curiosity",
+   "why_it_could_work": "Teaches, avoids naming a single culprit, matches court-safe framing.",
+   "risk": "Each decision must be attributed to a source; avoid implying criminal guilt.",
+   "fit": "data graphic"
+  },
+  {
+   "name": "Crowd science explainer",
+   "angle": "It wasn't a stampede. It was physics: density, pressure, narrow gates.",
+   "hook": "They weren't trampled. Most crush victims can't breathe.",
+   "structure": "Myth of panic -> density thresholds (2, 5, 7 per sq m) -> what happens at a gate -> Chinnaswamy's layout -> how to stay safe.",
+   "emotion": "awe",
+   "why_it_could_work": "Evergreen and useful; shareable as safety advice.",
+   "risk": "Avoid animating bodies being crushed; use dots.",
+   "fit": "b-roll VO"
+  },
+  {
+   "name": "What changed since",
+   "angle": "Accountability scorecard (recheck court status before posting): who was arrested, suspended, reinstated, paid, and what's still pending.",
+   "hook": "Ten months on, the chargesheet was still frozen. Here's why.",
+   "structure": "Arrests -> released; suspensions -> revoked; commission -> cabinet; chargesheet -> frozen; law -> committee; money -> paid; stadium -> reopened; 2026 -> no parade.",
+   "emotion": "outrage (controlled)",
+   "why_it_could_work": "Factual scorecards perform; the 'nobody charged' fact surprises.",
+   "risk": "Must say 'as of the last court report found' and that the case is pending.",
+   "fit": "data graphic"
+  },
+  {
+   "name": "Remembering the 11",
+   "angle": "Who they were, in their families' words, without photos.",
+   "hook": "Divyamshi was 14. She went to see her team.",
+   "structure": "Names and ages on black -> 3 family quotes -> 11 empty seats -> quiet close.",
+   "emotion": "grief",
+   "why_it_could_work": "Respectful and humanising; the counterweight to blame content.",
+   "risk": "High risk of exploitation; needs family-safe sourcing and no monetised hooks.",
+   "fit": "b-roll VO"
+  },
+  {
+   "name": "Two venues, one day",
+   "angle": "Vidhana Soudha held 1 lakh+ safely; Chinnaswamy, 1.5 km away, didn't. Why?",
+   "hook": "Same city. Same day. Same team. One venue had no deaths.",
+   "structure": "Vidhana Soudha open plaza -> Chinnaswamy gates on public roads -> commission's list of missing features -> lesson.",
+   "emotion": "curiosity",
+   "why_it_could_work": "Unexpected contrast; design not blame.",
+   "risk": "Do not imply Vidhana Soudha planning was perfect; it had its own chaos reports.",
+   "fit": "screen recording"
+  },
+  {
+   "name": "The eight-hour gap",
+   "angle": "From 7:01 am invite to 3:14 pm entry rules: how social media moved faster than planning.",
+   "hook": "At 7:01 am, RCB posted an invitation. Entry rules came eight hours later.",
+   "structure": "Post timeline with view counts -> crowd arrival -> police notice ignored -> lesson for brands.",
+   "emotion": "curiosity",
+   "why_it_could_work": "Fresh angle for a social-media literate audience.",
+   "risk": "Status-report figures are the state's version; RCB disputes blame. Say so on screen.",
+   "fit": "screen recording"
+  },
+  {
+   "name": "Why 2026 had no parade",
+   "angle": "A champion city chose not to celebrate in public: what the second title tells us.",
+   "hook": "RCB won again. This time, nobody took to the streets.",
+   "structure": "31 May 2026 win -> police ban -> RCB 'celebrate with loved ones' -> 11 empty seats -> what's still unresolved.",
+   "emotion": "pride with restraint",
+   "why_it_could_work": "Cricket audience hook with a safety lesson.",
+   "risk": "Avoid celebratory music and trophy glamour.",
+   "fit": "talking head"
+  },
+  {
+   "name": "Why does India keep losing people to crowds?",
+   "angle": "Kumbh, New Delhi station, Bengaluru, Puri, Karur: 2025 alone. The common pattern.",
+   "hook": "In 2025 India lost people to crowds at least six times.",
+   "structure": "List with numbers -> common factors (no density control, late announcements, few exits) -> what other countries do -> ask.",
+   "emotion": "outrage",
+   "why_it_could_work": "Bigger civic frame; avoids singling out RCB.",
+   "risk": "Figures vary by source; label each.",
+   "fit": "data graphic"
+  },
+  {
+   "name": "Celebrate safely: a fan's guide",
+   "angle": "Practical advice for the next victory celebration.",
+   "hook": "Before you go to the next victory parade, know this.",
+   "structure": "Watch density -> stay near exits -> don't go against flow -> avoid gates and walls -> leave early -> know first aid.",
+   "emotion": "care",
+   "why_it_could_work": "Service content; useful beyond this event.",
+   "risk": "Don't imply victims were at fault for not knowing.",
+   "fit": "talking head"
+  }
+ ],
+ "hooks": [
+  {
+   "line": "Eleven people died because of ten decisions.",
+   "type": "stat"
+  },
+  {
+   "line": "They weren't trampled. Most couldn't breathe.",
+   "type": "contrarian"
+  },
+  {
+   "line": "Ten months later, nobody had been charged. Here's why.",
+   "type": "stat"
+  },
+  {
+   "line": "At 7:01 am, RCB posted an invitation. Entry rules came at 3:14 pm.",
+   "type": "story"
+  },
+  {
+   "line": "Same city, same day: one venue had no deaths.",
+   "type": "contrarian"
+  },
+  {
+   "line": "Thirty-five thousand seats. Lakhs outside.",
+   "type": "stat"
+  },
+  {
+   "line": "RCB won again in 2026. There was no parade.",
+   "type": "story"
+  },
+  {
+   "line": "Why do Indian celebrations keep turning deadly?",
+   "type": "question"
+  },
+  {
+   "line": "Two ambulances. That was the plan.",
+   "type": "stat"
+  },
+  {
+   "line": "What does five people per square metre feel like?",
+   "type": "question"
+  },
+  {
+   "line": "The court said police are neither God nor magician.",
+   "type": "story"
+  },
+  {
+   "line": "Who invited the crowd? Even the courts haven't decided.",
+   "type": "question"
+  },
+  {
+   "line": "Eleven empty seats. Here is who should be in them.",
+   "type": "visual"
+  },
+  {
+   "line": "The stadium was called unsafe. It hosted IPL nine months later.",
+   "type": "contrarian"
+  },
+  {
+   "line": "Before your next victory parade, learn this.",
+   "type": "question"
+  },
+  {
+   "line": "Eleven seats at Chinnaswamy stay empty. Here's why.",
+   "type": "visual"
+  }
+ ],
+ "scripts": [
+  {
+   "lens": "What went wrong in 10 decisions",
+   "length_sec": 75,
+   "beats": [
+    {
+     "t": "0-4s",
+     "vo": "Eleven people died outside Chinnaswamy on 4 June 2025. Not because of one mistake. Ten.",
+     "visual": "Black screen, white text, slow push on stadium exterior (Commons)",
+     "text_overlay": "11 lives. 10 decisions."
+    },
+    {
+     "t": "4-12s",
+     "vo": "One: the night before, organisers sent police a letter, not a permission application. Two: at 7 am, RCB invited the city.",
+     "visual": "Timeline card, 3 Jun 6:30 pm and 4 Jun 7:01 am, post screenshot blurred",
+     "text_overlay": "1. Letter, not permission  2. 7:01 am invite"
+    },
+    {
+     "t": "12-20s",
+     "vo": "Three: a video of Virat Kohli asked fans to come. Four: at noon, police said no parade. The invite stayed up.",
+     "visual": "Split card: 8:55 am / 11:56 am, view counts 16L, 7.6L",
+     "text_overlay": "3. 8:55 am video  4. 11:56 am 'no parade'"
+    },
+    {
+     "t": "20-28s",
+     "vo": "Five: entry rules, free passes with limited entry, came at 3:14 pm. Thousands were already at the gates.",
+     "visual": "Clock graphic jumping to 3:14",
+     "text_overlay": "5. Rules came 8 hours late"
+    },
+    {
+     "t": "28-38s",
+     "vo": "Six: a stadium with 21 gates opened only a few. Seven: two ambulances, sent only after police insisted.",
+     "visual": "Map of Chinnaswamy with gates 1, 6, 7, 17-21 marked; no people",
+     "text_overlay": "6. Few gates  7. Two ambulances"
+    },
+    {
+     "t": "38-48s",
+     "vo": "Eight: crowds of 2 to 3 lakh, by the CM's estimate, for 35,000 seats. Nine: the event went the very next day.",
+     "visual": "Bar graphic 35,000 vs 2-3 lakh (label 'estimates vary')",
+     "text_overlay": "8. 35K seats vs lakhs  9. Next-day event"
+    },
+    {
+     "t": "48-58s",
+     "vo": "Ten: when people died outside, the programme inside was cut short, not stopped. Police said stopping risked a riot.",
+     "visual": "Stadium at dusk, static",
+     "text_overlay": "10. The show went on (shortened)"
+    },
+    {
+     "t": "58-70s",
+     "vo": "A judicial commission blamed RCB, the event firm, the cricket association and police. The accused deny it in court, and no one has been charged.",
+     "visual": "Text card with sources: D'Cunha commission, Karnataka HC",
+     "text_overlay": "Case pending. Nobody charged (as of Mar 2026)."
+    },
+    {
+     "t": "70-75s",
+     "vo": "Eleven names. Ten decisions. Remember both.",
+     "visual": "Memorial plaque reference or 11 empty seats illustration",
+     "text_overlay": "In memory of the 11"
+    }
+   ]
+  },
+  {
+   "lens": "Crowd science explainer",
+   "length_sec": 60,
+   "beats": [
+    {
+     "t": "0-3s",
+     "vo": "They weren't trampled. Most people in a crush can't breathe.",
+     "visual": "Top-down animated dots, calm",
+     "text_overlay": "It wasn't a stampede."
+    },
+    {
+     "t": "3-12s",
+     "vo": "Crowd scientists plan for two people per square metre. At five, you touch on every side. Past that, you can't move by choice.",
+     "visual": "Grid squares filling: 2, 5, 7 dots",
+     "text_overlay": "2 / sq m safe  5 / sq m limit"
+    },
+    {
+     "t": "12-22s",
+     "vo": "The crowd starts acting like a fluid. A push at the back travels forward as a wave, and the force builds at walls and gates.",
+     "visual": "Wave animation through dots toward a narrow gate",
+     "text_overlay": "Pressure moves like a wave"
+    },
+    {
+     "t": "22-32s",
+     "vo": "On 4 June, lakhs converged on Chinnaswamy, built in 1974, with no queuing areas set apart from the road. Few gates were open.",
+     "visual": "Stadium photo, then map with gates marked",
+     "text_overlay": "No queuing space. Few open gates."
+    },
+    {
+     "t": "32-42s",
+     "vo": "Eleven people died near gates 1, 6, 7 and 17 to 21. The inquiry called the stadium unsafe for mass gatherings.",
+     "visual": "Map with soft markers, no casualty imagery",
+     "text_overlay": "Inquiry: 'unsuitable and unsafe'"
+    },
+    {
+     "t": "42-55s",
+     "vo": "If you're ever in a dense crowd: move diagonally toward space, keep arms up at your chest, stay away from walls and gates, and leave early.",
+     "visual": "Simple icon cards",
+     "text_overlay": "Diagonal. Arms up. Away from walls."
+    },
+    {
+     "t": "55-60s",
+     "vo": "Crowds don't kill. Bad planning for crowds does.",
+     "visual": "Fade to black",
+     "text_overlay": "In memory of the 11. Sources in caption."
+    }
+   ]
+  }
+ ],
+ "visuals": {
+  "direction": "Muted and quiet: near-black backgrounds, off-white serif or plain sans text, a single desaturated accent (no RCB red-gold celebration palette). Slow pushes, no fast cuts, no shakes, no flashes. Maps and timeline cards carry the story; real footage limited to wide, non-identifying exteriors. Reference: Jist's restrained explainers and BrainStuff's crowd-density diagrams.",
+  "images": [
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Chinnaswamy_Cricket_Stadium.jpg/1280px-Chinnaswamy_Cricket_Stadium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Chinnaswamy_Cricket_Stadium.jpg",
+    "caption": "M. Chinnaswamy Stadium exterior, Bengaluru",
+    "credit": "Roving-Aye!, CC BY-SA 2.0",
+    "use": "Establishing shot for 'the venue' beat"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Chinnaswamy_Stadium.jpg/1280px-Chinnaswamy_Stadium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Chinnaswamy_Stadium.jpg",
+    "caption": "Chinnaswamy Stadium stands and floodlights",
+    "credit": "Aniket Suryavanshi from Solapur, India, CC BY 2.0",
+    "use": "Background plate under the timeline cards"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Chinnaswamy_Stadium_-_panoramio.jpg/1280px-Chinnaswamy_Stadium_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Chinnaswamy_Stadium_-_panoramio.jpg",
+    "caption": "Chinnaswamy Stadium from outside, street level",
+    "credit": "Likhith N.P, CC BY-SA 3.0",
+    "use": "Gates and roads beat: how close the stadium sits to public streets"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Chinnaswamy_Stadium_MI_vs_RCB.jpg/1280px-Chinnaswamy_Stadium_MI_vs_RCB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Chinnaswamy_Stadium_MI_vs_RCB.jpg",
+    "caption": "Full Chinnaswamy crowd at an MI vs RCB match",
+    "credit": "Ashwin Kumar, CC BY-SA 2.0",
+    "use": "Capacity beat: 35,000 seats vs 2-3 lakh outside"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Chinnaswamy_Stadium_during_India_vs_New_Zealand_Test_Match%2COctober_2024.jpg/1280px-Chinnaswamy_Stadium_during_India_vs_New_Zealand_Test_Match%2COctober_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Chinnaswamy_Stadium_during_India_vs_New_Zealand_Test_Match,October_2024.jpg",
+    "caption": "Chinnaswamy during India vs New Zealand Test, Oct 2024",
+    "credit": "Raghavan2010, CC0",
+    "use": "Neutral, empty-ish stadium for sober intro"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Chinnaswamy_Stadium_during_India_vs_New_Zealand_Test_Match%2COctober_2024_2.jpg/1280px-Chinnaswamy_Stadium_during_India_vs_New_Zealand_Test_Match%2COctober_2024_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Chinnaswamy_Stadium_during_India_vs_New_Zealand_Test_Match,October_2024_2.jpg",
+    "caption": "Chinnaswamy stands, Oct 2024 Test",
+    "credit": "Raghavan2010, CC0",
+    "use": "B-roll for 'what changed since' (11 empty seats beat)"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Chinnaswamy_Stadium_panoramic_view2.jpg/1280px-Chinnaswamy_Stadium_panoramic_view2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Chinnaswamy_Stadium_panoramic_view2.jpg",
+    "caption": "Chinnaswamy panoramic view",
+    "credit": "Indrashis, CC BY-SA 4.0",
+    "use": "Wide establishing shot; crop to 9:16 centre"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Chinnaswamy_stadium.jpg/1280px-Chinnaswamy_stadium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Chinnaswamy_stadium.jpg",
+    "caption": "Chinnaswamy Stadium, public domain photo",
+    "credit": "Schumrossi, Public domain",
+    "use": "Safe fallback stadium image for thumbnail background"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Chinnawamy_Stadium_panorama.jpg/1280px-Chinnawamy_Stadium_panorama.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Chinnawamy_Stadium_panorama.jpg",
+    "caption": "Chinnaswamy panorama",
+    "credit": "Indrashis, CC BY-SA 4.0",
+    "use": "Map-overlay base for marking gates 1, 6, 7, 17-21"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/M._Chinnaswamy_Stadium_%288697937415%29.jpg/1280px-M._Chinnaswamy_Stadium_%288697937415%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:M._Chinnaswamy_Stadium_(8697937415).jpg",
+    "caption": "M. Chinnaswamy Stadium, exterior detail",
+    "credit": "Ashwin Kumar from Bangalore, India, CC BY-SA 2.0",
+    "use": "D'Cunha 'built in 1974, unsafe for mass gatherings' beat"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/M._Chinnaswamy_Stadium_%288699061202%29.jpg/1280px-M._Chinnaswamy_Stadium_%288699061202%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:M._Chinnaswamy_Stadium_(8699061202).jpg",
+    "caption": "M. Chinnaswamy Stadium, another angle",
+    "credit": "Ashwin Kumar from Bangalore, India, CC BY-SA 2.0",
+    "use": "Supporting b-roll"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/St._Francis_Xavier%27s_Cathedral_and_Chinnaswamy_stadium_in_the_night_%288356350033%29.jpg/1280px-St._Francis_Xavier%27s_Cathedral_and_Chinnaswamy_stadium_in_the_night_%288356350033%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:St._Francis_Xavier%27s_Cathedral_and_Chinnaswamy_stadium_in_the_night_(8356350033).jpg",
+    "caption": "St. Francis Xavier's Cathedral and Chinnaswamy at night",
+    "credit": "Saad Faruque from Bangalore, India, CC BY-SA 2.0",
+    "use": "Shows dense city fabric around the stadium: no queuing space"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Gate_3_%28East%29%2C_Vidhana_Soudha_%2801%29.jpg/1280px-Gate_3_%28East%29%2C_Vidhana_Soudha_%2801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Gate_3_(East),_Vidhana_Soudha_(01).jpg",
+    "caption": "Gate 3 (East), Vidhana Soudha",
+    "credit": "Moheen Reeyad, CC BY-SA 4.0",
+    "use": "The felicitation venue 1.5 km away that passed without incident"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Vidhan_Soudha_Bangalore_Front_view.JPG/1280px-Vidhan_Soudha_Bangalore_Front_view.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Vidhan_Soudha_Bangalore_Front_view.JPG",
+    "caption": "Vidhana Soudha front view",
+    "credit": "Rameshng at Malayalam Wikipedia, CC BY-SA 3.0",
+    "use": "Two-venue beat: Vidhana Soudha 4-5 pm, Chinnaswamy 5:30 pm"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Vidhana_Soudha%2C_front_%2801%29.jpg/1280px-Vidhana_Soudha%2C_front_%2801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Vidhana_Soudha,_front_(01).jpg",
+    "caption": "Vidhana Soudha, front",
+    "credit": "Moheen Reeyad, CC BY-SA 4.0",
+    "use": "State government beat"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Vidhana_Soudha_LE.jpg/1280px-Vidhana_Soudha_LE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Vidhana_Soudha_LE.jpg",
+    "caption": "Vidhana Soudha, wide",
+    "credit": "DeepanjanGhosh, CC BY-SA 4.0",
+    "use": "Alternate for government beat"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Cubbon_Park_Metro_station_interior.jpg/1280px-Cubbon_Park_Metro_station_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Cubbon_Park_Metro_station_interior.jpg",
+    "caption": "Cubbon Park Metro station interior",
+    "credit": "Wilhelm Tell DCCXLVI, CC0",
+    "use": "Metro beat: police advised metro; stations near the stadium were overwhelmed"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Cubbon_Park_W.jpg/1280px-Cubbon_Park_W.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Cubbon_Park_W.jpg",
+    "caption": "Cubbon Park, Bengaluru",
+    "credit": "Augustus Binu/ facebook, CC BY-SA 3.0",
+    "use": "Geography beat: stadium sits at the edge of Cubbon Park"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/High_Court_of_Karnataka%2C_Bangalore_MMK.jpg/1280px-High_Court_of_Karnataka%2C_Bangalore_MMK.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:High_Court_of_Karnataka,_Bangalore_MMK.jpg",
+    "caption": "High Court of Karnataka, Bengaluru",
+    "credit": "Muhammad Mahdi Karim/ Augustus Binu, GFDL 1.2",
+    "use": "Court beat: suo motu case and quash petitions"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/DK_Shivakumar_speech.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:DK_Shivakumar_speech.jpg",
+    "caption": "D. K. Shivakumar speaking (then Deputy CM)",
+    "credit": "DAR.45m, CC0",
+    "use": "Officials beat; neutral photo, not an accusation"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/High_Court_of_Karnataka.jpg/1280px-High_Court_of_Karnataka.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:High_Court_of_Karnataka.jpg",
+    "caption": "High Court of Karnataka building",
+    "credit": "User:Kuskela, CC BY 3.0",
+    "use": "Chargesheet on hold beat"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/High_Court_of_Karntaka%2C_Bangalore_%2801%29.jpg/1280px-High_Court_of_Karntaka%2C_Bangalore_%2801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:High_Court_of_Karntaka,_Bangalore_(01).jpg",
+    "caption": "High Court of Karnataka, Bengaluru",
+    "credit": "Moheen Reeyad, CC BY-SA 4.0",
+    "use": "Alternate court image"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Hillsborough_Memorial%2C_96_Avenue_1.jpg/1280px-Hillsborough_Memorial%2C_96_Avenue_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Hillsborough_Memorial,_96_Avenue_1.jpg",
+    "caption": "Hillsborough memorial, 96 Avenue, Liverpool",
+    "credit": "Rodhullandemu, CC BY-SA 4.0",
+    "use": "Comparison beat: Hillsborough 1989, 97 dead, decades of accountability fights"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Hillsborough_Memorial%2C_Crosby_Library_1.jpg/1280px-Hillsborough_Memorial%2C_Crosby_Library_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Hillsborough_Memorial,_Crosby_Library_1.jpg",
+    "caption": "Hillsborough memorial, Crosby Library",
+    "credit": "Rodhullandemu, CC BY-SA 4.0",
+    "use": "Memorial comparison"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Hillsborough_Memorial_Garden%2C_Port_Sunlight_1.jpg/1280px-Hillsborough_Memorial_Garden%2C_Port_Sunlight_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Hillsborough_Memorial_Garden,_Port_Sunlight_1.jpg",
+    "caption": "Hillsborough Memorial Garden, Port Sunlight",
+    "credit": "Rodhullandemu, CC BY-SA 4.0",
+    "use": "Memorial comparison, calm frame"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Itaewon_Halloween_crowd_crush_memorial_alley_01.jpg/1280px-Itaewon_Halloween_crowd_crush_memorial_alley_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Itaewon_Halloween_crowd_crush_memorial_alley_01.jpg",
+    "caption": "Itaewon crowd crush memorial alley, Seoul",
+    "credit": "*Youngjin, CC BY-SA 3.0",
+    "use": "Crowd-science beat: crushes happen in narrow spaces, not from 'panic'"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Itaewon_Halloween_crowd_crush_memorial_alley_03.jpg/1280px-Itaewon_Halloween_crowd_crush_memorial_alley_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Itaewon_Halloween_crowd_crush_memorial_alley_03.jpg",
+    "caption": "Itaewon memorial alley, Seoul",
+    "credit": "*Youngjin, CC BY-SA 3.0",
+    "use": "Alternate for comparison beat"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Seoul_Halloween_crowd_crush_memorial_at_Itaewon_Station_Exit_1.jpg/1280px-Seoul_Halloween_crowd_crush_memorial_at_Itaewon_Station_Exit_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Seoul_Halloween_crowd_crush_memorial_at_Itaewon_Station_Exit_1.jpg",
+    "caption": "Seoul Halloween crowd crush memorial at Itaewon Station Exit 1",
+    "credit": "*Youngjin, CC BY-SA 3.0",
+    "use": "Memorial comparison"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Bangalore_LadyCurzonHospital.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Bangalore_LadyCurzonHospital.jpg",
+    "caption": "Bowring and Lady Curzon Hospital (historic photo)",
+    "credit": "Unknown authorUnknown author, Public domain",
+    "use": "Hospital beat: six of the 11 died at this state-run hospital (Indian Express via Wikipedia)"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Siddaramaiah_at_the_function_Akshaya_Patra_Foundation_in_Karnataka.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Siddaramaiah_at_the_function_Akshaya_Patra_Foundation_in_Karnataka.jpg",
+    "caption": "Siddaramaiah, then Chief Minister of Karnataka",
+    "credit": "President's Secretariat, GODL-India",
+    "use": "Officials beat; pair with his quote 'Nobody had expected so much of a crowd'"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Narendra_Modi_Stadium_Ahmedabad.jpg/1280px-Narendra_Modi_Stadium_Ahmedabad.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Narendra_Modi_Stadium_Ahmedabad.jpg",
+    "caption": "Narendra Modi Stadium, Ahmedabad",
+    "credit": "Ishi6181, CC0",
+    "use": "3 June 2025 final venue: where the night began"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Narendra_modi_stadium_2023_Final_between_India_and_Australia.jpg/1280px-Narendra_modi_stadium_2023_Final_between_India_and_Australia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Narendra_modi_stadium_2023_Final_between_India_and_Australia.jpg",
+    "caption": "Narendra Modi Stadium during the 2023 World Cup final",
+    "credit": "Ishi6181, CC0",
+    "use": "Alternate for 'the win' beat"
+   }
+  ],
+  "shot_list": [
+   {
+    "shot": "Chinnaswamy exterior wide, daylight, empty street",
+    "how": "shoot yourself",
+    "note": "Shoot from public road; no fans, no faces."
+   },
+   {
+    "shot": "The memorial outside the stadium",
+    "how": "shoot yourself",
+    "note": "Get permission from KSCA if filming on premises; frame plaque respectfully."
+   },
+   {
+    "shot": "Gate 7 on Link Road as it looks today",
+    "how": "shoot yourself",
+    "note": "Shows the narrow approach; no reenactment."
+   },
+   {
+    "shot": "Vidhana Soudha to Chinnaswamy route, 1.5 km",
+    "how": "shoot yourself",
+    "note": "Drive-by or walking POV, steady."
+   },
+   {
+    "shot": "Top-down crowd-density dot animation",
+    "how": "AI generate",
+    "note": "Or build in After Effects; no human figures."
+   },
+   {
+    "shot": "Animated map of gates with death locations as soft dots",
+    "how": "AI generate",
+    "note": "Base on Indian Express locations; label source."
+   },
+   {
+    "shot": "Timeline clock 7:01 am to 3:14 pm",
+    "how": "AI generate",
+    "note": "Motion graphic."
+   },
+   {
+    "shot": "Screenshots of RCB posts and traffic police advisory",
+    "how": "screen record",
+    "note": "Blur handles of private users; show timestamps."
+   },
+   {
+    "shot": "Court documents headlines (LiveLaw, Bar & Bench)",
+    "how": "screen record",
+    "note": "Show headline and date only."
+   },
+   {
+    "shot": "11 empty seats graphic",
+    "how": "AI generate",
+    "note": "Illustration, not a photo of real seats unless you shoot it."
+   },
+   {
+    "shot": "News b-roll of crowds from distance",
+    "how": "archive",
+    "note": "License from agency; only wide, non-graphic shots."
+   },
+   {
+    "shot": "Hillsborough and Itaewon memorials",
+    "how": "stock",
+    "note": "Commons images listed above."
+   },
+   {
+    "shot": "Ambulance count graphic: 2",
+    "how": "AI generate",
+    "note": "Simple icon."
+   },
+   {
+    "shot": "2026: empty streets or indoor fan watch party",
+    "how": "shoot yourself",
+    "note": "Contrast with 2025 without showing 2025 crowds."
+   },
+   {
+    "shot": "Talking head in a quiet room, plain wall",
+    "how": "shoot yourself",
+    "note": "No jersey, no celebratory props."
+   },
+   {
+    "shot": "Candle or flowers macro for close",
+    "how": "stock",
+    "note": "Generic; avoid fake 'memorial' staging at the real site."
+   }
+  ],
+  "graphics": [
+   {
+    "idea": "Capacity vs crowd bar chart",
+    "data": "35,000 seats; crowd estimates 50,000 (police, 1 km), 2.5 lakh (state in court), 2-3 lakh (CM), 3 lakh+ (status report), 3-5 lakh (CAT). Label 'estimates vary'."
+   },
+   {
+    "idea": "Post timeline with views",
+    "data": "7:01 am post ~16 lakh views; repeat ~4.26 lakh; 8:55 am Kohli video ~7.6 lakh; fourth post ~17 lakh; 11:56 am police 'no parade'; 3:14 pm passes post."
+   },
+   {
+    "idea": "Gate map",
+    "data": "Deaths: 4 near gate 7, 2 near gate 6, 1 near gate 1, 4 between gates 17-21 (Indian Express)."
+   },
+   {
+    "idea": "Density squares",
+    "data": "2 per sq m planning standard; 5 per sq m upper limit standing; 7+ per sq m very dangerous (Fruin, via Still)."
+   },
+   {
+    "idea": "Accountability scorecard",
+    "data": "4 arrested -> interim bail; 5 police suspended -> revoked; commission report 11 Jul 2025 -> cabinet approved 24 Jul; chargesheet 2,200 pages -> barred since 8 Jul 2025 / 3 Mar 2026; Crowd Control Bill -> House committee Sept 2025."
+   },
+   {
+    "idea": "Compensation card",
+    "data": "State Rs 25 lakh (raised from Rs 10 lakh); RCB Rs 25 lakh on 30 Aug 2025 (raised from Rs 10 lakh); KSCA Rs 5 lakh. Per family, as announced."
+   },
+   {
+    "idea": "India 2025 crowd disasters",
+    "data": "Kumbh 29 Jan (37 official, higher estimates disputed); New Delhi station 15 Feb (at least 15 per one report); Bengaluru 4 Jun (11); Puri 29 Jun (3); Karur 27 Sep (41)."
+   },
+   {
+    "idea": "World comparison",
+    "data": "Hillsborough 1989: 97; Accra 2001: about 126; Love Parade 2010: 21; Kanjuruhan 2022: 125-135 (sources differ)."
+   }
+  ],
+  "image_searches": [
+   {
+    "label": "Stadium exterior",
+    "query": "M Chinnaswamy Stadium exterior gate Queens Road"
+   },
+   {
+    "label": "Gate 7 Link Road",
+    "query": "Chinnaswamy stadium gate 7 Link Road"
+   },
+   {
+    "label": "Memorial",
+    "query": "Chinnaswamy stadium stampede memorial March 2026"
+   },
+   {
+    "label": "11 empty seats",
+    "query": "RCB 11 empty seats Chinnaswamy tribute"
+   },
+   {
+    "label": "Vidhana Soudha felicitation",
+    "query": "Vidhana Soudha RCB felicitation 4 June 2025 Getty"
+   },
+   {
+    "label": "Commission report handover",
+    "query": "Justice Michael D'Cunha report Siddaramaiah July 2025"
+   },
+   {
+    "label": "High Court",
+    "query": "Karnataka High Court building Bengaluru"
+   },
+   {
+    "label": "Police advisory 2026",
+    "query": "Bengaluru police advisory RCB celebration 2026"
+   },
+   {
+    "label": "Crowd density diagram",
+    "query": "crowd density people per square metre diagram Keith Still"
+   },
+   {
+    "label": "Kohli statement",
+    "query": "Virat Kohli RCB Cares statement September 2025"
+   },
+   {
+    "label": "RCB Cares",
+    "query": "RCB Cares announcement graphic"
+   },
+   {
+    "label": "Women's World Cup venue change",
+    "query": "ICC Women's World Cup 2025 DY Patil Navi Mumbai replaces Bengaluru"
+   },
+   {
+    "label": "Hillsborough memorial",
+    "query": "Hillsborough memorial Anfield eternal flame"
+   },
+   {
+    "label": "Crowd map aerial",
+    "query": "Chinnaswamy stadium aerial view Cubbon Park map"
+   }
+  ],
+  "ai_image_prompts": [
+   "Vertical 9:16, top-down minimalist illustration of hundreds of small grey dots converging on three narrow gaps in a curved stadium wall, dark navy background, one soft amber glow at the gaps, no people, calm and sober, flat vector style",
+   "Vertical 9:16, eleven empty plastic stadium seats in a single row under soft evening light, shallow depth of field, muted colours, a small white flower on one seat, no logos, no text",
+   "Vertical 9:16, minimalist infographic background: a large clock face showing 7:01 and 3:14 connected by a thin line, off-white on charcoal, generous negative space for text",
+   "Vertical 9:16, abstract grid of square metres with 2, 5 and 7 small circles in each, labelled space left blank, desaturated blue palette, clean educational style",
+   "Vertical 9:16, quiet dusk street outside a modern cricket stadium, empty road and closed gate, no people, cinematic but restrained, cool tones",
+   "Vertical 9:16, simple flat map style illustration of a stadium block bordered by tree-lined roads, numbered gates as small markers, muted greens and greys, no labels"
+  ],
+  "sound": [
+   "Sparse solo piano or low ambient pad; no beat drops, no trending upbeat audio.",
+   "No RCB anthem, no 'Ee Sala Cup Namde' chant, no stadium crowd roar under death figures.",
+   "Five to ten seconds of silence or room tone before the names or the memorial beat.",
+   "Soft clock tick under the timeline beat only; avoid sirens and screams.",
+   "If using a trending sound for reach, use a calm voice-over-friendly instrumental and mute it under facts."
+  ]
+ },
+ "videos": [
+  {
+   "id": "l0YLiPJ5ms4",
+   "title": "Stampede In Bangalore | 11 Dead In Stampede Outside Bengaluru Stadium Amid RCB Celebrations",
+   "channel": "NDTV",
+   "views": 267526,
+   "duration_s": 142,
+   "kind": "news",
+   "why": "Day-of news package; use only non-graphic wide shots of gates and crowds",
+   "moment": "Wide crowd shots, skip anything showing injured people"
+  },
+  {
+   "id": "WX3jStkXP5o",
+   "title": "Bengaluru Stampede Ground Report | What RCB Fans Told NDTV On Horror Stampede",
+   "channel": "NDTV",
+   "views": 565514,
+   "duration_s": 307,
+   "kind": "news",
+   "why": "Fans' own accounts outside the gates; comments are a strong audience-voice source",
+   "moment": ""
+  },
+  {
+   "id": "vO91bx9fYrk",
+   "title": "Bangalore Stampede News | Heartbroken Father Of Bengaluru Stampede Victim: 'I Had Only One Son...'",
+   "channel": "NDTV",
+   "views": 145197,
+   "duration_s": 205,
+   "kind": "interview",
+   "why": "Father of Bhumik; the most-quoted family line. Only reference, do not re-cut his grief for a hook",
+   "moment": "Do not clip; cite the line as text"
+  },
+  {
+   "id": "lGojHU7FkCI",
+   "title": "Bengaluru Stampede | Father of Victim: \"Bowring Hospital Didn't Even Touch Her, No Facilities\"",
+   "channel": "NDTV",
+   "views": 98654,
+   "duration_s": 341,
+   "kind": "interview",
+   "why": "Family account of medical response; supports the 'no ambulances, no first aid' finding",
+   "moment": ""
+  },
+  {
+   "id": "f8Wt8A66-Vo",
+   "title": "RCB Parade Stampede: Sahana's Brother Raghavendra Ramdas Speaks Exclusively to NewsX",
+   "channel": "NewsX Live",
+   "views": 14092,
+   "duration_s": 416,
+   "kind": "interview",
+   "why": "A sibling's account; use as research, not as b-roll",
+   "moment": ""
+  },
+  {
+   "id": "M8wIcwFHjmk",
+   "title": "Chinmayi’s Uncle Demands CBI Probe: ‘No Crowd Planning, All Security Was for VVIPs’",
+   "channel": "Republic World",
+   "views": 39312,
+   "duration_s": 547,
+   "kind": "interview",
+   "why": "Family view that security went to VIPs; present as their view, not fact",
+   "moment": ""
+  },
+  {
+   "id": "hQ05-0oq3hc",
+   "title": "Bengaluru Stampede Victims | 3 Teenagers, Youngest 14, All Under 40: Victims Of Bengaluru Stampede",
+   "channel": "NDTV",
+   "views": 10545,
+   "duration_s": 108,
+   "kind": "news",
+   "why": "How a mainstream outlet presented the victims' ages with restraint",
+   "moment": ""
+  },
+  {
+   "id": "2EY_KM0Ztq4",
+   "title": "Stampede Victims Death | Parents Of Stampede Victim, 24, Break Down While Accepting Compensation",
+   "channel": "NDTV",
+   "views": 1406,
+   "duration_s": 28,
+   "kind": "short",
+   "why": "Shows why compensation footage is ethically fraught; reference for what NOT to use",
+   "moment": ""
+  },
+  {
+   "id": "nGZjTnI6270",
+   "title": "RCB’s Victory Turns Into Grief: Stampede Kills 11, Families Mourn Youthful Dreams Lost Forever",
+   "channel": "Business Today",
+   "views": 103433,
+   "duration_s": 263,
+   "kind": "news",
+   "why": "Family-focused package; tone reference",
+   "moment": ""
+  },
+  {
+   "id": "JvmObpPuTtQ",
+   "title": "Celebrations turn to tragedy: The 11 lives lost in Bengaluru stampede during RCB victory event",
+   "channel": "Indiatimes",
+   "views": 66671,
+   "duration_s": 187,
+   "kind": "news",
+   "why": "Victim-profile structure for the 'Remembering the 11' lens",
+   "moment": ""
+  },
+  {
+   "id": "LzkZviZ6Gm8",
+   "title": "How RCB's Parade Killed 11 People",
+   "channel": "Mohak Mangal",
+   "views": 880580,
+   "duration_s": 1290,
+   "kind": "explainer",
+   "why": "Best long-form reconstruction; reads the DNA letter and RCB posts on screen",
+   "moment": "~1:01 the 3 June letter; ~20:52 the RCB posts"
+  },
+  {
+   "id": "nbSoY4cOykU",
+   "title": "Chinnaswamy Stadium Stampede | Cricket Fans Treated As Cockroaches By Govt? | Akash Banerjee & Rishi",
+   "channel": "The Deshbhakt",
+   "views": 980480,
+   "duration_s": 683,
+   "kind": "explainer",
+   "why": "Highest-viewed take; angry, anti-fan-worship framing. Comments show the 'why do Indians worship cricketers' camp",
+   "moment": ""
+  },
+  {
+   "id": "U_-rcEMnNx8",
+   "title": "🚨The REAL TRUTH Of RCB Stampede🛑 What Exactly Happened? | Aye Jude✊",
+   "channel": "Aye Jude",
+   "views": 669550,
+   "duration_s": 800,
+   "kind": "explainer",
+   "why": "Telugu-English creator take; comments split between 'people's fault' and 'government's fault'",
+   "moment": ""
+  },
+  {
+   "id": "gz8chxY7elU",
+   "title": "Several Killed as RCB's Victory Celebration Turns Deadly | Vantage with Palki Sharma | N18G",
+   "channel": "Firstpost",
+   "views": 455666,
+   "duration_s": 415,
+   "kind": "explainer",
+   "why": "Tight international-facing explainer; pacing reference",
+   "moment": ""
+  },
+  {
+   "id": "lIgqeibNBcE",
+   "title": "Despite Deadly Stampede, RCB Celebrations Continued: Where’s the Humanity? | Arnab’s View",
+   "channel": "Republic World",
+   "views": 65712,
+   "duration_s": 414,
+   "kind": "news",
+   "why": "Frames the 'event continued inside' controversy; comments capture that anger",
+   "moment": ""
+  },
+  {
+   "id": "k5WTBLXhQb0",
+   "title": "Rajdeep Sardesai Reacts On RCB's IPL Celebration Marred By Fatal Stampede In Bengaluru | India Today",
+   "channel": "India Today",
+   "views": 148223,
+   "duration_s": 438,
+   "kind": "news",
+   "why": "Senior-journalist framing of accountability",
+   "moment": ""
+  },
+  {
+   "id": "-_ozoKilrqY",
+   "title": "Rajdeep Sardesai's Take On Stampede Outside Chinnaswamy Stadium In Bengaluru During RCB Celebration",
+   "channel": "India Today",
+   "views": 2754,
+   "duration_s": 126,
+   "kind": "news",
+   "why": "Short version of the above",
+   "moment": ""
+  },
+  {
+   "id": "DAAQEbt6gDI",
+   "title": "NewsToday Debate: Why Did Event Go On Despite Stampede? | RCB's Celebration Turned In Tragedy",
+   "channel": "India Today",
+   "views": 52493,
+   "duration_s": 1000,
+   "kind": "news",
+   "why": "Debate on why the programme continued inside",
+   "moment": ""
+  },
+  {
+   "id": "BwCkC6ZBwDA",
+   "title": "Bengaluru Stampede Debate: Political Blame Game Begins After RCB's Celebration Turns Into Tragedy",
+   "channel": "India Today",
+   "views": 9999,
+   "duration_s": 803,
+   "kind": "news",
+   "why": "The blame-game phase; useful for 'camps' section",
+   "moment": ""
+  },
+  {
+   "id": "OWLPu1uF4vE",
+   "title": "Bengaluru Stampede Tragedy: Where Does The Buck Stop For RCB Celebration Mishap? | India Today",
+   "channel": "India Today",
+   "views": 15367,
+   "duration_s": 356,
+   "kind": "news",
+   "why": "Accountability framing",
+   "moment": ""
+  },
+  {
+   "id": "vOMJ6nC79zo",
+   "title": "Controversy Erupts Over RCB Victory Parade Amid Stampede And Confusion | Bengaluru Stampede Debate",
+   "channel": "India Today",
+   "views": 9050,
+   "duration_s": 397,
+   "kind": "news",
+   "why": "Parade confusion: on, off, on",
+   "moment": ""
+  },
+  {
+   "id": "MeJuFYvvb3g",
+   "title": "Chinnaswamy Stadium Stampede: 5 Clear Warnings Overlooked | RCB | Virat Kohli",
+   "channel": "Republic World",
+   "views": 164298,
+   "duration_s": 94,
+   "kind": "explainer",
+   "why": "Short list format; structure reference for '10 decisions' lens",
+   "moment": ""
+  },
+  {
+   "id": "B6cKJpEOt-s",
+   "title": "RCB Parade Stampede: What Went Wrong at Gate No.7? | Watch In-depth Explanation | NewsX",
+   "channel": "NewsX Live",
+   "views": 618,
+   "duration_s": 241,
+   "kind": "explainer",
+   "why": "Gate 7 on Link Road focus; useful for the map graphic",
+   "moment": ""
+  },
+  {
+   "id": "mBVLlVV_3FQ",
+   "title": "Bengaluru Stampede Tragedy: 11 Dead, 47 Injured; What Went Wrong? How Did The Tragedy Unfold?",
+   "channel": "Times Now",
+   "views": 5289,
+   "duration_s": 926,
+   "kind": "explainer",
+   "why": "Long reconstruction; cross-check timings",
+   "moment": ""
+  },
+  {
+   "id": "RdtdGL3ZTmc",
+   "title": "What was the major reason behind horrific Bengaluru stampede? | Sports Today",
+   "channel": "Sports Today",
+   "views": 4541,
+   "duration_s": 199,
+   "kind": "explainer",
+   "why": "Sports-desk view",
+   "moment": ""
+  },
+  {
+   "id": "0rrRq2jq0lA",
+   "title": "RCB Victory Parade Stampede: Bengaluru में 90 मिनट में ऐसे मची भगदड़ ! Chinnaswamy Stadium Stampede",
+   "channel": "Amar Ujala",
+   "views": 3828,
+   "duration_s": 333,
+   "kind": "explainer",
+   "why": "Hindi 90-minute reconstruction; Hindi phrasing reference",
+   "moment": ""
+  },
+  {
+   "id": "z_kPL4Uc1-k",
+   "title": "Bengaluru Stampede Eyewitness: Chinnaswamy Stadium के बाहर भगदड़, चश्मदीद ने..| RCB Parade News",
+   "channel": "Navbharat Times नवभारत टाइम्स",
+   "views": 223311,
+   "duration_s": 250,
+   "kind": "interview",
+   "why": "Hindi eyewitness account",
+   "moment": ""
+  },
+  {
+   "id": "GaNQU1MRiO8",
+   "title": "AAJTAK 2 | RCB BENGLORE EVENT | मातम में बदला जीत का जश्न, भगदड़ में 11 की मौत | AT2",
+   "channel": "Aaj Tak",
+   "views": 240934,
+   "duration_s": 209,
+   "kind": "news",
+   "why": "Hindi mass-market package; note the vocabulary audiences use (bhagdad)",
+   "moment": ""
+  },
+  {
+   "id": "-ZhNBDXwEZs",
+   "title": "Bangalore Stampede: कौन Chinnaswamy Stadium में भगदड़ का जिम्मेदार? | RCB Victory Parade | Bengaluru",
+   "channel": "Rajasthan Patrika",
+   "views": 12221,
+   "duration_s": 179,
+   "kind": "explainer",
+   "why": "Hindi 'who is responsible' framing",
+   "moment": ""
+  },
+  {
+   "id": "JR6_KDFWefE",
+   "title": "RCB Victory Parade Stampede | भारत में भीड़ संभालना इतना मुश्किल क्यों है? EXPLAINER | RJ KARTIK",
+   "channel": "Duniyadari - दुनियादारी",
+   "views": 7860,
+   "duration_s": 266,
+   "kind": "explainer",
+   "why": "Hindi crowd-management explainer; closest to the crowd-science lens",
+   "moment": ""
+  },
+  {
+   "id": "EjBTL31v2mM",
+   "title": "Fan stampede at Indian Premier League winner's ceremony kills at least 11 | ABC NEWS",
+   "channel": "ABC News (Australia)",
+   "views": 12093,
+   "duration_s": 124,
+   "kind": "news",
+   "why": "Outside-India framing; neutral tone",
+   "moment": ""
+  },
+  {
+   "id": "HXyL4vI81YY",
+   "title": "In the memory of our 11 dear fans. 🙏",
+   "channel": "Royal Challengers Bengaluru",
+   "views": 86257,
+   "duration_s": 43,
+   "kind": "short",
+   "why": "RCB's own 2026 tribute; reference for memorial tone, copyright RCB",
+   "moment": ""
+  },
+  {
+   "id": "oJQc47Cdk4w",
+   "title": "RCB pays rich tribute to stampede victims, 11 seats to remain empty for full season |Sports Today",
+   "channel": "Sports Today",
+   "views": 42323,
+   "duration_s": 125,
+   "kind": "news",
+   "why": "11 empty seats announcement",
+   "moment": ""
+  },
+  {
+   "id": "doF2grqYPmw",
+   "title": "Chinnaswamy Stadium To Continue Hosting IPL Matches Despite Stampede Concerns: Speaker",
+   "channel": "India Today",
+   "views": 22172,
+   "duration_s": 86,
+   "kind": "short",
+   "why": "Official line on the stadium's future",
+   "moment": ""
+  },
+  {
+   "id": "v_cXmWYYHus",
+   "title": "Special Story: Chinnaswamy Stadium Declared Unsafe, IPL & World Cup Matches in Doubt",
+   "channel": "OTV",
+   "views": 31149,
+   "duration_s": 158,
+   "kind": "news",
+   "why": "D'Cunha 'unsafe' finding and fallout",
+   "moment": ""
+  },
+  {
+   "id": "l6JdqRaLMyc",
+   "title": "RCB VICTORY CELEBRATION UPDATE: ADVISORY ISSUED, NO VICTORY PARADE, NO OUTDOOR EVENT FOR RCB FANS",
+   "channel": "Sports Tak",
+   "views": 5500,
+   "duration_s": 244,
+   "kind": "news",
+   "why": "2026: how the second title was handled",
+   "moment": ""
+  },
+  {
+   "id": "6D-b7dPRd1c",
+   "title": "IPL Final: RCB's Title Triumph Sparks Massive Street Celebrations In Bengaluru",
+   "channel": "NDTV",
+   "views": 36932,
+   "duration_s": 362,
+   "kind": "news",
+   "why": "2026 street scenes; contrast beat. Check date in video before use",
+   "moment": ""
+  },
+  {
+   "id": "iGJEGB5TmJE",
+   "title": "RCB vs GT, IPL 2026 Final: Dressing Room Chat ft. Head Coach Andy Flower and Virat Kohli ",
+   "channel": "Royal Challengers Bengaluru",
+   "views": 1785552,
+   "duration_s": 316,
+   "kind": "source footage",
+   "why": "2026 title context; copyright RCB, reference only",
+   "moment": ""
+  },
+  {
+   "id": "ldOprmqSt7o",
+   "title": "How Crowds Can Kill You",
+   "channel": "BrainStuff - HowStuffWorks",
+   "views": 569963,
+   "duration_s": 271,
+   "kind": "explainer",
+   "why": "Plain-English crowd physics; borrow the density explanation",
+   "moment": ""
+  },
+  {
+   "id": "pVAmZGCvIRM",
+   "title": "How Crowds Cross the Point of No Return",
+   "channel": "braintruffle",
+   "views": 1285861,
+   "duration_s": 2005,
+   "kind": "explainer",
+   "why": "Deep crowd-dynamics visual explainer; style reference for animated dots",
+   "moment": ""
+  },
+  {
+   "id": "_k8Kt4PJibE",
+   "title": "Explained | How is a crowd crush different from a stampede? | WION Originals",
+   "channel": "WION",
+   "views": 95976,
+   "duration_s": 113,
+   "kind": "explainer",
+   "why": "Short crush vs stampede explainer; tight script reference",
+   "moment": ""
+  },
+  {
+   "id": "SbVhHqBtHNg",
+   "title": "Crowd crush: Could fluid dynamics save lives?",
+   "channel": "nature video",
+   "views": 16851,
+   "duration_s": 233,
+   "kind": "explainer",
+   "why": "Science source for 'crowds behave like fluid' line",
+   "moment": ""
+  },
+  {
+   "id": "fgCpC9-spmA",
+   "title": "Why Do Stampedes Happen in India? Real Causes, Shocking Facts & Ethics Case Studies",
+   "channel": "Unacademy IAS: English",
+   "views": 3675,
+   "duration_s": 2322,
+   "kind": "explainer",
+   "why": "India-specific causes list; research only",
+   "moment": ""
+  },
+  {
+   "id": "w1W01pZwF-Q",
+   "title": "How a Temple Visit Turned Into a Tragedy | Nalanda Stampede Ft. Pragati | Jist",
+   "channel": "Jist",
+   "views": 11353,
+   "duration_s": 565,
+   "kind": "style reference",
+   "why": "How Jist handles a crowd tragedy with restraint; tone and graphics reference",
+   "moment": ""
+  }
+ ],
+ "creator_refs": [
+  {
+   "name": "Mohak Mangal",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=LzkZviZ6Gm8",
+   "steal": "Reads primary documents (the letter, the posts) on screen with timestamps; builds trust through receipts."
+  },
+  {
+   "name": "The Deshbhakt (Akash Banerjee)",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=nbSoY4cOykU",
+   "steal": "Big-picture civic framing; take the structure, drop the sarcasm for this topic."
+  },
+  {
+   "name": "Jist",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=w1W01pZwF-Q",
+   "steal": "Restrained tone and clean maps for a crowd tragedy."
+  },
+  {
+   "name": "BrainStuff - HowStuffWorks",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=ldOprmqSt7o",
+   "steal": "Explains density with simple everyday comparisons."
+  },
+  {
+   "name": "braintruffle",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=pVAmZGCvIRM",
+   "steal": "Dot-based crowd simulation visuals instead of real footage."
+  },
+  {
+   "name": "WION Originals",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=_k8Kt4PJibE",
+   "steal": "Under-two-minute 'crush vs stampede' script structure."
+  },
+  {
+   "name": "Firstpost Vantage",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=gz8chxY7elU",
+   "steal": "Tight sequencing of facts in under seven minutes."
+  },
+  {
+   "name": "Aye Jude",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=U_-rcEMnNx8",
+   "steal": "Direct-to-camera regional-language address; shows the reach of non-Hindi takes."
+  }
+ ],
+ "format_ideas": [
+  {
+   "format": "Two-part series",
+   "how": "Part 1: what happened (timeline). Part 2: what changed (scorecard). Post part 2 only after rechecking the High Court status."
+  },
+  {
+   "format": "Carousel companion",
+   "how": "Slide per decision (10 slides) with source on each; final slide links the sources."
+  },
+  {
+   "format": "Anniversary reel (4 June 2027)",
+   "how": "Remembering the 11 lens with updated case status; no ads, no brand tie-ins."
+  },
+  {
+   "format": "Crowd safety PSA collab",
+   "how": "Partner with a doctor or first-aid trainer for a 'how to survive a dense crowd' reel before the IPL 2027 final."
+  },
+  {
+   "format": "Stitch/duet response",
+   "how": "Respond to a viral 'blame the fans' clip with the crowd-science explanation, without mocking the original creator."
+  },
+  {
+   "format": "Pinned comment fact sheet",
+   "how": "Pin sources and the 'case pending' line; update it when the court rules."
+  }
+ ],
+ "captions_and_cta": {
+  "captions": [
+   "On 4 June 2025, 11 people died outside Chinnaswamy Stadium. This is a timeline of the ten decisions that led there, from public records and court filings. The case is still pending in court. Sources in comments.",
+   "It wasn't a stampede. Here's what actually happens in a crowd crush, and what you can do if you're ever caught in one. In memory of the 11.",
+   "RCB won again in 2026. There was no parade. Here's what has and hasn't changed since June 4."
+  ],
+  "comment_bait": [
+   "Should cities ban open victory parades for sports teams, or just plan them better?",
+   "Have you ever been in a crowd where you felt you couldn't move? Where was it?",
+   "What one rule would you add to India's crowd safety laws?"
+  ],
+  "hashtags": [
+   "#June4",
+   "#Chinnaswamy",
+   "#Bengaluru",
+   "#CrowdSafety",
+   "#CrowdCrush",
+   "#RCB",
+   "#IPL",
+   "#Accountability",
+   "#InMemory",
+   "#CricketNews",
+   "#Explained",
+   "#PublicSafety",
+   "#Karnataka"
+  ]
+ },
+ "risks": [
+  {
+   "risk": "Legal / sub judice: the criminal case (Cubbon Park FIR, culpable homicide) is pending; quash petitions by RCB, KSCA and DNA were before Justice M Nagaprasanna and a chargesheet was barred as of March 2026.",
+   "mitigation": "Never say anyone 'caused', 'killed' or is 'guilty'. Use 'accused', 'the commission found', 'the state alleged', 'RCB denies'. Add on-screen 'Case pending in Karnataka High Court as of [date checked]'. Recheck status the day you post."
+  },
+  {
+   "risk": "Defamation: naming Nikhil Sosale, DNA staff, KSCA officials or police officers next to words like 'responsible' or 'blame'.",
+   "mitigation": "Attribute every finding to the body that made it (CAT, D'Cunha commission, state status report, CID). Include each side's response (RCB: event was state-sanctioned; KSCA: gate management was not its job). Prefer naming institutions over individuals."
+  },
+  {
+   "risk": "Defamation: implying Virat Kohli or players are culpable because of the 8:55 am video.",
+   "mitigation": "State only that RCB posted a video of Kohli inviting fans, per the state's report. Police clarified there was no FIR against him. Do not use his face as the thumbnail."
+  },
+  {
+   "risk": "Contested facts: crowd size (50,000 to 5 lakh), injuries (33 to 75), gate counts (13 vs 21), whether 'oral permission' was given.",
+   "mitigation": "Show ranges with sources; never pick the most dramatic number. Say 'estimates vary' on screen."
+  },
+  {
+   "risk": "Monetising tragedy: brand deals, affiliate links or ads on a reel about deaths.",
+   "mitigation": "No sponsorship, no product placement, no 'link in bio' sales on this reel. Consider turning off monetisation or stating so."
+  },
+  {
+   "risk": "Tone: sensational hooks ('death parade', 'blood-stained trophy', 'Dead 11').",
+   "mitigation": "Ban these phrases even though they trend in comments. Hooks should state facts or ask questions."
+  },
+  {
+   "risk": "Music: celebratory or trending upbeat audio, RCB anthem, crowd roars.",
+   "mitigation": "Use sparse instrumental or silence; no chants; mute music under names and numbers."
+  },
+  {
+   "risk": "Thumbnails: crowd crush stills, injured people, crying family members, Kohli's face, red 'BREAKING' graphics.",
+   "mitigation": "Use stadium exterior, a map, the memorial or plain text ('June 4: 10 decisions'). No faces of victims or families."
+  },
+  {
+   "risk": "What not to show: any footage of people being crushed, carried, given CPR, lying on the ground, or bodies at hospitals; videos of children; the gate-breaking clips that identify individuals.",
+   "mitigation": "Wide, non-identifying exteriors only. If a news clip is essential, crop to sky/stadium or use a still map."
+  },
+  {
+   "risk": "Victims' identities: names and ages differ across outlets; misnaming a dead person is deeply hurtful.",
+   "mitigation": "Use one reputable list (The South First) and say so; do not pair names with photos you can't verify; avoid naming minors beyond what outlets published."
+  },
+  {
+   "risk": "Families' words: re-cutting grieving parents for a hook exploits them.",
+   "mitigation": "Quote published lines as text with attribution; do not clip or slow-mo their footage; never use as the first 3 seconds."
+  },
+  {
+   "risk": "Trigger warnings: deaths, a 14-year-old victim, crush mechanics.",
+   "mitigation": "Add a text warning in the first frame and caption ('Mentions deaths in a crowd crush'). Keep crush physics abstract (dots, not bodies)."
+  },
+  {
+   "risk": "Victim-blaming: the most-liked comments blame fans for 'no civic sense'.",
+   "mitigation": "Do not echo 'they should not have gone'. The crowd-science framing explains why individuals can't control a crush. Moderate comments that mock the dead."
+  },
+  {
+   "risk": "Political framing: Congress vs BJP blame in comments and some outlets.",
+   "mitigation": "Stick to institutional findings; mention the opposition's criticism of the bill only as reported. No party logos."
+  },
+  {
+   "risk": "Outdated status: court, bill and compensation status may have changed after March 2026 (searches found nothing later).",
+   "mitigation": "Recheck LiveLaw / Bar & Bench / The News Minute for 'Chinnaswamy stampede' before posting; update the pinned comment."
+  },
+  {
+   "risk": "Copyright: news channel footage, RCB's own videos, Getty photos.",
+   "mitigation": "Use Commons images listed; license agency footage or shoot your own; quote headlines rather than re-uploading clips."
+  },
+  {
+   "risk": "Comment sections hijacked (e.g., 'Justice for SSC' flood, trolling of families).",
+   "mitigation": "Pin a sources comment, set keyword filters for slurs and mockery, and delete comments naming private individuals."
+  }
+ ],
+ "sources": [
+  {
+   "title": "Miscommunication, poor plan, social media frenzy: piecing together the Bengaluru stampede",
+   "url": "https://www.newslaundry.com/2025/06/05/miscommunication-poor-plan-social-media-frenzy-piecing-together-the-bengaluru-stampede",
+   "publisher": "Newslaundry"
+  },
+  {
+   "title": "Bengaluru stampede: Govt report blames RCB and Kohli video for massive crowds",
+   "url": "https://www.thenewsminute.com/karnataka/bengaluru-stampede-govt-report-blames-rcb-and-kohli-video-for-massive-crowds",
+   "publisher": "The News Minute"
+  },
+  {
+   "title": "2025 Bengaluru crowd crush",
+   "url": "https://en.wikipedia.org/wiki/2025_Bengaluru_crowd_crush",
+   "publisher": "Wikipedia"
+  },
+  {
+   "title": "Free pass frenzy, small gates: how RCB's victory celebration turned into deadly stampede",
+   "url": "https://www.tribuneindia.com/news/india/free-pass-frenzy-small-gates-how-rcbs-victory-celebration-turned-into-deadly-stampede/amp",
+   "publisher": "The Tribune"
+  },
+  {
+   "title": "From ages 14 to 29: the eleven young lives cut short",
+   "url": "https://thesouthfirst.com/karnataka/from-ages-14-to-29-the-eleven-young-lives-cut-short-in-stampede-at-chinnaswamy-stadium/",
+   "publisher": "The South First"
+  },
+  {
+   "title": "Months after 11 deaths, IPL set for Chinnaswamy return; accountability and safety questions remain",
+   "url": "https://thesouthfirst.com/karnataka/months-after-11-deaths-ipl-set-for-chinnaswamy-return-accountability-and-safety-questions-remain/",
+   "publisher": "The South First"
+  },
+  {
+   "title": "RCB remembers stampede victims with 11 empty seats at IPL, but no chargesheet yet",
+   "url": "https://www.thenewsminute.com/karnataka/rcb-remembers-stampede-victims-with-11-empty-seats-at-ipl-but-no-chargesheet-yet",
+   "publisher": "The News Minute"
+  },
+  {
+   "title": "CAT quashes IPS suspension order in RCB victory stampede case",
+   "url": "https://www.livelaw.in/news-updates/central-administrative-tribunal-quashed-ips-suspension-order-rcb-victory-stampede-case-296152",
+   "publisher": "LiveLaw"
+  },
+  {
+   "title": "Bengaluru stampede: Commission finds fault with police, RCB, organisers",
+   "url": "https://www.thenewsminute.com/karnataka/bengaluru-stampede-commission-finds-fault-with-police-rcb-organisers",
+   "publisher": "The News Minute"
+  },
+  {
+   "title": "Bengaluru stampede: Chinnaswamy unsuitable, unsafe for large-scale events",
+   "url": "https://www.khaleejtimes.com/world/asia/india-bengaluru-stampede-m-chinnaswamy-stadium-unsuitable-unsafe-large-scale-events?amp=1",
+   "publisher": "Khaleej Times"
+  },
+  {
+   "title": "Police officers acted like 'servants of RCB', Karnataka government tells HC",
+   "url": "https://scroll.in/latest/1084628/bengaluru-stampede-police-officials-acted-like-servants-of-rcb-karnataka-government-tells-hc",
+   "publisher": "Scroll"
+  },
+  {
+   "title": "Premature to blame RCB tweet for stampede: Karnataka High Court",
+   "url": "https://www.thenewsminute.com/karnataka/premature-to-blame-rcb-tweet-for-stampede-karnataka-high-court",
+   "publisher": "The News Minute"
+  },
+  {
+   "title": "2200-page chargesheet in Chinnaswamy stampede case",
+   "url": "https://assets.thehansindia.com/karnataka/2200-page-chargesheet-in-chinnaswamy-stampede-case-rcb-ksca-dna-held-responsible-for-11-deaths-1024834",
+   "publisher": "The Hans India"
+  },
+  {
+   "title": "High Court extends stay on final report in Chinnaswamy stampede case",
+   "url": "https://www.thehansindia.com/karnataka/high-court-extends-stay-on-final-report-in-chinnaswamy-stampede-case-1053722",
+   "publisher": "The Hans India"
+  },
+  {
+   "title": "RCB extends Rs 25 lakh each to families of 11 stampede victims",
+   "url": "https://www.thenewsminute.com/karnataka/rcb-extends-rs-25-lakh-each-to-families-of-11-stampede-victims",
+   "publisher": "The News Minute"
+  },
+  {
+   "title": "Karnataka govt hikes compensation amount to Rs 25 lakh",
+   "url": "https://www.newsonair.gov.in/bengaluru-stampede-case-karnataka-govt-hikes-compensation-amount-to-rs-25-lakh",
+   "publisher": "All India Radio News"
+  },
+  {
+   "title": "Bengaluru stampede timeline: how it all unfolded",
+   "url": "https://www.outlookindia.com/sports/cricket/bengaluru-stampede-timeline-how-it-all-unfolded",
+   "publisher": "Outlook"
+  },
+  {
+   "title": "Revised schedule announced for ICC Women's Cricket World Cup 2025",
+   "url": "https://www.icc-cricket.com/media-releases/revised-schedule-announced-for-icc-women-s-cricket-world-cup-2025",
+   "publisher": "ICC"
+  },
+  {
+   "title": "KSCA secretary, treasurer resign after emergency meeting",
+   "url": "https://www.tribuneindia.com/news/sports/bengaluru-stampede-ksca-secretary-treasurer-resign-after-emergency-meeting",
+   "publisher": "The Tribune"
+  },
+  {
+   "title": "RCB marketing head, 3 from event firm among 4 held",
+   "url": "https://theprint.in/india/rcb-marketing-head-3-from-event-firm-that-organised-parade-among-4-held-over-bengaluru-stampede/2649371",
+   "publisher": "ThePrint"
+  },
+  {
+   "title": "Karnataka HC orders release of RCB, DNA firm staffers",
+   "url": "https://www.thehawk.in/news/india/stampede-case-karnataka-hc-orders-release-of-rcb-dna-firm-staffers-asks-them-to-surrender-passports",
+   "publisher": "The Hawk"
+  },
+  {
+   "title": "Karnataka crowd control bill sent to House Committee after BJP opposition",
+   "url": "https://www.thenewsminute.com/karnataka/karnataka-crowd-control-bill-sent-to-house-committee-after-bjp-opposition",
+   "publisher": "The News Minute"
+  },
+  {
+   "title": "Assembly forms 11-member panel to review controversial crowd control bill",
+   "url": "https://www.thehansindia.com/karnataka/assembly-forms-11-member-panel-to-review-controversial-crowd-control-bill-1009383",
+   "publisher": "The Hans India"
+  },
+  {
+   "title": "Karnataka Crowd Control Bill, 2025: legislative brief",
+   "url": "https://prsindia.org/bills/states/the-karnataka-crowd-control-management-of-crowds-at-events-and-places-of-assembly-bill-2025",
+   "publisher": "PRS Legislative Research"
+  },
+  {
+   "title": "Memorial for 11 RCB fans killed in stampede unveiled in Bengaluru",
+   "url": "https://www.thenewsminute.com/karnataka/memorial-for-11-rcb-fans-killed-in-stampede-unveiled-in-bengaluru",
+   "publisher": "The News Minute"
+  },
+  {
+   "title": "Bengaluru's Chinnaswamy stadium cleared to host RCB's IPL 2026 matches",
+   "url": "https://www.thenewsminute.com/karnataka/bengalurus-chinnaswamy-stadium-cleared-to-host-rcbs-ipl-2026-matches",
+   "publisher": "The News Minute"
+  },
+  {
+   "title": "RCB to play five IPL 2026 home matches in Bengaluru, two in Raipur",
+   "url": "https://theprint.in/sport/rcb-to-play-five-ipl-2026-home-matches-in-bengaluru-two-in-raipur/2868946",
+   "publisher": "ThePrint"
+  },
+  {
+   "title": "RCB IPL 2026 final: no victory parade in Bengaluru",
+   "url": "https://www.outlookindia.com/sports/cricket/rcb-ipl-2026-final-no-victory-parade-bengaluru-fans-celebration-crowd-frenzy-stampede",
+   "publisher": "Outlook"
+  },
+  {
+   "title": "No RCB victory parade in Bengaluru as fans remember departed souls",
+   "url": "https://deccanchronicle.com/southern-states/karnataka/no-rcb-victory-parade-in-bengaluru-as-fans-remember-departed-souls-1960494",
+   "publisher": "Deccan Chronicle"
+  },
+  {
+   "title": "Explained: why there is no RCB victory parade after IPL 2026 triumph",
+   "url": "https://www.mykhel.com/cricket/explained-why-there-is-no-rcb-victory-parade-after-ipl-2026-triumph-436975.html",
+   "publisher": "MyKhel"
+  },
+  {
+   "title": "'Went to hospital in auto': victims' kin question govt's failures",
+   "url": "https://www.thequint.com/news/india/rcb-bengaluru-stadium-stampede-vicyims-familes-question-karnataka-govt-security-failure",
+   "publisher": "The Quint"
+  },
+  {
+   "title": "'Nothing in life prepares you for a heartbreak like June 4': Kohli",
+   "url": "https://www.dtnext.in/news/sports/nothing-in-life-prepares-you-for-a-heartbreak-like-june-4-kohli-on-bengaluru-stampede-845434",
+   "publisher": "DT Next"
+  },
+  {
+   "title": "Static crowd density",
+   "url": "https://gkstill.com/Support/crowd-density/CrowdDensity-1.html",
+   "publisher": "G. Keith Still"
+  },
+  {
+   "title": "Crowd collapses and crushes",
+   "url": "https://en.wikipedia.org/wiki/Crowd_collapses_and_crushes",
+   "publisher": "Wikipedia"
+  },
+  {
+   "title": "Death toll from stampede at Indian actor-politician's rally climbs to 41",
+   "url": "https://www.aol.com/news/death-toll-stampede-indian-actor-100207651.html",
+   "publisher": "The Independent via AOL"
+  },
+  {
+   "title": "From Maha Kumbh to Karur: stampede tragedies in 2025",
+   "url": "https://www.freepressjournal.in/india/from-maha-kumbh-to-karur-stampede-tragedies-that-have-shocked-india-between-january-september-2025-check-full-list",
+   "publisher": "Free Press Journal"
+  },
+  {
+   "title": "Indonesia soccer stampede and the history of crowd disasters",
+   "url": "https://www.npr.org/2022/10/02/1126457227/indonesia-soccer-riot-stampede-crowd-disasters-history",
+   "publisher": "NPR"
+  },
+  {
+   "title": "Timeline: major stadium disasters over the last 40 years",
+   "url": "https://www.aljazeera.com/sports/2022/10/2/timeline-major-stadium-disasters-over-the-last-40-years",
+   "publisher": "Al Jazeera"
+  },
+  {
+   "title": "Tribunal quashes suspension of senior police officer over Bengaluru stampede",
+   "url": "https://scroll.in/latest/1084078/tribunal-quashes-suspension-of-senior-police-officer-over-bengaluru-stampede",
+   "publisher": "Scroll"
+  }
+ ],
+ "gaps": "1) No court ruling found after April 2026: whether the quash petitions were decided, whether the chargesheet was filed, or whether the matter is still pending as of Dec 2026. Recheck before posting. 2) Crowd Control Bill final status unclear: House committee (Sept 2025) vs one unconfirmed 'passed' report; no assent found. 3) Could not open the full D'Cunha report; the widely quoted '79 of 515 police posted outside the gates' figure appeared only in search snippets, so it is excluded. 4) Victims' names and ages differ across outlets (e.g., Divyamshi/Divyanshi 13-15, Bhumika vs Bhoomik, Chinmay Shetty vs Chinnaiah); used The South First's list. 5) Whether state and KSCA compensation was fully paid to all 11 families is unconfirmed (one family confirmed RCB's payment; a promised government job had not come). 6) The 2026 final venue: most reports say Ahmedabad; Deccan Chronicle says Bengaluru. 7) Reddit blocked; X and Instagram comments not reachable, so audience voice is YouTube-only. 8) Wikimedia rate limits blocked a few portrait images (Kohli, Shivakumar, RCB colours) and the Wikipedia article image list."
+}

@@ -1,0 +1,2258 @@
+{
+ "id": "q05-broadcast-quality",
+ "tab": "Cricket - quick",
+ "title": "Why is cricket broadcast quality so bad in India?",
+ "one_liner": "India pays the second-highest price per match in world sport, ₹118 crore an IPL game, and still gets ads after every over, a 25-language talk show and a score bug nobody designed for a phone, because one company now owns almost every ball and the viewer is the product, not the customer.",
+ "premise_check": {
+  "verdict": "partly holds",
+  "note": "True: ad load, ad timing (cutting in before the over ends, wicket-to-ad cuts), Hindi commentary quality and stream picture quality draw constant, documented complaints, and competition collapsed after JioCinema and Disney Star merged into JioStar (CCI approval Aug 2024). Not true as a blanket claim: India produces IPL natively in 4K, runs 25+ simultaneous feeds in 12 languages plus Indian Sign Language and audio description, uses UltraEdge, invented mass-scale free streaming, and holds world concurrency records (72.5 million peak for the 2026 T20 World Cup final). Part of the 'looks worse' gap is not the broadcaster at all: haze/AQI, older stadiums, cheap perimeter boards. What changed recently: free IPL streaming ended in Feb 2025 (plans from ₹149), linear TV ratings for IPL 2026 fell 18.8% in the first half, the government scrapped the 12-minute-per-hour TV ad cap in Aug-Sep 2026, and the 2028-32 IPL rights cycle is forecast to stay flat at about $5.4 billion, the first non-increase ever. Many viewer claims (25fps vs 50fps, '70% ads') are unverified and should be framed as viewer claims."
+ },
+ "backstory": "Indian cricket fans have a running complaint: the richest board in the sport puts out a broadcast that feels cheaper than a Big Bash game in Hobart. The YouTube comment sections under every 'why does Australian cricket look better' video read the same way. Ads start the second the sixth ball is bowled, sometimes before it. A wicket falls and the screen cuts to a pan masala spot before the replay. The Hindi feed sounds like a roast show. The JioHotstar '4K' badge sits on a picture that looks like 720p. The score bug is huge, busy and sponsor-stamped.\n\nThe money explains most of it. In June 2022 the BCCI sold IPL media rights for 2023-27 for ₹48,390 crore, about ₹118 crore (US$15 million) per match. Only the NFL is worth more per game; the Premier League is worth less. Disney Star paid ₹23,575 crore for TV and Viacom18 ₹23,758 crore for digital. To earn that back, a broadcaster has to sell every second it can: a base IPL 2026 TV spot cost ₹18 lakh per 10 seconds, playoffs ₹40 lakh, the final ₹50 lakh. On streaming, squeeze-ups (the L-band that shrinks the picture to fit an ad) are sold per exposure at ₹2.5 lakh on mobile and ₹4.5 lakh on connected TV. Every one of those formats lives between balls, which is why ads crowd the first and last delivery of an over.\n\nThen competition disappeared. Reliance's Viacom18 (JioCinema) and Disney's Star India merged into JioStar, approved by the Competition Commission in August 2024 after it flagged that advertisers would have too few alternatives. The merged company now holds IPL TV and digital, BCCI home internationals (Viacom18 won those in 2023 for about ₹5,963 crore, roughly ₹67.8 crore a match) and ICC events in India. Analysts put its share of sports broadcasting at 75-80%. In February 2025 JioHotstar launched and free IPL streaming, JioCinema's 2023-24 hook, ended. Plans start at ₹149.\n\nThe rights were overpriced. Media Partners Asia estimates current rights holders face $1.8-2 billion in cumulative losses, and forecasts the 2028-32 IPL cycle flat at about $5.4 billion, with per-match value down 13%. In December 2025 the Economic Times reported JioStar wanted out of its $3 billion ICC deal; ICC and JioStar denied it. A loss-making monopolist does not spend on more cameras or fewer ads. It cuts costs and sells inventory.\n\nEditorial control is the second layer. The BCCI, not just the broadcaster, has a say over who commentates. Harsha Bhogle was dropped from IPL 2016 a week before the season with no reason given, after Amitabh Bachchan tweeted that Indian commentators should talk more about Indian players and MS Dhoni replied. Sanjay Manjrekar was removed from the BCCI panel in March 2020, months after calling Ravindra Jadeja a 'bits and pieces' player. Viewers read the lesson: criticise players and you lose the job. In IPL 2026 the Hindi feed drew a fresh wave of backlash for rhymes and cheerleading, and Harbhajan Singh answered a critic on X with 'Inme se ek ko papa chun le'.\n\nBe fair, though. JioStar produces IPL natively in 4K from a Mumbai remote-production hub, runs 25+ feeds in 12 languages including Bhojpuri and Haryanvi, offers Indian Sign Language and audio description, multi-cam (Hero Cam, Stump Cam, Batter Cam) and MaxView, a vertical phone-first view used by up to 75 million people. Hotstar set a world record of 25.3 million concurrent streams in 2019; JioHotstar hit 72.5 million in the 2026 T20 World Cup final. Domestic cricket is the real tech desert: the Ranji Trophy still has no DRS in league games, and the 2019-20 knockouts used 'limited DRS' with no ball-tracking.\n\nThe design angle is where a product designer can own this. A score bug is the most-seen graphic in Indian media. Fox Sports' creative lead says it should be 'hyper legible' and built hierarchy-first. Compare that to an IPL bug that has to carry a title sponsor, a strategic timeout sponsor, a win-predictor sponsor and a squeezed ad, on a 6-inch screen, in 12 languages.",
+ "key_facts": [
+  {
+   "fact": "IPL media rights for 2023-27 sold for ₹48,390.5 crore (about US$6.2 billion) for up to 410 matches, 2.96 times the 2018-22 cycle's ₹16,347.5 crore.",
+   "source": "ESPNcricinfo",
+   "url": "https://www.espn.com/cricket/story/_/id/34092076",
+   "date": "2022-06"
+  },
+  {
+   "fact": "Per-match IPL value is about ₹118.02 crore (US$15.11 million), second to the NFL (about US$35.07 million) and ahead of the Premier League (about US$11.34 million).",
+   "source": "ESPNcricinfo",
+   "url": "https://www.espn.com/cricket/story/_/id/34092076",
+   "date": "2022-06"
+  },
+  {
+   "fact": "Disney Star paid ₹23,575 crore for subcontinent TV rights; Viacom18 paid ₹20,500 crore for digital Package B and ₹3,257.5 crore for Package C.",
+   "source": "ESPNcricinfo",
+   "url": "https://www.espn.com/cricket/story/_/id/34092076",
+   "date": "2022-06"
+  },
+  {
+   "fact": "Viacom18 won BCCI home international rights for 2023-28 for about ₹5,963 crore across 88 matches, about ₹67.8 crore per game, beating Sony and Disney Star.",
+   "source": "ESPNcricinfo",
+   "url": "https://www.espncricinfo.com/story/bcci-media-rights-viacom18-wins-digital-and-tv-rights-for-five-years-1395325",
+   "date": "2023-08"
+  },
+  {
+   "fact": "The Competition Commission of India approved the $8.5 billion Reliance-Disney merger with voluntary modifications after flagging that advertisers might not have enough competing options for cricket.",
+   "source": "Tribune India / Reuters",
+   "url": "https://www.tribuneindia.com/news/business/disney-reliance-overcome-cricket-concerns-to-win-approval-from-cci-for-8-5-bn-merger",
+   "date": "2024-08"
+  },
+  {
+   "fact": "JioHotstar ended free IPL streaming for IPL 2025; plans start at ₹149, with only a few minutes of free preview.",
+   "source": "The Print / Reuters",
+   "url": "https://theprint.in/india/reliance-to-end-free-ipl-cricket-streaming-in-india-reveals-new-subscription-plans/2550749/",
+   "date": "2025-03"
+  },
+  {
+   "fact": "IPL 2026 base TV live ad rate was ₹18 lakh per 10 seconds (SD+HD), ₹40 lakh for playoffs and ₹50 lakh for the final.",
+   "source": "BestMediaInfo",
+   "url": "https://bestmediainfo.com/mediainfo/television/ipl-2026-jiostar-holds-base-tv-live-ad-rate-final-at-rs-50-lakh-per-10-seconds-11099138",
+   "date": "2026-03"
+  },
+  {
+   "fact": "JioStar raised connected-TV ad rates for IPL 2026 by 25%; base CTV CPM moved from ₹480 to ₹600.",
+   "source": "BestMediaInfo",
+   "url": "https://bestmediainfo.com/mediainfo/ott/jiostar-hikes-ctv-rates-for-ipl-2026-by-25-11092379",
+   "date": "2026-02"
+  },
+  {
+   "fact": "Linear TV ratings for the first half of IPL 2026 fell 18.8% (4.57 to 3.71) per BARC/TAM; average viewership was reported down 26%.",
+   "source": "Gulf News",
+   "url": "https://gulfnews.com/sport/ipl-sees-26-drop-in-tv-viewership-in-2026-but-why-1.500536397",
+   "date": "2026-05"
+  },
+  {
+   "fact": "JioStar says IPL 2026 reach crossed 1.2 billion across TV and digital, up 7%, and the RCB vs GT final reached 400 million+, the most-watched IPL match ever.",
+   "source": "Outlook India",
+   "url": "https://www.outlookindia.com/sports/cricket/rcb-vs-gt-ipl-2026-most-watched-match-indian-premier-league-history",
+   "date": "2026-06"
+  },
+  {
+   "fact": "Media Partners Asia forecasts the 2028-32 IPL cycle flat at about $5.4 billion, per-match value down 13% from $13.2 million to $11.5 million, and estimates current rights holders face $1.8-2 billion in cumulative losses.",
+   "source": "afaqs!",
+   "url": "https://www.afaqs.com/news/media/ipl-media-rights-growth-may-plateau-at-54-bn-in-202832-mpa-report-11439450",
+   "date": "2026-03"
+  },
+  {
+   "fact": "As of September 2026 the BCCI had not decided on the next IPL media rights tender; unbundling a separate connected-TV package is under discussion and Zee is expected to bid.",
+   "source": "exchange4media",
+   "url": "https://www.exchange4media.com/ipl-news/next-ipl-media-rights-could-ctv-redraw-the-map-to-bring-more-bidders-to-the-table-158629.html",
+   "date": "2026-09"
+  },
+  {
+   "fact": "The Economic Times reported JioStar told the ICC it could not complete its $3 billion India rights deal; the ICC and JioStar issued a joint statement saying the agreement remains fully in force.",
+   "source": "ICC",
+   "url": "https://www.icc-cricket.com/media-releases/joint-statement-from-icc-and-jiostar-on-media-rights-agreement-and-recent-media-reports",
+   "date": "2025-12"
+  },
+  {
+   "fact": "TRAI repealed the 2012 rule capping TV ads at 12 minutes per clock hour on 10 September 2026, after the I&B Ministry removed the cap on 21 August 2026.",
+   "source": "News On AIR",
+   "url": "https://newsonair.gov.in/trai-repeals-12-min-tv-ad-ceiling-aligning-with-centres-decision/",
+   "date": "2026-09"
+  },
+  {
+   "fact": "Even under the 2012 rules, live sport was exempt from the ad-gap rule; ads only had to fall in natural breaks such as change of overs.",
+   "source": "Indian Television",
+   "url": "https://indiantelevision.com/mam/trai-caps-tv-ad-breaks-at-12-minutes-per-hour/",
+   "date": "2012-05"
+  },
+  {
+   "fact": "Harsha Bhogle's IPL 2016 contract was terminated by the BCCI a week before the season with no public reason, after Amitabh Bachchan's 23 March 2016 tweet and MS Dhoni's reply.",
+   "source": "Deccan Chronicle",
+   "url": "https://www.deccanchronicle.com/sports/cricket/110416/did-tweets-from-amitabh-dhoni-lead-to-harsha-bhogle-s-exit-from-ipl-commentary.html",
+   "date": "2016-04"
+  },
+  {
+   "fact": "The BCCI removed Sanjay Manjrekar from its commentary panel in March 2020; CSK tweeted 'Need not hear the audio feed in bits and pieces anymore.'",
+   "source": "Wisden",
+   "url": "https://www.wisden.com/series/indian-premier-league-2020/cricket-news/bcci-sanjay-manjrekar-reports-axed-commentary-ipl",
+   "date": "2020-03"
+  },
+  {
+   "fact": "JioStar's IPL 2026 coverage ran in 12 languages with 160+ commentators, Indian Sign Language and audio-descriptive feeds, MaxView and Hero/Stump/Batter cams.",
+   "source": "Telangana Today",
+   "url": "https://telanganatoday.com/jiostar-unveils-multi-language-coverage-plan-for-tata-ipl-2026",
+   "date": "2026-03"
+  },
+  {
+   "fact": "JioStar runs 25+ simultaneous IPL feeds from a Mumbai remote-production 'mothership', each with its own control room, graphics and audio, and says IPL is one of the only tournaments produced natively in 4K.",
+   "source": "JioStar",
+   "url": "https://www.jiostar.com/news/ipl-2026-behind-the-scenes-at-jiostar-the-future-of-sports-broadcasting/",
+   "date": "2026-05"
+  },
+  {
+   "fact": "The 2026 T20 World Cup final hit a peak of 72.5 million concurrent streams on JioHotstar, beating the 65.2 million of the India-England semi-final.",
+   "source": "Outlook India",
+   "url": "https://www.outlookindia.com/sports/cricket/t20-world-cup-2026-shatters-digital-viewership-records-icc-ceo-sanjog-gupta-comments",
+   "date": "2026-03"
+  },
+  {
+   "fact": "Hotstar set a global live-streaming record of 25.3 million concurrent viewers during the India-New Zealand 2019 World Cup semi-final.",
+   "source": "exchange4media",
+   "url": "https://www.exchange4media.com/digital-news/hotstar-recorded-253-mn-viewers-during-the-india-vs-new-zealand-world-cup-semi-final-98096.html",
+   "date": "2019-07"
+  },
+  {
+   "fact": "Fans reported the JioHotstar IPL stream running about two balls behind live, blaming full-length ads between overs.",
+   "source": "M9 News",
+   "url": "https://www.m9.news/what-to-watch-on-ott/jio-hotstars-live-ipl-lags-behind-for-ads/",
+   "date": "2025-03"
+  },
+  {
+   "fact": "A Reddit user showed that switching to JioHotstar multicam gave an ad-free live IPL feed; JioHotstar fixed the bug soon after it went viral.",
+   "source": "Telangana Today",
+   "url": "https://telanganatoday.com/redditor-exposes-jiohotstars-best-kept-secret-leaving-cricket-fans-fuming-know-what-it-is",
+   "date": "2025-04"
+  },
+  {
+   "fact": "In the 2020 Australia-India ODIs, Sony viewers complained of missing balls and ads in the middle of overs.",
+   "source": "Wisden",
+   "url": "https://wisden.com/cricket-news/missing-balls-australia-india-broadcasters-criticised-for-lousy-coverage",
+   "date": "2020-12"
+  },
+  {
+   "fact": "A broadcast glitch during RCB vs DC in IPL 2026 showed Mukesh Kumar bowling at 42 kph.",
+   "source": "CricTracker",
+   "url": "https://www.crictracker.com/cricket-news/ipl-2026-broadcast-glitch-mistakenly-shows-mukesh-kumar-delivering-at-only-42-kph-during-rcb-vs-dc/",
+   "date": "2026-04"
+  },
+  {
+   "fact": "Star Sports' scorecard disappeared for about 1.3 overs during PBKS vs RR in IPL 2025.",
+   "source": "CricTracker",
+   "url": "https://www.crictracker.com/social-tracker-cricket/pbks-vs-rr-star-sports-scorecard-missing-13-3-to-15-overs",
+   "date": "2025-04"
+  },
+  {
+   "fact": "Ranji Trophy league games still have no DRS; the 2019-20 knockouts used a limited DRS with no ball-tracking or Snicko.",
+   "source": "Outlook India",
+   "url": "https://www.outlookindia.com/sports/cricket/why-is-drs-not-available-in-ranji-trophy-bcci",
+   "date": "2026"
+  },
+  {
+   "fact": "The BCCI ended its 13-year relationship with IMG for IPL event management and ran the 2021 edition with in-house professionals.",
+   "source": "exchange4media",
+   "url": "https://www.exchange4media.com/ipl-news/bcci-to-part-ways-with-img-110130.html",
+   "date": "2021-01"
+  },
+  {
+   "fact": "Star India won the BCCI contract for audio-visual production services for IPL and domestic cricket for 2018-19.",
+   "source": "BCCI",
+   "url": "https://www.bcci.tv/news/article/star-india-pvt-ltd-win-rights-for-audio-visual-production-services",
+   "date": "2018"
+  },
+  {
+   "fact": "Sky Sports' ECB cricket graphics are supplied by Moov using its Orion interface, three Viz engines, Hawk-Eye ball speeds and CricViz's WinViz predictor.",
+   "source": "SVG Europe",
+   "url": "https://www.svgeurope.org/blog/headlines/going-for-a-hat-trick-moov-on-batting-hard-in-graphics-for-sky-sports-bbc-sport-and-the-ecb/",
+   "date": "2025-08"
+  },
+  {
+   "fact": "Sky and BBC's 2021 Hundred graphics were called 'completely unreadable' and 'an eyesore' by viewers on launch night.",
+   "source": "Yahoo Sports / Telegraph",
+   "url": "https://sports.yahoo.com/bbc-sky-under-fire-over-134914505.html",
+   "date": "2021-07"
+  },
+  {
+   "fact": "A survey for IPL 2026 found about 60.5% of viewers say IPL ad volumes are excessive, though most keep watching.",
+   "source": "Social Samosa",
+   "url": "https://www.socialsamosa.com/report/43-5-tolerate-ads-ipl-17-say-match-less-enjoyable-10955952",
+   "date": "2026"
+  }
+ ],
+ "numbers": [
+  {
+   "value": "₹48,390 crore",
+   "label": "IPL media rights 2023-27",
+   "context": "2.96x the previous cycle; works out to ₹118 crore a match",
+   "url": "https://www.espn.com/cricket/story/_/id/34092076"
+  },
+  {
+   "value": "US$15.11 million",
+   "label": "IPL value per match",
+   "context": "NFL about $35 million, Premier League about $11.3 million: the IPL sits second in world sport",
+   "url": "https://www.espn.com/cricket/story/_/id/34092076"
+  },
+  {
+   "value": "₹67.8 crore",
+   "label": "BCCI home international value per match (2023-28, Viacom18)",
+   "context": "Barely half an IPL match. India playing Australia is worth less to the broadcaster than RCB vs PBKS",
+   "url": "https://www.espncricinfo.com/story/bcci-media-rights-viacom18-wins-digital-and-tv-rights-for-five-years-1395325"
+  },
+  {
+   "value": "₹18 lakh / ₹50 lakh",
+   "label": "IPL 2026 TV rate per 10 seconds: league base vs final",
+   "context": "A 30-second ad in the final costs ₹1.5 crore",
+   "url": "https://bestmediainfo.com/mediainfo/television/ipl-2026-jiostar-holds-base-tv-live-ad-rate-final-at-rs-50-lakh-per-10-seconds-11099138"
+  },
+  {
+   "value": "₹2.5 lakh / ₹4.5 lakh",
+   "label": "Price per exposure of a live squeeze-up (L-band) ad on mobile / CTV, IPL 2026",
+   "context": "The shrinking-picture ad you hate is a premium product",
+   "url": "https://www.exchange4media.com/ipl-2026-news/ipl-ad-rates-hold-steady-tv-at-rs18-lakh-ctv-at-rs21-lakh-as-bundled-deals-scale-153433.html"
+  },
+  {
+   "value": "75-80%",
+   "label": "Estimated JioStar share of Indian sports broadcasting after the merger",
+   "context": "One company, almost every ball India watches",
+   "url": "https://www.exchange4media.com/media-tv-news/disney-star-ril-to-dominate-80-sports-broadcasting-is-it-game-over-for-competition-136793.html"
+  },
+  {
+   "value": "₹149",
+   "label": "Entry price of JioHotstar after free IPL streaming ended (2025)",
+   "context": "JioCinema streamed IPL free in 2023 and 2024",
+   "url": "https://theprint.in/india/reliance-to-end-free-ipl-cricket-streaming-in-india-reveals-new-subscription-plans/2550749/"
+  },
+  {
+   "value": "$1.8-2 billion",
+   "label": "Estimated cumulative losses for current IPL rights holders (MPA)",
+   "context": "Why the broadcaster squeezes ads instead of adding cameras",
+   "url": "https://www.afaqs.com/news/media/ipl-media-rights-growth-may-plateau-at-54-bn-in-202832-mpa-report-11439450"
+  },
+  {
+   "value": "$5.4 billion",
+   "label": "Forecast value of IPL rights 2028-32 (MPA)",
+   "context": "First cycle ever without growth; per match falls 13%",
+   "url": "https://www.afaqs.com/news/media/ipl-media-rights-growth-may-plateau-at-54-bn-in-202832-mpa-report-11439450"
+  },
+  {
+   "value": "18.8%",
+   "label": "Fall in IPL linear TV ratings, first half of 2026",
+   "context": "4.57 to 3.71, even as JioStar claims record 1.2 billion reach",
+   "url": "https://gulfnews.com/sport/ipl-sees-26-drop-in-tv-viewership-in-2026-but-why-1.500536397"
+  },
+  {
+   "value": "72.5 million",
+   "label": "Peak concurrent streams, 2026 T20 World Cup final on JioHotstar",
+   "context": "Hotstar's 2019 record was 25.3 million; some outlets wrongly report 74.5 or 82.1 crore",
+   "url": "https://www.outlookindia.com/sports/cricket/t20-world-cup-2026-shatters-digital-viewership-records-icc-ceo-sanjog-gupta-comments"
+  },
+  {
+   "value": "25+ feeds, 12 languages",
+   "label": "Simultaneous IPL 2026 feeds produced by JioStar",
+   "context": "Other networks reportedly run five or six language versions",
+   "url": "https://www.jiostar.com/news/ipl-2026-behind-the-scenes-at-jiostar-the-future-of-sports-broadcasting/"
+  },
+  {
+   "value": "12 minutes/hour",
+   "label": "TV ad cap scrapped in Aug-Sep 2026",
+   "context": "Live sport was already exempt from the gap rule; now there is no ceiling at all",
+   "url": "https://newsonair.gov.in/trai-repeals-12-min-tv-ad-ceiling-aligning-with-centres-decision/"
+  },
+  {
+   "value": "65 to 45",
+   "label": "Number of TV advertisers on IPL, 2025 vs 2026 (reported)",
+   "context": "About a 31% drop, partly from the real-money gaming ban",
+   "url": "https://www.mykhel.com/cricket/ipl-2026-viewership-debate-explained-why-broadcast-numbers-and-advertising-trends-are-different-432153"
+  },
+  {
+   "value": "530 million",
+   "label": "JioHotstar average monthly active users, Q1 FY27",
+   "context": "JioStar revenue ₹10,946 crore that quarter, up 14%",
+   "url": "https://bestmediainfo.com/mediainfo/television/jiostar-revenue-up-14-to-rs-10946-crore-in-q1-fy27-operating-ebitda-jumps-307-12174312"
+  },
+  {
+   "value": "$3 billion",
+   "label": "Disney Star's ICC India rights deal 2024-27, inherited by JioStar",
+   "context": "Reportedly re-tendered at about $2.4 billion for 2026-29 before both sides denied an exit",
+   "url": "https://insidersport.com/2025/12/08/icc-jiostar-exit-contract-t20/"
+  }
+ ],
+ "timeline": [
+  {
+   "date": "May 2012",
+   "event": "TRAI caps TV ads at 12 minutes per hour; live sport exempt from the gap rule."
+  },
+  {
+   "date": "Mar 2016",
+   "event": "Amitabh Bachchan tweets about Indian commentators, Dhoni replies; BCCI drops Harsha Bhogle from IPL 2016 a week before the season."
+  },
+  {
+   "date": "2017",
+   "event": "Star India wins IPL 2018-22 rights for ₹16,347.5 crore (300 matches)."
+  },
+  {
+   "date": "2018",
+   "event": "Star India wins BCCI audio-visual production contract for IPL and domestic cricket."
+  },
+  {
+   "date": "Jul 2019",
+   "event": "Hotstar hits a world-record 25.3 million concurrent streams for India vs New Zealand, World Cup semi-final."
+  },
+  {
+   "date": "Mar 2020",
+   "event": "BCCI removes Sanjay Manjrekar from its commentary panel."
+  },
+  {
+   "date": "Dec 2020",
+   "event": "Sony criticised for missing balls and mid-over ads in Australia vs India ODIs."
+  },
+  {
+   "date": "Jan 2021",
+   "event": "BCCI ends 13-year IMG relationship for IPL, goes in-house."
+  },
+  {
+   "date": "Jun 2022",
+   "event": "IPL 2023-27 rights e-auction: ₹48,390 crore; Star TV, Viacom18 digital."
+  },
+  {
+   "date": "Apr 2023",
+   "event": "JioCinema streams IPL free to all, breaking streaming records."
+  },
+  {
+   "date": "Aug 2023",
+   "event": "Viacom18 wins BCCI home international rights 2023-28 for about ₹5,963 crore."
+  },
+  {
+   "date": "Aug 2024",
+   "event": "CCI approves Reliance-Disney $8.5 billion merger with conditions on cricket ad pricing and bundling."
+  },
+  {
+   "date": "Feb 2025",
+   "event": "JioHotstar launches; free IPL streaming ends, plans from ₹149."
+  },
+  {
+   "date": "Mar-Apr 2025",
+   "event": "Fans complain stream runs 'two balls behind' due to ads; Reddit user exposes ad-free multicam bug, quickly patched."
+  },
+  {
+   "date": "Dec 2025",
+   "event": "ET reports JioStar seeking to exit $3 billion ICC deal; ICC and JioStar deny."
+  },
+  {
+   "date": "Mar 2026",
+   "event": "T20 World Cup final sets 72.5 million concurrency record; MPA forecasts flat $5.4 billion IPL 2028-32 cycle."
+  },
+  {
+   "date": "Mar-Apr 2026",
+   "event": "IPL 2026 Hindi commentary backlash; Harbhajan Singh replies to a critic 'Inme se ek ko papa chun le'."
+  },
+  {
+   "date": "Apr 2026",
+   "event": "Speed-gun glitch shows Mukesh Kumar at 42 kph during RCB vs DC."
+  },
+  {
+   "date": "May 2026",
+   "event": "BARC/TAM: IPL TV ratings down 18.8% in first half; advertisers on TV drop from 65+ to about 45."
+  },
+  {
+   "date": "Jun 2026",
+   "event": "RCB beat GT in the final; JioStar claims 1.2 billion season reach and 400 million+ for the final."
+  },
+  {
+   "date": "Aug-Sep 2026",
+   "event": "Government removes the 12-minute TV ad cap; TRAI repeals its 2012 regulation on 10 Sep."
+  },
+  {
+   "date": "Sep 2026",
+   "event": "BCCI still undecided on the 2028-32 IPL rights tender; CTV unbundling and a Zee bid discussed."
+  }
+ ],
+ "people": [
+  {
+   "name": "Harsha Bhogle",
+   "role": "Commentator",
+   "why_matters": "Dropped from IPL 2016 without explanation; the go-to example of BCCI control over the commentary box. Has since reflected on it publicly."
+  },
+  {
+   "name": "Sanjay Manjrekar",
+   "role": "Commentator, ex-India batter",
+   "why_matters": "Removed from the BCCI panel in 2020 after public spats including 'bits and pieces' on Jadeja; later reinstated. Fans cite him when arguing criticism costs jobs."
+  },
+  {
+   "name": "Navjot Singh Sidhu",
+   "role": "Hindi commentator",
+   "why_matters": "Face of 'shayari commentary'; a Change.org petition asked for his removal; loved by older viewers."
+  },
+  {
+   "name": "Aakash Chopra",
+   "role": "Hindi commentator",
+   "why_matters": "Most-named target in comments for rhymes and 'Chopraism'; defended the style on Lallantop."
+  },
+  {
+   "name": "Harbhajan Singh",
+   "role": "Hindi commentator",
+   "why_matters": "Replied to IPL 2026 critics on X with insults, turning a quality complaint into a news story."
+  },
+  {
+   "name": "Jatin Sapru",
+   "role": "Hindi/English presenter-commentator",
+   "why_matters": "Repeatedly praised by fans as the professional exception in the Hindi feed; has explained how a cricket show is produced."
+  },
+  {
+   "name": "Mukesh Ambani",
+   "role": "Chairman, Reliance Industries",
+   "why_matters": "Reliance controls JioStar, which holds IPL, BCCI and ICC rights in India."
+  },
+  {
+   "name": "Sanjog Gupta",
+   "role": "ICC CEO",
+   "why_matters": "Publicly hailed the 72.5 million JioHotstar concurrency record; the ICC is also JioStar's rights partner."
+  },
+  {
+   "name": "Kevin Vaz",
+   "role": "JioStar executive",
+   "why_matters": "Quoted on IPL TV household growth targets (exchange4media); a face of JioStar's TV numbers."
+  },
+  {
+   "name": "Dilip Doshi",
+   "role": "Former India spinner",
+   "why_matters": "Criticised 'limited DRS' in the Ranji final: use technology 'fully or not at all'."
+  },
+  {
+   "name": "Gary Hartley",
+   "role": "EVP/Creative Director, Fox Sports",
+   "why_matters": "Quoted on score-bug design: hierarchy first, 'hyper legible'. A useful outside benchmark for the design critique."
+  }
+ ],
+ "audience_talk": {
+  "summary": "The loudest complaint is ad timing, not ad count: people accept breaks but hate that the cut comes the instant the sixth ball lands or a wicket falls, and that the stream runs 'two balls behind' live scores. Second is Hindi commentary: a huge share of comments say they switched to English (some say it improved their English) because the Hindi feed is rhymes, cheerleading and old stories, though a minority defends iconic Hindi lines like 'toota hai Gabba ka ghamand'. Third is picture quality: '4K' that looks like 720p, claims that Indian feeds run at 25fps while Fox and Sky use 50 or 60fps (unverified), and the observation that an Indian series abroad looks better on the local feed than the Indian one. People blame monopoly and BCCI greed, and also stadium aesthetics (pan masala hoardings, smog). Funny running bits: 'pay like Europe, quality like Somalia', 'mute karke dekhta hu', the JioHotstar logo looking like 'Ambani's smallest grandchild drawing'. Fewer people talk about score-bug design specifically, but when they do it is about font size, Hindi text being too small and the 'after 2020 scorecard' getting worse. A small counter-camp credits India for UltraEdge and scale.",
+  "themes": [
+   {
+    "theme": "Ads cut into the cricket",
+    "share": "dominant",
+    "what_they_say": "Ads start the moment an over ends or a wicket falls, sometimes before the next batter takes guard; the stream lags live scores; even paying ₹499 doesn't remove them.",
+    "quotes": [
+     {
+      "text": "This is so true bhai. India ke matches me agar wicket gaya to literally next second ek ad shuru hota hai aur jab tak next batsman guard nahi leta tab tak ads chalte hi rehte hai, unlike England and Australia.",
+      "platform": "YouTube",
+      "likes": 95,
+      "url": "https://www.youtube.com/watch?v=WjEoOKGLwvE"
+     },
+     {
+      "text": "The main factor is they don’t show ads after every over which engages fans to get hooked with the match, whereas in India literally after the 6th ball is bowled they cut to ads so desperately and that spoils all the fun of watching cricket!!",
+      "platform": "YouTube",
+      "likes": 35,
+      "url": "https://www.youtube.com/watch?v=8rGnJrezDys"
+     },
+     {
+      "text": "We do not have ad breaks during overs, instead the camera hardly leaves the game. they would show some fans in the crowd, analysis, field changes, game  scorecards,  anything happening on the ground to keep the viewers engaged, while Indian broadcast would push maximum ads and push it so far that sometimes the first ball is missed.",
+      "platform": "YouTube",
+      "likes": 11,
+      "url": "https://www.youtube.com/watch?v=8rGnJrezDys"
+     },
+     {
+      "text": "The amount of dream11 and other ads in general is absolutely shameful. BC 499 do phir bhi ads dekho...",
+      "platform": "YouTube",
+      "likes": 15,
+      "url": "https://www.youtube.com/watch?v=5-7tWyICELA"
+     },
+     {
+      "text": "Kabhi kabhi ipl shuru karte time add dikha ke rok dete h",
+      "platform": "YouTube",
+      "likes": 2,
+      "url": "https://www.youtube.com/watch?v=5-7tWyICELA"
+     },
+     {
+      "text": "IPL broadcasting @JioHotstar is not live, its always 2 ball behind. 2ball behind because they busy playing Ads..",
+      "platform": "X",
+      "likes": null,
+      "url": "https://www.m9.news/what-to-watch-on-ott/jio-hotstars-live-ipl-lags-behind-for-ads/"
+     },
+     {
+      "text": "I wait for the first ball to be bowled before opening the app. That's how bad the ads have become.",
+      "platform": "Facebook (quoted by MyKhel)",
+      "likes": null,
+      "url": "https://www.mykhel.com/cricket/ipl-2025-ad-breaks-too-much-to-take-fans-say-mute-it-all-the-time-after-hearing-the-same-ads-353585.html"
+     },
+     {
+      "text": "Ads k naam pe bas Pan Masala aur Betting Apps dekhte dekhte dimag kharab hogaya!",
+      "platform": "Facebook (quoted by MyKhel)",
+      "likes": null,
+      "url": "https://www.mykhel.com/cricket/ipl-2025-ad-breaks-too-much-to-take-fans-say-mute-it-all-the-time-after-hearing-the-same-ads-353585.html"
+     },
+     {
+      "text": "There were instances today that entire over got skipped just because you guys had more ads to show.",
+      "platform": "X (quoted by Wisden)",
+      "likes": null,
+      "url": "https://wisden.com/cricket-news/missing-balls-australia-india-broadcasters-criticised-for-lousy-coverage"
+     }
+    ]
+   },
+   {
+    "theme": "Hindi commentary is a talk show",
+    "share": "dominant",
+    "what_they_say": "Rhymes, shayari, self-stories and player PR replace analysis; huge numbers say they moved to English. A few defend iconic Hindi lines and Jatin Sapru, Vivek Razdan, Irfan Pathan.",
+    "quotes": [
+     {
+      "text": "Inlogon ke karan hamlog ab English Commentary sunte hain :)",
+      "platform": "YouTube",
+      "likes": 1000,
+      "url": "https://www.youtube.com/watch?v=vFP1mgZ_LEY"
+     },
+     {
+      "text": "Thanks to aakash chopra and group of hindi comentetor,inki vajah se meri english acchi ho gai,maine hindi comentetory sunani band ki vaise hi😅",
+      "platform": "YouTube",
+      "likes": 802,
+      "url": "https://www.youtube.com/watch?v=vFP1mgZ_LEY"
+     },
+     {
+      "text": "In hindi commentry only Jatin sapru , Vivek razdaan and irfaan pathan are good rest are cringe. They just use shayaris and all Bcoz they don't have enough words and vocabulary to Use",
+      "platform": "YouTube",
+      "likes": 888,
+      "url": "https://www.youtube.com/watch?v=irZWvVLoUYg"
+     },
+     {
+      "text": "English commentary feels like commentary.\nHindi commentary feels like cheerleading.",
+      "platform": "YouTube",
+      "likes": 147,
+      "url": "https://www.youtube.com/watch?v=S7ItH9K9_U4"
+     },
+     {
+      "text": "Mujhe English jyada nahi aati par phir bhi English Commentry hi sunta hun",
+      "platform": "YouTube",
+      "likes": 151,
+      "url": "https://www.youtube.com/watch?v=vFP1mgZ_LEY"
+     },
+     {
+      "text": "They should provide 2 commentary feeds in Hindi. One for the people want entertainment and another for the people want detailed analysis without any bullshit.",
+      "platform": "YouTube",
+      "likes": 25,
+      "url": "https://www.youtube.com/watch?v=irZWvVLoUYg"
+     },
+     {
+      "text": "sometimes hindi commentary gives us moments like toota hai gabba ka ghammand or long offff longoffffffff surya kuma yadav etc etc though",
+      "platform": "YouTube",
+      "likes": 60,
+      "url": "https://www.youtube.com/watch?v=irZWvVLoUYg"
+     },
+     {
+      "text": "Me and my father now used to see matches now after putting the TV on mute. Dont want to listen the garbage.",
+      "platform": "YouTube",
+      "likes": 9,
+      "url": "https://www.youtube.com/watch?v=S7ItH9K9_U4"
+     }
+    ]
+   },
+   {
+    "theme": "Commentators can't criticise (BCCI control)",
+    "share": "common",
+    "what_they_say": "Commentators act like player PR because criticism costs contracts; Bhogle and Manjrekar are the proof people cite.",
+    "quotes": [
+     {
+      "text": "Bhai sidha reason ye he ki agar inhone technical chizo par bat ki toh players ko criticise Krna pdega or inhe darr he ki kahi is wajah se inko nikal na diya jay",
+      "platform": "YouTube",
+      "likes": 6,
+      "url": "https://www.youtube.com/watch?v=vFP1mgZ_LEY"
+     },
+     {
+      "text": "It's like PR system",
+      "platform": "YouTube",
+      "likes": 114,
+      "url": "https://www.youtube.com/watch?v=S7ItH9K9_U4"
+     },
+     {
+      "text": "वर्तमान समय में संजय बांगर दीपदास गुप्ता इरफान पठान रवि शास्त्री और एक दो h बस और लोग तो किसी बैट्समैन के PR बन के बैठे h सबसे ज्यादा तो चाटुकारिता आकाश चोपड़ा कर रहे है 😮😮",
+      "platform": "YouTube",
+      "likes": 68,
+      "url": "https://www.youtube.com/watch?v=S7ItH9K9_U4"
+     },
+     {
+      "text": "one more point regarding to bias in hindi commentary, which might seem obvious is that they overhype ict in international matches too much and generally refuse to appreciate anything special done by india's opponent.",
+      "platform": "YouTube",
+      "likes": 54,
+      "url": "https://www.youtube.com/watch?v=irZWvVLoUYg"
+     }
+    ]
+   },
+   {
+    "theme": "Picture quality, fps and fake 4K",
+    "share": "common",
+    "what_they_say": "1080p looks soft even on good TVs, 4K rarely shows, and people claim Indian feeds run at 25fps versus 50-60fps abroad. Indian away series look better on the host feed.",
+    "quotes": [
+     {
+      "text": "The Major Difference is that the FPS of also JioStar stream is 25 FPS only, while the Fox stream is 60 FPS, 60 FPS is always good for sports streaming",
+      "platform": "YouTube",
+      "likes": 1000,
+      "url": "https://www.youtube.com/watch?v=8rGnJrezDys"
+     },
+     {
+      "text": "You missed a key point, Indian broadcast of game in Australia is way worse than the Australian broadcast. Same air different quality",
+      "platform": "YouTube",
+      "likes": 774,
+      "url": "https://www.youtube.com/watch?v=8rGnJrezDys"
+     },
+     {
+      "text": "i have a 55inch sony 4k tv, I have never paid extra on any ott for above 1080p because the tv has some feature that self enhances the quality and never faced problems.\nBut the ipl stream on so called 1080p is definitely bad, and that is after my tv enhances the quality, just imagine the original",
+      "platform": "YouTube",
+      "likes": 7,
+      "url": "https://www.youtube.com/watch?v=5-7tWyICELA"
+     },
+     {
+      "text": "Agree...\nVideo quality is too poor of IPL on hotstar.\nFew days back, I watched NZ vs PAK match on Sony LIV & quality of video was too good.",
+      "platform": "YouTube",
+      "likes": 5,
+      "url": "https://www.youtube.com/watch?v=5-7tWyICELA"
+     },
+     {
+      "text": "Cameras are also a factor because during ICC tournaments somehow the quality gets better in India. During ICC tournaments, better cameras are used.",
+      "platform": "YouTube",
+      "likes": 169,
+      "url": "https://www.youtube.com/watch?v=8rGnJrezDys"
+     },
+     {
+      "text": "If the Aqi is the major factor then why the Digital Scoreboard which always shown in our Screens also get blurred in the Highest Video Quality possible as per Broadcasters?",
+      "platform": "YouTube",
+      "likes": 1,
+      "url": "https://www.youtube.com/watch?v=8rGnJrezDys"
+     }
+    ]
+   },
+   {
+    "theme": "Monopoly and greed",
+    "share": "common",
+    "what_they_say": "One company owns everything so nothing improves; BCCI optimises for money, not viewers.",
+    "quotes": [
+     {
+      "text": "Well that's an absolutely valid point... Where there's a monopoly, the spirit of improvement vanishes! Similar to what's happening in the cricket broadcast space!",
+      "platform": "YouTube",
+      "likes": 265,
+      "url": "https://www.youtube.com/watch?v=8rGnJrezDys"
+     },
+     {
+      "text": "Jio-hotstar is the worst thing that happened in 2025😢",
+      "platform": "YouTube",
+      "likes": 307,
+      "url": "https://www.youtube.com/watch?v=5-7tWyICELA"
+     },
+     {
+      "text": "Monopoly in broadcasting is the main culprit here.. As competation dies where there's monopoly..",
+      "platform": "YouTube",
+      "likes": 3,
+      "url": "https://www.youtube.com/watch?v=WjEoOKGLwvE"
+     },
+     {
+      "text": "Yaha tow domestic bhi nahi live telecast karte. Australia mein tow sab domestic match telecast hota haye. Pay like europe but quality like somalia 😂",
+      "platform": "YouTube",
+      "likes": 8,
+      "url": "https://www.youtube.com/watch?v=WjEoOKGLwvE"
+     },
+     {
+      "text": "Clear difference of making money vs making bright future.",
+      "platform": "YouTube",
+      "likes": 98,
+      "url": "https://www.youtube.com/watch?v=bl9ZJBfnJ0E"
+     }
+    ]
+   },
+   {
+    "theme": "Stadium aesthetics and pan masala boards",
+    "share": "common",
+    "what_they_say": "Smog, old stands and gutka hoardings make Indian pictures look cheap regardless of cameras.",
+    "quotes": [
+     {
+      "text": "BCCI can wear pink jerseys for cancer awareness, but in the same stadium you’ll still see sponsor boards of Vimal, Shikhar, Pan Bahar, Kamla Pasand and Chaini-Chaini. Isn’t it ironic?”😂",
+      "platform": "YouTube",
+      "likes": 2000,
+      "url": "https://www.youtube.com/watch?v=8rGnJrezDys"
+     },
+     {
+      "text": "Aesthetics is a word that BCCI knows nothing about. The biggest thing is that aussie stadiums are aesthetically built and luks pleasing to the eyes.",
+      "platform": "YouTube",
+      "likes": 422,
+      "url": "https://www.youtube.com/watch?v=8rGnJrezDys"
+     },
+     {
+      "text": "हमारे यहां के स्टेडियम भी बारात घर की तरह बने हुए हैं ओर ऊपर से उसमें शिखर ओर विमल की एड लगी हुई",
+      "platform": "YouTube",
+      "likes": 3,
+      "url": "https://www.youtube.com/watch?v=8rGnJrezDys"
+     }
+    ]
+   },
+   {
+    "theme": "Graphics, scorecard and stats design",
+    "share": "niche",
+    "what_they_say": "The scorecard got worse after 2020, Hindi text is tiny, T20 graphics skip basic player stats; nostalgia for 2011-15 BCCI and ESPN Star graphics.",
+    "quotes": [
+     {
+      "text": "After 2020 scorecard worst😢",
+      "platform": "YouTube",
+      "likes": 12,
+      "url": "https://www.youtube.com/watch?v=WjEoOKGLwvE"
+     },
+     {
+      "text": "Score board font letter size special hindi font too small",
+      "platform": "YouTube",
+      "likes": 0,
+      "url": "https://www.youtube.com/watch?v=WjEoOKGLwvE"
+     },
+     {
+      "text": "I love the old BCCI broadcasting style between 2011 to 2015 and even in IPL it was so wonderful graphics ❤",
+      "platform": "YouTube",
+      "likes": 0,
+      "url": "https://www.youtube.com/watch?v=WjEoOKGLwvE"
+     },
+     {
+      "text": "One key factor that really irks me is not showing basic stats of players in T20 format. Player bat/bowl avg, best scores, 50s/100s (no one cares for 30s), are so essential!",
+      "platform": "YouTube",
+      "likes": 2,
+      "url": "https://www.youtube.com/watch?v=8rGnJrezDys"
+     },
+     {
+      "text": "For once compare analysis n visualization of stats in bbl vs ipl . You will get more clarity",
+      "platform": "YouTube",
+      "likes": 0,
+      "url": "https://www.youtube.com/watch?v=WjEoOKGLwvE"
+     },
+     {
+      "text": "No scorecard is shown",
+      "platform": "X (quoted by CricTracker)",
+      "likes": null,
+      "url": "https://www.crictracker.com/social-tracker-cricket/pbks-vs-rr-star-sports-scorecard-missing-13-3-to-15-overs"
+     }
+    ]
+   },
+   {
+    "theme": "Credit where due",
+    "share": "niche",
+    "what_they_say": "India uses UltraEdge, which some fans say is ahead of Snicko abroad; the scale is unmatched.",
+    "quotes": [
+     {
+      "text": "Ek baat man ni padegi aapko aur hum sabko humare yaha jo ULTRAEDGE use hota hai wo ek chiz hai jo humari baaki broadcasters se acchi hai.",
+      "platform": "YouTube",
+      "likes": 10,
+      "url": "https://www.youtube.com/watch?v=WjEoOKGLwvE"
+     },
+     {
+      "text": "If you have a lot of people you couldn't give good service to all of them. limited people with good infrastructure is the key",
+      "platform": "YouTube",
+      "likes": 4,
+      "url": "https://www.youtube.com/watch?v=8rGnJrezDys"
+     }
+    ]
+   }
+  ],
+  "questions_people_ask": [
+   "Why do Indian broadcasts cut to ads the second a wicket falls?",
+   "Why does an India series in Australia look better on Fox than on the Indian feed?",
+   "Is it just the AQI and smog, or are the cameras worse?",
+   "Does JioHotstar stream cricket at 25fps while Sky/Fox use 50-60fps?",
+   "Why do I still see ads after paying for JioHotstar?",
+   "Why is JioHotstar 4K stuck at 1080p?",
+   "Why is Hindi commentary full of shayari instead of analysis?",
+   "Why was Harsha Bhogle dropped, and can commentators criticise Indian players?",
+   "Why does the live stream run behind Cricbuzz/ESPNcricinfo scores?",
+   "Why doesn't Ranji Trophy have DRS if the BCCI is so rich?",
+   "Will Zee or anyone else bid for IPL 2028 and break the monopoly?"
+  ],
+  "search_and_trend_notes": "Complaints spike in the first week of every IPL (late March) and during India home Tests. The 'Why is Australian cricket broadcasting better than India's' format is proven: CREX's 4:25 video (Oct 2025) has 506K views, with copycats from The6Sixes and 'bat & Brain'. Running jokes: switching to English commentary 'improved my English', muting the TV, 'pay like Europe, quality like Somalia', JioHotstar ad-block DNS tutorials (Fabing Tech's 61-second short: 260K views). Fresh hooks for Dec 2026: the ad cap repeal (Sep 2026), the flat-rights forecast, the 2028-32 tender, and the Hindi commentary row from IPL 2026."
+ },
+ "perception": {
+  "mainstream_view": "BCCI is the richest board, so the bad broadcast must be pure greed; Australia and England simply care more. Most blame ads and Hindi commentary first, AQI second.",
+  "camps": [
+   {
+    "name": "Monopoly blamers",
+    "believes": "The JioStar merger killed competition; nothing improves without a rival.",
+    "who": "Business YouTube viewers, streaming subscribers, CCI watchers"
+   },
+   {
+    "name": "BCCI-control critics",
+    "believes": "The board decides who speaks and what gets shown; commentators are PR.",
+    "who": "Long-time fans, English commentary listeners, journalists"
+   },
+   {
+    "name": "It's the environment",
+    "believes": "Smog, sun angle, older stadiums and pan masala boards make India look worse; the broadcast is fine.",
+    "who": "Some explainer channels, broadcast insiders"
+   },
+   {
+    "name": "Scale defenders",
+    "believes": "No one else serves 12 languages and 70 million concurrent streams for ₹149; free/cheap access matters more than polish.",
+    "who": "Casual viewers, regional-language fans, JioStar"
+   },
+   {
+    "name": "Entertainment-first viewers",
+    "believes": "Sidhu-style commentary and hype are the point; IPL is a show.",
+    "who": "Older Hindi viewers, casual fans"
+   }
+  ],
+  "myths": [
+   {
+    "myth": "It's all because of the AQI.",
+    "reality": "Haze dulls the picture, but complaints also cover ad timing, frame rate, compression, camera direction and graphics, which smog does not explain. Even the CREX video says AQI is 'only a small part of the story'.",
+    "url": "https://www.youtube.com/watch?v=8rGnJrezDys"
+   },
+   {
+    "myth": "Indian cricket broadcasts lack technology.",
+    "reality": "JioStar produces IPL natively in 4K, runs 25+ feeds, multicam, MaxView, sign language and audio description. The gap is in delivery (bitrate), domestic cricket (no DRS in Ranji leagues) and editorial choices.",
+    "url": "https://www.jiostar.com/news/ipl-2026-behind-the-scenes-at-jiostar-the-future-of-sports-broadcasting/"
+   },
+   {
+    "myth": "There's a legal limit on ads, so the broadcaster must be breaking it.",
+    "reality": "Live sport was exempt from the ad-gap rule, and the 12-minute hourly cap itself was scrapped in Aug-Sep 2026.",
+    "url": "https://newsonair.gov.in/trai-repeals-12-min-tv-ad-ceiling-aligning-with-centres-decision/"
+   },
+   {
+    "myth": "IPL viewership collapsed 62% in 2026.",
+    "reality": "TV ratings fell 18.8% in the first half and average audience about 26%; the 62% figure from social posts is not supported. Digital reach grew.",
+    "url": "https://www.mykhel.com/cricket/ipl-2026-viewership-debate-explained-why-broadcast-numbers-and-advertising-trends-are-different-432153"
+   },
+   {
+    "myth": "The T20 World Cup final had 82 crore concurrent viewers.",
+    "reality": "The ICC figure is 72.5 million (7.25 crore) peak concurrency; crore-level figures are cumulative views.",
+    "url": "https://www.outlookindia.com/sports/cricket/t20-world-cup-2026-shatters-digital-viewership-records-icc-ceo-sanjog-gupta-comments"
+   },
+   {
+    "myth": "The broadcaster is making a killing.",
+    "reality": "MPA estimates $1.8-2 billion cumulative losses for current IPL rights holders; JioStar reportedly tried to exit its ICC deal.",
+    "url": "https://www.afaqs.com/news/media/ipl-media-rights-growth-may-plateau-at-54-bn-in-202832-mpa-report-11439450"
+   }
+  ],
+  "what_nobody_is_saying": [
+   "The ad cap was quietly scrapped in Sep 2026, just before the next IPL; nobody has connected that to the 2027 season's ad load.",
+   "The broadcaster is losing money, so the 'greed' framing is half wrong: overpaying for rights forces the squeeze. The fix is in how BCCI sells rights (ad-load or quality clauses in the tender), not in shaming JioStar.",
+   "India home Tests are worth about half an IPL match per game to the broadcaster (₹67.8 crore vs ₹118 crore), which explains why bilateral production feels second-tier.",
+   "The score bug is designed for a TV in 2015, not a 6-inch phone in portrait, where most Indians now watch. MaxView exists but the main bug still carries sponsor plates first.",
+   "Hotstar engineers in India solved live-streaming at a scale no Western broadcaster has: the same country that 'can't broadcast' holds the world concurrency record.",
+   "The 2028-32 tender could unbundle CTV; that's the first real chance in years for a second broadcaster."
+  ]
+ },
+ "lenses": [
+  {
+   "name": "Designer teardown of the score bug",
+   "angle": "As a product designer, rip the IPL score bug apart and redesign it live against Sky, Fox and Channel 7.",
+   "hook": "I redesigned the IPL scorecard. Here's what's broken.",
+   "structure": "1) Screenshot IPL bug, circle every sponsor plate 2) Sky/Fox bugs side by side: hierarchy, type size 3) Phone-portrait test 4) My redesign reveal 5) Ask which one they'd ship",
+   "emotion": "curiosity",
+   "why_it_could_work": "Creator's real expertise; nobody in Indian cricket content does design critique; visual by nature.",
+   "risk": "Broadcast screenshots are copyrighted; keep frames short and transformative with commentary.",
+   "fit": "screen recording"
+  },
+  {
+   "name": "Follow the ₹118 crore",
+   "angle": "The bad broadcast is the bill for the second-most expensive match in world sport.",
+   "hook": "Every IPL match costs ₹118 crore before a single camera rolls.",
+   "structure": "1) Per-match price vs NFL/EPL 2) Ad rate card: ₹18 lakh per 10s 3) MPA losses 4) So they squeeze every gap 5) Fix lives in the tender",
+   "emotion": "awe",
+   "why_it_could_work": "Big numbers, clean cause-effect, explains why ads cut the first ball.",
+   "risk": "Must not imply wrongdoing; frame as economics.",
+   "fit": "data graphic"
+  },
+  {
+   "name": "One company, every ball",
+   "angle": "The JioStar merger removed the only thing that ever improved Indian broadcasts: competition.",
+   "hook": "Name one other channel showing India's cricket. You can't.",
+   "structure": "1) 2022: Star vs Viacom fighting 2) 2024 merger, CCI warning 3) 2025 paywall 4) 75-80% share 5) 2028 tender, Zee",
+   "emotion": "outrage",
+   "why_it_could_work": "Clear villain-free structural story; timely with the 2028 tender.",
+   "risk": "Reliance is litigious and powerful; stick to sourced facts, no insinuation.",
+   "fit": "b-roll VO"
+  },
+  {
+   "name": "The commentator who got fired",
+   "angle": "Indian commentary is soft because the people who criticised got dropped.",
+   "hook": "Harsha Bhogle lost the IPL job after one tweet. Officially, nobody knows why.",
+   "structure": "1) Bachchan tweet, Dhoni reply 2) Bhogle out 3) Manjrekar 2020 4) Today's Hindi feed 5) Who pays the commentator",
+   "emotion": "curiosity",
+   "why_it_could_work": "Story-driven, real names, strong comment bait.",
+   "risk": "Causation is unproven; say 'no reason was given' and include Bhogle's own reflection.",
+   "fit": "talking head"
+  },
+  {
+   "name": "Myth-buster: it's not the AQI",
+   "angle": "Test each excuse (smog, cameras, fps, ads) and grade which actually explains the gap.",
+   "hook": "Everyone says it's the pollution. That's 20% of it.",
+   "structure": "1) Excuse 1 AQI 2) Excuse 2 cameras 3) Excuse 3 fps/bitrate 4) Excuse 4 ads 5) Verdict scorecard",
+   "emotion": "curiosity",
+   "why_it_could_work": "Engages the existing CREX audience by pushing past their explanation.",
+   "risk": "The fps claim is unverified; label as viewer claim or test it yourself.",
+   "fit": "green screen"
+  },
+  {
+   "name": "India actually wins this",
+   "angle": "Contrarian: India runs the most ambitious cricket broadcast on earth; we only notice the bad parts.",
+   "hook": "India's cricket broadcast is the most advanced in the world.",
+   "structure": "1) 72.5 million concurrent record 2) 12 languages, sign language 3) MaxView vertical 4) Native 4K 5) So why does it feel bad? delivery and ads",
+   "emotion": "pride",
+   "why_it_could_work": "Pattern-break against 500K-view 'India bad' videos; shareable pride.",
+   "risk": "Can read as JioStar PR; balance with the ad and paywall facts.",
+   "fit": "b-roll VO"
+  },
+  {
+   "name": "Same match, two broadcasts",
+   "angle": "Put the Indian feed and the host feed of the same series side by side, second by second.",
+   "hook": "Same match. Same sky. Watch what India's feed does at 6.0 overs.",
+   "structure": "1) Split screen over-end 2) Indian cuts to ad, Fox stays on field 3) Wicket moment 4) Graphics compare 5) Ask audience",
+   "emotion": "outrage",
+   "why_it_could_work": "Pure visual proof; viewers already make this comparison in comments.",
+   "risk": "Needs own recordings; copyright of both feeds; keep clips short.",
+   "fit": "screen recording"
+  },
+  {
+   "name": "Ad-break skit",
+   "angle": "Comedy POV of an Indian fan trying to watch one full over.",
+   "hook": "POV: you're trying to watch the first ball of the over.",
+   "structure": "1) Ball 6 lands, ad 2) Pan masala, betting, term insurance 3) Back, ball already bowled 4) Squeeze-up shrinks him 5) Switches to English commentary, ends with mute",
+   "emotion": "humour",
+   "why_it_could_work": "Relatable, uses real fan jokes, high share potential.",
+   "risk": "Don't name real brands mockingly; parody generic ads.",
+   "fit": "skit"
+  },
+  {
+   "name": "The 2028 cliffhanger",
+   "angle": "The next rights auction is the one moment fans can demand better; here's what to ask for.",
+   "hook": "In 2027 BCCI sells IPL again. This time, fans should have a say.",
+   "structure": "1) Flat $5.4bn forecast 2) Why the price stopped rising 3) CTV unbundling, Zee 4) Three clauses fans want 5) CTA",
+   "emotion": "curiosity",
+   "why_it_could_work": "Forward-looking, gives agency, feeds a series.",
+   "risk": "Tender timing is not confirmed; say 'expected'.",
+   "fit": "talking head"
+  }
+ ],
+ "hooks": [
+  {
+   "line": "India pays more per cricket match than the Premier League. So why does it look like this?",
+   "type": "contrarian"
+  },
+  {
+   "line": "Every IPL match costs ₹118 crore before a single camera rolls.",
+   "type": "stat"
+  },
+  {
+   "line": "A 10-second ad in the IPL final costs ₹50 lakh. That's why you missed the first ball.",
+   "type": "stat"
+  },
+  {
+   "line": "Why does a Big Bash game in Hobart look better than the IPL final?",
+   "type": "question"
+  },
+  {
+   "line": "Harsha Bhogle lost his IPL job after one tweet. Nobody ever said why.",
+   "type": "story"
+  },
+  {
+   "line": "Everyone blames the pollution. It explains maybe a fifth of it.",
+   "type": "contrarian"
+  },
+  {
+   "line": "I'm a product designer. Let me show you everything wrong with this scorecard.",
+   "type": "visual"
+  },
+  {
+   "line": "Same match, same sky. Watch what the Indian feed does at the end of the over.",
+   "type": "visual"
+  },
+  {
+   "line": "One company now owns almost every ball of cricket you watch.",
+   "type": "stat"
+  },
+  {
+   "line": "India holds the world record for live streaming. So why is your stream two balls late?",
+   "type": "question"
+  },
+  {
+   "line": "The government just scrapped the limit on TV ads. Guess what's next IPL.",
+   "type": "stat"
+  },
+  {
+   "line": "Half of India switched to English commentary. Here's why.",
+   "type": "story"
+  },
+  {
+   "line": "The broadcaster isn't getting rich off your pain. It's losing money.",
+   "type": "contrarian"
+  },
+  {
+   "line": "This shrinking-screen ad costs ₹4.5 lakh every time it plays on your TV.",
+   "type": "stat"
+  },
+  {
+   "line": "Ranji Trophy still has no DRS. The IPL has it every ball.",
+   "type": "contrarian"
+  },
+  {
+   "line": "India's broadcast is actually the most advanced in the world. Let me prove it, then ruin it.",
+   "type": "contrarian"
+  },
+  {
+   "line": "Can you read this score bug on your phone in two seconds? Try.",
+   "type": "visual"
+  }
+ ],
+ "scripts": [
+  {
+   "lens": "Designer teardown of the score bug",
+   "length_sec": 60,
+   "beats": [
+    {
+     "t": "0-3s",
+     "vo": "I'm a product designer. Let me show you everything wrong with the IPL scorecard.",
+     "visual": "Phone in portrait showing an IPL broadcast frame, score bug circled in red",
+     "text_overlay": "Designer reacts: IPL score bug"
+    },
+    {
+     "t": "3-12s",
+     "vo": "Your eye should hit the score first. Here it hits three sponsor logos, a win predictor and a squeezed ad.",
+     "visual": "Screen recording, numbered callouts appear over each element of the bug",
+     "text_overlay": "1 score. 3 sponsors. 0 hierarchy."
+    },
+    {
+     "t": "12-22s",
+     "vo": "Fox Sports' creative director says a score bug should be hyper legible, built hierarchy first. Look at Sky and Fox: score, overs, batters. That's it.",
+     "visual": "Side by side: Sky Sports scorebar, Fox Cricket bug, Channel 7 bug (your own screenshots), same scale",
+     "text_overlay": "'Hyper legible' - Fox Sports"
+    },
+    {
+     "t": "22-32s",
+     "vo": "Now shrink it to a 6-inch phone. The Hindi text gets smaller. Fans literally comment 'score board font too small'.",
+     "visual": "Bug scaled to phone size, overlay of the real YouTube comment",
+     "text_overlay": "Most of India watches on a phone"
+    },
+    {
+     "t": "32-42s",
+     "vo": "Why? Each plate is sold. A squeeze-up ad alone costs up to four and a half lakh per play on TV. Design follows money.",
+     "visual": "Animated rate card, ₹2.5L mobile / ₹4.5L CTV",
+     "text_overlay": "₹4.5 lakh per squeeze-up"
+    },
+    {
+     "t": "42-55s",
+     "vo": "So I redesigned it: score and required rate dominant, batters second, sponsors collapse into one rotating slot that never covers the ball.",
+     "visual": "Figma timelapse of the redesign, final reveal on phone mock",
+     "text_overlay": "My redesign"
+    },
+    {
+     "t": "55-60s",
+     "vo": "Old or new? Tell me which one you'd put on air.",
+     "visual": "Split screen old vs new",
+     "text_overlay": "Comment: OLD or NEW"
+    }
+   ]
+  },
+  {
+   "lens": "Follow the ₹118 crore",
+   "length_sec": 55,
+   "beats": [
+    {
+     "t": "0-3s",
+     "vo": "Every IPL match costs ₹118 crore before a single camera turns on.",
+     "visual": "Big number slams onto a stadium shot",
+     "text_overlay": "₹118 crore / match"
+    },
+    {
+     "t": "3-10s",
+     "vo": "Only the NFL is worth more per game. The Premier League is worth less.",
+     "visual": "Bar chart: NFL $35M, IPL $15M, EPL $11M",
+     "text_overlay": "#2 in world sport"
+    },
+    {
+     "t": "10-20s",
+     "vo": "To earn it back, every gap gets sold. Ten seconds in a league game: eighteen lakh. In the final: fifty lakh.",
+     "visual": "Rate card animation, clock ticking over a black ad break",
+     "text_overlay": "₹50 lakh per 10 sec (final)"
+    },
+    {
+     "t": "20-30s",
+     "vo": "So the ad starts the moment ball six lands. Fans say the stream runs two balls behind live scores.",
+     "visual": "Recreated over-end cut, real X post on screen",
+     "text_overlay": "'always 2 ball behind'"
+    },
+    {
+     "t": "30-40s",
+     "vo": "And the broadcaster still isn't winning. Analysts estimate one point eight to two billion dollars in losses on these rights. Then the two big players merged.",
+     "visual": "JioCinema + Hotstar logos merging into JioHotstar",
+     "text_overlay": "$1.8-2B losses. 1 company left."
+    },
+    {
+     "t": "40-50s",
+     "vo": "Next year BCCI sells the IPL again, and for the first time the price may not rise. That's the moment to ask for fewer, better-timed ads.",
+     "visual": "Calendar flipping to 2028, MPA forecast flat line",
+     "text_overlay": "2028-32: flat at $5.4B?"
+    },
+    {
+     "t": "50-55s",
+     "vo": "What would you put in the contract?",
+     "visual": "Talking head",
+     "text_overlay": "Your one rule for the next broadcaster?"
+    }
+   ]
+  }
+ ],
+ "visuals": {
+  "direction": "Broadcast-control-room aesthetic: near-black background, one hot accent (scoreboard amber or JioHotstar magenta for 'the problem', Sky-blue for 'the benchmark'). Type: a condensed sans for numbers (like broadcast tickers), mono for rate-card figures. Pace: cut every 2-3 seconds, freeze frames with red circles and numbered callouts like a design review. For the design lens, show Figma frames and side-by-side bugs at identical scale. Reference styles: CREX's split-screen comparisons, Corridor Crew's 'Hidden VFX in Live Sports', Hard Count's NFL scorebug tier list.",
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Harsha_Bhogle.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Harsha_Bhogle.JPG",
+    "caption": "Harsha Bhogle",
+    "credit": "Subhashish Panigrahi, CC BY-SA 4.0",
+    "use": "Bhogle 2016 story beat"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Harsha_bhogle.jpg/1280px-Harsha_bhogle.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Harsha_bhogle.jpg",
+    "caption": "Harsha Bhogle at Gartner Symposium 2011, Mumbai",
+    "credit": "Sreejithk2000, CC BY-SA 3.0",
+    "use": "Alt Bhogle portrait"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Deepika_Padukone%2CAjay_Jadeja%2CHarsha_Bhogle%2CGaurav_Kapoor_on_DLF_IPL%27s_Extraaa_Innings_%281%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Deepika_Padukone,Ajay_Jadeja,Harsha_Bhogle,Gaurav_Kapoor_on_DLF_IPL%27s_Extraaa_Innings_(1).jpg",
+    "caption": "Early IPL studio show 'Extraaa Innings' with Bhogle and Ajay Jadeja",
+    "credit": "Bollywood Hungama, CC BY 3.0",
+    "use": "IPL entertainment-first studio era"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Navjot_Singh_Sidhu.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Navjot_Singh_Sidhu.jpg",
+    "caption": "Navjot Singh Sidhu",
+    "credit": "Bollywood Hungama, CC BY 3.0",
+    "use": "Hindi commentary/shayari beat"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Navjot_Singh_Sidhu_on_the_sets_of_Sony_Max_in_2012.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Navjot_Singh_Sidhu_on_the_sets_of_Sony_Max_in_2012.jpg",
+    "caption": "Sidhu on a Sony Max set, 2012",
+    "credit": "Bollywood Hungama, CC BY 3.0",
+    "use": "Commentator as TV entertainer"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Hawk-Eye_at_Wimbledon_%287508887344%29.jpg/1280px-Hawk-Eye_at_Wimbledon_%287508887344%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Hawk-Eye_at_Wimbledon_(7508887344).jpg",
+    "caption": "Hawk-Eye display at Wimbledon",
+    "credit": "Daniel from Galashiels, CC BY 2.0",
+    "use": "Ball-tracking tech beat (Ranji has none)"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Kremlin_Cup_2012_-_Hawk-Eye_cam.JPG/1280px-Kremlin_Cup_2012_-_Hawk-Eye_cam.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Kremlin_Cup_2012_-_Hawk-Eye_cam.JPG",
+    "caption": "A Hawk-Eye camera unit",
+    "credit": "JukoFF, CC BY-SA 3.0",
+    "use": "Cost of extra cameras for DRS"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Wankhede_Stadium_during_IPL_5.JPG/1280px-Wankhede_Stadium_during_IPL_5.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Wankhede_Stadium_during_IPL_5.JPG",
+    "caption": "Wankhede during MI vs CSK, IPL 2012",
+    "credit": "AroundTheGlobe, CC BY-SA 3.0",
+    "use": "IPL atmosphere b-roll"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Wankhede_stadium.jpg/1280px-Wankhede_stadium.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Wankhede_stadium.jpg",
+    "caption": "Wankhede during a 2013 IPL match",
+    "credit": "Manas46951, CC BY-SA 4.0",
+    "use": "Stadium aesthetics beat"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Narendra_Modi_Stadium_Ahmedabad.jpg/1280px-Narendra_Modi_Stadium_Ahmedabad.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Narendra_Modi_Stadium_Ahmedabad.jpg",
+    "caption": "Narendra Modi Stadium, Ahmedabad",
+    "credit": "Ishi6181, CC0",
+    "use": "Scale beat: world's biggest stadium"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Narendra_modi_stadium_2023_Final_between_India_and_Australia.jpg/1280px-Narendra_modi_stadium_2023_Final_between_India_and_Australia.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Narendra_modi_stadium_2023_Final_between_India_and_Australia.jpg",
+    "caption": "2023 World Cup final crowd, Ahmedabad",
+    "credit": "Ishi6181, CC0",
+    "use": "Concurrency record beat"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Motera_Stadium_Ahmedabad_Panorama.jpg/1280px-Motera_Stadium_Ahmedabad_Panorama.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Motera_Stadium_Ahmedabad_Panorama.jpg",
+    "caption": "Old Motera during an IPL match (pre-rebuild)",
+    "credit": "Hardik jadeja, CC BY 3.0",
+    "use": "Haze / ageing stadium visual"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/NEP_UK_Adriatic_outside_broadcast_vehicle.jpg/1280px-NEP_UK_Adriatic_outside_broadcast_vehicle.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:NEP_UK_Adriatic_outside_broadcast_vehicle.jpg",
+    "caption": "NEP outside-broadcast truck",
+    "credit": "Enbytv, CC BY-SA 4.0",
+    "use": "Production beat: who makes the feed"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Television_Outside_Broadcast_Unit_%288724322710%29.jpg/1280px-Television_Outside_Broadcast_Unit_%288724322710%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Television_Outside_Broadcast_Unit_(8724322710).jpg",
+    "caption": "TV outside broadcast unit",
+    "credit": "John K Thorne, CC0",
+    "use": "Production b-roll"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Mukesh_Ambani.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Mukesh_Ambani.jpg",
+    "caption": "Mukesh Ambani, India Economic Summit 2007",
+    "credit": "World Economic Forum, CC BY-SA 2.0",
+    "use": "Merger / one-company beat"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/JioHotstar_2025.png/1280px-JioHotstar_2025.png",
+    "page": "https://commons.wikimedia.org/wiki/File:JioHotstar_2025.png",
+    "caption": "JioHotstar logo (2025)",
+    "credit": "Disney Star, Viacom18; public domain (simple logo)",
+    "use": "Merger animation end state"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/JioHotstar_logo.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:JioHotstar_logo.jpg",
+    "caption": "JioHotstar logo",
+    "credit": "JioStar; public domain per Commons",
+    "use": "Alt logo"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Disney%2B_Hotstar_logo.svg/1280px-Disney%2B_Hotstar_logo.svg.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Disney%2B_Hotstar_logo.svg",
+    "caption": "Disney+ Hotstar logo (2020-24)",
+    "credit": "Disney; public domain per Commons",
+    "use": "Before-merger state"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/ESPN_Star_Sports_logo.png",
+    "page": "https://commons.wikimedia.org/wiki/File:ESPN_Star_Sports_logo.png",
+    "caption": "ESPN Star Sports wordmark",
+    "credit": "Walt Disney Co.; public domain per Commons",
+    "use": "Nostalgia beat: fans miss ESPN Star"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Star_Cricket_logo.svg/1280px-Star_Cricket_logo.svg.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Star_Cricket_logo.svg",
+    "caption": "Star Cricket logo",
+    "credit": "ESPN Star Sports; public domain per Commons",
+    "use": "Timeline of Indian broadcasters"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Star_Sports_1_HD.png/1280px-Star_Sports_1_HD.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Star_Sports_1_HD.png",
+    "caption": "Star Sports 1 HD logo",
+    "credit": "Public domain per Commons",
+    "use": "TV rights holder"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Sky-sports-main-cricket.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Sky-sports-main-cricket.jpg",
+    "caption": "Sky Sports Main Event / Cricket branding",
+    "credit": "BSB and Eir; public domain per Commons",
+    "use": "Benchmark broadcaster card"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Sky_Sports_Cricket_-_Logo_2025.svg/1280px-Sky_Sports_Cricket_-_Logo_2025.svg.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Sky_Sports_Cricket_-_Logo_2025.svg",
+    "caption": "Sky Sports Cricket logo 2025",
+    "credit": "Sky UK; public domain per Commons",
+    "use": "Comparison title card"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Cricket_commentator_Mel_Jones.jpg/1280px-Cricket_commentator_Mel_Jones.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Cricket_commentator_Mel_Jones.jpg",
+    "caption": "Mel Jones commentating on Sky Sports",
+    "credit": "MaskedSinger, CC BY-SA 4.0",
+    "use": "Commentary-box comparison"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Indian_Premier_League.jpg/1280px-Indian_Premier_League.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Indian_Premier_League.jpg",
+    "caption": "IPL 2008 semi-final, CSK",
+    "credit": "Ashwin John, CC BY-SA 2.0",
+    "use": "2008 origin beat"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/SRH_fans_while_an_ipl_match.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:SRH_fans_while_an_ipl_match.jpg",
+    "caption": "SRH fans at an IPL match",
+    "credit": "Jms1241, CC BY-SA 4.0",
+    "use": "Fan / viewer beat"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/The_Lord%27s_Pavilion_reflected_in_the_Media_Centre_-_geograph.org.uk_-_504174.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Lord%27s_Pavilion_reflected_in_the_Media_Centre_-_geograph.org.uk_-_504174.jpg",
+    "caption": "Lord's Pavilion reflected in the Media Centre",
+    "credit": "Hugh Chevallier, CC BY-SA 2.0",
+    "use": "England benchmark b-roll"
+   },
+   {
+    "url": "https://i.ytimg.com/vi/hNOtCtOvhks/maxresdefault.jpg",
+    "page": "https://www.youtube.com/watch?v=hNOtCtOvhks",
+    "caption": "Fox Cricket UHD virtual graphics: AR pitch map with ball impacts on the field (2019/20)",
+    "credit": "Todd Procter / Fox Cricket, YouTube thumbnail, copyrighted: reference only",
+    "use": "Design benchmark: data on the field, not on the bug"
+   },
+   {
+    "url": "https://i.ytimg.com/vi/Ihxbfx6eFv8/maxresdefault.jpg",
+    "page": "https://www.youtube.com/watch?v=Ihxbfx6eFv8",
+    "caption": "Fox Cricket production truck, 'Behind the scenes: what goes into a Test?'",
+    "credit": "Fox Cricket, YouTube thumbnail, reference only",
+    "use": "Production comparison"
+   },
+   {
+    "url": "https://i.ytimg.com/vi/ZNwYCvg-txM/maxresdefault.jpg",
+    "page": "https://www.youtube.com/watch?v=ZNwYCvg-txM",
+    "caption": "Fox Cricket: how DRS works from inside the truck",
+    "credit": "Fox Cricket, YouTube thumbnail, reference only",
+    "use": "DRS tech beat"
+   },
+   {
+    "url": "https://i.ytimg.com/vi/8rGnJrezDys/maxresdefault.jpg",
+    "page": "https://www.youtube.com/watch?v=8rGnJrezDys",
+    "caption": "CREX: Australia vs India broadcast 'quality difference' thumbnail",
+    "credit": "CREX, YouTube thumbnail, reference only",
+    "use": "Competitor reference: thumbnail style"
+   },
+   {
+    "url": "https://i.ytimg.com/vi/IpfHwFE36js/maxresdefault.jpg",
+    "page": "https://www.youtube.com/watch?v=IpfHwFE36js",
+    "caption": "Evolution of cricket scorecard graphics, BGT Perth 2024 retro graphics",
+    "credit": "90 Overs, YouTube thumbnail, reference only",
+    "use": "Score-bug history montage"
+   },
+   {
+    "url": "https://i.ytimg.com/vi/La7bY8ZvCfg/maxresdefault.jpg",
+    "page": "https://www.youtube.com/watch?v=La7bY8ZvCfg",
+    "caption": "NFL scorebug tier list",
+    "credit": "Hard Count, YouTube thumbnail, reference only",
+    "use": "Format reference for a cricket score-bug tier list"
+   },
+   {
+    "url": "https://i.ytimg.com/vi/qkWWcjeL_zM/maxresdefault.jpg",
+    "page": "https://www.youtube.com/watch?v=qkWWcjeL_zM",
+    "caption": "Corridor Crew: The Hidden VFX in Live Sports",
+    "credit": "Corridor Crew, YouTube thumbnail, reference only",
+    "use": "Style reference for AR graphics explainer"
+   },
+   {
+    "url": "https://i.ytimg.com/vi/VYck5L12M8Q/maxresdefault.jpg",
+    "page": "https://www.youtube.com/watch?v=VYck5L12M8Q",
+    "caption": "Star Sports IPL 4K promo",
+    "credit": "Star Sports, YouTube thumbnail, reference only",
+    "use": "'4K' promise vs reality beat"
+   }
+  ],
+  "shot_list": [
+   {
+    "shot": "Phone recording of an over ending and the cut to ads on JioHotstar",
+    "how": "screen record",
+    "note": "Record your own; timestamp the gap between ball 6 and ad start"
+   },
+   {
+    "shot": "Same over on Fox/Kayo or Sky (via travel or friend abroad) for split screen",
+    "how": "screen record",
+    "note": "If unavailable, use the BBL/Ashes highlights on official YouTube as reference"
+   },
+   {
+    "shot": "IPL score bug frozen, numbered callouts on each element",
+    "how": "screen record",
+    "note": "Use a single frame; heavy annotation makes it transformative"
+   },
+   {
+    "shot": "Sky Sports scorebar, Fox Cricket bug, Channel 7 bug, SuperSport bug at the same scale",
+    "how": "screen record",
+    "note": "Grid of four; mark type size and number of elements"
+   },
+   {
+    "shot": "Score bug shrunk onto a phone mock in portrait",
+    "how": "shoot yourself",
+    "note": "Hold a real phone; show squinting"
+   },
+   {
+    "shot": "Figma timelapse of redesigning the bug",
+    "how": "screen record",
+    "note": "The creator's unique asset"
+   },
+   {
+    "shot": "Rate card animation: ₹18L, ₹40L, ₹50L per 10 seconds",
+    "how": "AI generate",
+    "note": "Or build in After Effects / Figma"
+   },
+   {
+    "shot": "JioCinema + Disney+ Hotstar logos merging",
+    "how": "AI generate",
+    "note": "Use Commons logos as reference"
+   },
+   {
+    "shot": "Harsha Bhogle archive clip reflecting on 2016",
+    "how": "archive",
+    "note": "From his own YouTube video 1AL4XJ3RGWQ, short excerpt with credit"
+   },
+   {
+    "shot": "Talking head reacting to Hindi commentary comments",
+    "how": "shoot yourself",
+    "note": "Read the 1,000-like comment aloud"
+   },
+   {
+    "shot": "TV on mute with English subtitles of commentary",
+    "how": "shoot yourself",
+    "note": "Visual gag for 'mute karke dekhta hu'"
+   },
+   {
+    "shot": "Smoggy Delhi skyline vs clear MCG sky",
+    "how": "stock",
+    "note": "For the AQI myth beat"
+   },
+   {
+    "shot": "Pan masala perimeter board close-up",
+    "how": "shoot yourself",
+    "note": "At a live match; or blur brand names"
+   },
+   {
+    "shot": "Fox Cricket AR pitch-map virtual",
+    "how": "archive",
+    "note": "Fox Cricket YouTube, 3-second excerpt, credited"
+   },
+   {
+    "shot": "Concurrency counter climbing to 72.5 million",
+    "how": "AI generate",
+    "note": "Data graphic, cite ICC"
+   },
+   {
+    "shot": "Calendar flip to 2028 with 'IPL rights' stamp",
+    "how": "AI generate",
+    "note": "End beat for the tender lens"
+   },
+   {
+    "shot": "Ranji Trophy match with empty stands and single camera angle",
+    "how": "archive",
+    "note": "From JioHotstar/BCCI domestic highlights, short excerpt"
+   }
+  ],
+  "graphics": [
+   {
+    "idea": "Bar chart: media value per match",
+    "data": "NFL $35.07M, IPL $15.11M (₹118.02 cr), EPL $11.34M (ESPNcricinfo, 2022)"
+   },
+   {
+    "idea": "Rate card stack",
+    "data": "IPL 2026 TV per 10s: league ₹18L, Grade A ₹21.6L, playoffs ₹40L, final ₹50L; squeeze-up ₹2.5L mobile / ₹4.5L CTV per exposure"
+   },
+   {
+    "idea": "Ownership map before/after merger",
+    "data": "2022: Star (IPL TV, ICC), Viacom18 (IPL digital), Sony (bilaterals bid). 2025: JioStar holds IPL TV+digital, BCCI home internationals, ICC India; 75-80% share estimate"
+   },
+   {
+    "idea": "Line chart: IPL rights by cycle",
+    "data": "2018-22 ₹16,347.5 cr; 2023-27 ₹48,390 cr (~$6.2B); 2028-32 forecast ~$5.4B flat (MPA), per match $13.2M to $11.5M"
+   },
+   {
+    "idea": "Concurrency record staircase",
+    "data": "2019 IPL final 18.6M; 2019 WC semi 25.3M; 2025 CT final 61.2M; 2026 T20 WC semi 65.2M; 2026 T20 WC final 72.5M"
+   },
+   {
+    "idea": "Score-bug anatomy teardown",
+    "data": "Label each element: team codes, score, overs, run rate, required rate, batters, bowler, title sponsor plate, timeout/predictor sponsor, language bug, '4K' badge. Count elements vs Sky (score, overs, batters, bowler) "
+   },
+   {
+    "idea": "Per-match value: IPL vs India home international",
+    "data": "IPL ₹118 cr vs BCCI bilateral ₹67.8 cr per match"
+   },
+   {
+    "idea": "TV vs digital 2026 split",
+    "data": "TV ratings -18.8% (4.57 to 3.71) first half; JioStar reach 1.2B (+7%); TV advertisers ~65 to ~45"
+   },
+   {
+    "idea": "Text card: the ad cap is gone",
+    "data": "12 min/hour cap (2012) repealed 10 Sep 2026; live sport already exempt from gap rule"
+   }
+  ],
+  "image_searches": [
+   {
+    "label": "Current IPL bug",
+    "query": "IPL 2026 Star Sports scorecard graphics screenshot"
+   },
+   {
+    "label": "JioHotstar MaxView vertical scorecard",
+    "query": "JioHotstar MaxView vertical IPL screen"
+   },
+   {
+    "label": "Sky Sports cricket scorebar (Moov)",
+    "query": "Sky Sports cricket scorebar 2025 England Test graphics"
+   },
+   {
+    "label": "Fox Cricket score bug",
+    "query": "Fox Cricket score bug Ashes 2025 screenshot"
+   },
+   {
+    "label": "Channel 7 cricket graphics",
+    "query": "Channel 7 cricket score graphic Test 2025"
+   },
+   {
+    "label": "SuperSport cricket graphics",
+    "query": "SuperSport cricket scorebug South Africa Test"
+   },
+   {
+    "label": "The Hundred graphics backlash",
+    "query": "The Hundred TV graphics 2021 BBC Sky scoreboard"
+   },
+   {
+    "label": "Retro Channel 9 scoreboard",
+    "query": "Channel 9 cricket 1990s score graphic"
+   },
+   {
+    "label": "ESPN Star Sports 2000s scorebar",
+    "query": "ESPN Star Sports cricket scoreboard 2007 India"
+   },
+   {
+    "label": "Sony Six IPL 2010s scorebar",
+    "query": "Sony Six IPL 2015 scorecard graphic"
+   },
+   {
+    "label": "BBL graphics",
+    "query": "Big Bash League broadcast graphics Seven Fox 2025"
+   },
+   {
+    "label": "IPL squeeze-up ad",
+    "query": "IPL squeeze up ad L band screen JioHotstar"
+   },
+   {
+    "label": "Fox Cricket Smash Factor",
+    "query": "Fox Cricket Smash Factor graphic"
+   },
+   {
+    "label": "Pan masala boundary boards",
+    "query": "pan masala boundary board cricket stadium India"
+   },
+   {
+    "label": "JioHotstar Asli 4K badge",
+    "query": "JioHotstar Asli 4K logo cricket stream"
+   }
+  ],
+  "ai_image_prompts": [
+   "Vertical 9:16, dark broadcast control room, wall of monitors all showing the same cricket over, one monitor glitching to a loud advertisement, cinematic teal and amber light, photoreal",
+   "Vertical 9:16, a giant cricket score bug overlay crushing a tiny cricketer underneath it, sponsor plates stacked like bricks, satirical editorial illustration, flat colours",
+   "Vertical 9:16, two TV screens side by side, left a hazy Indian stadium with cluttered graphics, right a crisp green Australian ground with a minimal score bar, same batter, split-screen comparison, photoreal",
+   "Vertical 9:16, a single giant price tag reading ₹118 crore hanging over a floodlit cricket stadium at night, dramatic low angle, cinematic",
+   "Vertical 9:16, two streaming app logos melting together into one glowing orb above a cricket pitch, dark background, magenta and blue glow, no real brand marks",
+   "Vertical 9:16, empty commentary box with a microphone and a paper scroll of Hindi poetry, warm vintage light, editorial photo style"
+  ],
+  "sound": [
+   "Low tension synth bed under the money beats; cut to silence at each stat slam",
+   "Over-end SFX: ball hitting bat then an abrupt jingle sting to mimic the ad cut",
+   "Crowd roar ducking into a TV ad 'whoosh' for the skit lens",
+   "Commentary-style pause and mic tap before the Bhogle story",
+   "Trending 'corporate explainer' lo-fi beat for the design teardown; keyboard clicks over Figma timelapse"
+  ]
+ },
+ "videos": [
+  {
+   "id": "8rGnJrezDys",
+   "title": "Why Is Australian Cricket Broadcasting So Much Better Than India’s?",
+   "channel": "CREX - Just Cricket",
+   "views": 506975,
+   "duration_s": 265,
+   "kind": "explainer",
+   "why": "The proven version of this idea (Oct 2025). Its description says AQI is 'only a small part'; its comments are the richest audience source. Your reel must go further: money, design, tender.",
+   "moment": ""
+  },
+  {
+   "id": "WjEoOKGLwvE",
+   "title": "Why Indian Cricket Broadcasting is Failing? Fans Deserve Better | Real Reason Explained",
+   "channel": "Naarad TV",
+   "views": 37051,
+   "duration_s": 539,
+   "kind": "explainer",
+   "why": "Hindi long-form take; comments on wicket-to-ad cuts and scorecard design.",
+   "moment": ""
+  },
+  {
+   "id": "S7ItH9K9_U4",
+   "title": "The Downfall of Hindi Commentary | Inside BCCI Politics: Harsha Bhogle to Irfan Pathan",
+   "channel": "Naarad TV",
+   "views": 67614,
+   "duration_s": 600,
+   "kind": "explainer",
+   "why": "BCCI control of commentary angle; comments call it a 'PR system'.",
+   "moment": ""
+  },
+  {
+   "id": "5-7tWyICELA",
+   "title": "JioHotstar lacks quality? Streaming Problem? Monopoly and Private Players",
+   "channel": "Being Honest",
+   "views": 307194,
+   "duration_s": 567,
+   "kind": "explainer",
+   "why": "Monopoly framing; comments on 25fps vs 50fps and 1080p quality.",
+   "moment": ""
+  },
+  {
+   "id": "4My_H5rJc8o",
+   "title": "Why Is Australian Cricket Broadcasting So Much Better Than India’s?",
+   "channel": "The6Sixes",
+   "views": 26105,
+   "duration_s": 524,
+   "kind": "explainer",
+   "why": "Second take on the same title; shows the format is saturating, so differentiate.",
+   "moment": ""
+  },
+  {
+   "id": "bl9ZJBfnJ0E",
+   "title": "Why Cricket Looks Better in Australia",
+   "channel": "bat & Brain ",
+   "views": 56086,
+   "duration_s": 333,
+   "kind": "explainer",
+   "why": "Short Hindi explainer; comments frame 'business vs sport'.",
+   "moment": ""
+  },
+  {
+   "id": "irZWvVLoUYg",
+   "title": "The PROBLEM with Hindi Commentary",
+   "channel": "CricAddict by Aadit",
+   "views": 189337,
+   "duration_s": 696,
+   "kind": "explainer",
+   "why": "Most-liked commentary complaints and the 'two Hindi feeds' idea.",
+   "moment": ""
+  },
+  {
+   "id": "vFP1mgZ_LEY",
+   "title": "Hindi Commentary का स्तर गिर रहा है? मुहावरों और तुकबंदी के इस्तेमाल पर क्या बोले Aakash Chopra?GITN",
+   "channel": "Lallantop Sports",
+   "views": 299609,
+   "duration_s": 447,
+   "kind": "interview",
+   "why": "Aakash Chopra defends rhymes; top comment (1K likes) says fans moved to English.",
+   "moment": ""
+  },
+  {
+   "id": "KU1-MmwLsa0",
+   "title": "CRINGE HINDI COMMENTARY : FANS DEMAND TO UPGRADE HINDI COMMENTARY IN IPL | AMBATI RAYDU",
+   "channel": "CricketNews247",
+   "views": 186149,
+   "duration_s": 371,
+   "kind": "news",
+   "why": "IPL 2025 Rayudu commentary backlash.",
+   "moment": ""
+  },
+  {
+   "id": "P2ZZx5HbH6Y",
+   "title": "Navjot Singh Sidhu has arrived in the commentary box, AGAIN | #IPLOnStar",
+   "channel": "Star Sports",
+   "views": 468634,
+   "duration_s": 83,
+   "kind": "source footage",
+   "why": "Broadcaster itself markets Sidhu's style: proof the entertainment framing is deliberate.",
+   "moment": ""
+  },
+  {
+   "id": "1AL4XJ3RGWQ",
+   "title": "Harsha Bhogle Reflects on the Amitabh Bachchan-MS Dhoni 2016 Episode",
+   "channel": "Harsha Bhogle",
+   "views": 81549,
+   "duration_s": 159,
+   "kind": "interview",
+   "why": "Bhogle in his own words; use for fairness in the 2016 beat.",
+   "moment": ""
+  },
+  {
+   "id": "l6wD1zft3Do",
+   "title": "How Harsha Bhogle Bounced Back From 2016 Commentary Controversy | Game On",
+   "channel": "Game_On",
+   "views": 234688,
+   "duration_s": 247,
+   "kind": "short",
+   "why": "Story recap reference.",
+   "moment": ""
+  },
+  {
+   "id": "F7NjBfUftVE",
+   "title": "The Quint: Harsha Bhogle Dropped From Commentary Team For IPL 2016",
+   "channel": "The Quint",
+   "views": 38538,
+   "duration_s": 100,
+   "kind": "news",
+   "why": "2016 news archive.",
+   "moment": ""
+  },
+  {
+   "id": "PgZWNZsP3Ck",
+   "title": "Harsha Bhogle terminated from commentary in ongoing cricket tournament",
+   "channel": "Oneindia News",
+   "views": 16803,
+   "duration_s": 68,
+   "kind": "news",
+   "why": "Archive news clip.",
+   "moment": ""
+  },
+  {
+   "id": "Ihxbfx6eFv8",
+   "title": "Behind the scenes: Howie explains everything that goes into a Fox Cricket Test match broadcast!",
+   "channel": "Fox Cricket",
+   "views": 78048,
+   "duration_s": 702,
+   "kind": "documentary",
+   "why": "Benchmark production tour: cameras, truck, graphics.",
+   "moment": ""
+  },
+  {
+   "id": "ZNwYCvg-txM",
+   "title": "Learn how the DRS works from inside the truck",
+   "channel": "Fox Cricket",
+   "views": 981927,
+   "duration_s": 397,
+   "kind": "explainer",
+   "why": "DRS tech benchmark; contrast with Ranji's no-DRS.",
+   "moment": ""
+  },
+  {
+   "id": "hNOtCtOvhks",
+   "title": "Fox Cricket UHD LAB Warner Compact Virtuals 2019/20",
+   "channel": "Todd Procter",
+   "views": 371,
+   "duration_s": 37,
+   "kind": "style reference",
+   "why": "AR on-field data graphics: what a designer would steal.",
+   "moment": ""
+  },
+  {
+   "id": "t8tN72nuADM",
+   "title": "Behind the Cameras: Cricket Broadcasting Behind the Scenes",
+   "channel": "CricTracker Videos",
+   "views": 292803,
+   "duration_s": 858,
+   "kind": "documentary",
+   "why": "Indian production backstage for fair comparison.",
+   "moment": ""
+  },
+  {
+   "id": "pQGhMtgFzPM",
+   "title": "How A Cricket Show Is Produced - Jatin Sapru | Raj Shamani Clips",
+   "channel": "Raj Shamani Clips",
+   "views": 224987,
+   "duration_s": 438,
+   "kind": "podcast clip",
+   "why": "Insider explanation of Indian cricket TV production.",
+   "moment": ""
+  },
+  {
+   "id": "8Vv227cHLKs",
+   "title": "How has BROADCASTING Quality evovled in Cricket's History?",
+   "channel": "CREX - Just Cricket",
+   "views": 3545,
+   "duration_s": 260,
+   "kind": "explainer",
+   "why": "Evolution beat reference.",
+   "moment": ""
+  },
+  {
+   "id": "IpfHwFE36js",
+   "title": "BGT goes nostalgic | The evolution of cricket scorecard graphics | Perth Test 2024",
+   "channel": "90 Overs",
+   "views": 243,
+   "duration_s": 295,
+   "kind": "style reference",
+   "why": "Score-bug history visuals for the design lens.",
+   "moment": ""
+  },
+  {
+   "id": "La7bY8ZvCfg",
+   "title": "We Put Every NFL Scorebug Into A Tier List!",
+   "channel": "Hard Count",
+   "views": 59932,
+   "duration_s": 1088,
+   "kind": "style reference",
+   "why": "Format to copy: a cricket score-bug tier list.",
+   "moment": ""
+  },
+  {
+   "id": "PCx6JCf3504",
+   "title": "The Overlooked Invention That Forever Changed Sports",
+   "channel": "UrinatingTree",
+   "views": 148989,
+   "duration_s": 602,
+   "kind": "explainer",
+   "why": "History of the score bug; good context for the design lens.",
+   "moment": ""
+  },
+  {
+   "id": "qkWWcjeL_zM",
+   "title": "The Hidden VFX in Live Sports",
+   "channel": "Corridor Crew",
+   "views": 1692307,
+   "duration_s": 786,
+   "kind": "explainer",
+   "why": "How broadcast graphics and AR are made; tone reference.",
+   "moment": ""
+  },
+  {
+   "id": "5NC4hQErEPA",
+   "title": "the premier league's brand new awful change",
+   "channel": "Maqwell",
+   "views": 524140,
+   "duration_s": 620,
+   "kind": "style reference",
+   "why": "Proof that graphics/broadcast-change rants pull views in football.",
+   "moment": ""
+  },
+  {
+   "id": "VYck5L12M8Q",
+   "title": "Elevate your TATA IPL viewing experience with 4K on TATA SKY & AIRTEL | #IPLOnStar",
+   "channel": "Star Sports",
+   "views": 29015,
+   "duration_s": 30,
+   "kind": "source footage",
+   "why": "The 4K promise to contrast with user complaints.",
+   "moment": ""
+  },
+  {
+   "id": "lw0F_OlRZEY",
+   "title": "Jio Hotstar 4k Quality Not Showing My Plan | Jio Hotstar 4k Not Working | Fix Jio Hotstar 4k Problem",
+   "channel": "Official Vimalesh",
+   "views": 62397,
+   "duration_s": 295,
+   "kind": "explainer",
+   "why": "Evidence that 4K not showing is common enough to need tutorials.",
+   "moment": ""
+  },
+  {
+   "id": "-MLwpzwKpbs",
+   "title": "Jio Hotstar Ads Remove | How to stop adding Jio Hotstar | Jio Hotstar ads problem",
+   "channel": "Fabing Tech",
+   "views": 260840,
+   "duration_s": 61,
+   "kind": "short",
+   "why": "Ad-block tutorial with 260K views: demand signal for 'no ads'.",
+   "moment": ""
+  },
+  {
+   "id": "2ehziZn49Z0",
+   "title": "JioHotstar Ads Off - How to Make Jio Hotstar Ads Free",
+   "channel": "Techy Bhaisaab",
+   "views": 51295,
+   "duration_s": 287,
+   "kind": "explainer",
+   "why": "Same demand signal.",
+   "moment": ""
+  },
+  {
+   "id": "fNO4Jvg7lbU",
+   "title": "Ipl Media Rights Auction 2022 || Ipl Broadcasting Rights Auction 2022 || Rahul Malodia",
+   "channel": "CA Rahul Malodia",
+   "views": 681067,
+   "duration_s": 494,
+   "kind": "explainer",
+   "why": "Rights auction explainer in Hindi; numbers reference.",
+   "moment": ""
+  },
+  {
+   "id": "PwChddZ5AsU",
+   "title": "IPL Becomes The World's 2nd Richest League As Media Rights Get Sold For Rs 49,390 Cr",
+   "channel": "India Today",
+   "views": 4474,
+   "duration_s": 187,
+   "kind": "news",
+   "why": "2022 auction news footage (title has a typo: 49,390).",
+   "moment": ""
+  },
+  {
+   "id": "6f0gETd0PH0",
+   "title": "Reliance Disney Merger ने बना दिया Ambani को Entertainment का King | CA Rahul Malodia",
+   "channel": "CA Rahul Malodia",
+   "views": 447669,
+   "duration_s": 577,
+   "kind": "explainer",
+   "why": "Merger explainer in Hindi.",
+   "moment": ""
+  },
+  {
+   "id": "3nys3hyPMYY",
+   "title": "How Mukesh Ambani Turned JioHotstar Into India’s OTT King? Netflix next? : Business case study",
+   "channel": "Think School Hindi",
+   "views": 1763604,
+   "duration_s": 1094,
+   "kind": "explainer",
+   "why": "Business case framing of JioHotstar; style reference for money lens.",
+   "moment": ""
+  },
+  {
+   "id": "ikE7q0Dp5Q0",
+   "title": "How Jio Hotstar Deal Disrupted India’s ₹42,000 Crore Streaming Industry | Business Case Study",
+   "channel": "GrowthX",
+   "views": 40171,
+   "duration_s": 599,
+   "kind": "explainer",
+   "why": "Paywall and pricing context.",
+   "moment": ""
+  },
+  {
+   "id": "gFBYdKmWhlU",
+   "title": "India flags concerns with Disney-Reliance merger | REUTERS",
+   "channel": "Reuters",
+   "views": 4880,
+   "duration_s": 102,
+   "kind": "news",
+   "why": "CCI concerns footage.",
+   "moment": ""
+  },
+  {
+   "id": "CEgLrfwE6sU",
+   "title": "Why Sony Sports Is Growing Despite IPL's TV Decline | CREX",
+   "channel": "CREX - Just Cricket",
+   "views": 16008,
+   "duration_s": 171,
+   "kind": "explainer",
+   "why": "2026 TV decline and the only rival broadcaster.",
+   "moment": ""
+  },
+  {
+   "id": "jGAT4yKF3EM",
+   "title": "Science of UltraEdge Technology | Edge Detection | Sensitive Microphone | Wicket to Wicket | BYJU’S",
+   "channel": "BYJU'S",
+   "views": 1033549,
+   "duration_s": 123,
+   "kind": "explainer",
+   "why": "UltraEdge explainer for the 'India does this well' beat.",
+   "moment": ""
+  },
+  {
+   "id": "RdWgTj0gmHo",
+   "title": "Netflix, Prime & Jio Have Failed Us | The Fall of OTT",
+   "channel": "Utsav Techie",
+   "views": 206730,
+   "duration_s": 854,
+   "kind": "explainer",
+   "why": "Wider OTT frustration context.",
+   "moment": ""
+  },
+  {
+   "id": "wGyYOVm5zqM",
+   "title": "IPL Final Mein Crore Log LIVE Dekhte Hain... Phir Bhi Hotstar Crash Kyun Nahi Hota? 🤯",
+   "channel": "Cloud Tech Burner",
+   "views": 312,
+   "duration_s": 385,
+   "kind": "explainer",
+   "why": "Engineering side of concurrency; the 'India is good at this' angle.",
+   "moment": ""
+  }
+ ],
+ "creator_refs": [
+  {
+   "name": "CREX - Just Cricket",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=8rGnJrezDys",
+   "steal": "Split-screen Indian vs Australian frames with a single question title; 4-minute runtime got 506K views."
+  },
+  {
+   "name": "Naarad TV",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=S7ItH9K9_U4",
+   "steal": "Hindi narrative structure that names names (Bhogle to Pathan) and ties it to BCCI politics."
+  },
+  {
+   "name": "Hard Count",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=La7bY8ZvCfg",
+   "steal": "Score-bug tier list format: rank every broadcaster's bug, invites argument."
+  },
+  {
+   "name": "Corridor Crew",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=qkWWcjeL_zM",
+   "steal": "Breaking down a live-sports graphic layer by layer with on-screen annotations."
+  },
+  {
+   "name": "Think School Hindi",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=3nys3hyPMYY",
+   "steal": "Business case study pacing with big numbers and animated charts."
+  },
+  {
+   "name": "Lallantop Sports",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=vFP1mgZ_LEY",
+   "steal": "Putting the critic's question directly to the person criticised; clip the answer."
+  },
+  {
+   "name": "Fox Cricket",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=Ihxbfx6eFv8",
+   "steal": "Behind-the-scenes tour framing: show the truck to make production tangible."
+  }
+ ],
+ "format_ideas": [
+  {
+   "format": "Series: 'Broadcast Bug Fix'",
+   "how": "Episode per element: score bug, ad timing, replay package, commentary, stream quality. Each ends with your redesign."
+  },
+  {
+   "format": "Carousel companion",
+   "how": "Slide 1 the IPL bug, slides 2-6 Sky, Fox, Channel 7, SuperSport, BBL bugs at the same scale, slide 7 your redesign, slide 8 'which would you ship?'"
+  },
+  {
+   "format": "Score-bug tier list",
+   "how": "Rank 10 cricket broadcasters' bugs S to F on a tier board; stitch-friendly."
+  },
+  {
+   "format": "Part 2: the 2028 tender",
+   "how": "When BCCI issues the tender, explain what's in it and three clauses fans should want (ad timing, bitrate floor, two Hindi feeds)."
+  },
+  {
+   "format": "Live-reaction duet",
+   "how": "During the first IPL 2027 match, time every ad cut and post a 'stopwatch audit' reel the same night."
+  },
+  {
+   "format": "Poll story",
+   "how": "IG story poll: Hindi or English commentary? Use results in the next reel."
+  }
+ ],
+ "captions_and_cta": {
+  "captions": [
+   "₹118 crore per match and we still miss the first ball. Here's where the money goes.",
+   "I'm a product designer. I redesigned the IPL scorecard. Be honest: old or new?",
+   "Same match, two broadcasts. One cuts to ads at 6.0 overs. Guess which."
+  ],
+  "comment_bait": [
+   "Hindi or English commentary: which do you actually watch, and why?",
+   "If you could put ONE rule in the next IPL broadcast contract, what would it be?",
+   "Which broadcaster has the best score bug in cricket? Sky, Fox, Channel 7 or Star?"
+  ],
+  "hashtags": [
+   "#IPL",
+   "#IPL2027",
+   "#cricket",
+   "#JioHotstar",
+   "#StarSports",
+   "#cricketbroadcast",
+   "#BCCI",
+   "#cricketfans",
+   "#designcritique",
+   "#uxdesign",
+   "#productdesign",
+   "#sportsbusiness",
+   "#indiancricket",
+   "#hindicommentary"
+  ]
+ },
+ "risks": [
+  {
+   "risk": "Copyright: broadcast footage and score-bug screenshots belong to JioStar/Sky/Fox",
+   "mitigation": "Use single frames with heavy annotation (commentary/criticism), keep clips under a few seconds, credit sources, prefer recreated mockups for the redesign."
+  },
+  {
+   "risk": "Defamation/legal: implying BCCI sacked commentators for criticising players",
+   "mitigation": "State facts only: 'contract terminated, no reason given'. Include Bhogle's own reflection and Manjrekar's 'maybe BCCI has not been happy with my performance'."
+  },
+  {
+   "risk": "Factual: viral numbers (25fps claim, 82 crore concurrency, 62% drop, '70% ads')",
+   "mitigation": "Use ICC 72.5 million and BARC 18.8%; label fps as a viewer claim unless you measure it yourself with a frame-step test."
+  },
+  {
+   "risk": "Backlash: Hindi-speaking viewers may read the commentary critique as anti-Hindi",
+   "mitigation": "Critique the editorial format, not the language; praise Hindi voices fans love (Jatin Sapru, Vivek Razdan) and suggest a second Hindi analysis feed."
+  },
+  {
+   "risk": "Backlash: looking like JioStar PR in the 'India wins' lens",
+   "mitigation": "Pair every positive with the paywall, ad-cap repeal and ad-timing facts."
+  },
+  {
+   "risk": "Platform: Reliance/JioStar is a major advertiser and rights holder; brand-deal conflicts",
+   "mitigation": "Disclose any brand ties; avoid naming individual advertisers mockingly."
+  },
+  {
+   "risk": "Outdated: 2028 tender details could change quickly",
+   "mitigation": "Date-stamp the reel ('as of Dec 2026') and say 'expected'."
+  }
+ ],
+ "sources": [
+  {
+   "title": "196%, 2, $950m - the key numbers from a record-breaking IPL rights auction",
+   "url": "https://www.espn.com/cricket/story/_/id/34092076",
+   "publisher": "ESPNcricinfo"
+  },
+  {
+   "title": "BCCI media rights: Viacom18 wins digital and TV rights for five years",
+   "url": "https://www.espncricinfo.com/story/bcci-media-rights-viacom18-wins-digital-and-tv-rights-for-five-years-1395325",
+   "publisher": "ESPNcricinfo"
+  },
+  {
+   "title": "Disney, Reliance overcome cricket concerns to win approval from CCI",
+   "url": "https://www.tribuneindia.com/news/business/disney-reliance-overcome-cricket-concerns-to-win-approval-from-cci-for-8-5-bn-merger",
+   "publisher": "Tribune India"
+  },
+  {
+   "title": "Disney Star-RIL to dominate 80% sports broadcasting",
+   "url": "https://www.exchange4media.com/media-tv-news/disney-star-ril-to-dominate-80-sports-broadcasting-is-it-game-over-for-competition-136793.html",
+   "publisher": "exchange4media"
+  },
+  {
+   "title": "Reliance to end free IPL cricket streaming in India",
+   "url": "https://theprint.in/india/reliance-to-end-free-ipl-cricket-streaming-in-india-reveals-new-subscription-plans/2550749/",
+   "publisher": "ThePrint / Reuters"
+  },
+  {
+   "title": "IPL 2026: JioStar holds base TV live ad rate, final at Rs 50 lakh per 10 seconds",
+   "url": "https://bestmediainfo.com/mediainfo/television/ipl-2026-jiostar-holds-base-tv-live-ad-rate-final-at-rs-50-lakh-per-10-seconds-11099138",
+   "publisher": "BestMediaInfo"
+  },
+  {
+   "title": "IPL ad rates hold steady: TV at ₹18 lakh, CTV at ₹21 lakh",
+   "url": "https://www.exchange4media.com/ipl-2026-news/ipl-ad-rates-hold-steady-tv-at-rs18-lakh-ctv-at-rs21-lakh-as-bundled-deals-scale-153433.html",
+   "publisher": "exchange4media"
+  },
+  {
+   "title": "IPL media rights growth may plateau at $5.4 bn in 2028-32: MPA report",
+   "url": "https://www.afaqs.com/news/media/ipl-media-rights-growth-may-plateau-at-54-bn-in-202832-mpa-report-11439450",
+   "publisher": "afaqs!"
+  },
+  {
+   "title": "Next IPL Media Rights: Could CTV redraw the map",
+   "url": "https://www.exchange4media.com/ipl-news/next-ipl-media-rights-could-ctv-redraw-the-map-to-bring-more-bidders-to-the-table-158629.html",
+   "publisher": "exchange4media"
+  },
+  {
+   "title": "Next IPL Media Rights: Can Z's FIFA bet turn into a serious challenge to JioStar?",
+   "url": "https://www.exchange4media.com/ipl-news/next-ipl-media-rights-can-zs-fifa-bet-turn-into-a-serious-challenge-to-jiostar-158853.html",
+   "publisher": "exchange4media"
+  },
+  {
+   "title": "Joint Statement from ICC and JioStar on Media Rights Agreement",
+   "url": "https://www.icc-cricket.com/media-releases/joint-statement-from-icc-and-jiostar-on-media-rights-agreement-and-recent-media-reports",
+   "publisher": "ICC"
+  },
+  {
+   "title": "ICC JioStar exit contract T20",
+   "url": "https://insidersport.com/2025/12/08/icc-jiostar-exit-contract-t20/",
+   "publisher": "InsiderSport"
+  },
+  {
+   "title": "IPL sees 26% drop in TV viewership in 2026 - But why?",
+   "url": "https://gulfnews.com/sport/ipl-sees-26-drop-in-tv-viewership-in-2026-but-why-1.500536397",
+   "publisher": "Gulf News"
+  },
+  {
+   "title": "IPL 2026 viewership debate explained",
+   "url": "https://www.mykhel.com/cricket/ipl-2026-viewership-debate-explained-why-broadcast-numbers-and-advertising-trends-are-different-432153",
+   "publisher": "MyKhel"
+  },
+  {
+   "title": "IPL 2026: Behind the scenes at JioStar, 'The future of sports broadcasting'",
+   "url": "https://www.jiostar.com/news/ipl-2026-behind-the-scenes-at-jiostar-the-future-of-sports-broadcasting/",
+   "publisher": "JioStar"
+  },
+  {
+   "title": "JioStar unveils multi-language coverage plan for TATA IPL 2026",
+   "url": "https://telanganatoday.com/jiostar-unveils-multi-language-coverage-plan-for-tata-ipl-2026",
+   "publisher": "Telangana Today"
+  },
+  {
+   "title": "TRAI repeals 12-min TV ad ceiling",
+   "url": "https://newsonair.gov.in/trai-repeals-12-min-tv-ad-ceiling-aligning-with-centres-decision/",
+   "publisher": "News On AIR"
+  },
+  {
+   "title": "Did Harsha lose IPL job because he was harsh on Team India?",
+   "url": "https://www.deccanchronicle.com/sports/cricket/110416/did-tweets-from-amitabh-dhoni-lead-to-harsha-bhogle-s-exit-from-ipl-commentary.html",
+   "publisher": "Deccan Chronicle"
+  },
+  {
+   "title": "BCCI remove Sanjay Manjrekar from commentary panel",
+   "url": "https://www.wisden.com/series/indian-premier-league-2020/cricket-news/bcci-sanjay-manjrekar-reports-axed-commentary-ipl",
+   "publisher": "Wisden"
+  },
+  {
+   "title": "IPL 2026: JioHotstar Hindi Commentary Falls to New Lows",
+   "url": "https://www.binged.com/ott-analysis/ipl-2026-jiohotstar-hindi-commentary-falls-to-new-lows/",
+   "publisher": "Binged"
+  },
+  {
+   "title": "Jio Hotstar's live IPL lags behind for ads",
+   "url": "https://www.m9.news/what-to-watch-on-ott/jio-hotstars-live-ipl-lags-behind-for-ads/",
+   "publisher": "M9 News"
+  },
+  {
+   "title": "IPL 2025 ad breaks too much to take",
+   "url": "https://www.mykhel.com/cricket/ipl-2025-ad-breaks-too-much-to-take-fans-say-mute-it-all-the-time-after-hearing-the-same-ads-353585.html",
+   "publisher": "MyKhel"
+  },
+  {
+   "title": "Redditor exposes JioHotstar's best kept secret",
+   "url": "https://telanganatoday.com/redditor-exposes-jiohotstars-best-kept-secret-leaving-cricket-fans-fuming-know-what-it-is",
+   "publisher": "Telangana Today"
+  },
+  {
+   "title": "Missing balls: Australia-India broadcasters criticised for lousy coverage",
+   "url": "https://wisden.com/cricket-news/missing-balls-australia-india-broadcasters-criticised-for-lousy-coverage",
+   "publisher": "Wisden"
+  },
+  {
+   "title": "Designing the Modern Scorebug",
+   "url": "https://www.sportsvideo.org/2026/06/09/designing-the-modern-scorebug-how-broadcast-graphics-teams-are-rethinking-the-most-important-element-on-screen/",
+   "publisher": "Sports Video Group"
+  },
+  {
+   "title": "Going for a hat-trick: Moov on batting hard in graphics for Sky Sports, BBC Sport and the ECB",
+   "url": "https://www.svgeurope.org/blog/headlines/going-for-a-hat-trick-moov-on-batting-hard-in-graphics-for-sky-sports-bbc-sport-and-the-ecb/",
+   "publisher": "SVG Europe"
+  },
+  {
+   "title": "BBC and Sky under fire over 'unreadable' on-screen Hundred graphics",
+   "url": "https://sports.yahoo.com/bbc-sky-under-fire-over-134914505.html",
+   "publisher": "Yahoo Sports / Telegraph"
+  },
+  {
+   "title": "ICC confirms record 72.5 million viewers",
+   "url": "https://www.outlookindia.com/sports/cricket/t20-world-cup-2026-shatters-digital-viewership-records-icc-ceo-sanjog-gupta-comments",
+   "publisher": "Outlook India"
+  },
+  {
+   "title": "Hotstar recorded 25.3 mn viewers during India vs New Zealand World Cup semi-final",
+   "url": "https://www.exchange4media.com/digital-news/hotstar-recorded-253-mn-viewers-during-the-india-vs-new-zealand-world-cup-semi-final-98096.html",
+   "publisher": "exchange4media"
+  },
+  {
+   "title": "Why is DRS not available in Ranji Trophy",
+   "url": "https://www.outlookindia.com/sports/cricket/why-is-drs-not-available-in-ranji-trophy-bcci",
+   "publisher": "Outlook India"
+  },
+  {
+   "title": "BCCI to part ways with IMG",
+   "url": "https://www.exchange4media.com/ipl-news/bcci-to-part-ways-with-img-110130.html",
+   "publisher": "exchange4media"
+  },
+  {
+   "title": "Star India Pvt Ltd win rights for audio-visual production services",
+   "url": "https://www.bcci.tv/news/article/star-india-pvt-ltd-win-rights-for-audio-visual-production-services",
+   "publisher": "BCCI"
+  },
+  {
+   "title": "IPL 2026: Broadcast glitch shows Mukesh Kumar delivering at only 42 kph",
+   "url": "https://www.crictracker.com/cricket-news/ipl-2026-broadcast-glitch-mistakenly-shows-mukesh-kumar-delivering-at-only-42-kph-during-rcb-vs-dc/",
+   "publisher": "CricTracker"
+  },
+  {
+   "title": "JioStar revenue up 14% to Rs 10,946 crore in Q1 FY27",
+   "url": "https://bestmediainfo.com/mediainfo/television/jiostar-revenue-up-14-to-rs-10946-crore-in-q1-fy27-operating-ebitda-jumps-307-12174312",
+   "publisher": "BestMediaInfo"
+  }
+ ],
+ "gaps": "Reddit was blocked (network policy) and X is not directly searchable, so X/Reddit quotes come only via news articles that embed them. Could not verify the viral claim that JioHotstar streams at 25fps vs 50-60fps for Sky/Fox, nor any measured IPL bitrate or stream latency figure; no ARPU figure was found (JioStar reports 280-300 million subscribers and 530 million MAU but not ARPU). Who produces the IPL world feed today is not stated in any source found: Star won the BCCI production contract in 2018 and JioStar says it produces 25+ feeds from Mumbai, but the current host-feed contract was not confirmed. Exact ad minutes per IPL match were not found (a '70% of ads' figure from MyKhel is garbled and unusable). No peak concurrency figure for the IPL 2026 final was published; reach figures conflict (400M+ JioStar vs 511-551M third party). Wikimedia rate-limited the session, so licensed screenshots of score bugs from Sky, Fox, Channel 7 and SuperSport are not in images: they are copyrighted and should be self-captured, with exact search queries given in image_searches; YouTube thumbnails are included as reference only. A few image URLs (Bhogle DLF photo, Sidhu portrait, ESPN Star logo, Lord's media centre) came from img.py but a re-check returned 429 rate-limit, not 404. The 2028-32 tender had not been issued as of the latest report (Sep 2026)."
+}

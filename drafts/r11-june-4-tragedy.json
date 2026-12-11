@@ -1,0 +1,195 @@
+{
+ "id": "r11-june-4-tragedy",
+ "working_title": "June 4: where things stand",
+ "lens": "What changed since (accountability status, framed by the 2026 title with no parade)",
+ "why_this_lens": "The bible's two scripts already cover the ten decisions and the crowd science. An attributed status update serves viewers who lost track of the case, keeps blame institutional and contested, and needs no crowd footage.",
+ "length_sec": 56,
+ "word_count": 150,
+ "hooks": [
+  {
+   "type": "respectful opening: plain fact (2026 frame)",
+   "vo": "RCB won the IPL again in 2026. Bengaluru held no parade.",
+   "visual": "First frame carries a small text warning: 'Mentions deaths in a crowd crush'. Wide, empty Chinnaswamy exterior at dusk (Commons 'M. Chinnaswamy Stadium exterior, Bengaluru'), slow push, silence",
+   "text_overlay": "2026: no parade",
+   "bridge": "",
+   "why": "States a verified fact that most viewers half-know; it opens the story without teasing a twist."
+  },
+  {
+   "type": "respectful opening: remembrance",
+   "vo": "In memory of the eleven who died on 4 June 2025.",
+   "visual": "First frame carries a small text warning: 'Mentions deaths in a crowd crush'. Plain near-black card, off-white serif text, no music",
+   "text_overlay": "In memory of the 11",
+   "bridge": "They died in a crush outside Chinnaswamy Stadium during RCB's first title celebration. The youngest was 14.",
+   "why": "Signals respect and purpose in the first second; viewers who care about the event stay."
+  },
+  {
+   "type": "respectful opening: empty seats",
+   "vo": "RCB keeps eleven seats empty at Chinnaswamy, one for each life.",
+   "visual": "First frame carries a small text warning: 'Mentions deaths in a crowd crush'. Commons 'Chinnaswamy stands, Oct 2024 Test' still, eleven seats outlined in soft white",
+   "text_overlay": "11 empty seats",
+   "bridge": "On 4 June 2025, eleven people died in a crush outside the stadium during RCB's first title celebration. The youngest was 14.",
+   "why": "A quiet, concrete image of remembrance that explains itself in the next line."
+  },
+  {
+   "type": "respectful opening: status update",
+   "vo": "Eighteen months after June 4, this is where things stand.",
+   "visual": "First frame carries a small text warning: 'Mentions deaths in a crowd crush'. Timeline card '4 June 2025 → December 2026' on near-black, cursor resting at today",
+   "text_overlay": "June 4: where things stand",
+   "bridge": "On 4 June 2025, eleven people died in a crush outside Chinnaswamy during RCB's first title celebration. The youngest was 14.",
+   "why": "Promises an update, which the body delivers, for viewers who lost track of the case."
+  },
+  {
+   "type": "respectful opening: the place",
+   "vo": "This is Chinnaswamy Stadium. Eleven people died outside its gates.",
+   "visual": "First frame carries a small text warning: 'Mentions deaths in a crowd crush'. Commons 'Chinnaswamy Stadium from outside, street level' still, no people identifiable",
+   "text_overlay": "Chinnaswamy, Bengaluru",
+   "bridge": "It happened on 4 June 2025, during RCB's first title celebration. The youngest was 14.",
+   "why": "Grounds the story in a place everyone recognises, with no dramatisation."
+  },
+  {
+   "type": "respectful opening: the date",
+   "vo": "On 4 June 2025, eleven people died outside Chinnaswamy Stadium.",
+   "visual": "First frame carries a small text warning: 'Mentions deaths in a crowd crush'. Date card '4 June 2025' fading in over a muted stadium exterior",
+   "text_overlay": "4 June 2025",
+   "bridge": "They died in a crush during RCB's first title celebration. The youngest was 14.",
+   "why": "A plain news statement; the weight of the fact does the work."
+  }
+ ],
+ "recommended_hook": 0,
+ "body": [
+  {
+   "t": "3-10s",
+   "vo": "A year earlier, eleven people died in a crush outside Chinnaswamy during RCB's first title celebration. The youngest was 14.",
+   "visual": "Near-black card, '11' in off-white serif; small source line 'The South First'",
+   "text_overlay": "11 died. Ages 14 to 29."
+  },
+  {
+   "t": "10-16s",
+   "vo": "Crowd estimates outside run from 50,000 to over 3 lakh, for about 35,000 seats.",
+   "visual": "Commons Chinnaswamy panorama with a simple dot-density overlay (dots, no bodies)",
+   "text_overlay": "Crowd estimates vary: 50,000 to 3 lakh+"
+  },
+  {
+   "t": "16-27s",
+   "vo": "Blame is contested. A judicial commission faulted RCB, the event firm, the cricket association and police. RCB says the state sanctioned the event. The association says gates were not its job.",
+   "visual": "Four institution name cards (no faces, no logos); each side's response appears as attributed text",
+   "text_overlay": "Findings contested in court"
+  },
+  {
+   "t": "27-34s",
+   "vo": "The four people arrested got interim bail. Five suspended police officers got their jobs back.",
+   "visual": "Plain ledger card: 'Arrested: 4 → interim bail' / 'Suspended: 5 → revoked'",
+   "text_overlay": "Arrests: bail. Suspensions: revoked."
+  },
+  {
+   "t": "34-44s",
+   "vo": "The CID readied a 2,200-page chargesheet. In March 2026 the High Court blocked its filing until it rules on the accused's quash petitions. I found no later ruling.",
+   "visual": "Stack-of-paper graphic '2,200+ pages', stamped 'NOT FILED (as of Mar 2026)'",
+   "text_overlay": "Case pending in Karnataka HC"
+  },
+  {
+   "t": "44-50s",
+   "vo": "The state and RCB each pledged 25 lakh per family. A memorial stands outside the stadium.",
+   "visual": "Text card 'State: ₹25 lakh | RCB: ₹25 lakh | per family'; muted stadium exterior",
+   "text_overlay": "Compensation and a memorial"
+  },
+  {
+   "t": "50-56s",
+   "vo": "When RCB won again, police allowed no public celebrations. Eleven seats at Chinnaswamy stay empty.",
+   "visual": "Slow push on empty stands, eleven seats outlined; fade to black with 'In memory of the 11'",
+   "text_overlay": "In memory of the 11"
+  }
+ ],
+ "full_vo": "RCB won the IPL again in 2026. Bengaluru held no parade. A year earlier, eleven people died in a crush outside Chinnaswamy during RCB's first title celebration. The youngest was 14. Crowd estimates outside run from 50,000 to over 3 lakh, for about 35,000 seats. Blame is contested. A judicial commission faulted RCB, the event firm, the cricket association and police. RCB says the state sanctioned the event. The association says gates were not its job. The four people arrested got interim bail. Five suspended police officers got their jobs back. The CID readied a 2,200-page chargesheet. In March 2026 the High Court blocked its filing until it rules on the accused's quash petitions. I found no later ruling. The state and RCB each pledged 25 lakh per family. A memorial stands outside the stadium. When RCB won again, police allowed no public celebrations. Eleven seats at Chinnaswamy stay empty.",
+ "cta": "No question. Close on the reflective line: 'Eleven seats at Chinnaswamy stay empty.'",
+ "caption": "Mentions deaths in a crowd crush. On 4 June 2025, eleven people died outside Chinnaswamy Stadium during RCB's first title celebration. The judicial commission's findings are contested by the parties, and as of the last court report I found (March 2026) the case was pending in the Karnataka High Court with no chargesheet filed. When RCB won again in 2026, there was no parade. In memory of the 11. Sources in the pinned comment. #June4 #Chinnaswamy #Bengaluru #CrowdSafety",
+ "fact_check": [
+  {
+   "claim": "11 people died on 4 June 2025 near Chinnaswamy during RCB's title celebrations",
+   "source_url": "https://en.wikipedia.org/wiki/2025_Bengaluru_crowd_crush",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Victims aged 14 to 29; youngest a 14-year-old girl (The South First list; other outlets differ on some names and ages)",
+   "source_url": "https://thesouthfirst.com/karnataka/from-ages-14-to-29-the-eleven-young-lives-cut-short-in-stampede-at-chinnaswamy-stadium/",
+   "confidence": "reported"
+  },
+  {
+   "claim": "Stadium capacity about 35,000",
+   "source_url": "https://www.newslaundry.com/2025/06/05/miscommunication-poor-plan-social-media-frenzy-piecing-together-the-bengaluru-stampede",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Crowd estimates range from about 50,000 within 1 km (police) to more than 3 lakh (state status report); CAT said 3-5 lakh",
+   "source_url": "https://www.thenewsminute.com/karnataka/bengaluru-stampede-govt-report-blames-rcb-and-kohli-video-for-massive-crowds",
+   "confidence": "estimate"
+  },
+  {
+   "claim": "D'Cunha commission (11 July 2025) held RCB, DNA, KSCA and police officers responsible",
+   "source_url": "https://www.thenewsminute.com/karnataka/bengaluru-stampede-commission-finds-fault-with-police-rcb-organisers",
+   "confidence": "solid"
+  },
+  {
+   "claim": "RCB's counsel argued the CM invited the public / event was state-sanctioned; court said it was premature to blame RCB's tweet as primary cause",
+   "source_url": "https://www.thenewsminute.com/karnataka/premature-to-blame-rcb-tweet-for-stampede-karnataka-high-court",
+   "confidence": "solid"
+  },
+  {
+   "claim": "KSCA told the court gate and crowd management were not its responsibility",
+   "source_url": "https://www.tribuneindia.com/news/sports/bengaluru-stampede-ksca-secretary-treasurer-resign-after-emergency-meeting",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Four arrested on 6 June 2025 and released on interim bail by the High Court",
+   "source_url": "https://www.thehawk.in/news/india/stampede-case-karnataka-hc-orders-release-of-rcb-dna-firm-staffers-asks-them-to-surrender-passports",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Three IPS officers and two policemen suspended; all suspensions later revoked",
+   "source_url": "https://thesouthfirst.com/karnataka/months-after-11-deaths-ipl-set-for-chinnaswamy-return-accountability-and-safety-questions-remain/",
+   "confidence": "solid"
+  },
+  {
+   "claim": "CID readied a 2,200+ page chargesheet by November 2025",
+   "source_url": "https://assets.thehansindia.com/karnataka/2200-page-chargesheet-in-chinnaswamy-stampede-case-rcb-ksca-dna-held-responsible-for-11-deaths-1024834",
+   "confidence": "reported"
+  },
+  {
+   "claim": "3 March 2026: High Court said no chargesheet can be filed until quash petitions are decided; no later ruling found (bible gaps)",
+   "source_url": "https://www.thenewsminute.com/karnataka/rcb-remembers-stampede-victims-with-11-empty-seats-at-ipl-but-no-chargesheet-yet",
+   "confidence": "solid"
+  },
+  {
+   "claim": "State raised compensation to Rs 25 lakh per family",
+   "source_url": "https://www.newsonair.gov.in/bengaluru-stampede-case-karnataka-govt-hikes-compensation-amount-to-rs-25-lakh",
+   "confidence": "solid"
+  },
+  {
+   "claim": "RCB announced Rs 25 lakh per family via RCB Cares on 30 August 2025 (full payment to all families unconfirmed)",
+   "source_url": "https://www.thenewsminute.com/karnataka/rcb-extends-rs-25-lakh-each-to-families-of-11-stampede-victims",
+   "confidence": "reported"
+  },
+  {
+   "claim": "Memorial unveiled outside Chinnaswamy on 25 March 2026; RCB keeps 11 seats empty",
+   "source_url": "https://www.thenewsminute.com/karnataka/memorial-for-11-rcb-fans-killed-in-stampede-unveiled-in-bengaluru",
+   "confidence": "solid"
+  },
+  {
+   "claim": "RCB won IPL 2026; no parade; police: 'We will not allow any public celebrations'",
+   "source_url": "https://www.outlookindia.com/sports/cricket/rcb-ipl-2026-final-no-victory-parade-bengaluru-fans-celebration-crowd-frenzy-stampede",
+   "confidence": "solid"
+  },
+  {
+   "claim": "RCB's 2026 message: 'The best way to celebrate is with your loved ones.'",
+   "source_url": "https://www.mykhel.com/cricket/explained-why-there-is-no-rcb-victory-parade-after-ipl-2026-triumph-436975.html",
+   "confidence": "solid"
+  }
+ ],
+ "shoot_notes": [
+  "SUB JUDICE: the criminal case is pending. Never say anyone 'caused', 'killed' or is 'guilty'. Use 'the commission found', 'the state alleged', 'RCB denies'. Keep the on-screen line 'Case pending in Karnataka High Court as of [date checked]'. Recheck LiveLaw, Bar & Bench and The News Minute for 'Chinnaswamy stampede' on posting day; the bible found no ruling after April 2026. If anything changed, rewrite beat 5 before posting.",
+  "DEFAMATION: name institutions, not individuals. Do not name the RCB marketing head, DNA staff, KSCA officials or police officers. Every finding is attributed to the body that made it, with each side's response on screen. Do not mention or show Virat Kohli's 8:55 am video, and never use his face in the thumbnail.",
+  "CONTESTED NUMBERS: show the crowd range (50,000 to 3 lakh+) with 'estimates vary'; never pick the dramatic figure. Leave injury counts out (33 to 75 across sources). Use only The South First's list for ages; do not name any victim, and never name minors.",
+  "WHAT NOT TO SHOW: no crush footage, no people carried or on the ground, no hospitals, no children, no gate-breaking clips, no 4 June celebration footage, no families' faces. Do not clip or slow-mo grieving parents. Wide, non-identifying Commons exteriors, maps, dot diagrams and text cards only. Thumbnail: stadium exterior or plain text, no faces, no red 'BREAKING' graphics.",
+  "TONE AND MONEY: silence or sparse instrumental, muted under names and numbers; no RCB anthem, chants or trending audio. Banned phrases: 'death parade', 'blood-stained trophy', 'Dead 11'. No sponsorship, product placement or 'link in bio'; consider turning off monetisation. Text warning in frame one and the caption. Pin a sources comment, filter slurs and mockery, delete comments that blame victims or name private individuals, and do not echo 'they should not have gone'."
+ ]
+}

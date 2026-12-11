@@ -1,0 +1,2610 @@
+{
+ "id": "q04-bets-series",
+ "tab": "Cricket - quick",
+ "title": "Bets series: I make cricket predictions (auction buys, match results, season awards), then come back to check if I won or lost",
+ "one_liner": "Every week I put a cricket call on record with a date stamped on it, then come back with the receipt: WON or LOST, running tally on screen, no money involved, and if I lose, I pay a forfeit you choose.",
+ "premise_check": {
+  "verdict": "holds",
+  "note": "The format works and the calendar is packed: IPL 2027 mini-auction on 16 Dec 2026 in Goa, India v Sri Lanka ODIs and T20Is from 13 to 27 Dec, Zimbabwe ODIs in January, WPL 2027 from 14 Jan to 7 Feb, five Border-Gavaskar Tests from 21 Jan to 3 Mar, IPL 2027 from about 10 Mar, and the ODI World Cup from 2 Oct to 21 Nov 2027. Two cautions. First, the word 'bets' is now legally loaded in India. The Promotion and Regulation of Online Gaming Act 2025 bans online money games and any advertising that promotes them (up to 2 years and Rs 50 lakh for ads), and Dream11, MPL and Probo shut paid play in August 2025. The series must be framed as 'predictions' or 'calls' with no money, no odds, no app links. Calling it 'Bets' on screen is a branding risk; 'Calls', 'Receipts' or 'Likh Ke Le Lo' are safer names. Second, several dates are still provisional: IPL 2027 dates (10 Mar to 15 May proposed by BCCI secretary Devajit Saikia, not final), the Goa auction venue (Business Standard calls it provisional until BCCI writes to owners), the 1st ODI venue (Visakhapatnam vs Delhi) and the Ranji Trophy final date. Verify each before stamping a resolution date on a card."
+ },
+ "backstory": "Prediction content is old. Pundits have always tipped winners. What changed is the internet kept the receipts. A tweet or a video from two years ago can be pulled up the day the result lands, and fans now do it for sport. 'Aged like milk' and 'aged like fine wine' became the verdicts: Know Your Meme traces 'aged like milk' on Twitter to July 2009, and Reddit's r/agedlikemilk turned it into a genre of screenshots that time made embarrassing.\n\nCricket has its own hall of shame. Before the 2005 Ashes Glenn McGrath said: 'I think I was saying 3-0 or 4-0 about 12 months ago, thinking there might be a bit of rain around. But with the weather as it is at the moment, I have to say 5-0.' England won 2-1. In July 2009 he went again: 'My prediction is it will be 5-0 to Australia.' After India were bowled out for 36 at Adelaide in December 2020, Michael Vaughan said 'this could be 4-0 for Australia'. India won the series 2-1 at the Gabba in January 2021 and Vaughan wrote: 'Well, they have left me with egg on my face.' Before the 2023 World Cup he named England, South Africa, India and Pakistan as his semi-finalists, and Mark Waugh replied: 'You've lost your marbles.' England and Pakistan went out in the group stage and Australia won the trophy.\n\nThat is the whole engine of this series. A prediction is a cliffhanger with a due date. The first video creates a question ('will he be right?'), the comments fill with counter-picks, and the second video pays it off. Creators abroad have built entire franchises on it. P1 with Matt and Tommy run a full F1 grid prediction each season and a reaction video at the end ('Reacting to our ENTIRE 2025 F1 Championship Predictions', 498K views), and viewers audit the score themselves. Spencer FC popularised a Premier League scoring system where you count how many places you were off. 442oons posts '10 football predictions' each January and a reaction a year later. In India, Pahul Walia's auction and playoff prediction videos pull 2.6 lakh to 5.4 lakh views, and his commenters score him: 'Correct✅- (10) Incorrect❌- (22) 💀💀💀'.\n\nThe legal ground moved in August 2025. Parliament passed the Promotion and Regulation of Online Gaming Act 2025, which bans online money games (any game where a user pays money or other stakes expecting monetary or other enrichment, whether skill or chance), bans advertising them, and bans processing payments for them. Offering carries up to 3 years and Rs 1 crore; advertising carries up to 2 years and Rs 50 lakh. Rules were notified on 22 April 2026 and came into force on 1 May 2026. Dream11, MPL, Zupee, My11Circle and Probo halted paid contests within days. YouTube has, since March 2025, removed content that points viewers to unapproved gambling sites by link, logo or spoken mention. So the old cricket-prediction ecosystem of 'today's match prediction' tipsters, opinion-trading app promos and fantasy-team codes is now legally and reputationally radioactive. That is also the gap: a prediction show with accountability, humour and zero money has the space to itself.\n\nThe science backs the joke. Philip Tetlock collected forecasts from 284 professional commentators over 20 years and found them barely better than chance (the 'dart-throwing chimp'). A Hamilton College study of 26 pundits found most no better than a coin flip. An independent analysis of Mark Lawrenson's BBC football picks put him at about 52% correct results. But Tetlock's later Good Judgment Project found a small group of 'superforecasters' who beat intelligence analysts with classified data by 25 to 30%, using base rates, probabilities instead of certainties, and frequent updating, scored by the Brier score. That gives the series a spine: a creator who keeps score honestly, shows confidence as a percentage, and admits misses on camera is doing what the best forecasters do.",
+ "key_facts": [
+  {
+   "fact": "The IPL 2027 mini-auction is scheduled for 16 December 2026 in Goa, with a franchise briefing on 15 December.",
+   "source": "CricTracker",
+   "url": "https://www.crictracker.com/cricket-news/ipl-2027-auction-to-be-held-on-december-16-in-goa-7060/",
+   "date": "2026-12"
+  },
+  {
+   "fact": "Business Standard says the auction date and venue should be treated as provisional until BCCI writes to franchise owners and CEOs; it also clashes with India's 2nd ODI v Sri Lanka in Bengaluru.",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/s/2gA55bu",
+   "date": "2026-10"
+  },
+  {
+   "fact": "The 10 franchises hold a combined Rs 297.95 crore for 66 slots, 25 of them overseas. LSG have the most (Rs 47.45 cr, 7 slots), GT the least (Rs 8.75 cr, 3 slots).",
+   "source": "News24",
+   "url": "https://news24online.com/sports/ipl-2027-auction-team-wise-purse-available-slots-budget-date-venue/954602/",
+   "date": "2026-11"
+  },
+  {
+   "fact": "BCCI shortlisted 282 players from 1,220 registrations: 208 Indian, 74 overseas; 25 are in the Rs 2 crore base-price bracket, including Ben Stokes.",
+   "source": "OneIndia",
+   "url": "https://www.oneindia.com/sports/cricket/ipl-2027-auction-282-players-shortlisted-ben-stokes-among-25-players-in-rs-2-crore-bracket-8279361.html",
+   "date": "2026-12"
+  },
+  {
+   "fact": "Rs 2 crore names include Ben Stokes, Rachin Ravindra, Trent Boult, Wanindu Hasaranga, Shimron Hetmyer, Daryl Mitchell, Michael Bracewell, Anrich Nortje, Matheesha Pathirana, Shai Hope, Avesh Khan and Deepak Chahar.",
+   "source": "Esquire India",
+   "url": "https://www.esquireindia.co.in/culture/sports/ipl-2027-auction-players-list-full-list-of-282-players-sets-categories-age-and-base-prices",
+   "date": "2026-12"
+  },
+  {
+   "fact": "David Warner, Jonny Bairstow and Devon Conway are among 24 players excluded from the auction pool.",
+   "source": "MyKhel",
+   "url": "https://www.mykhel.com/cricket/ipl-2027-auction-david-warner-jonny-bairstow-devon-conway-among-24-players-excluded-full-list-460781.html",
+   "date": "2026-12"
+  },
+  {
+   "fact": "Big releases: Travis Head (SRH, missing season for Ashes), Mitchell Starc (DC), Trent Boult and Deepak Chahar (MI), Pathirana, Rachin Ravindra and Ajinkya Rahane (KKR). MS Dhoni has retired as a player and moves to a mentoring role at CSK.",
+   "source": "Esquire India",
+   "url": "https://www.esquireindia.co.in/culture/sports/ipl-2027-retention-list-retained-released-players-remaining-purse-ms-dhoni-csk-mitchell-starc-dc-travis-head-srh-ajinkya-rahane-kkr-ipl-auction",
+   "date": "2026-11"
+  },
+  {
+   "fact": "Rishabh Pant returned to Delhi Capitals at a revised Rs 15 crore in a swap with Kuldeep Yadav (to LSG at Rs 13.5 crore), completed 23 June 2026.",
+   "source": "IPLT20.com",
+   "url": "https://www.iplt20.com/news/4379/rishabh-pant-and-kuldeep-yadav-complete-high-profile-trade-between-dc-and-lsg",
+   "date": "2026-06"
+  },
+  {
+   "fact": "Pant's Rs 27 crore (LSG, 2025 mega-auction) is the IPL auction record; Cameron Green (Rs 25.20 cr, KKR) and Mitchell Starc (Rs 24.75 cr, KKR 2024) follow.",
+   "source": "Olympics.com",
+   "url": "https://olympics.com/en/news/most-expensive-player-ipl-indian-premier-league-cricket",
+   "date": "2026"
+  },
+  {
+   "fact": "RCB beat GT by five wickets in the IPL 2026 final, Kohli 75* off 42, to win back-to-back titles.",
+   "source": "IPLT20.com",
+   "url": "https://www.iplt20.com/news/4377/tata-ipl-2026-final-rcb-v-gt-match-report",
+   "date": "2026-05"
+  },
+  {
+   "fact": "Vaibhav Sooryavanshi won the IPL 2026 Orange Cap (776 runs, strike rate 237.30), MVP, Emerging Player, Super Striker and Super Sixes (72 sixes); Kagiso Rabada won the Purple Cap with 29 wickets.",
+   "source": "Outlook India",
+   "url": "https://www.outlookindia.com/sports/cricket/vaibhav-sooryavanshi-ipl-2026-awards-orange-cap-most-sixes-emerging-valuable-player-super-striker",
+   "date": "2026-05"
+  },
+  {
+   "fact": "BCCI secretary Devajit Saikia said IPL 2027 could run 10 March to 15 May, calling them probable dates. An older 2024 BCCI plan had 14 March to 30 May.",
+   "source": "NewsX / Onmanorama",
+   "url": "https://www.newsx.com/sports/ipl-2027-dates-announced-bcci-secretary-devajit-saikia-reveals-major-schedule-change-tournament-could-start-on-march-10-236562/",
+   "date": "2026-06"
+  },
+  {
+   "fact": "India host Sri Lanka for 3 ODIs (13, 16, 19 Dec) and 3 T20Is (22 Rajkot, 24 Cuttack, 27 Pune). Shubman Gill captains the ODI squad, which includes Rohit Sharma and Virat Kohli; KL Rahul is vice-captain.",
+   "source": "Khel Now",
+   "url": "https://khelnow.com/cricket/india-squad-sri-lanka-odis-announced-202612",
+   "date": "2026-12"
+  },
+  {
+   "fact": "Zimbabwe play 3 ODIs in India on 3, 6 and 9 January 2027 in Kolkata, Hyderabad and Mumbai; Australia play five Tests from 21 Jan (Nagpur) to 3 Mar (Ahmedabad).",
+   "source": "CricTracker",
+   "url": "https://www.crictracker.com/cricket-news/indias-blockbuster-schedule-for-2026-27-home-season-announced-australia-to-tour-for-border-gavaskar-trophy-8356",
+   "date": "2026"
+  },
+  {
+   "fact": "WPL 2027 runs 14 January to 7 February 2027. At the 28 October auction in Kochi, Sophie Molineux was the top buy (Rs 1.10 crore, UP Warriorz); Kiran Navgire was the costliest Indian (Rs 75 lakh, DC).",
+   "source": "ThePrint / Outlook",
+   "url": "https://www.outlookindia.com/sports/cricket/wpl-2027-auction-sophie-molineux-to-kiran-navgire-most-expensive-signings",
+   "date": "2026-10"
+  },
+  {
+   "fact": "RCB won WPL 2026, beating Delhi Capitals by six wickets on 5 Feb 2026; Delhi lost their fourth straight final.",
+   "source": "Outlook India",
+   "url": "https://www.outlookindia.com/sports/cricket/royal-challengers-bengaluru-vs-delhi-capitals-wpl-2026-final-toss-update-playing-xis-rcb-vs-dc-match-report",
+   "date": "2026-02"
+  },
+  {
+   "fact": "The 2027 ODI World Cup runs 2 October to 21 November 2027 in South Africa, Zimbabwe and Namibia. India play Australia on 7 Oct in Cape Town and Pakistan on 10 Oct in Johannesburg; the final is in Johannesburg on 21 Nov.",
+   "source": "Business Today / ICC",
+   "url": "https://www.businesstoday.in/sports/story/icc-world-cup-2027-full-schedule-announced-indias-first-clash-with-australia-on-oct-7-final-on-november-21-559178-2026-10-01",
+   "date": "2026-10"
+  },
+  {
+   "fact": "Baroda beat Andhra by seven wickets in the SMAT final on 6 Dec 2026 in Nagpur for a third title; Rasikh Salam Dar made 67* off 36.",
+   "source": "Outlook India",
+   "url": "https://www.outlookindia.com/sports/cricket/baroda-beat-andhra-syed-mushtaq-ali-trophy-2026-final-rasikh-salam-dar-krunal-pandya",
+   "date": "2026-12"
+  },
+  {
+   "fact": "The Online Gaming Act 2025 defines an online money game as one where a user pays money or other stakes expecting monetary or other enrichment, skill or chance. Advertising one: up to 2 years and/or Rs 50 lakh. Offering one: up to 3 years and/or Rs 1 crore.",
+   "source": "PRS Legislative Research",
+   "url": "https://prsindia.org/billtrack/prs-products/prs-bill-summary-1755751535",
+   "date": "2025-08"
+  },
+  {
+   "fact": "The Online Gaming Rules 2026 were notified on 22 April 2026 and took effect on 1 May 2026.",
+   "source": "Mondaq",
+   "url": "https://www.mondaq.com/india/social-media/1785870/the-promotion-and-regulation-of-online-gaming-act-2025-and-the-promotion-and-regulation-of-online-gaming-rules-2026",
+   "date": "2026-04"
+  },
+  {
+   "fact": "Dream11, MPL, Zupee, My11Circle, RummyCulture and Probo suspended real-money operations after the bill passed in August 2025.",
+   "source": "Goodreturns / TechCrunch",
+   "url": "https://www.goodreturns.in/news/new-online-gaming-bill-dream11-mpl-zupee-my11circle-rummyculture-probo-suspend-real-money-gami-1451313.html",
+   "date": "2025-08"
+  },
+  {
+   "fact": "From 19 March 2025 YouTube removes content that directs viewers to unapproved gambling sites through links, logos or verbal mentions, and removes content promising guaranteed wins.",
+   "source": "Engadget",
+   "url": "https://www.engadget.com/social-media/youtube-will-tighten-its-policies-on-illegal-gambling-content-180703194.html",
+   "date": "2025-03"
+  },
+  {
+   "fact": "Tetlock's study: 284 professional commentators, predictions on 82,361 questions over about 20 years, accuracy close to dart-throwing.",
+   "source": "Journal of Accountancy",
+   "url": "https://www.journalofaccountancy.com/issues/2006/mar/bewareexpertpredictions.html",
+   "date": "2006-03"
+  },
+  {
+   "fact": "Hamilton College (2011): of 26 pundits tracked 2007-08, most were statistically no better than a coin flip; conditional 'if A then B' calls did worse.",
+   "source": "Hamilton College",
+   "url": "https://www.hamilton.edu/news/story/pundits-as-accurate-as-coin-toss-according-to-study",
+   "date": "2011-05"
+  },
+  {
+   "fact": "Good Judgment Project superforecasters beat a prediction market of intelligence analysts with classified access by 25 to 30%; random guessing scores a Brier score of 0.53 on its questions.",
+   "source": "AI Impacts / Wikipedia",
+   "url": "https://aiimpacts.org/?p=1283",
+   "date": "2016"
+  },
+  {
+   "fact": "An independent analysis of Mark Lawrenson's BBC predictions found about 52% correct results and only 34% of predicted draws right.",
+   "source": "Eighty Five Points blog",
+   "url": "https://eightyfivepoints.blogspot.com/2017/07/how-are-lawrenson-and-merson-beating.html",
+   "date": "2017-07"
+  },
+  {
+   "fact": "Instagram Broadcast Channels let creators post polls, and since December 2024 enable replies and prompts that followers answer for 24 hours.",
+   "source": "Meta Newsroom",
+   "url": "https://about.fb.com/news/2024/12/get-closer-to-your-community-with-replies-prompts-and-insights/",
+   "date": "2024-12"
+  }
+ ],
+ "numbers": [
+  {
+   "value": "Rs 297.95 cr",
+   "label": "Total purse left across 10 IPL teams for the 2027 auction",
+   "context": "Spread over 66 slots, that averages about Rs 4.5 cr a slot, but LSG alone holds Rs 47.45 cr and GT just Rs 8.75 cr",
+   "url": "https://news24online.com/sports/ipl-2027-auction-team-wise-purse-available-slots-budget-date-venue/954602/"
+  },
+  {
+   "value": "282 of 1,220",
+   "label": "Players shortlisted for the IPL 2027 auction out of those who registered",
+   "context": "Only 66 will be bought: roughly 1 in 4 shortlisted players gets a team",
+   "url": "https://www.oneindia.com/sports/cricket/ipl-2027-auction-282-players-shortlisted-ben-stokes-among-25-players-in-rs-2-crore-bracket-8279361.html"
+  },
+  {
+   "value": "Rs 27 cr",
+   "label": "IPL auction record (Rishabh Pant, LSG, 2025)",
+   "context": "Pant now plays for DC at Rs 15 cr after the June 2026 trade, a Rs 12 cr pay cut",
+   "url": "https://www.iplt20.com/news/4379/rishabh-pant-and-kuldeep-yadav-complete-high-profile-trade-between-dc-and-lsg"
+  },
+  {
+   "value": "Rs 47.45 cr",
+   "label": "LSG's remaining purse, the biggest",
+   "context": "LSG could break the Rs 27 cr record and still have Rs 20 cr left",
+   "url": "https://news24online.com/sports/ipl-2027-auction-team-wise-purse-available-slots-budget-date-venue/954602/"
+  },
+  {
+   "value": "2 years / Rs 50 lakh",
+   "label": "Maximum penalty for advertising an online money game under the 2025 Act",
+   "context": "Offering one: 3 years / Rs 1 crore",
+   "url": "https://prsindia.org/billtrack/prs-products/prs-bill-summary-1755751535"
+  },
+  {
+   "value": "52%",
+   "label": "Share of match results Mark Lawrenson called right on BBC",
+   "context": "Barely better than half, from a former Liverpool defender paid to predict",
+   "url": "https://eightyfivepoints.blogspot.com/2017/07/how-are-lawrenson-and-merson-beating.html"
+  },
+  {
+   "value": "25-30%",
+   "label": "How much better Good Judgment superforecasters scored than analysts with classified data",
+   "context": "Amateurs with good habits beat insiders with secrets",
+   "url": "https://www.wikipedia.org/wiki/Superforecaster"
+  },
+  {
+   "value": "0.53",
+   "label": "Brier score for random guessing on Good Judgment Project questions (0 is perfect)",
+   "context": "Give your season tally a Brier score and compare it to this",
+   "url": "https://aiimpacts.org/?p=1283"
+  },
+  {
+   "value": "284 / 82,361",
+   "label": "Experts and questions in Tetlock's forecasting study",
+   "context": "Result: near dart-throwing-chimp accuracy",
+   "url": "https://www.journalofaccountancy.com/issues/2006/mar/bewareexpertpredictions.html"
+  },
+  {
+   "value": "776 runs, SR 237.30",
+   "label": "Vaibhav Sooryavanshi, IPL 2026 Orange Cap",
+   "context": "The bar for any 'will he repeat it' call in IPL 2027",
+   "url": "https://www.outlookindia.com/sports/cricket/vaibhav-sooryavanshi-ipl-2026-awards-orange-cap-most-sixes-emerging-valuable-player-super-striker"
+  },
+  {
+   "value": "4 straight",
+   "label": "WPL finals lost by Delhi Capitals through 2026",
+   "context": "A ready-made 'will they finally do it' prediction for 7 Feb 2027",
+   "url": "https://www.outlookindia.com/sports/cricket/royal-challengers-bengaluru-vs-delhi-capitals-wpl-2026-final-toss-update-playing-xis-rcb-vs-dc-match-report"
+  },
+  {
+   "value": "2 Oct - 21 Nov 2027",
+   "label": "ODI World Cup window in South Africa, Zimbabwe, Namibia",
+   "context": "Make a 'time capsule' prediction now and open it 11 months later",
+   "url": "https://www.businesstoday.in/sports/story/icc-world-cup-2027-full-schedule-announced-indias-first-clash-with-australia-on-oct-7-final-on-november-21-559178-2026-10-01"
+  }
+ ],
+ "timeline": [
+  {
+   "date": "2005 (pre-series)",
+   "event": "Glenn McGrath predicts 5-0 for Australia in the Ashes; England win 2-1."
+  },
+  {
+   "date": "Jul 2009",
+   "event": "McGrath again: 'My prediction is it will be 5-0 to Australia' (Sky Sports, 7 July 2009)."
+  },
+  {
+   "date": "Jul 2009",
+   "event": "Earliest documented 'aged like milk' tweet, per Know Your Meme."
+  },
+  {
+   "date": "Dec 2020",
+   "event": "After India's 36 all out in Adelaide, Michael Vaughan says 'this could be 4-0 for Australia'."
+  },
+  {
+   "date": "19-20 Jan 2021",
+   "event": "India win at the Gabba to take the series 2-1; Vaughan: 'they have left me with egg on my face.'"
+  },
+  {
+   "date": "Oct 2023",
+   "event": "Vaughan picks England, South Africa, India, Pakistan as World Cup semi-finalists; Mark Waugh: 'You've lost your marbles.'"
+  },
+  {
+   "date": "19 Mar 2025",
+   "event": "YouTube starts enforcing its ban on directing viewers to unapproved gambling sites."
+  },
+  {
+   "date": "Aug 2025",
+   "event": "Online Gaming Act passed; Dream11, MPL, Probo and others halt real-money play."
+  },
+  {
+   "date": "5 Feb 2026",
+   "event": "RCB win WPL 2026; Delhi lose a fourth straight final."
+  },
+  {
+   "date": "22 Apr / 1 May 2026",
+   "event": "Online Gaming Rules 2026 notified, then in force."
+  },
+  {
+   "date": "May 2026",
+   "event": "RCB beat GT in the IPL 2026 final for back-to-back titles; Sooryavanshi sweeps awards."
+  },
+  {
+   "date": "23 Jun 2026",
+   "event": "Pant-Kuldeep trade completed between DC and LSG."
+  },
+  {
+   "date": "1 Oct 2026",
+   "event": "ICC releases the 2027 ODI World Cup schedule."
+  },
+  {
+   "date": "28 Oct 2026",
+   "event": "WPL 2027 auction in Kochi; Molineux top buy at Rs 1.10 cr."
+  },
+  {
+   "date": "Mid Nov 2026",
+   "event": "IPL 2027 retentions published: 184 retained, 89 released (as reported)."
+  },
+  {
+   "date": "6 Dec 2026",
+   "event": "Baroda win SMAT final in Nagpur."
+  },
+  {
+   "date": "13-27 Dec 2026",
+   "event": "India v Sri Lanka: 3 ODIs then 3 T20Is."
+  },
+  {
+   "date": "14 Dec 2026 - 8 Jan 2027",
+   "event": "Vijay Hazare Trophy Elite (knockouts 2-8 Jan)."
+  },
+  {
+   "date": "16 Dec 2026",
+   "event": "IPL 2027 mini-auction, Goa (provisional per Business Standard)."
+  },
+  {
+   "date": "3, 6, 9 Jan 2027",
+   "event": "India v Zimbabwe ODIs: Kolkata, Hyderabad, Mumbai."
+  },
+  {
+   "date": "14 Jan - 7 Feb 2027",
+   "event": "WPL 2027."
+  },
+  {
+   "date": "17 Jan - 3 Mar 2027",
+   "event": "Ranji Trophy phase 2 incl. knockouts; final date not confirmed."
+  },
+  {
+   "date": "21 Jan - 3 Mar 2027",
+   "event": "Border-Gavaskar Trophy, 5 Tests: Nagpur, Chennai, Guwahati, Ranchi, Ahmedabad."
+  },
+  {
+   "date": "~10 Mar - 15 May 2027",
+   "event": "IPL 2027 (proposed, not final)."
+  },
+  {
+   "date": "2 Oct - 21 Nov 2027",
+   "event": "ODI World Cup; India v Australia 7 Oct, India v Pakistan 10 Oct, final 21 Nov Johannesburg."
+  }
+ ],
+ "people": [
+  {
+   "name": "Pahul Walia",
+   "role": "Indian cricket YouTuber",
+   "why_matters": "Closest Indian template: auction and playoff prediction videos at 2.6-5.4 lakh views, commenters keep his score for him."
+  },
+  {
+   "name": "Aakash Chopra",
+   "role": "Commentator, Aakashvani channel",
+   "why_matters": "Biggest Hindi auction-preview voice (IPL 2027 auction video 7.08 lakh views); viewers call out his flip-flops, which shows demand for accountability."
+  },
+  {
+   "name": "Matt Gallagher and Tommy Bellingham (P1 with Matt & Tommy)",
+   "role": "F1 YouTubers",
+   "why_matters": "Gold standard of predict-then-review: preseason grid calls, end-of-season scored reaction, rivalry between two hosts."
+  },
+  {
+   "name": "Spencer FC",
+   "role": "Football YouTuber",
+   "why_matters": "Popularised the 'places off' scoring system other creators now copy."
+  },
+  {
+   "name": "Michael Vaughan",
+   "role": "Ex-England captain, pundit",
+   "why_matters": "India's favourite 'aged like milk' case (4-0 in 2020-21, 2023 semi picks)."
+  },
+  {
+   "name": "Glenn McGrath",
+   "role": "Australian fast bowler",
+   "why_matters": "The original serial 5-0 predictor."
+  },
+  {
+   "name": "Philip Tetlock",
+   "role": "Psychologist, author of Expert Political Judgment and Superforecasting",
+   "why_matters": "Source of the pundit-accuracy research and the superforecaster habits the series can borrow."
+  },
+  {
+   "name": "Vaibhav Sooryavanshi",
+   "role": "RR batter, IPL 2026 MVP",
+   "why_matters": "Most predictable 'will he repeat it' storyline of IPL 2027."
+  },
+  {
+   "name": "Ben Stokes",
+   "role": "England captain, Rs 2 cr base price",
+   "why_matters": "Biggest name in the 2027 auction pool; sold or unsold is the cleanest yes/no call."
+  },
+  {
+   "name": "Matheesha Pathirana",
+   "role": "Sri Lankan pacer released by KKR",
+   "why_matters": "Fans tip him for 8-10 cr; good 'price guess' prompt."
+  },
+  {
+   "name": "Shubman Gill",
+   "role": "India ODI captain",
+   "why_matters": "Captaincy and form calls through the SL series and BGT."
+  },
+  {
+   "name": "Smriti Mandhana",
+   "role": "RCB captain, WPL 2026 Orange Cap (377 runs)",
+   "why_matters": "Anchor for WPL 2027 award predictions."
+  }
+ ],
+ "audience_talk": {
+  "summary": "Across Indian cricket and global football/F1 prediction videos, the comment section is the real show. Viewers post their own picks, often in Hinglish with 'likh ke le lo' energy, and then come back to score the creator: 'Correct✅- (10) Incorrect❌- (22) 💀💀💀'. They audit the tally (711 likes on a comment pointing out P1's Matt was owed a point for Hulkenberg) and design scoring systems (F1-style points, bonus points for teammates). Bias accusations are constant: Pahul Walia's fans joke that his auction calls send everyone to Punjab and RCB. The most-liked moments in review videos are when creators read old doubting comments back. People also demand long-range receipts ('react to your video from 2 years ago', 2,300 likes). In Hindi auction videos the energy goes into price guesses and team needs (Pathirana 8-10 cr, uncapped youngsters as the costliest buy) and into calling out pundits who change their stance. What annoys people: errors on graphics, skipped questions, and creators who never return to grade themselves. What they find funny: confident calls that collapse, self-deprecating creators, and the memes on the review.",
+  "themes": [
+   {
+    "theme": "Fans keep the score themselves",
+    "share": "dominant",
+    "what_they_say": "Viewers tally hits and misses in the comments, correct the creator's maths and update running totals. Scoring is participation.",
+    "quotes": [
+     {
+      "text": "Correct✅- (10)   Incorrect❌- (22)  💀💀💀",
+      "platform": "YouTube",
+      "likes": 44,
+      "url": "https://www.youtube.com/watch?v=Y49vjpDGCAs"
+     },
+     {
+      "text": "Am I crazy or Matt didn't get the point for Hülkenberg? Around min 14:19. So the final score is 11 : 11",
+      "platform": "YouTube",
+      "likes": 711,
+      "url": "https://www.youtube.com/watch?v=eo28nJGQmrc"
+     },
+     {
+      "text": "POINTS NOT ADDED.\nREF MATT - HULKENBERG",
+      "platform": "YouTube",
+      "likes": 29,
+      "url": "https://www.youtube.com/watch?v=eo28nJGQmrc"
+     },
+     {
+      "text": "Its now 10-9",
+      "platform": "YouTube",
+      "likes": 6,
+      "url": "https://www.youtube.com/watch?v=9xMMzEGAxWI"
+     },
+     {
+      "text": "8:55 you actually got 66, didn't you? Bcuz I had you in my spreadsheet since the start of the league, so I should know :D",
+      "platform": "YouTube",
+      "likes": 16,
+      "url": "https://www.youtube.com/watch?v=APYe1s7AhKY"
+     }
+    ]
+   },
+   {
+    "theme": "Commenters post their own counter-picks",
+    "share": "dominant",
+    "what_they_say": "Every prediction video becomes a comment-section ballot. Hindi fans use 'likh ke le lo' and 'naam likh lo' as their own receipt language.",
+    "quotes": [
+     {
+      "text": "Costliest player will be one of Manvanth  Kumar, Samit Dravid,  Vikalp Tiwari, Yash Dhull, Uday Saharan, Vihaan Malhortra, Aryavir Sehwag as all teams search for the next Suryavanshi and Hardik. The 2nd highest will be a pacer probably Avesh Khan.",
+      "platform": "YouTube",
+      "likes": 46,
+      "url": "https://www.youtube.com/watch?v=QZi7YMu_0mU"
+     },
+     {
+      "text": "Pathirana bhi 8 se 10cr mei bikenge.or mi ko lena chaiye.",
+      "platform": "YouTube",
+      "likes": 3,
+      "url": "https://www.youtube.com/watch?v=QZi7YMu_0mU"
+     },
+     {
+      "text": "Uday saharan naam likh lo",
+      "platform": "YouTube",
+      "likes": 0,
+      "url": "https://www.youtube.com/watch?v=rBXQTiIriNA"
+     },
+     {
+      "text": "Kha se late ho itna confidence 🤣 is se better analysis to m de deta deepak chahar k piche RR jayegi likh k le lo",
+      "platform": "YouTube",
+      "likes": 0,
+      "url": "https://www.youtube.com/watch?v=rBXQTiIriNA"
+     },
+     {
+      "text": "Q 1 = csk vs GT = Csk\nQ 2 = Lsg vs mi = Mi \nQ3 = GT vs Mi = GT\nFinal = GT vs CSK = CSK 💛🙈",
+      "platform": "YouTube",
+      "likes": 10,
+      "url": "https://www.youtube.com/watch?v=lHMLUtSwEWc"
+     },
+     {
+      "text": "My Top 4 finalist - india , aus ,eng , sa ( nz won't make it this time )",
+      "platform": "YouTube",
+      "likes": 3,
+      "url": "https://www.youtube.com/watch?v=g2HWDxf95dU"
+     }
+    ]
+   },
+   {
+    "theme": "Bias and fandom accusations",
+    "share": "common",
+    "what_they_say": "Fans assume the predictor is secretly rooting for one team and that picks are wishes. Declaring your team up front defuses it.",
+    "quotes": [
+     {
+      "text": "bro casually put several players in punjab and rcb like we wouldn't notice",
+      "platform": "YouTube",
+      "likes": 361,
+      "url": "https://www.youtube.com/watch?v=Y49vjpDGCAs"
+     },
+     {
+      "text": "Prediction Shirf Punjab jayega bol k pura video khatam kar diya Pahul 😂😂",
+      "platform": "YouTube",
+      "likes": 189,
+      "url": "https://www.youtube.com/watch?v=Y49vjpDGCAs"
+     },
+     {
+      "text": "Pahul Walia ❎ Punjab kings wala✅",
+      "platform": "YouTube",
+      "likes": 3,
+      "url": "https://www.youtube.com/watch?v=Y49vjpDGCAs"
+     }
+    ]
+   },
+   {
+    "theme": "Gloating and calling out doubters",
+    "share": "common",
+    "what_they_say": "The review video's best moments are when the creator reads old doubting comments back. Viewers love being called out, even when they were wrong.",
+    "quotes": [
+     {
+      "text": "Do enjoy Simon giving it back to commenters hahaha",
+      "platform": "YouTube",
+      "likes": 613,
+      "url": "https://www.youtube.com/watch?v=APYe1s7AhKY"
+     },
+     {
+      "text": "The fact that every year without fail the comments hate on him and he actually ends up being pretty accurate. I hope that eventually people learn their lesson and calm down a little he know what he's talking about",
+      "platform": "YouTube",
+      "likes": 325,
+      "url": "https://www.youtube.com/watch?v=APYe1s7AhKY"
+     },
+     {
+      "text": "TBF I deserve to be called out for saying Bournemouth 7th was a crazy prediction!",
+      "platform": "YouTube",
+      "likes": 241,
+      "url": "https://www.youtube.com/watch?v=APYe1s7AhKY"
+     },
+     {
+      "text": "That bournemouth shout was lowkey unreal tf?",
+      "platform": "YouTube",
+      "likes": 1100,
+      "url": "https://www.youtube.com/watch?v=APYe1s7AhKY"
+     }
+    ]
+   },
+   {
+    "theme": "Design the scoring system for us",
+    "share": "common",
+    "what_they_say": "Viewers propose point systems, bonus points and confidence levels. They want the game to be fair and harder.",
+    "quotes": [
+     {
+      "text": "For next year you should do something like the F1 points system, you predict the exact place correctly and you get 25 points, 1 place off is 18 points, 2 places off is 15 points and so on...would really punish someone for making a horrible prediction like Tommy's Hulkenberg P20, while also rewarding someone for consistently making good predictions",
+      "platform": "YouTube",
+      "likes": 16,
+      "url": "https://www.youtube.com/watch?v=eo28nJGQmrc"
+     },
+     {
+      "text": "For 2026 predictions also predict the points you think drivers will achieve. This will make it more exciting seeing how far or close you were.",
+      "platform": "YouTube",
+      "likes": 29,
+      "url": "https://www.youtube.com/watch?v=eo28nJGQmrc"
+     },
+     {
+      "text": "An extra point should be awarded for guessing which teammate would finish ahead",
+      "platform": "YouTube",
+      "likes": 5,
+      "url": "https://www.youtube.com/watch?v=eo28nJGQmrc"
+     },
+     {
+      "text": "The relegation prediction really shouldn't be counted as 3",
+      "platform": "YouTube",
+      "likes": 83,
+      "url": "https://www.youtube.com/watch?v=9xMMzEGAxWI"
+     }
+    ]
+   },
+   {
+    "theme": "Accountability for flip-flops and long-range receipts",
+    "share": "common",
+    "what_they_say": "People notice when pundits change their story and ask creators to revisit old calls years later.",
+    "quotes": [
+     {
+      "text": "aakash sir ap bhi phle kuch or bolte ho or bad m kuch or 7:02",
+      "platform": "YouTube",
+      "likes": 10,
+      "url": "https://www.youtube.com/watch?v=QZi7YMu_0mU"
+     },
+     {
+      "text": "need to react to your video from 2 years ago predicting 2026 driver seats",
+      "platform": "YouTube",
+      "likes": 2300,
+      "url": "https://www.youtube.com/watch?v=eo28nJGQmrc"
+     },
+     {
+      "text": "React to your 2026 driver lineup predictions from 2 years ago",
+      "platform": "YouTube",
+      "likes": 1400,
+      "url": "https://www.youtube.com/watch?v=eo28nJGQmrc"
+     }
+    ]
+   },
+   {
+    "theme": "Spotting errors and edits",
+    "share": "niche",
+    "what_they_say": "Eagle-eyed fans catch mistakes on prediction graphics instantly. Clean cards matter.",
+    "quotes": [
+     {
+      "text": "7:54 -Q1 dc vs gt😂😂😂\nPahul bhai ne delhi ko chennai ki jagah playoffs mai rakh liya. DC vs GT mucable mei Chennai ke jeetne ki prediction kaise ki.🤣🤣",
+      "platform": "YouTube",
+      "likes": 34,
+      "url": "https://www.youtube.com/watch?v=lHMLUtSwEWc"
+     },
+     {
+      "text": "Did anyone noticed in the ending of the video he wrote Q1 DC vs GT very chalak bro",
+      "platform": "YouTube",
+      "likes": 40,
+      "url": "https://www.youtube.com/watch?v=lHMLUtSwEWc"
+     }
+    ]
+   },
+   {
+    "theme": "Pin me / reward me",
+    "share": "niche",
+    "what_they_say": "A pinned comment is the currency. Fans ask for pins and get upset when their question is skipped.",
+    "quotes": [
+     {
+      "text": "Bajarbattu bhai pin milega kya🎉❤",
+      "platform": "YouTube",
+      "likes": 0,
+      "url": "https://www.youtube.com/watch?v=rBXQTiIriNA"
+     },
+     {
+      "text": "16:11 mera question kiu nhi liya 😡 abb ma kabhi bhi question nhi dalunga aapkivani ma 😔",
+      "platform": "YouTube",
+      "likes": 3,
+      "url": "https://www.youtube.com/watch?v=QZi7YMu_0mU"
+     }
+    ]
+   }
+  ],
+  "questions_people_ask": [
+   "Kaun banega IPL 2027 auction ka sabse mehenga khiladi?",
+   "Kya lagta hai meri predictions sahi hogi? (creator's own pinned question that drives replies)",
+   "Which prediction do you think was the best?",
+   "Can you do World Cup predictions also?",
+   "Where is Boult? Will MI buy him back?",
+   "RCB ko kuchh chahiye ya nahi auction mein?",
+   "Mumbai Indians captain who, and announcement when?",
+   "LSG ka captain kaun ho sakta hai?",
+   "Will Pathirana go for 8-10 crore?",
+   "Can RCB win a third straight IPL?"
+  ],
+  "search_and_trend_notes": "Search and views spike in three waves: retention day (Aakash Chopra's 'Retention SHOCKERS' 8.6 lakh views), the week before the auction ('sabse mehenga kaun' videos flood Hindi YouTube), and the playoffs. The review video is driven by the result moment, so post within hours of the auction hammer or final ball. Running jokes: 'likh ke le lo', 'aged like milk', 'Inverse Cramer' (do the opposite of a famous predictor), the jinx ('please don't predict my team'). Watch out: YouTube search for 'cricket prediction' is now crowded with opinion-trading app promos and astrology predictions, which is the company you do not want to keep."
+ },
+ "perception": {
+  "mainstream_view": "Cricket predictions are either expert opinion from ex-players or 'today's match prediction' tips tied to fantasy and betting apps. Most fans think experts know better, and that predicting is a harmless bit of fun.",
+  "camps": [
+   {
+    "name": "Trust the experts",
+    "believes": "Ex-cricketers and commentators read the game better than fans.",
+    "who": "Casual viewers, TV audiences"
+   },
+   {
+    "name": "Receipts police",
+    "believes": "Pundits are wrong all the time and should be held to their words.",
+    "who": "Twitter/X cricket fans, meme pages, r/agedlikemilk style accounts"
+   },
+   {
+    "name": "Fantasy and tipster crowd",
+    "believes": "Predictions are for winning money or app contests.",
+    "who": "Former Dream11/Probo users, Telegram tipsters (now largely illegal for money)"
+   },
+   {
+    "name": "Data nerds",
+    "believes": "Models and base rates beat gut feel.",
+    "who": "Stats Twitter, analytics creators"
+   },
+   {
+    "name": "Jinx believers",
+    "believes": "Predicting your own team to win curses it.",
+    "who": "Superstitious fans, every RCB fan before 2025"
+   }
+  ],
+  "myths": [
+   {
+    "myth": "Experts predict much better than ordinary fans.",
+    "reality": "Tetlock's 284 experts were close to chance; Hamilton College found most pundits no better than a coin flip; Lawrenson hit about 52% of football results.",
+    "url": "https://www.hamilton.edu/news/story/pundits-as-accurate-as-coin-toss-according-to-study"
+   },
+   {
+    "myth": "Prediction content is gambling content.",
+    "reality": "The Act targets games where users pay money or stakes for monetary or other enrichment. Free public predictions with no stakes, odds or app links fall outside that, as long as you stay that way.",
+    "url": "https://prsindia.org/billtrack/prs-products/prs-bill-summary-1755751535"
+   },
+   {
+    "myth": "A confident prediction is a good prediction.",
+    "reality": "Superforecasters use probabilities and update often; they are scored with the Brier score, which punishes overconfidence.",
+    "url": "https://aiimpacts.org/?p=1283"
+   },
+   {
+    "myth": "Nobody can defend an IPL title.",
+    "reality": "RCB did it in 2025 and 2026. The base-rate question for 2027 is a three-peat.",
+    "url": "https://www.thestatesman.com/sports/rcb-vs-gt-live-score-ipl-2026-final-updates-royal-challengers-bengaluru-vs-gujarat-titans-ahmedabad-1503600354.html"
+   }
+  ],
+  "what_nobody_is_saying": [
+   "Nobody in Indian cricket content keeps a public, season-long scorecard of their own calls. Pahul's commenters do it for him.",
+   "Confidence levels: saying '70% sure' and then scoring it (Brier) is unseen in Hinglish cricket content and makes the creator look smarter even when wrong.",
+   "Grading the pundits: a monthly 'expert report card' of Aakash Chopra, Vaughan, Gavaskar picks vs results.",
+   "Viewers vs creator: a leaderboard where commenters can beat you, turning the audience into competitors.",
+   "The legal shift: with real-money apps gone, the 'no money, only izzat' framing is a clear positioning nobody has claimed."
+  ]
+ },
+ "lenses": [
+  {
+   "name": "Likh Ke Le Lo (core receipts)",
+   "angle": "One bold, dated call per episode, then a WON/LOST payoff episode with a running tally.",
+   "hook": "Likh ke le lo: Stokes goes unsold on 16 December.",
+   "structure": "1) The call on a stamped card with date 2) Why, in two reasons 3) Confidence % 4) Comment your pick 5) Results date on screen",
+   "emotion": "curiosity",
+   "why_it_could_work": "Creates a built-in part 2 and a reason to follow.",
+   "risk": "Losing streaks can look like incompetence; own them with humour.",
+   "fit": "talking head"
+  },
+  {
+   "name": "Me vs Comments",
+   "angle": "Season-long leaderboard: creator vs the top commenters. Viewers can beat you.",
+   "hook": "You lot beat me last week. Not happening again.",
+   "structure": "1) Last result + leaderboard 2) New prompt 3) My pick 4) Rules: comment before deadline 5) Top 3 get pinned",
+   "emotion": "humour",
+   "why_it_could_work": "Turns comments into entries; makes the audience the co-star.",
+   "risk": "Tracking hundreds of comments takes time; use a sheet and only score top-liked picks.",
+   "fit": "screen recording"
+  },
+  {
+   "name": "Pundit Report Card",
+   "angle": "Grade famous experts' public predictions after the event.",
+   "hook": "Michael Vaughan said 4-0. India won 2-1. Report card time.",
+   "structure": "1) The quote with date 2) What happened 3) Grade A-F 4) Their season accuracy 5) My own grade, for fairness",
+   "emotion": "humour",
+   "why_it_could_work": "Receipts culture is huge and Vaughan bait travels in India.",
+   "risk": "Defamation or backlash; quote verbatim with source and keep it playful.",
+   "fit": "green screen"
+  },
+  {
+   "name": "The Calibrated Fan",
+   "angle": "Every call gets a % and the season ends with a Brier score. Being 60% right on 60% calls is the goal.",
+   "hook": "I'm 70% sure. Here's what that actually means.",
+   "structure": "1) Call + % 2) Base rate 3) Why not 100% 4) After: scored 5) Running calibration chart",
+   "emotion": "curiosity",
+   "why_it_could_work": "Unique in Hinglish; makes the creator look rigorous.",
+   "risk": "Maths can lose casual viewers; keep it to one number.",
+   "fit": "data graphic"
+  },
+  {
+   "name": "Forfeit Series",
+   "angle": "Every LOST call triggers a forfeit the audience voted on before the result.",
+   "hook": "If I'm wrong, I wear an RCB jersey to office.",
+   "structure": "1) Call 2) Story poll picks the forfeit 3) Result 4) Forfeit on camera 5) Next call",
+   "emotion": "humour",
+   "why_it_could_work": "Losses become the best content; stakes without money.",
+   "risk": "Forfeits must be safe and not humiliate others; no money-based stakes.",
+   "fit": "skit"
+  },
+  {
+   "name": "Base Rate Bhai",
+   "angle": "Predict using history: what usually happens, then argue for or against it.",
+   "hook": "History says nobody wins three IPLs in a row. Does RCB break it?",
+   "structure": "1) The question 2) The history number 3) Why this year is different or not 4) Final call 5) Resolution date",
+   "emotion": "curiosity",
+   "why_it_could_work": "Teaches viewers a thinking tool while predicting.",
+   "risk": "Base rates need verified numbers every time.",
+   "fit": "data graphic"
+  },
+  {
+   "name": "Time Capsule",
+   "angle": "Long-range calls sealed now, opened at the World Cup final 21 Nov 2027.",
+   "hook": "Sealing this envelope. Opening it on 21 November 2027.",
+   "structure": "1) Envelope on camera 2) 5 World Cup calls 3) Seal and sign 4) Pin in highlights 5) Monthly 'still alive?' check-ins",
+   "emotion": "nostalgia",
+   "why_it_could_work": "Builds a long arc and returning audience.",
+   "risk": "11 months is long; needs interim check-ins.",
+   "fit": "talking head"
+  },
+  {
+   "name": "Price Is Right: Auction Edition",
+   "angle": "Guess the hammer price for 5 players; closest without going over wins.",
+   "hook": "Stokes ka price guess karo. Main pehle bolta hoon.",
+   "structure": "1) Player card with base price 2) Team needs 3) My guess 4) Viewer guesses 5) Results with gaps",
+   "emotion": "curiosity",
+   "why_it_could_work": "Auction day is the biggest single spike; concrete numbers are easy to score.",
+   "risk": "Resolves in one day; needs speed to post results.",
+   "fit": "data graphic"
+  },
+  {
+   "name": "Inverse Me / The Jinx",
+   "angle": "Self-deprecating: fans ask me NOT to predict their team. Track whether my picks are a curse.",
+   "hook": "RCB fans begged me not to pick them. So I picked them.",
+   "structure": "1) Fan requests 2) The pick 3) Jinx tally so far 4) Result 5) Updated curse meter",
+   "emotion": "humour",
+   "why_it_could_work": "Leans into superstition and fan banter; very shareable.",
+   "risk": "Fan wars in comments; moderate.",
+   "fit": "skit"
+  },
+  {
+   "name": "Aged Like Milk Museum",
+   "angle": "Historical wrong predictions with verbatim quotes, as a recurring archive episode between live calls.",
+   "hook": "Glenn McGrath predicted 5-0. Twice.",
+   "structure": "1) Quote card 2) Date 3) Result 4) Milk or wine stamp 5) Tie to my current call",
+   "emotion": "humour",
+   "why_it_could_work": "Evergreen filler between live events; teaches the format.",
+   "risk": "Needs exact quotes and sources.",
+   "fit": "b-roll VO"
+  }
+ ],
+ "hooks": [
+  {
+   "line": "Likh ke le lo: Ben Stokes goes unsold on 16 December.",
+   "type": "contrarian"
+  },
+  {
+   "line": "I make cricket predictions. Then I come back with receipts.",
+   "type": "story"
+  },
+  {
+   "line": "Michael Vaughan said 4-0. India won 2-1.",
+   "type": "story"
+  },
+  {
+   "line": "Experts get it right about half the time. Let's see if I can.",
+   "type": "stat"
+  },
+  {
+   "line": "LSG have 47 crore. Someone's breaking the record.",
+   "type": "stat"
+  },
+  {
+   "line": "No money. Only izzat. And a forfeit you choose.",
+   "type": "contrarian"
+  },
+  {
+   "line": "WON or LOST? Last week's call, stamped.",
+   "type": "visual"
+  },
+  {
+   "line": "I said this a month ago. Screenshot it.",
+   "type": "visual"
+  },
+  {
+   "line": "Nobody has won three IPLs in a row. RCB?",
+   "type": "question"
+  },
+  {
+   "line": "Glenn McGrath predicted 5-0. Twice. Both times he lost.",
+   "type": "story"
+  },
+  {
+   "line": "Gujarat have 8.75 crore and three slots. Here's who they'll buy.",
+   "type": "stat"
+  },
+  {
+   "line": "My score so far: 7 right, 4 wrong. You're beating me.",
+   "type": "stat"
+  },
+  {
+   "line": "I'm 70% sure. Here's what that actually means.",
+   "type": "question"
+  },
+  {
+   "line": "Sealing this envelope till the World Cup final.",
+   "type": "visual"
+  },
+  {
+   "line": "Comment your pick. I'll check every single one.",
+   "type": "question"
+  },
+  {
+   "line": "RCB fans begged me not to pick them.",
+   "type": "story"
+  },
+  {
+   "line": "Delhi have lost four straight WPL finals. Fifth?",
+   "type": "question"
+  }
+ ],
+ "scripts": [
+  {
+   "lens": "Likh Ke Le Lo (core receipts): prediction episode, IPL 2027 auction, post 13-15 Dec 2026",
+   "length_sec": 60,
+   "beats": [
+    {
+     "t": "0-3s",
+     "vo": "Likh ke le lo. Ben Stokes goes unsold on 16 December.",
+     "visual": "Creator to camera, holding a printed prediction card",
+     "text_overlay": "CALL #01 | Stokes: UNSOLD"
+    },
+    {
+     "t": "3-10s",
+     "vo": "This is Bets, but no money. I make a cricket call, I put a date on it, and I come back with the receipt.",
+     "visual": "Card slides into a clear sleeve labelled 'RECEIPTS'. Date stamp hits: 16 DEC 2026",
+     "text_overlay": "No money. Only izzat."
+    },
+    {
+     "t": "10-22s",
+     "vo": "Auction is in Goa. 282 players, only 66 slots. Ten teams have 297.95 crore between them. Stokes is in the two crore bracket.",
+     "visual": "Data card: 282 shortlisted / 66 slots / Rs 297.95 cr",
+     "text_overlay": "282 players, 66 slots"
+    },
+    {
+     "t": "22-35s",
+     "vo": "Why unsold? One, teams with money need Indian pace and openers, not a 2 crore all-rounder who might skip games. Two, Gujarat have 8.75 crore and three slots. The rich teams, LSG and KKR, have other gaps.",
+     "visual": "Purse bar chart LSG 47.45 to GT 8.75",
+     "text_overlay": "LSG 47.45 cr | GT 8.75 cr"
+    },
+    {
+     "t": "35-42s",
+     "vo": "Confidence? 60 percent. I could easily be wrong.",
+     "visual": "Confidence meter needle at 60%",
+     "text_overlay": "Confidence: 60%"
+    },
+    {
+     "t": "42-50s",
+     "vo": "Bonus calls: most expensive buy is Pathirana, and LSG spend the most.",
+     "visual": "Two smaller cards stacked",
+     "text_overlay": "BONUS: Pathirana top buy | LSG top spender"
+    },
+    {
+     "t": "50-57s",
+     "vo": "Your turn. Comment your Stokes call and the costliest player. Results the night of the 16th. Top three get pinned.",
+     "visual": "Comment-box mockup with arrow",
+     "text_overlay": "Comment before 16 Dec, 11 AM"
+    },
+    {
+     "t": "57-60s",
+     "vo": "If I lose, you pick my forfeit. Poll is in my story.",
+     "visual": "Story poll screenshot: forfeit options",
+     "text_overlay": "Lose = forfeit. Vote in stories."
+    }
+   ]
+  },
+  {
+   "lens": "Likh Ke Le Lo (core receipts): matching results episode, post night of 16 Dec 2026 (fill [brackets] with real results)",
+   "length_sec": 55,
+   "beats": [
+    {
+     "t": "0-3s",
+     "vo": "Ten days ago I said Stokes goes unsold. Receipt time.",
+     "visual": "Hold up the same card from the sleeve",
+     "text_overlay": "CALL #01: RESULT"
+    },
+    {
+     "t": "3-10s",
+     "vo": "Ben Stokes went [unsold / to TEAM for X crore].",
+     "visual": "Auction screenshot or news headline; stamp slams WON (green) or LOST (red) on the card",
+     "text_overlay": "[WON / LOST]"
+    },
+    {
+     "t": "10-20s",
+     "vo": "Where I went wrong, or right: [one line on why].",
+     "visual": "Original reasons from episode 1 shown with tick or cross",
+     "text_overlay": "Reason 1 [tick/cross] | Reason 2 [tick/cross]"
+    },
+    {
+     "t": "20-30s",
+     "vo": "Bonus calls. Top buy: I said Pathirana. It was [NAME] for [X] crore. Top spender: I said LSG. It was [TEAM].",
+     "visual": "Two mini cards flip with stamps",
+     "text_overlay": "Bonus: [W/L] [W/L]"
+    },
+    {
+     "t": "30-42s",
+     "vo": "You lot: [X] percent of you called Stokes right. [USERNAME-free shout: top comment with likes count] nailed the costliest player, pinned.",
+     "visual": "Screen recording of the top comments",
+     "text_overlay": "Viewers [X]% | Me [Y]%"
+    },
+    {
+     "t": "42-50s",
+     "vo": "Season scoreboard: me [W-L], comments [W-L]. And the forfeit you chose was [FORFEIT]. Doing it this week.",
+     "visual": "Leaderboard graphic, forfeit poll result",
+     "text_overlay": "ME [W-L] vs YOU [W-L]"
+    },
+    {
+     "t": "50-55s",
+     "vo": "Next call: India versus Sri Lanka series. Drops tomorrow.",
+     "visual": "Teaser card, blurred",
+     "text_overlay": "CALL #02 drops tomorrow"
+    }
+   ]
+  }
+ ],
+ "visuals": {
+  "direction": "A receipts desk. Off-white 'paper' cards with a monospace date stamp, a big rubber-stamp WON (green #1DB954) or LOST (red #E23B3B) that slams in with a thud. Dark navy background, one accent colour per team only when needed. Fonts: a condensed bold sans for calls (e.g. Anton/Bebas), monospace for dates and scores. Every episode uses the same card layout so viewers recognise the series in the first frame. Pace: fast first 3 seconds, then a calm read. Reference: P1 with Matt & Tommy's prediction boards and Spencer FC's table graphics, translated to vertical.",
+  "images": [
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Ashes_Urn.jpg/1280px-Ashes_Urn.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Ashes_Urn.jpg",
+    "caption": "The Ashes urn at Lord's",
+    "credit": "danielgreef/Dan, CC BY 2.0",
+    "use": "Aged-like-milk episode on McGrath's 5-0 calls"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Edgbaston_-_Aug_2005_-_Eng_v_Aus_-_Andrew_Flintoff_-_Six%21_%283764801159%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Edgbaston_-_Aug_2005_-_Eng_v_Aus_-_Andrew_Flintoff_-_Six!_(3764801159).jpg",
+    "caption": "Flintoff hits a six, Edgbaston 2005",
+    "credit": "Gareth Williams from Redhill, England, CC BY 2.0",
+    "use": "B-roll for the 2005 Ashes that broke McGrath's prediction"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/England_Cricket_Celebrations.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:England_Cricket_Celebrations.jpg",
+    "caption": "England's 2005 Ashes celebrations in Trafalgar Square",
+    "credit": "The original uploader was CU4ever at English Wikipedia., Public domain",
+    "use": "Payoff shot: the prediction that aged like milk"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Strauss_dismissal.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Strauss_dismissal.jpg",
+    "caption": "Gilchrist and Warne, 2005 Ashes",
+    "credit": "The original uploader was PaddyBriggs at English Wikipedia., Public domain",
+    "use": "Archive feel for historical prediction episodes"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Trent_Bridge_Ashes_scoreboard%2C_28_Aug_2005.jpg/1280px-Trent_Bridge_Ashes_scoreboard%2C_28_Aug_2005.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Trent_Bridge_Ashes_scoreboard,_28_Aug_2005.jpg",
+    "caption": "Trent Bridge scoreboard, Ashes 2005",
+    "credit": "The original uploader was Toxicparty at English Wikipedia., CC BY-SA 3.0",
+    "use": "Scoreboard texture behind results cards"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Trent_Bridge_rain_clouds%2C_26_Aug_2005.jpg/1280px-Trent_Bridge_rain_clouds%2C_26_Aug_2005.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Trent_Bridge_rain_clouds,_26_Aug_2005.jpg",
+    "caption": "Rain clouds over Trent Bridge, 2005",
+    "credit": "The original uploader was Toxicparty at English Wikipedia., CC BY-SA 3.0",
+    "use": "Visual for McGrath's 'thinking there might be a bit of rain' quote"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Glenn_McGrath_Portrait%2C_2011%2C_jjron.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Glenn_McGrath_Portrait,_2011,_jjron.jpg",
+    "caption": "Glenn McGrath portrait, 2011",
+    "credit": "jjron, GFDL 1.2",
+    "use": "Quote card face for McGrath's 5-0 call"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Glenn_McGrath_in_final_test_series.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Glenn_McGrath_in_final_test_series.jpg",
+    "caption": "McGrath in his last Test series",
+    "credit": "Unknown, CC BY 2.0",
+    "use": "Alt McGrath visual"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Wanderers_Stadium_2024.jpg/1280px-Wanderers_Stadium_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Wanderers_Stadium_2024.jpg",
+    "caption": "Wanderers Stadium, Johannesburg",
+    "credit": "TapticInfo, CC BY 4.0",
+    "use": "Time-capsule episode: venue for the 2027 World Cup final and India v Pakistan"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Philip_Tetlock_at_World_Economic_Forum.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Philip_Tetlock_at_World_Economic_Forum.jpg",
+    "caption": "Philip Tetlock at the World Economic Forum",
+    "credit": "World Economic Forum, CC BY 3.0",
+    "use": "Expert accuracy explainer"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/2015_CWC_I_v_UAE_02-28_Kohli_%2803%29_%28cropped%29.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:2015_CWC_I_v_UAE_02-28_Kohli_(03)_(cropped).JPG",
+    "caption": "Virat Kohli batting, 2015 World Cup",
+    "credit": "Bahnfrend, CC BY-SA 4.0",
+    "use": "Kohli century call in SL ODIs"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Virat_Kohli%27s_bat_at_Blades_of_Glory_Cricket_Museum%2C_Pune.jpg/1280px-Virat_Kohli%27s_bat_at_Blades_of_Glory_Cricket_Museum%2C_Pune.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Virat_Kohli%27s_bat_at_Blades_of_Glory_Cricket_Museum,_Pune.jpg",
+    "caption": "Kohli's bat at Blades of Glory museum, Pune",
+    "credit": "DesiBoy101, CC BY 4.0",
+    "use": "Prop-style visual for record prediction cards"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Virat_Kohli_at_Greenfield_Stadium_1.11.2018.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Virat_Kohli_at_Greenfield_Stadium_1.11.2018.jpg",
+    "caption": "Virat Kohli at Greenfield Stadium, 2018",
+    "credit": "Jishith, CC BY-SA 4.0",
+    "use": "Alt Kohli visual"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Virat_Kohli_during_the_India_vs_Aus_4th_Test_match_at_Narendra_Modi_Stadium_on_09_March_2023.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Virat_Kohli_during_the_India_vs_Aus_4th_Test_match_at_Narendra_Modi_Stadium_on_09_March_2023.jpg",
+    "caption": "Kohli and Rohit at Narendra Modi Stadium, 2023 Test",
+    "credit": "Prime Minister's Office, GODL-India",
+    "use": "Border-Gavaskar Trophy predictions"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Barsapara_Cricket_Stadium_match_under_floodlights.jpg/1280px-Barsapara_Cricket_Stadium_match_under_floodlights.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Barsapara_Cricket_Stadium_match_under_floodlights.jpg",
+    "caption": "Barsapara Stadium, Guwahati, under lights",
+    "credit": "Javs1233, CC BY-SA 4.0",
+    "use": "3rd BGT Test venue (11-15 Feb)"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Chinnaswamy_Stadium.jpg/1280px-Chinnaswamy_Stadium.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Chinnaswamy_Stadium.jpg",
+    "caption": "India v Australia Test at Chinnaswamy, Bengaluru",
+    "credit": "Aniket Suryavanshi from Solapur, India, CC BY 2.0",
+    "use": "RCB three-peat call; 2nd SL ODI venue"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Dharamshala_stadium%2Chimachal_pradesh.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Dharamshala_stadium,himachal_pradesh.jpg",
+    "caption": "HPCA Stadium, Dharamshala",
+    "credit": "Jms1241, CC BY-SA 4.0",
+    "use": "Generic IPL venue b-roll"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Ekana_cricket_stadium_.jpg/1280px-Ekana_cricket_stadium_.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Ekana_cricket_stadium_.jpg",
+    "caption": "Ekana Stadium, Lucknow",
+    "credit": "Escpl, CC BY-SA 4.0",
+    "use": "LSG's home: biggest purse call"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/India_vs_Afghanistan_on_11th_October_2023.jpg/1280px-India_vs_Afghanistan_on_11th_October_2023.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:India_vs_Afghanistan_on_11th_October_2023.jpg",
+    "caption": "Arun Jaitley Stadium, Delhi, 2023 World Cup",
+    "credit": "Paramgoel, CC BY-SA 4.0",
+    "use": "DC calls; SL ODI venue confusion"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/M.A.Chidambaram_Stadium_before_IND_vs_AUS_3rd_ODI_2023.jpg/1280px-M.A.Chidambaram_Stadium_before_IND_vs_AUS_3rd_ODI_2023.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:M.A.Chidambaram_Stadium_before_IND_vs_AUS_3rd_ODI_2023.jpg",
+    "caption": "Chepauk before IND v AUS ODI 2023",
+    "credit": "Faheem Hussain  / SPORTZPICS for BCCI, CC BY-SA 3.0",
+    "use": "2nd BGT Test (29 Jan) and CSK calls"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Narendra_modi_stadium_2023_Final_between_India_and_Australia.jpg/1280px-Narendra_modi_stadium_2023_Final_between_India_and_Australia.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Narendra_modi_stadium_2023_Final_between_India_and_Australia.jpg",
+    "caption": "Narendra Modi Stadium, 2023 World Cup final",
+    "credit": "Ishi6181, CC0",
+    "use": "3rd SL ODI and 5th BGT Test venue"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Sawai-Mansingh-Stadium-Jaipur.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Sawai-Mansingh-Stadium-Jaipur.jpg",
+    "caption": "Sawai Mansingh Stadium, Jaipur",
+    "credit": "Bholi Aman, CC0",
+    "use": "RR / Sooryavanshi Orange Cap call"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Uppal_stadium_Rajiv_Gandhi_International_Cricket_Stadium.jpg/1280px-Uppal_stadium_Rajiv_Gandhi_International_Cricket_Stadium.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Uppal_stadium_Rajiv_Gandhi_International_Cricket_Stadium.jpg",
+    "caption": "Rajiv Gandhi Stadium, Hyderabad",
+    "credit": "Phanidharvaranasi, CC BY-SA 4.0",
+    "use": "SRH post-Head calls; 2nd Zimbabwe ODI"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Wankhede_ICC_WCF.jpg/1280px-Wankhede_ICC_WCF.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Wankhede_ICC_WCF.jpg",
+    "caption": "Wankhede during the 2011 World Cup final",
+    "credit": "G patkar, CC BY-SA 3.0",
+    "use": "MI calls; 3rd Zimbabwe ODI"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Rishabh_Pant.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Rishabh_Pant.jpg",
+    "caption": "Rishabh Pant",
+    "credit": "Prime Minister's Office, GODL-India",
+    "use": "Rs 27 cr record and the DC return"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Vaibhav_Suryavanshi_meets_PM_Modi.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Vaibhav_Suryavanshi_meets_PM_Modi.jpg",
+    "caption": "Vaibhav Sooryavanshi",
+    "credit": "Prime Minister's Office, GODL-India",
+    "use": "Will he repeat the Orange Cap?"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/2017_Women%27s_Cricket_World_Cup_IMG_2690_%2835334382873%29.jpg/1280px-2017_Women%27s_Cricket_World_Cup_IMG_2690_%2835334382873%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:2017_Women%27s_Cricket_World_Cup_IMG_2690_(35334382873).jpg",
+    "caption": "India women at the 2017 World Cup",
+    "credit": "Robert Drummond, CC0",
+    "use": "WPL calls"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Prime_Minister_of_Bharat%2C_Shri_Narendra_Damodardas_Modi_and_the_India_women%27s_national_cricket_team_at_7%2C_Lok_Kalyan_Marg.jpg/1280px-Prime_Minister_of_Bharat%2C_Shri_Narendra_Damodardas_Modi_and_the_India_women%27s_national_cricket_team_at_7%2C_Lok_Kalyan_Marg.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Prime_Minister_of_Bharat,_Shri_Narendra_Damodardas_Modi_and_the_India_women%27s_national_cricket_team_at_7,_Lok_Kalyan_Marg.jpg",
+    "caption": "India women's team at Lok Kalyan Marg",
+    "credit": "Prime Minister's Office, GODL-India",
+    "use": "WPL and women's cricket calls"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Smriti_Mandhana.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Smriti_Mandhana.jpg",
+    "caption": "Smriti Mandhana",
+    "credit": "Prime Minister's Office, GODL-India",
+    "use": "WPL Orange Cap call"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/The_Kia_Oval_England_v_Pakistan_-_Aug_2010_-_Michael_Vaughan_-_Channel_5%27s_Man_at_the_Cricket_%284908718949%29.jpg/1280px-The_Kia_Oval_England_v_Pakistan_-_Aug_2010_-_Michael_Vaughan_-_Channel_5%27s_Man_at_the_Cricket_%284908718949%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Kia_Oval_England_v_Pakistan_-_Aug_2010_-_Michael_Vaughan_-_Channel_5%27s_Man_at_the_Cricket_(4908718949).jpg",
+    "caption": "Michael Vaughan as a broadcaster, 2010",
+    "credit": "Gareth Williams from Redhill, England, CC BY 2.0",
+    "use": "Pundit Report Card face for the 4-0 quote"
+   }
+  ],
+  "shot_list": [
+   {
+    "shot": "Printed prediction card held to camera with date stamp",
+    "how": "shoot yourself",
+    "note": "Same physical card returns in the results episode; continuity is the payoff."
+   },
+   {
+    "shot": "Rubber stamp slamming WON or LOST onto the card",
+    "how": "shoot yourself",
+    "note": "Buy two real stamps; shoot 120fps for a slow-mo option."
+   },
+   {
+    "shot": "Card going into a clear 'RECEIPTS' sleeve or jar",
+    "how": "shoot yourself",
+    "note": "Visual promise that the call is locked."
+   },
+   {
+    "shot": "Sealed envelope for World Cup time capsule",
+    "how": "shoot yourself",
+    "note": "Sign across the seal; open on 21 Nov 2027."
+   },
+   {
+    "shot": "Screen recording of the comment section with top picks",
+    "how": "screen record",
+    "note": "Blur usernames of private individuals unless they agree."
+   },
+   {
+    "shot": "Leaderboard: ME vs YOU",
+    "how": "AI generate",
+    "note": "Or build in Canva/Figma as a reusable template."
+   },
+   {
+    "shot": "Purse bar chart animation",
+    "how": "AI generate",
+    "note": "Data from News24 purse table."
+   },
+   {
+    "shot": "News headline screenshot of the result",
+    "how": "screen record",
+    "note": "Use publisher headlines, not broadcast video."
+   },
+   {
+    "shot": "Story poll for forfeit options",
+    "how": "screen record",
+    "note": "Shows the audience chose the stakes."
+   },
+   {
+    "shot": "Forfeit being done (jersey, karela juice, etc.)",
+    "how": "shoot yourself",
+    "note": "Keep it safe and non-humiliating for others."
+   },
+   {
+    "shot": "Stadium establishing shot for each venue call",
+    "how": "archive",
+    "note": "Commons images listed above."
+   },
+   {
+    "shot": "Pundit quote card with photo and date",
+    "how": "archive",
+    "note": "Verbatim text plus source line on screen."
+   },
+   {
+    "shot": "Confidence meter needle",
+    "how": "AI generate",
+    "note": "Reusable motion graphic, 0-100%."
+   },
+   {
+    "shot": "Calendar wall with resolution dates circled",
+    "how": "shoot yourself",
+    "note": "Physical calendar works as a recurring set piece."
+   },
+   {
+    "shot": "Creator reacting live to the auction hammer on TV (screen off-camera)",
+    "how": "shoot yourself",
+    "note": "Do not show broadcast footage; show your face and audio reaction only."
+   },
+   {
+    "shot": "Season scoreboard written on a whiteboard",
+    "how": "shoot yourself",
+    "note": "Updates on camera each episode; a cheap, honest look."
+   }
+  ],
+  "graphics": [
+   {
+    "idea": "Purse bar chart",
+    "data": "LSG 47.45, KKR 41.65, SRH 40.15, DC 39.50, MI 32.60, CSK 28.05, RR 27.05, PBKS 18.60, RCB 14.15, GT 8.75 (Rs crore); slots LSG 7, KKR 8, SRH 7, DC 9, MI 9, CSK 6, RR 6, PBKS 6, RCB 5, GT 3"
+   },
+   {
+    "idea": "Auction record ladder",
+    "data": "Pant Rs 27 cr (2025), Green Rs 25.20 cr, Starc Rs 24.75 cr (2024)"
+   },
+   {
+    "idea": "Funnel",
+    "data": "1,220 registered > 282 shortlisted > 66 slots (25 overseas)"
+   },
+   {
+    "idea": "Expert accuracy card",
+    "data": "Tetlock 284 experts near chance; Hamilton: most of 26 pundits = coin flip; Lawrenson 52% results; superforecasters 25-30% better than analysts"
+   },
+   {
+    "idea": "Brier score explainer",
+    "data": "Said 80%, it happened: (1-0.8)^2 = 0.04. Said 80%, it didn't: (0-0.8)^2 = 0.64. Lower is better; 0 perfect; random guessing on GJP questions = 0.53"
+   },
+   {
+    "idea": "Prediction calendar strip",
+    "data": "13/16/19 Dec SL ODIs; 16 Dec auction; 22/24/27 Dec SL T20Is; 3/6/9 Jan ZIM ODIs; 8 Jan VHT final window; 14 Jan-7 Feb WPL; 21 Jan-3 Mar BGT; ~10 Mar IPL; 21 Nov WC final"
+   },
+   {
+    "idea": "Aged like milk vs wine scale",
+    "data": "McGrath 5-0 (2005, England won 2-1) = milk; Vaughan 4-0 (2020-21, India won 2-1) = milk"
+   },
+   {
+    "idea": "Running tally card",
+    "data": "ME W-L, VIEWERS W-L, Brier score, current streak"
+   }
+  ],
+  "image_searches": [
+   {
+    "label": "Auction table",
+    "query": "IPL auction table franchise paddles Getty"
+   },
+   {
+    "label": "Auctioneer",
+    "query": "IPL auction auctioneer Mallika Sagar hammer"
+   },
+   {
+    "label": "Stokes",
+    "query": "Ben Stokes England captain 2026"
+   },
+   {
+    "label": "Pathirana",
+    "query": "Matheesha Pathirana bowling action IPL"
+   },
+   {
+    "label": "Vaughan 4-0 tweet",
+    "query": "Michael Vaughan 4-0 prediction tweet India Australia 2020 screenshot"
+   },
+   {
+    "label": "Gabba 2021",
+    "query": "India celebrate Gabba win January 2021 Rishabh Pant"
+   },
+   {
+    "label": "McGrath 5-0",
+    "query": "Glenn McGrath five fingers 5-0 prediction"
+   },
+   {
+    "label": "Rubber stamp",
+    "query": "red rubber stamp REJECTED texture transparent png"
+   },
+   {
+    "label": "Receipt paper",
+    "query": "thermal receipt paper texture vertical"
+   },
+   {
+    "label": "Aged like milk meme",
+    "query": "aged like milk meme template"
+   },
+   {
+    "label": "RCB back to back",
+    "query": "RCB IPL 2026 trophy celebration Kohli Patidar"
+   },
+   {
+    "label": "Sooryavanshi",
+    "query": "Vaibhav Sooryavanshi orange cap 2026"
+   },
+   {
+    "label": "WPL DC final heartbreak",
+    "query": "Delhi Capitals WPL 2026 final Jemimah Rodrigues dejected"
+   },
+   {
+    "label": "World Cup 2027 logo",
+    "query": "ICC Men's Cricket World Cup 2027 South Africa logo"
+   }
+  ],
+  "ai_image_prompts": [
+   "Vertical 9:16 flat lay of a cream paper prediction card on a navy desk, monospace date stamp '16 DEC 2026', bold condensed text 'CALL #01', a red rubber stamp hovering above, soft top light, photographic",
+   "Vertical 9:16 sealed brown envelope with wax seal and handwritten 'OPEN 21 NOV 2027', cricket ball beside it, dramatic window light, shallow depth of field",
+   "Vertical 9:16 retro scoreboard style leaderboard reading 'ME vs YOU', amber dot-matrix digits, dark stadium background, no logos",
+   "Vertical 9:16 glass jar full of folded paper receipts labelled 'RECEIPTS', cricket stumps blurred in background, warm tone",
+   "Vertical 9:16 illustration of a confidence meter dial from 0 to 100 with needle at 70, minimal flat design, navy and off-white",
+   "Vertical 9:16 carton of milk next to a glass of red wine on a cricket pitch, comic editorial style, labels 'AGED LIKE MILK' and 'AGED LIKE WINE'"
+  ],
+  "sound": [
+   "Stamp thud SFX on WON/LOST, plus a crowd 'ohhh' for LOST and a cash-register-free 'ding' for WON (avoid casino or slot sounds).",
+   "Ticking clock under the prediction reveal; drop on the call.",
+   "Courtroom gavel or auction hammer SFX on auction episodes.",
+   "Trending Hinglish meme audios for the LOST reaction (sad violin, 'yeh kya ho gaya').",
+   "Calm lo-fi bed under the reasoning so the stamp lands harder.",
+   "Avoid any audio associated with betting app ads."
+  ]
+ },
+ "videos": [
+  {
+   "id": "QZi7YMu_0mU",
+   "title": "IPL 2027 Auction: Who Will Break the BANK? 💰😱 #Aakashvani #ipl",
+   "channel": "Aakash Chopra",
+   "views": 708910,
+   "duration_s": 1073,
+   "kind": "explainer",
+   "why": "Benchmark Hindi auction preview; his comments show fans' counter-picks and flip-flop callouts",
+   "moment": ""
+  },
+  {
+   "id": "vO8cYb6Efq0",
+   "title": "IPL 2027 Retention SHOCKERS! 😱 Which Decision Surprised You Most? #aakashvani #iplretentions #ipl",
+   "channel": "Aakash Chopra",
+   "views": 860232,
+   "duration_s": 848,
+   "kind": "explainer",
+   "why": "Retention context for auction calls",
+   "moment": ""
+  },
+  {
+   "id": "m5wNOfBa-3k",
+   "title": "IPL 2027 Auction: RCB Squad Problems | Aakash Chopra's Analysis",
+   "channel": "CREX - Just Cricket",
+   "views": 90745,
+   "duration_s": 72,
+   "kind": "short",
+   "why": "Short-form auction analysis format",
+   "moment": ""
+  },
+  {
+   "id": "WIgQNNILiXY",
+   "title": "Aakash Chopra breaks down CSK's auction plans ahead of IPL 2027!",
+   "channel": "CREX - Just Cricket",
+   "views": 15015,
+   "duration_s": 72,
+   "kind": "short",
+   "why": "Team-needs framing for CSK calls",
+   "moment": ""
+  },
+  {
+   "id": "U1woL0FyEXY",
+   "title": "IPL 2027 Auction: Who Should KKR Target After Rahane & Pathirana's Exit? | Aakash Chopra",
+   "channel": "CREX - Just Cricket",
+   "views": 974,
+   "duration_s": 90,
+   "kind": "short",
+   "why": "KKR needs for Pathirana call",
+   "moment": ""
+  },
+  {
+   "id": "P8CgEIx_uf8",
+   "title": "Kuldeep Yadav Reveals How IPL Trades Really Happen | Baith & Bol Ep 015",
+   "channel": "Aakash Chopra and 2 more",
+   "views": 318002,
+   "duration_s": 5412,
+   "kind": "podcast clip",
+   "why": "Background on trades (Pant-Kuldeep)",
+   "moment": ""
+  },
+  {
+   "id": "paBTcA5M-h8",
+   "title": "Mumbai Indians probable playing XI | Aakash Chopra & Abhinav Mukund analyse MI's squad #IPLRetention",
+   "channel": "Star Sports",
+   "views": 418140,
+   "duration_s": 201,
+   "kind": "explainer",
+   "why": "Broadcaster-style team analysis",
+   "moment": ""
+  },
+  {
+   "id": "Y49vjpDGCAs",
+   "title": "Pant to RCB? 👀 Rahul to KKR? 🤯 | My predictions for IPL Auction 2025",
+   "channel": "Pahul Walia",
+   "views": 545583,
+   "duration_s": 664,
+   "kind": "style reference",
+   "why": "Closest Indian template; comments score him 10-22",
+   "moment": ""
+  },
+  {
+   "id": "lHMLUtSwEWc",
+   "title": "HARDIK Bhai.. I'M SORRY! 👀 : MY IPL Playoffs Predictions 💀 | CSK vs GT & MI vs LSG",
+   "channel": "Pahul Walia",
+   "views": 267454,
+   "duration_s": 523,
+   "kind": "style reference",
+   "why": "Apology-in-title hook; note the fantasy-app plug in his pinned comment, which is now off-limits",
+   "moment": "7:53 graphic error fans caught"
+  },
+  {
+   "id": "Tf_EZtzAuu4",
+   "title": "NO CSK in TOP 4 - MI STRONGEST? 💀 IPL 2026 Playing 11 Predictions",
+   "channel": "Pahul Walia",
+   "views": 510026,
+   "duration_s": 1154,
+   "kind": "style reference",
+   "why": "Contrarian headline prediction",
+   "moment": ""
+  },
+  {
+   "id": "Wo9i6G90cxI",
+   "title": "IPL 2027: सबसे महँगे 10 खिलाड़ी! इन खिलाड़ियों पर बरसेगा करोड़ों का पैसा | IPL 2027 Mini Auction ",
+   "channel": "Binwal Cric Expert",
+   "views": 151356,
+   "duration_s": 1006,
+   "kind": "explainer",
+   "why": "Hindi 'sabse mehenga' demand signal",
+   "moment": ""
+  },
+  {
+   "id": "rBXQTiIriNA",
+   "title": "These 10 Players Could Be the BIGGEST Buys of IPL 2027 Auction (among released players)",
+   "channel": "Bajarbattu Sports",
+   "views": 57631,
+   "duration_s": 612,
+   "kind": "explainer",
+   "why": "'likh k le lo' commenters, pin requests",
+   "moment": ""
+  },
+  {
+   "id": "n_9vmHM7qL8",
+   "title": "Can GT Win IPL 2027 With the Smallest Purse? Best Playing 12 + Auction Picks",
+   "channel": "Jazbaati Fan",
+   "views": 2927,
+   "duration_s": 501,
+   "kind": "explainer",
+   "why": "GT smallest-purse angle",
+   "moment": ""
+  },
+  {
+   "id": "g2HWDxf95dU",
+   "title": "I'm Predicting the 2027 Cricket World Cup… ONE YEAR EARLY! 🏆",
+   "channel": "danjadz",
+   "views": 161841,
+   "duration_s": 521,
+   "kind": "style reference",
+   "why": "Long-range cricket prediction; Super 7 format debate in comments",
+   "moment": ""
+  },
+  {
+   "id": "gORqnTPPTwc",
+   "title": "Predicting England's Test XI in 2036… 10 YEARS EARLY!",
+   "channel": "danjadz",
+   "views": 9148,
+   "duration_s": 566,
+   "kind": "style reference",
+   "why": "Time-capsule framing",
+   "moment": ""
+  },
+  {
+   "id": "eo28nJGQmrc",
+   "title": "Reacting to our ENTIRE 2025 F1 Championship Predictions (20th - 1st)",
+   "channel": "P1 with Matt & Tommy",
+   "views": 498472,
+   "duration_s": 2007,
+   "kind": "style reference",
+   "why": "Two-host rivalry, scored review; viewers audit points",
+   "moment": "14:19 the disputed Hulkenberg point"
+  },
+  {
+   "id": "kgvZ92RPlG0",
+   "title": "Our 2026 F1 Season Predictions",
+   "channel": "P1 with Matt & Tommy",
+   "views": 632097,
+   "duration_s": 2478,
+   "kind": "style reference",
+   "why": "The matching prediction episode",
+   "moment": ""
+  },
+  {
+   "id": "zuJTUhQCAvk",
+   "title": "Reviewing my totally correct F1 2025 predictions",
+   "channel": "Race Day Café",
+   "views": 45417,
+   "duration_s": 1586,
+   "kind": "style reference",
+   "why": "Ironic title for a review",
+   "moment": ""
+  },
+  {
+   "id": "jdN7rq8xIjQ",
+   "title": "Reacting To My GOD AWFUL F1 2026 Grid Predictions!",
+   "channel": "Kinggrave",
+   "views": 52807,
+   "duration_s": 1576,
+   "kind": "style reference",
+   "why": "Self-roast title",
+   "moment": ""
+  },
+  {
+   "id": "lrih-5XDObY",
+   "title": "Reacting to my INSANE 2025 F1 Predictions",
+   "channel": "Mr V's Garage",
+   "views": 136224,
+   "duration_s": 2223,
+   "kind": "style reference",
+   "why": "Review format",
+   "moment": ""
+  },
+  {
+   "id": "Ogg2Pp6KsR4",
+   "title": "F1 Drivers 2025 Pre-Season Predictions Revealed!",
+   "channel": "FORMULA 1",
+   "views": 906860,
+   "duration_s": 486,
+   "kind": "style reference",
+   "why": "Official league running prediction content with players",
+   "moment": ""
+  },
+  {
+   "id": "UAj_jL2ydH8",
+   "title": "Grid PREDICTION for F1 2026 Season - 2nd Edition #f1 #f12026",
+   "channel": "Dr. Hulk F1 & FE & Indy",
+   "views": 338234,
+   "duration_s": 68,
+   "kind": "short",
+   "why": "Vertical grid-prediction graphic",
+   "moment": ""
+  },
+  {
+   "id": "APYe1s7AhKY",
+   "title": "REACTING TO MY PREMIER LEAGUE PREDICTIONS...",
+   "channel": "MM7Games",
+   "views": 452639,
+   "duration_s": 561,
+   "kind": "style reference",
+   "why": "Reads doubting comments back; 'places off' scoring",
+   "moment": "7:14 calling out commenters"
+  },
+  {
+   "id": "9xMMzEGAxWI",
+   "title": "Reacting to my 2025 FOOTBALL PREDICTIONS🔮",
+   "channel": "442oons",
+   "views": 423045,
+   "duration_s": 216,
+   "kind": "style reference",
+   "why": "Animated, short review with running score",
+   "moment": ""
+  },
+  {
+   "id": "u5p8A1nUxVs",
+   "title": "⚽️10 FOOTBALL PREDICTIONS FOR 2024⚽️",
+   "channel": "442oons",
+   "views": 620062,
+   "duration_s": 260,
+   "kind": "style reference",
+   "why": "Annual predictions list",
+   "moment": ""
+  },
+  {
+   "id": "vIgjvuGMK7E",
+   "title": "20 FOOTBALL PREDICITIONS FOR 2026🔮",
+   "channel": "442oons",
+   "views": 143214,
+   "duration_s": 159,
+   "kind": "style reference",
+   "why": "Short, numbered prediction list",
+   "moment": ""
+  },
+  {
+   "id": "LMQiuzErp4U",
+   "title": "DID MY 12 YEAR OLD FOOTBALL PREDICTIONS COME TRUE?",
+   "channel": "Spencer FC",
+   "views": 160934,
+   "duration_s": 1009,
+   "kind": "style reference",
+   "why": "Long-range receipts",
+   "moment": ""
+  },
+  {
+   "id": "sFSW-JBw97c",
+   "title": "17 Football Predictions That Sound INSANE (Until You Hear Why)",
+   "channel": "Spencer FC",
+   "views": 91372,
+   "duration_s": 1891,
+   "kind": "style reference",
+   "why": "Bold-call framing with reasoning",
+   "moment": ""
+  },
+  {
+   "id": "4U10scxHIpQ",
+   "title": "REACTING TO FOOTBALL DAILY'S TERRIBLE EURO 2020 PREDICTIONS! | #WNTT",
+   "channel": "Football Daily",
+   "views": 59278,
+   "duration_s": 1177,
+   "kind": "style reference",
+   "why": "Media brand grading its own panel",
+   "moment": ""
+  },
+  {
+   "id": "mej4vgs6RK8",
+   "title": "Reacting to my WORST NBA TAKES 🤦‍♂️",
+   "channel": "unknown (yt.py returned no channel)",
+   "views": 0,
+   "duration_s": 1120,
+   "kind": "style reference",
+   "why": "Worst-takes compilation format; pair with best takes",
+   "moment": ""
+  },
+  {
+   "id": "PKKSmsJk5MA",
+   "title": "Reacting to my BEST NBA TAKES 🔥",
+   "channel": "unknown (yt.py returned no channel)",
+   "views": 0,
+   "duration_s": 1171,
+   "kind": "style reference",
+   "why": "Best-takes companion",
+   "moment": ""
+  },
+  {
+   "id": "lefYAfWK9o0",
+   "title": "Reacting to My 2026 NBA Playoff Predictions",
+   "channel": "unknown (yt.py returned no channel)",
+   "views": 0,
+   "duration_s": 1586,
+   "kind": "style reference",
+   "why": "Playoff review format",
+   "moment": ""
+  },
+  {
+   "id": "hzbEwXXuTbE",
+   "title": "Investors Are Trying to Make Money By Doing The Opposite Of Jim Cramer - How Money Works",
+   "channel": "How Money Works",
+   "views": 410644,
+   "duration_s": 849,
+   "kind": "explainer",
+   "why": "Inverse Cramer: when a predictor becomes a meme",
+   "moment": ""
+  },
+  {
+   "id": "5j8HGyWi-mY",
+   "title": "Mad Money: Jim Cramer's Worst Market Predictions Ever",
+   "channel": "Brain Blaze",
+   "views": 80571,
+   "duration_s": 1449,
+   "kind": "style reference",
+   "why": "Receipts compilation format",
+   "moment": ""
+  },
+  {
+   "id": "PhHZBDUgZ9U",
+   "title": "I Graded My 2025 Stock Predictions | Here’s How I Did",
+   "channel": "Mountain Finance",
+   "views": 3738,
+   "duration_s": 999,
+   "kind": "style reference",
+   "why": "Finance self-grading",
+   "moment": ""
+  },
+  {
+   "id": "Q6q9CSPcyQ0",
+   "title": "600 Text messages to Paine, Vaughan slammed in Twitter, India vs Australia - Top News",
+   "channel": "OneMin Cricket",
+   "views": 1279474,
+   "duration_s": 143,
+   "kind": "news",
+   "why": "Vaughan backlash after Gabba",
+   "moment": ""
+  },
+  {
+   "id": "7HOsH6pe2i0",
+   "title": "Michael Vaughan का टीम इंडिया पर हमला, कहा 0-4 से हारेगा भारत",
+   "channel": "IndiaTV Cricket",
+   "views": 232,
+   "duration_s": 450,
+   "kind": "news",
+   "why": "Archive of the original 4-0 call in Hindi news",
+   "moment": ""
+  },
+  {
+   "id": "wY6UyatwVTA",
+   "title": "India claim stunning series win, end Australia's Gabba streak | Vodafone Test Series 2020-21",
+   "channel": "cricket.com.au",
+   "views": 91035356,
+   "duration_s": 510,
+   "kind": "source footage",
+   "why": "Payoff of the Vaughan call (reference only, do not reupload)",
+   "moment": ""
+  },
+  {
+   "id": "lq3d97UaURs",
+   "title": "Winning Moments of Team India from the Gabba Test | Aus vs Ind on Hindi cometary💪💪",
+   "channel": "harish_joya97",
+   "views": 141958,
+   "duration_s": 39,
+   "kind": "short",
+   "why": "Short-form Gabba moment reference",
+   "moment": ""
+  },
+  {
+   "id": "-RxMBXCZ3RI",
+   "title": "Klinsmann LAUGHED AT for Chelsea vs. Real Madrid prediction! | #Shorts | ESPN FC",
+   "channel": "ESPN FC",
+   "views": 48730,
+   "duration_s": 29,
+   "kind": "short",
+   "why": "Pundit-panel prediction moment as a Short",
+   "moment": ""
+  },
+  {
+   "id": "cYRhrPXu5KU",
+   "title": "IPL 2026🔥Best Cricket Prediction App | Opinion Trading app| Web11 Live  withdrawal | PREDIK APP",
+   "channel": "Prediction Earning Apps",
+   "views": 10397,
+   "duration_s": 200,
+   "kind": "style reference",
+   "why": "What NOT to be: opinion-trading app promo still circulating",
+   "moment": ""
+  },
+  {
+   "id": "KB2gTDbEMmg",
+   "title": "Predicting outcome of IPL Cricket Matches..! By Shri Shankar Hegde Astrologer",
+   "channel": "Shankar Hegde Astrologer",
+   "views": 2348,
+   "duration_s": 331,
+   "kind": "style reference",
+   "why": "Astrology predictions crowd the search results; differentiate",
+   "moment": ""
+  },
+  {
+   "id": "hlSyp1XpqCs",
+   "title": "I RUN a IPL CRICKET Channel For 11 DAYS (Can I Get 10 Million Views?)",
+   "channel": "AnalyzingWit",
+   "views": 259204,
+   "duration_s": 278,
+   "kind": "style reference",
+   "why": "Growth lessons for a cricket Shorts channel",
+   "moment": ""
+  }
+ ],
+ "creator_refs": [
+  {
+   "name": "P1 with Matt & Tommy",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=eo28nJGQmrc",
+   "steal": "Two-person rivalry scored on screen; the prediction video and the review video are a pair every season."
+  },
+  {
+   "name": "Spencer FC",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=LMQiuzErp4U",
+   "steal": "A simple, copyable scoring rule (places off) that viewers adopt for their own picks."
+  },
+  {
+   "name": "MM7Games",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=APYe1s7AhKY",
+   "steal": "Reading old doubting comments back in the review; the most-liked part of the video."
+  },
+  {
+   "name": "442oons",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=9xMMzEGAxWI",
+   "steal": "Short (3-4 min) annual list and a pinned 'Which prediction was best?' to drive replies."
+  },
+  {
+   "name": "Pahul Walia",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=Y49vjpDGCAs",
+   "steal": "Apology and skull-emoji titles; Hinglish banter. Avoid his old fantasy-app pinned plug."
+  },
+  {
+   "name": "danjadz",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=g2HWDxf95dU",
+   "steal": "'ONE YEAR EARLY' long-range framing for the 2027 World Cup."
+  },
+  {
+   "name": "How Money Works (Inverse Cramer)",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=hzbEwXXuTbE",
+   "steal": "Treating a famous predictor's record as data; the 'inverse me' jinx angle."
+  },
+  {
+   "name": "Aakash Chopra",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=QZi7YMu_0mU",
+   "steal": "Answering viewer questions inside the auction preview; timestamps for each team."
+  }
+ ],
+ "format_ideas": [
+  {
+   "format": "Prediction card + results card pair",
+   "how": "Every call gets a numbered card (CALL #01). The results episode reuses the exact card and stamps it. Same layout all season."
+  },
+  {
+   "format": "Season leaderboard: ME vs YOU",
+   "how": "Score the top 3 most-liked viewer picks per call plus the creator. Post the table as the last frame of each results Reel and as a pinned story highlight."
+  },
+  {
+   "format": "Scoring rules (pin once)",
+   "how": "1 point per correct yes/no call; auction price within 1 crore = 2 points; exact scoreline = 3 points (Lawro-style 40/10 ratio simplified). Optional Brier score for % calls."
+  },
+  {
+   "format": "Broadcast Channel 'Locker'",
+   "how": "Post each call in an Instagram Broadcast Channel with a poll before the deadline; it timestamps the call and gathers votes. Use prompts (24-hour replies) for viewer picks."
+  },
+  {
+   "format": "Carousel companion",
+   "how": "Carousel 'My 10 calls for 2027' with resolution dates; repost with stamps as each resolves."
+  },
+  {
+   "format": "Monthly Pundit Report Card",
+   "how": "Grade 3 public expert predictions per month with verbatim quotes and sources."
+  },
+  {
+   "format": "Forfeit poll",
+   "how": "Story poll with 2 forfeits before each big call; do the winner on camera if you lose."
+  },
+  {
+   "format": "Time capsule live",
+   "how": "Seal 5 World Cup calls now; Instagram Live on 21 Nov 2027 to open them."
+  }
+ ],
+ "captions_and_cta": {
+  "captions": [
+   "CALL #01: Stokes unsold. Likh ke le lo. Results 16 Dec. No money, only izzat. Comment your pick 👇",
+   "Receipt time. I said it 10 days ago. WON or LOST? Season score in the last frame.",
+   "Experts get it right about half the time. I'm keeping score on myself. You can beat me."
+  ],
+  "comment_bait": [
+   "Costliest player at the auction, and the price? Closest guess gets pinned.",
+   "Which call of mine will age like milk?",
+   "Pick my forfeit if I lose this one."
+  ],
+  "hashtags": [
+   "#IPL2027",
+   "#IPLAuction",
+   "#Cricket",
+   "#IndvsSL",
+   "#BorderGavaskarTrophy",
+   "#WPL2027",
+   "#CWC27",
+   "#Predictions",
+   "#AgedLikeMilk",
+   "#CricketReels",
+   "#Receipts",
+   "#RCB",
+   "#TeamIndia"
+  ]
+ },
+ "risks": [
+  {
+   "risk": "Legal: Online Gaming Act 2025 bans online money games and their advertising (up to 2 yrs / Rs 50 lakh).",
+   "mitigation": "No money anywhere. No entry fees, no cash prizes for correct picks, no coins/points redeemable for value. Rewards are only pins, shoutouts and leaderboard spots."
+  },
+  {
+   "risk": "Wording: 'bet', 'odds', 'over/under', 'bhav', 'lagao', 'paisa double', 'sure shot', 'guaranteed' read as gambling and also trip YouTube's 'guaranteed wins' rule.",
+   "mitigation": "Use 'call', 'prediction', 'receipt', 'confidence %'. Never show odds or bookmaker lines. Consider renaming 'Bets' on screen to 'Calls' or 'Likh Ke Le Lo'; if you keep 'Bets', add 'No money. Only izzat.' to every card."
+  },
+  {
+   "risk": "Links and sponsors: fantasy, opinion-trading or offshore betting apps; surrogate brands.",
+   "mitigation": "Never link, tag, show logos of or mention such apps (YouTube removes verbal references to unapproved gambling sites; Tamil Nadu's regulator targets influencers; ASCI flagged 100% of 50 RMG ads reviewed). Decline surrogate sponsorships."
+  },
+  {
+   "risk": "Stakes that look like gambling or are unsafe.",
+   "mitigation": "Forfeits only: wear a rival jersey, eat karela, sing the rival anthem, hand-write 'I was wrong' 50 times. No money, no wagers between viewers, nothing dangerous or demeaning."
+  },
+  {
+   "risk": "Factual: provisional dates (IPL 2027 window, auction venue, 1st ODI venue, Ranji final).",
+   "mitigation": "Put 'resolves on' only after checking BCCI/IPL sites; label provisional dates on screen."
+  },
+  {
+   "risk": "Credibility: deleting or skipping wrong calls.",
+   "mitigation": "Every call stays public with a number. Losses get their own results Reel. Fans already keep tallies; one hidden loss breaks trust."
+  },
+  {
+   "risk": "Defamation/backlash in Pundit Report Card.",
+   "mitigation": "Quote verbatim, date and source on screen; grade the call, not the person; include your own grade too."
+  },
+  {
+   "risk": "Copyright: broadcast clips from JioHotstar/Star Sports or ICC.",
+   "mitigation": "Use headlines, Commons images, your own footage and graphics; no match footage."
+  },
+  {
+   "risk": "Fan wars and jinx anger.",
+   "mitigation": "Declare your team in the bio; moderate abuse; pin rules."
+  }
+ ],
+ "sources": [
+  {
+   "title": "IPL 2027 auction to be held on December 16 in Goa",
+   "url": "https://www.crictracker.com/cricket-news/ipl-2027-auction-to-be-held-on-december-16-in-goa-7060/",
+   "publisher": "CricTracker"
+  },
+  {
+   "title": "IPL 2027 auction date provisional",
+   "url": "https://www.business-standard.com/s/2gA55bu",
+   "publisher": "Business Standard"
+  },
+  {
+   "title": "IPL 2027 Auction: remaining purse and slots",
+   "url": "https://news24online.com/sports/ipl-2027-auction-team-wise-purse-available-slots-budget-date-venue/954602/",
+   "publisher": "News24"
+  },
+  {
+   "title": "IPL 2027 Retention List",
+   "url": "https://www.esquireindia.co.in/culture/sports/ipl-2027-retention-list-retained-released-players-remaining-purse-ms-dhoni-csk-mitchell-starc-dc-travis-head-srh-ajinkya-rahane-kkr-ipl-auction",
+   "publisher": "Esquire India"
+  },
+  {
+   "title": "IPL 2027 retention list full list",
+   "url": "https://www.wisden.com/series/ipl-2027/cricket-news/ipl-2027-retention-list-full-list-retained-released",
+   "publisher": "Wisden"
+  },
+  {
+   "title": "282 players shortlisted",
+   "url": "https://www.oneindia.com/sports/cricket/ipl-2027-auction-282-players-shortlisted-ben-stokes-among-25-players-in-rs-2-crore-bracket-8279361.html",
+   "publisher": "OneIndia"
+  },
+  {
+   "title": "IPL 2027 Auction Players List",
+   "url": "https://www.esquireindia.co.in/culture/sports/ipl-2027-auction-players-list-full-list-of-282-players-sets-categories-age-and-base-prices",
+   "publisher": "Esquire India"
+  },
+  {
+   "title": "24 players excluded",
+   "url": "https://www.mykhel.com/cricket/ipl-2027-auction-david-warner-jonny-bairstow-devon-conway-among-24-players-excluded-full-list-460781.html",
+   "publisher": "MyKhel"
+  },
+  {
+   "title": "IPL 2027 could start March 10",
+   "url": "https://www.newsx.com/sports/ipl-2027-dates-announced-bcci-secretary-devajit-saikia-reveals-major-schedule-change-tournament-could-start-on-march-10-236562/",
+   "publisher": "NewsX"
+  },
+  {
+   "title": "BCCI announces IPL dates for three seasons",
+   "url": "https://onmanorama.com/sports/cricket/2024/11/22/bcci-announces-ipl-dates.html",
+   "publisher": "Onmanorama"
+  },
+  {
+   "title": "Fixtures unveiled for India home season 2026-27",
+   "url": "https://www.bcci.tv/articles/2026/news/55556333/fixtures-unveiled-for-team-india-s-international-home-season-2026-27",
+   "publisher": "BCCI"
+  },
+  {
+   "title": "India squad for SL ODIs",
+   "url": "https://khelnow.com/cricket/india-squad-sri-lanka-odis-announced-202612",
+   "publisher": "Khel Now"
+  },
+  {
+   "title": "India home season incl. BGT",
+   "url": "https://www.crictracker.com/cricket-news/indias-blockbuster-schedule-for-2026-27-home-season-announced-australia-to-tour-for-border-gavaskar-trophy-8356",
+   "publisher": "CricTracker"
+  },
+  {
+   "title": "WPL 2027 dates",
+   "url": "https://theprint.in/sport/wpl-2027-to-be-staged-from-january-14-to-february-7/3044557/",
+   "publisher": "ThePrint"
+  },
+  {
+   "title": "WPL 2027 auction top signings",
+   "url": "https://www.outlookindia.com/sports/cricket/wpl-2027-auction-sophie-molineux-to-kiran-navgire-most-expensive-signings",
+   "publisher": "Outlook India"
+  },
+  {
+   "title": "WPL 2026 final report",
+   "url": "https://www.outlookindia.com/sports/cricket/royal-challengers-bengaluru-vs-delhi-capitals-wpl-2026-final-toss-update-playing-xis-rcb-vs-dc-match-report",
+   "publisher": "Outlook India"
+  },
+  {
+   "title": "CWC 2027 fixtures",
+   "url": "https://www.icc-cricket.com/news/fixture-schedule-announced-for-icc-men-s-cricket-world-cup-2027",
+   "publisher": "ICC"
+  },
+  {
+   "title": "CWC 2027 schedule India",
+   "url": "https://www.businesstoday.in/sports/story/icc-world-cup-2027-full-schedule-announced-indias-first-clash-with-australia-on-oct-7-final-on-november-21-559178-2026-10-01",
+   "publisher": "Business Today"
+  },
+  {
+   "title": "BCCI 2026-27 domestic schedule",
+   "url": "https://www.outlookindia.com/sports/cricket/bcci-announces-2026-27-domestic-schedule-ranji-trophy-duleep-trophy-smat",
+   "publisher": "Outlook India"
+  },
+  {
+   "title": "BCCI domestic ready reckoner",
+   "url": "https://documents.bcci.tv/bcci/documents/1779273276961_BCCI 2026-27 Domestic Season Ready Reckoner.pdf",
+   "publisher": "BCCI"
+  },
+  {
+   "title": "Baroda win SMAT 2026",
+   "url": "https://www.outlookindia.com/sports/cricket/baroda-beat-andhra-syed-mushtaq-ali-trophy-2026-final-rasikh-salam-dar-krunal-pandya",
+   "publisher": "Outlook India"
+  },
+  {
+   "title": "IPL 2026 awards",
+   "url": "https://www.outlookindia.com/sports/cricket/vaibhav-sooryavanshi-ipl-2026-awards-orange-cap-most-sixes-emerging-valuable-player-super-striker",
+   "publisher": "Outlook India"
+  },
+  {
+   "title": "IPL 2026 final report",
+   "url": "https://www.iplt20.com/news/4377/tata-ipl-2026-final-rcb-v-gt-match-report",
+   "publisher": "IPLT20.com"
+  },
+  {
+   "title": "Pant-Kuldeep trade",
+   "url": "https://www.iplt20.com/news/4379/rishabh-pant-and-kuldeep-yadav-complete-high-profile-trade-between-dc-and-lsg",
+   "publisher": "IPLT20.com"
+  },
+  {
+   "title": "Most expensive IPL players",
+   "url": "https://olympics.com/en/news/most-expensive-player-ipl-indian-premier-league-cricket",
+   "publisher": "Olympics.com"
+  },
+  {
+   "title": "Online Gaming Bill 2025 summary",
+   "url": "https://prsindia.org/billtrack/prs-products/prs-bill-summary-1755751535",
+   "publisher": "PRS Legislative Research"
+  },
+  {
+   "title": "Online Gaming Act 2025 text",
+   "url": "https://www.indiacode.nic.in/bitstream/123456789/22148/1/a2025-32.pdf",
+   "publisher": "India Code"
+  },
+  {
+   "title": "Online Gaming Rules 2026",
+   "url": "https://www.mondaq.com/india/social-media/1785870/the-promotion-and-regulation-of-online-gaming-act-2025-and-the-promotion-and-regulation-of-online-gaming-rules-2026",
+   "publisher": "Mondaq"
+  },
+  {
+   "title": "Dream Sports, MPL pull the plug",
+   "url": "https://techcrunch.com/2025/08/21/as-india-bans-real-money-games-dream-sports-mpl-start-pulling-the-plug",
+   "publisher": "TechCrunch"
+  },
+  {
+   "title": "RMG apps suspend operations",
+   "url": "https://www.goodreturns.in/news/new-online-gaming-bill-dream11-mpl-zupee-my11circle-rummyculture-probo-suspend-real-money-gami-1451313.html",
+   "publisher": "Goodreturns"
+  },
+  {
+   "title": "YouTube tightens gambling policies",
+   "url": "https://www.engadget.com/social-media/youtube-will-tighten-its-policies-on-illegal-gambling-content-180703194.html",
+   "publisher": "Engadget"
+  },
+  {
+   "title": "Meta ad standards: gambling and games",
+   "url": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/gambling-games",
+   "publisher": "Meta"
+  },
+  {
+   "title": "TN regulator vs illegal ads",
+   "url": "https://www.storyboard18.com/amp/gaming-news/meta-google-in-tamil-nadu-gaming-regulators-crosshairs-for-illegal-advertisements-81991.htm",
+   "publisher": "Storyboard18"
+  },
+  {
+   "title": "Pundits as accurate as coin toss",
+   "url": "https://www.hamilton.edu/news/story/pundits-as-accurate-as-coin-toss-according-to-study",
+   "publisher": "Hamilton College"
+  },
+  {
+   "title": "Beware expert predictions",
+   "url": "https://www.journalofaccountancy.com/issues/2006/mar/bewareexpertpredictions.html",
+   "publisher": "Journal of Accountancy"
+  },
+  {
+   "title": "Superforecaster",
+   "url": "https://www.wikipedia.org/wiki/Superforecaster",
+   "publisher": "Wikipedia"
+  },
+  {
+   "title": "Evidence from the Good Judgment Project",
+   "url": "https://aiimpacts.org/?p=1283",
+   "publisher": "AI Impacts"
+  },
+  {
+   "title": "How are Lawrenson and Merson beating the market?",
+   "url": "https://eightyfivepoints.blogspot.com/2017/07/how-are-lawrenson-and-merson-beating.html",
+   "publisher": "Eighty Five Points"
+  },
+  {
+   "title": "Vaughan 'this could be 4-0'",
+   "url": "https://sportskeeda.com/cricket/news-ind-v-aus-2020-this-4-0-australia-michael-vaughan",
+   "publisher": "Sportskeeda"
+  },
+  {
+   "title": "Vaughan admits egg on his face",
+   "url": "https://www.dnaindia.com/cricket/report-michael-vaughan-admits-egg-on-his-face-as-he-gets-india-vs-australia-4-0-prediction-horribly-wrong-as-ajinkya-rahane-india-national-cricket-team-register-historic-win-2869256",
+   "publisher": "DNA India"
+  },
+  {
+   "title": "Mark Waugh questions Vaughan's sanity",
+   "url": "https://cricketaddictor.com/icc-cricket-world-cup-2023/stunned-mark-waugh-questions-michael-vaughans-sanity-after-latters-bold-world-cup-prediction",
+   "publisher": "CricketAddictor"
+  },
+  {
+   "title": "World Cup 2023 final four, no England",
+   "url": "https://uk.news.yahoo.com/cricket-world-cup-final-four-053140446.html",
+   "publisher": "Yahoo News"
+  },
+  {
+   "title": "McGrath predicts whitewash (2009)",
+   "url": "https://www.skysports.com/cricket/news/5417991/mcgrath-predicts-whitewash",
+   "publisher": "Sky Sports"
+  },
+  {
+   "title": "Aged Like Milk",
+   "url": "https://knowyourmeme.com/memes/aged-like-milk",
+   "publisher": "Know Your Meme"
+  },
+  {
+   "title": "Broadcast channels: replies, prompts, insights",
+   "url": "https://about.fb.com/news/2024/12/get-closer-to-your-community-with-replies-prompts-and-insights/",
+   "publisher": "Meta"
+  },
+  {
+   "title": "Introducing Instagram Broadcast Channels",
+   "url": "https://about.fb.com/news/2023/02/instagram-broadcast-channels/",
+   "publisher": "Meta"
+  }
+ ],
+ "prediction_calendar": [
+  {
+   "date": "13 Dec 2026",
+   "event": "IND v SL 1st ODI, Visakhapatnam 2 PM (some listings still say Delhi)",
+   "url": "https://khelnow.com/cricket/india-squad-sri-lanka-odis-announced-202612"
+  },
+  {
+   "date": "14 Dec 2026 - 8 Jan 2027",
+   "event": "Vijay Hazare Trophy Elite; knockouts 2-8 Jan",
+   "url": "https://www.outlookindia.com/sports/cricket/bcci-announces-2026-27-domestic-schedule-ranji-trophy-duleep-trophy-smat"
+  },
+  {
+   "date": "16 Dec 2026",
+   "event": "IPL 2027 auction, Goa (ITC Grand Goa reported; provisional per Business Standard). Also 2nd ODI, Bengaluru",
+   "url": "https://www.crictracker.com/cricket-news/ipl-2027-auction-to-be-held-on-december-16-in-goa-7060/"
+  },
+  {
+   "date": "19 Dec 2026",
+   "event": "IND v SL 3rd ODI, Ahmedabad",
+   "url": "https://www.outlookindia.com/sports/cricket/india-vs-sri-lanka-odi-and-t20i-series-full-schedule"
+  },
+  {
+   "date": "22 / 24 / 27 Dec 2026",
+   "event": "IND v SL T20Is: Rajkot, Cuttack, Pune",
+   "url": "https://www.outlookindia.com/sports/cricket/india-vs-sri-lanka-odi-and-t20i-series-full-schedule"
+  },
+  {
+   "date": "3 / 6 / 9 Jan 2027",
+   "event": "IND v ZIM ODIs: Kolkata, Hyderabad, Mumbai",
+   "url": "https://www.crictracker.com/cricket-news/indias-blockbuster-schedule-for-2026-27-home-season-announced-australia-to-tour-for-border-gavaskar-trophy-8356"
+  },
+  {
+   "date": "14 Jan - 7 Feb 2027",
+   "event": "WPL 2027 (venues not officially confirmed)",
+   "url": "https://theprint.in/sport/wpl-2027-to-be-staged-from-january-14-to-february-7/3044557/"
+  },
+  {
+   "date": "17 Jan - 3 Mar 2027",
+   "event": "Ranji Trophy phase 2 and knockouts; Elite final date not confirmed",
+   "url": "https://www.outlookindia.com/sports/cricket/bcci-announces-2026-27-domestic-schedule-ranji-trophy-duleep-trophy-smat"
+  },
+  {
+   "date": "21-25 Jan / 29 Jan-2 Feb / 11-15 Feb / 19-23 Feb / 27 Feb-3 Mar 2027",
+   "event": "BGT Tests: Nagpur, Chennai, Guwahati, Ranchi, Ahmedabad",
+   "url": "https://www.crictracker.com/cricket-news/indias-blockbuster-schedule-for-2026-27-home-season-announced-australia-to-tour-for-border-gavaskar-trophy-8356"
+  },
+  {
+   "date": "~10 Mar - 15 May 2027",
+   "event": "IPL 2027 (proposed by BCCI secretary; older plan 14 Mar - 30 May)",
+   "url": "https://www.newsx.com/sports/ipl-2027-dates-announced-bcci-secretary-devajit-saikia-reveals-major-schedule-change-tournament-could-start-on-march-10-236562/"
+  },
+  {
+   "date": "2 Oct 2027",
+   "event": "ODI World Cup begins (qualifier stage, Windhoek)",
+   "url": "https://www.businesstoday.in/sports/story/icc-world-cup-2027-full-schedule-announced-indias-first-clash-with-australia-on-oct-7-final-on-november-21-559178-2026-10-01"
+  },
+  {
+   "date": "7 Oct 2027",
+   "event": "India v Australia, Cape Town",
+   "url": "https://www.businesstoday.in/sports/story/icc-world-cup-2027-full-schedule-announced-indias-first-clash-with-australia-on-oct-7-final-on-november-21-559178-2026-10-01"
+  },
+  {
+   "date": "10 Oct 2027",
+   "event": "India v Pakistan, Johannesburg",
+   "url": "https://www.businesstoday.in/sports/story/icc-world-cup-2027-full-schedule-announced-indias-first-clash-with-australia-on-oct-7-final-on-november-21-559178-2026-10-01"
+  },
+  {
+   "date": "24 Oct 2027",
+   "event": "India v Zimbabwe, Victoria Falls (last group game)",
+   "url": "https://www.businesstoday.in/sports/story/icc-world-cup-2027-full-schedule-announced-indias-first-clash-with-australia-on-oct-7-final-on-november-21-559178-2026-10-01"
+  },
+  {
+   "date": "21 Nov 2027",
+   "event": "World Cup final, Johannesburg (reserve 22 Nov)",
+   "url": "https://www.businesstoday.in/sports/story/icc-world-cup-2027-full-schedule-announced-indias-first-clash-with-australia-on-oct-7-final-on-november-21-559178-2026-10-01"
+  }
+ ],
+ "prediction_prompts": [
+  {
+   "category": "Auction",
+   "prompt": "Will Ben Stokes be sold?",
+   "resolves": "16 Dec 2026"
+  },
+  {
+   "category": "Auction",
+   "prompt": "Who is the most expensive buy of the IPL 2027 auction?",
+   "resolves": "16 Dec 2026"
+  },
+  {
+   "category": "Auction",
+   "prompt": "Will anyone sell for Rs 20 crore or more?",
+   "resolves": "16 Dec 2026"
+  },
+  {
+   "category": "Auction",
+   "prompt": "Will Pant's Rs 27 crore record be broken?",
+   "resolves": "16 Dec 2026"
+  },
+  {
+   "category": "Auction",
+   "prompt": "Which team spends the most money? (LSG start with Rs 47.45 cr)",
+   "resolves": "16 Dec 2026"
+  },
+  {
+   "category": "Auction",
+   "prompt": "Will GT (Rs 8.75 cr) buy anyone for more than Rs 5 crore?",
+   "resolves": "16 Dec 2026"
+  },
+  {
+   "category": "Auction",
+   "prompt": "Most expensive Indian buy: Avesh Khan, Deepak Chahar or an uncapped player?",
+   "resolves": "16 Dec 2026"
+  },
+  {
+   "category": "Auction",
+   "prompt": "Will Mumbai Indians buy back Trent Boult?",
+   "resolves": "16 Dec 2026"
+  },
+  {
+   "category": "Auction",
+   "prompt": "Pathirana's price: above or below Rs 8 crore? (fans tip 8-10 cr)",
+   "resolves": "16 Dec 2026"
+  },
+  {
+   "category": "Auction",
+   "prompt": "Will all 66 slots be filled?",
+   "resolves": "16 Dec 2026"
+  },
+  {
+   "category": "Auction",
+   "prompt": "How many of the 25 Rs 2 crore players go unsold: 0-5, 6-10, 11+?",
+   "resolves": "16 Dec 2026"
+  },
+  {
+   "category": "Auction",
+   "prompt": "Will Rachin Ravindra go to a new team?",
+   "resolves": "16 Dec 2026"
+  },
+  {
+   "category": "Auction",
+   "prompt": "Most expensive uncapped player price: guess within Rs 1 crore",
+   "resolves": "16 Dec 2026"
+  },
+  {
+   "category": "Match result",
+   "prompt": "IND v SL ODI series scoreline",
+   "resolves": "19 Dec 2026"
+  },
+  {
+   "category": "Match result",
+   "prompt": "Will Virat Kohli score a century in the SL ODIs?",
+   "resolves": "19 Dec 2026"
+  },
+  {
+   "category": "Match result",
+   "prompt": "IND v SL T20I series scoreline",
+   "resolves": "27 Dec 2026"
+  },
+  {
+   "category": "Match result",
+   "prompt": "Will India sweep Zimbabwe 3-0?",
+   "resolves": "9 Jan 2027"
+  },
+  {
+   "category": "Match result",
+   "prompt": "Vijay Hazare Trophy 2026-27 winner",
+   "resolves": "~8 Jan 2027"
+  },
+  {
+   "category": "Match result",
+   "prompt": "BGT 2027 series scoreline (5 Tests)",
+   "resolves": "3 Mar 2027"
+  },
+  {
+   "category": "Match result",
+   "prompt": "Will any BGT Test finish inside three days?",
+   "resolves": "3 Mar 2027"
+  },
+  {
+   "category": "Match result",
+   "prompt": "Will Delhi Capitals finally win a WPL final?",
+   "resolves": "7 Feb 2027"
+  },
+  {
+   "category": "Match result",
+   "prompt": "WPL 2027 champion",
+   "resolves": "7 Feb 2027"
+  },
+  {
+   "category": "Match result",
+   "prompt": "Ranji Trophy 2026-27 champion",
+   "resolves": "early Mar 2027 (date TBC)"
+  },
+  {
+   "category": "Match result",
+   "prompt": "Can RCB win a third straight IPL?",
+   "resolves": "IPL 2027 final, ~15 May 2027"
+  },
+  {
+   "category": "Match result",
+   "prompt": "IPL 2027 top four (playoff teams)",
+   "resolves": "end of IPL league stage"
+  },
+  {
+   "category": "Match result",
+   "prompt": "IPL 2027 bottom-placed team",
+   "resolves": "end of IPL league stage"
+  },
+  {
+   "category": "Match result",
+   "prompt": "India v Pakistan at the World Cup, 10 Oct 2027: winner",
+   "resolves": "10 Oct 2027"
+  },
+  {
+   "category": "Match result",
+   "prompt": "India v Australia World Cup opener, 7 Oct 2027",
+   "resolves": "7 Oct 2027"
+  },
+  {
+   "category": "Match result",
+   "prompt": "2027 ODI World Cup semi-finalists",
+   "resolves": "Nov 2027"
+  },
+  {
+   "category": "Match result",
+   "prompt": "2027 ODI World Cup winner",
+   "resolves": "21 Nov 2027"
+  },
+  {
+   "category": "Season award",
+   "prompt": "IPL 2027 Orange Cap: will Sooryavanshi win it again?",
+   "resolves": "IPL 2027 final"
+  },
+  {
+   "category": "Season award",
+   "prompt": "IPL 2027 Purple Cap winner",
+   "resolves": "IPL 2027 final"
+  },
+  {
+   "category": "Season award",
+   "prompt": "IPL 2027 Emerging Player",
+   "resolves": "IPL 2027 final"
+  },
+  {
+   "category": "Season award",
+   "prompt": "IPL 2027 MVP",
+   "resolves": "IPL 2027 final"
+  },
+  {
+   "category": "Season award",
+   "prompt": "WPL 2027 Orange Cap: Mandhana again?",
+   "resolves": "7 Feb 2027"
+  },
+  {
+   "category": "Season award",
+   "prompt": "Player of the Series, BGT 2027",
+   "resolves": "3 Mar 2027"
+  },
+  {
+   "category": "Season award",
+   "prompt": "Top wicket-taker, BGT 2027",
+   "resolves": "3 Mar 2027"
+  },
+  {
+   "category": "Season award",
+   "prompt": "Player of the Tournament, 2027 World Cup",
+   "resolves": "21 Nov 2027"
+  },
+  {
+   "category": "Record",
+   "prompt": "Will anyone beat Sooryavanshi's 776 runs in IPL 2027?",
+   "resolves": "IPL 2027 final"
+  },
+  {
+   "category": "Record",
+   "prompt": "Will any team score 300 in an IPL 2027 innings?",
+   "resolves": "IPL 2027 final"
+  },
+  {
+   "category": "Record",
+   "prompt": "Will Mandhana score a WPL 2027 century?",
+   "resolves": "7 Feb 2027"
+  },
+  {
+   "category": "Record",
+   "prompt": "Will the most expensive 2027 auction buy have a good season (e.g. 300+ runs or 15+ wickets)?",
+   "resolves": "IPL 2027 final"
+  },
+  {
+   "category": "Record",
+   "prompt": "Will Ben Stokes, if bought, play at least 10 IPL 2027 games?",
+   "resolves": "IPL 2027 final"
+  },
+  {
+   "category": "Squad",
+   "prompt": "Will both Rohit Sharma and Virat Kohli be in India's 2027 World Cup squad?",
+   "resolves": "squad announcement, ~Sep 2027"
+  },
+  {
+   "category": "Squad",
+   "prompt": "Will Shubman Gill captain India at the 2027 World Cup?",
+   "resolves": "squad announcement, ~Sep 2027"
+  },
+  {
+   "category": "Schedule",
+   "prompt": "Will the IPL 2027 final be played before 20 May?",
+   "resolves": "when BCCI announces schedule"
+  }
+ ],
+ "expert_accuracy": {
+  "studies": [
+   {
+    "finding": "Tetlock: 284 commentators, 82,361 questions, near chance accuracy; 'foxes' (many small ideas) beat 'hedgehogs' (one big idea).",
+    "url": "https://www.journalofaccountancy.com/issues/2006/mar/bewareexpertpredictions.html"
+   },
+   {
+    "finding": "Hamilton College 2011: most of 26 pundits no better than a coin flip; conditional calls did worse.",
+    "url": "https://www.hamilton.edu/news/story/pundits-as-accurate-as-coin-toss-according-to-study"
+   },
+   {
+    "finding": "Mark Lawrenson (BBC football): ~52% correct results, 34% of draws.",
+    "url": "https://eightyfivepoints.blogspot.com/2017/07/how-are-lawrenson-and-merson-beating.html"
+   },
+   {
+    "finding": "Good Judgment Project: top 2% 'superforecasters' beat classified-access analysts by 25-30%; about 70% kept their status year to year.",
+    "url": "https://aiimpacts.org/?p=1283"
+   }
+  ],
+  "superforecasting_simple": [
+   "Base rate first: before picking, ask how often this usually happens (e.g. how often a defending champion wins again).",
+   "Say a number, not a certainty: '65% India win' instead of 'India will win'.",
+   "Update: change your number when news arrives (injury, toss, pitch) and show the change on screen.",
+   "Calibration: of all your 70% calls, about 7 in 10 should come true. Track it.",
+   "Brier score: (your % as a decimal minus 1 if it happened or 0 if not), squared, averaged over all calls. 0 is perfect, lower is better; random guessing on Good Judgment questions scored 0.53."
+  ],
+  "famous_wrong_cricket_predictions": [
+   {
+    "who": "Glenn McGrath, before 2005 Ashes",
+    "quote": "I think I was saying 3-0 or 4-0 about 12 months ago, thinking there might be a bit of rain around. But with the weather as it is at the moment, I have to say 5-0.",
+    "result": "England won 2-1",
+    "url": "https://www.espncricinfo.com/story/glenn-mcgrath-s-bittersweet-memories-of-2005-647327"
+   },
+   {
+    "who": "Glenn McGrath, July 2009",
+    "quote": "My prediction is it will be 5-0 to Australia",
+    "result": "Australia did not win 5-0 (series result not re-verified in this pass)",
+    "url": "https://www.skysports.com/cricket/news/5417991/mcgrath-predicts-whitewash"
+   },
+   {
+    "who": "Michael Vaughan, Dec 2020",
+    "quote": "If Australia win that Test match and then India lose Virat Kohli for the next three, this could be 4-0 for Australia",
+    "result": "India won 2-1",
+    "url": "https://sportskeeda.com/cricket/news-ind-v-aus-2020-this-4-0-australia-michael-vaughan"
+   },
+   {
+    "who": "Michael Vaughan, Jan 2021",
+    "quote": "Well, they have left me with egg on my face.",
+    "result": "His own receipt",
+    "url": "https://www.dnaindia.com/cricket/report-michael-vaughan-admits-egg-on-his-face-as-he-gets-india-vs-australia-4-0-prediction-horribly-wrong-as-ajinkya-rahane-india-national-cricket-team-register-historic-win-2869256"
+   },
+   {
+    "who": "Michael Vaughan, Oct 2023",
+    "quote": "My 4 semi finalists will be England, South Africa, India, Pakistan",
+    "result": "England and Pakistan missed the semis; Mark Waugh replied 'You've lost your marbles.'",
+    "url": "https://cricketaddictor.com/icc-cricket-world-cup-2023/stunned-mark-waugh-questions-michael-vaughans-sanity-after-latters-bold-world-cup-prediction"
+   }
+  ]
+ },
+ "instagram_participation": [
+  {
+   "mechanic": "Story poll before every call",
+   "how": "Two-option poll ('Stokes sold / unsold') 24 hours before the deadline; screenshot the split for the results Reel (viewers vs creator)."
+  },
+  {
+   "mechanic": "Pinned comment as the ballot",
+   "how": "Pin your own comment: 'Reply with your pick before [time]. I check every reply.' Replies under one pinned comment are easy to scroll and score."
+  },
+  {
+   "mechanic": "'Comment your pick, I'll check'",
+   "how": "Promise and then show it: screen-record the top picks in the results episode. Fans in Bajarbattu and Aakash Chopra comments ask for pins and get upset when skipped."
+  },
+  {
+   "mechanic": "Broadcast Channel 'Locker'",
+   "how": "Post each call with a poll in the channel (polls are a channel feature since 2023); since Dec 2024 use prompts that followers answer for 24 hours and replies. The channel's timestamp is your receipt.",
+   "url": "https://about.fb.com/news/2024/12/get-closer-to-your-community-with-replies-prompts-and-insights/"
+  },
+  {
+   "mechanic": "Leaderboard highlight",
+   "how": "Story highlight 'RECEIPTS' with every card and stamp; last slide is the season table."
+  },
+  {
+   "mechanic": "Forfeit vote",
+   "how": "Story poll with two forfeits before big calls; perform the winner on camera if LOST."
+  }
+ ],
+ "gaps": "WebSearch and WebFetch hit a usage limit for about an hour mid-research, and Wikimedia rate-limited Commons searches, so images come from Wikipedia article pages via img.py wiki (30 listed; a few returned 429 on re-check, not 404). Not verified: exact IPL 2027 dates (only proposed), the Ranji Trophy final date, the 1st SL ODI venue (Visakhapatnam vs Delhi), whether Travis Head and Mitchell Starc are in the auction pool (one blog says not shortlisted), the full 25-name Rs 2 crore list (12 names found), the 2009 Ashes result for McGrath's second 5-0 call, and MI's 2019-20 back-to-back titles (not in sources fetched). The ESPNcricinfo McGrath 2005 quote came from a search snippet (page returned 403). Instagram-native examples of Indian prediction creators could not be scraped; YouTube is the proxy. Reddit was not reached. Three NBA review videos came back from yt.py without channel or view data. No current ASCI text on influencer gaming disclosures was opened directly."
+}

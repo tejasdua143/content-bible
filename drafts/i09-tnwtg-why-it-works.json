@@ -1,0 +1,161 @@
+{
+ "id": "i09-tnwtg-why-it-works",
+ "working_title": "The comedy quiz with homework",
+ "lens": "Writers' room, not vibes",
+ "why_this_lens": "Writing is the dominant theme in the audience's own comments, and it answers 'why it works' while fixing the premise: NWTG is not India's first comedy quiz, it is the most writer-driven one. The bible scripts took the +20 rule and the British DNA; this script uses the +20 rule as one piece of the writing argument.",
+ "length_sec": 55,
+ "word_count": 142,
+ "hooks": [
+  {
+   "type": "contrarian",
+   "vo": "Indian comics made quiz shows for years. This one has homework.",
+   "visual": "Creator to camera, drops a thick stack of printed news pages on the desk next to a quiz buzzer.",
+   "text_overlay": "The quiz with homework",
+   "bridge": "",
+   "why": "Admits the show isn't first, then hands viewers a reason it's different."
+  },
+  {
+   "type": "stat",
+   "vo": "A funny wrong answer here scores double a right one.",
+   "visual": "Scoreboard card: '+10 RIGHT' then '+20 FUNNY' slams in bigger.",
+   "text_overlay": "Right 10. Funny 20.",
+   "bridge": "(insert before beat 1) That's one rule from a comedy quiz with homework.",
+   "why": "The rule sounds backwards, so viewers want to know how the show works."
+  },
+  {
+   "type": "question",
+   "vo": "Why are people watching a 102-minute comedy quiz?",
+   "visual": "YouTube player on a phone, scrubber bar zooming to show 1:42:22 runtime on S2E1 (R2MK5oikbVI).",
+   "text_overlay": "102 minutes. Why?",
+   "bridge": "(insert before beat 1) Because this one has homework.",
+   "why": "A long runtime goes against everything people assume about attention spans."
+  },
+  {
+   "type": "story",
+   "vo": "November 2025. An AIB co-founder launches a quiz with homework.",
+   "visual": "EP1 thumbnail (_3UvCy7FMTg) with a date stamp 'NOV 9, 2025'.",
+   "text_overlay": "Nov 2025: EP1",
+   "bridge": "",
+   "why": "AIB name recognition plus a dated cold open."
+  },
+  {
+   "type": "visual",
+   "vo": "Comedians, a buzzer, and a stack of real news.",
+   "visual": "Top-down shot: buzzer, printed headlines fanned out, a red marker circling one.",
+   "text_overlay": "Comedy, with research",
+   "bridge": "(insert before beat 1) That's a comedy quiz with homework.",
+   "why": "The prop set looks like a newsroom, which reads as odd for a comedy show."
+  },
+  {
+   "type": "callout",
+   "vo": "If you think Indian comedy panels are all improv, watch this.",
+   "visual": "Creator points at a collage of panel-show thumbnails, then taps one: NWTG.",
+   "text_overlay": "Think it's all improv?",
+   "bridge": "(insert before beat 1) This one has homework.",
+   "why": "Calls out a common belief, and body beats 1 to 3 disprove it."
+  }
+ ],
+ "recommended_hook": 0,
+ "body": [
+  {
+   "t": "3-10s",
+   "vo": "The Nation Wants To Guess. Gursimran Khamba hosts, and a writers' room builds each episode: Khamba, Rohan Desai and Aman Jotwani.",
+   "visual": "EP2 thumbnail (54UQvPPvg0o), then name cards for the three writers over the Journey Of A Joke thumbnail (ML61VmjRYno, writing room at 23:19).",
+   "text_overlay": "Written by a room"
+  },
+  {
+   "t": "10-16s",
+   "vo": "Every question comes from real news, so the comics need facts before they can joke.",
+   "visual": "Screenshot of EP1 description highlighting 'real-news questions'.",
+   "text_overlay": "Questions from real news"
+  },
+  {
+   "t": "16-23s",
+   "vo": "Then the scoring rewards the writing. A right answer gets 10 points. A funny answer gets 20.",
+   "visual": "EP2 description screenshot with the +10 / +20 line highlighted; buzzer sting.",
+   "text_overlay": "+10 right / +20 funny"
+  },
+  {
+   "t": "23-32s",
+   "vo": "That keeps the trivia nerds from running away with it. Season 1 had 13 episodes and 12 different winners, per a fan tracker.",
+   "visual": "Grid of 13 episode thumbnails, 12 winner faces lighting up one by one; footer 'source: fan-run tracker'.",
+   "text_overlay": "13 episodes, 12 winners"
+  },
+  {
+   "t": "32-39s",
+   "vo": "Episodes grew from 44 minutes to 102. The 16 episodes so far have about 40 million views.",
+   "visual": "Runtime bar stretching from 44 to 102 min, then a views counter rolling to ~39.9M.",
+   "text_overlay": "44 to 102 min. ~40M views."
+  },
+  {
+   "t": "39-46s",
+   "vo": "The top comment on the biggest one has 11,000 likes: 'Best show on Indian internet right now.'",
+   "visual": "EP7 thumbnail (x5cWXEsSsD0), then a screenshot of the top comment with its like count.",
+   "text_overlay": "11K likes"
+  },
+  {
+   "t": "46-55s",
+   "vo": "KVizzing and The General Fun Game Show got there first. NWTG's edge is the writing. Which comic should Khamba book next?",
+   "visual": "Thumbnails of KVizzing All Stars (5gcy7quGQ-k) and General Fun Game Show S1 finale (sJ7-3rmp1vA), then creator to camera.",
+   "text_overlay": "Who should Khamba book?"
+  }
+ ],
+ "full_vo": "Indian comics made quiz shows for years. This one has homework. The Nation Wants To Guess. Gursimran Khamba hosts, and a writers' room builds each episode: Khamba, Rohan Desai and Aman Jotwani. Every question comes from real news, so the comics need facts before they can joke. Then the scoring rewards the writing. A right answer gets 10 points. A funny answer gets 20. That keeps the trivia nerds from running away with it. Season 1 had 13 episodes and 12 different winners, per a fan tracker. Episodes grew from 44 minutes to 102. The 16 episodes so far have about 40 million views. The top comment on the biggest one has 11,000 likes: 'Best show on Indian internet right now.' KVizzing and The General Fun Game Show got there first. NWTG's edge is the writing. Which comic should Khamba book next?",
+ "cta": "Which comic should Khamba book next?",
+ "caption": "The Nation Wants To Guess isn't India's first comedy quiz. KVizzing and The General Fun Game Show came earlier. It's the one with homework: real-news questions, a writers' room, and a rule where funny scores double. Kaunsa comic chahiye next panel pe? #NationWantsToGuess #NWTG #GursimranKhamba #IndianComedy #PanelShow #QuizShow #ComedyIndia",
+ "fact_check": [
+  {
+   "claim": "NWTG is not India's first comedy quiz; General Fun Game Show (c. 2017) and KVizzing (c. 2020, dates conflict) came earlier.",
+   "source_url": "https://en.wikipedia.org/wiki/Kumar_Varun",
+   "confidence": "reported"
+  },
+  {
+   "claim": "Hosted by AIB co-founder Gursimran Khamba; EP1 premiered 9 Nov 2025.",
+   "source_url": "https://www.youtube.com/watch?v=_3UvCy7FMTg",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Writers: Gursimran Khamba, Rohan Desai, Aman Jotwani (IMDb); questions, intros and bits are written and researched by a room.",
+   "source_url": "https://www.imdb.com/title/tt39314779/",
+   "confidence": "reported"
+  },
+  {
+   "claim": "The format uses real-news questions (EP1 description).",
+   "source_url": "https://www.youtube.com/watch?v=_3UvCy7FMTg",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Right answers +10, funny answers +20.",
+   "source_url": "https://www.youtube.com/watch?v=54UQvPPvg0o",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Season 1: 13 episodes, 12 different winners (fan-run tracker).",
+   "source_url": "https://www.ismeetkepatikashow.com/leaderboard",
+   "confidence": "reported"
+  },
+  {
+   "claim": "Runtime grew from 44 min (EP3) to 102 min (S2E1).",
+   "source_url": "https://www.youtube.com/watch?v=R2MK5oikbVI",
+   "confidence": "solid"
+  },
+  {
+   "claim": "About 39.9M total views across 16 episodes (snapshot 10 Dec 2026).",
+   "source_url": "https://www.youtube.com/watch?v=x5cWXEsSsD0",
+   "confidence": "solid"
+  },
+  {
+   "claim": "EP7 is the most-viewed episode; its most-liked comment (11K likes) reads 'Best show on Indian internet right now.'",
+   "source_url": "https://www.youtube.com/watch?v=x5cWXEsSsD0",
+   "confidence": "solid"
+  }
+ ],
+ "shoot_notes": [
+  "Do not say 'first' or 'finally'. Keep the KVizzing / General Fun Game Show credit in the last beat.",
+  "Label the 12-winners stat as a fan-run tracker on screen, not show data.",
+  "Keep any show clips to a few seconds with VO over them; prefer screenshots of descriptions and comments. Credit Gursimran Khamba's channel.",
+  "Don't mention Khamba's 2018 exit or Rohan Desai's health in the reel. If commenters raise the 2018 allegation, reply with the documented facts only (allegation Oct 2018, he denied it, no charges, AIB dissolved May 2019).",
+  "Posting day: re-check total views and episode count (Season 2 is still airing) and update the 16 / ~40M figures.",
+  "Bridges marked '(insert before beat 1)' add one line and keep beat 1 as written."
+ ]
+}

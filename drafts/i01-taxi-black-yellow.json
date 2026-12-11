@@ -1,0 +1,154 @@
+{
+ "id": "i01-taxi-black-yellow",
+ "working_title": "Why is only the bottom of a Mumbai taxi black?",
+ "lens": "Designed for dirt",
+ "why_this_lens": "Everyone has seen the black lower half and nobody has asked about it, so the question hooks on a detail viewers can check on the street. It also carries the V.B. Gandhi story and the missing paper trail without overclaiming, and it corrects the 'India's taxis' framing to Mumbai.",
+ "length_sec": 55,
+ "word_count": 144,
+ "hooks": [
+  {
+   "type": "question",
+   "vo": "Why is only the bottom half of a Mumbai taxi black?",
+   "visual": "Low-angle close-up of a kaali-peeli's black lower door, tilt up to the yellow roof (base: Commons 'Mumbai black-and-yellow taxi side view', Bernard Gagnon, or your own shot)",
+   "text_overlay": "Why only the bottom?",
+   "bridge": "",
+   "why": "A detail everyone has seen and never questioned; the viewer wants the answer before scrolling."
+  },
+  {
+   "type": "stat",
+   "vo": "Chicago, 1915: forty cabs went yellow. Bombay added black.",
+   "visual": "Split screen: TIME article screenshot on Hertz's Yellow Cab left, Mumbai kaali-peeli right",
+   "text_overlay": "1915: 40 yellow cabs",
+   "bridge": "Hertz chose yellow because a study reportedly found it easiest to spot.",
+   "why": "A precise year and number, then a gap: why the black?"
+  },
+  {
+   "type": "contrarian",
+   "vo": "Your kaali-peeli's black half exists to hide dirt.",
+   "visual": "Creator taps the black lower panel of a parked taxi, rubs a finger, shows the dust",
+   "text_overlay": "Black = hides dirt",
+   "bridge": "",
+   "why": "Reframes a city icon as a practical hack; feels like insider knowledge."
+  },
+  {
+   "type": "story",
+   "vo": "A Bombay MP once told Nehru how to paint taxis.",
+   "visual": "Typewriter text card 'Bombay, 1950s' over a sepia-toned Commons Padmini photo",
+   "text_overlay": "An MP, Nehru, and paint",
+   "bridge": "His idea had two halves. The yellow is easy.",
+   "why": "Names a famous figure in an unexpected, small context; promises a story."
+  },
+  {
+   "type": "visual",
+   "vo": "Watch which colour hides the mud.",
+   "visual": "Creator flicks wet mud onto a yellow card and a black card side by side; the mud vanishes on black",
+   "text_overlay": "Yellow vs black",
+   "bridge": "",
+   "why": "A physical demo with an instant visible result; works on mute."
+  },
+  {
+   "type": "callout",
+   "vo": "If you've ever hailed a kaali-peeli, look at its bottom half.",
+   "visual": "POV hand hailing a taxi on a Mumbai street; freeze-frame, circle the black lower body",
+   "text_overlay": "Look at the bottom half",
+   "bridge": "",
+   "why": "Talks to anyone who has used a Mumbai taxi and gives them something to notice next time."
+  }
+ ],
+ "recommended_hook": 0,
+ "body": [
+  {
+   "t": "3-10s",
+   "vo": "The yellow is easy. In 1915, John Hertz painted his Chicago cabs yellow because a study reportedly found it easiest to spot.",
+   "visual": "Green screen over the TIME yellow-cab history article; highlight 'most visible'",
+   "text_overlay": "Yellow = seen from far"
+  },
+  {
+   "t": "10-19s",
+   "vo": "The black is a Bombay idea. His family and Mumbai historians credit V.B. Gandhi, a Congress MP. No relation to the Mahatma.",
+   "visual": "Text card 'V.B. Gandhi (1896-1969)' with silhouette placeholder; quick cut to Commons 'Padminis and a BEST bus, south Mumbai, 2009' (Bahnfrend)",
+   "text_overlay": "V.B. Gandhi. Not that Gandhi."
+  },
+  {
+   "t": "19-30s",
+   "vo": "The story goes, he told Nehru: yellow on top so you can spot the cab. Black below so Bombay's mud and stains don't show.",
+   "visual": "Animated split on the side-view taxi photo: yellow fills the roof, black fills the body, mud splashes and disappears into the black",
+   "text_overlay": "Top: be seen. Bottom: hide dirt."
+  },
+  {
+   "t": "30-38s",
+   "vo": "I looked for the order. No gazette. No Nehru letter. The trail ends at a 2012 biography his granddaughter wrote.",
+   "visual": "Screen recording: Mid-Day 'The other Gandhis' repost, PTI story in Free Press Journal, Wikipedia page with no citation; typewriter stamp 'No order found'",
+   "text_overlay": "Source: family biography"
+  },
+  {
+   "t": "38-46s",
+   "vo": "Outside Mumbai, it varies. Kolkata's taxis are yellow. Chennai's have no colour scheme. Delhi wrote black and yellow into its 1993 rules.",
+   "visual": "Three-tile map: Kolkata yellow Ambassador, Chennai plain car with yellow plate, Delhi Motor Vehicles Rules PDF rule 71(5) highlight",
+   "text_overlay": "Mumbai. Delhi by law. Not Kolkata."
+  },
+  {
+   "t": "46-55s",
+   "vo": "The Padmini retired in October 2023. The paint stayed on newer cabs, still hiding the dirt. Seen the actual order? Drop it below.",
+   "visual": "Commons 'Premier Padmini taxi in Mumbai, 2015' (SnapMeUp), cut to your own shot of a current hatchback kaali-peeli driving past",
+   "text_overlay": "Seen the order? Comment it."
+  }
+ ],
+ "full_vo": "Why is only the bottom half of a Mumbai taxi black? The yellow is easy. In 1915, John Hertz painted his Chicago cabs yellow because a study reportedly found it easiest to spot. The black is a Bombay idea. His family and Mumbai historians credit V.B. Gandhi, a Congress MP. No relation to the Mahatma. The story goes, he told Nehru: yellow on top so you can spot the cab. Black below so Bombay's mud and stains don't show. I looked for the order. No gazette. No Nehru letter. The trail ends at a 2012 biography his granddaughter wrote. Outside Mumbai, it varies. Kolkata's taxis are yellow. Chennai's have no colour scheme. Delhi wrote black and yellow into its 1993 rules. The Padmini retired in October 2023. The paint stayed on newer cabs, still hiding the dirt. Seen the actual order? Drop it below.",
+ "cta": "Have you ever seen the actual order? Drop it below and I'll pin it.",
+ "caption": "Yellow on top so you can spot it. Black below so you can't spot the dirt. Mumbai historians and his family credit Congress MP V.B. Gandhi (no relation to the Mahatma) with pitching it to Nehru. I couldn't find a government order. Can you? 🚕\n\n#kaalipeeli #mumbaitaxi #premierpadmini #mumbaihistory #bombay #didyouknow",
+ "fact_check": [
+  {
+   "claim": "John Hertz's Chicago Yellow Cab picked yellow in 1915 after a university study reportedly found it the most visible colour; started with 40 cabs",
+   "source_url": "https://time.com/4640097/yellow-taxi-cabs-history/",
+   "confidence": "reported"
+  },
+  {
+   "claim": "V.B. Gandhi credited with suggesting to Nehru yellow top for visibility, black bottom to hide stains (attribution by Bharat Gothoskar via PTI)",
+   "source_url": "https://www.freepressjournal.in/amp/mumbai/end-of-an-era-after-6-decades-mumbais-kaali-peeli-premier-padmini-taxi-to-go-off-roads",
+   "confidence": "reported"
+  },
+  {
+   "claim": "Mid-Day column 'The other Gandhis' (2016) repeats the claim and cites no document",
+   "source_url": "https://oldphotosbombay.blogspot.com/2016/10/image-for-news-result.html",
+   "confidence": "reported"
+  },
+  {
+   "claim": "V.B. Gandhi was a Congress leader, BMC corporator from 1939, and MP for Bombay City North in 1952; no relation to the Mahatma",
+   "source_url": "https://en.wikipedia.org/wiki/Vithal_Balkrishna_Gandhi",
+   "confidence": "solid"
+  },
+  {
+   "claim": "No gazette, RTA resolution or Nehru letter found; likely root is the 2012 biography 'Beyond Pipes & Dreams' by granddaughter Leena Gandhi Tewari",
+   "source_url": "https://udri.org/library/beyond-pipes-dreams-the-life-of-vithal-balkrishna-gandhi-1896-1969/",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Kolkata taxis mostly yellow; Chennai taxis have no livery, only yellow plates",
+   "source_url": "https://en.wikipedia.org/wiki/Taxis_of_India",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Delhi Motor Vehicles Rules 1993, rule 71(5): cream-yellow roof and black body for motor cabs",
+   "source_url": "https://transport.delhi.gov.in/sites/default/files/Transport/generic_multiple_files/delhi-motor-vehicles-rules-1993-as-amended-secretariat-6344833.pdf",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Premier Padmini taxis went off Mumbai roads from 30 October 2023",
+   "source_url": "https://www.freepressjournal.in/amp/mumbai/end-of-an-era-after-6-decades-mumbais-kaali-peeli-premier-padmini-taxi-to-go-off-roads",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Black-and-yellow taxis in other models still run in Mumbai (₹33 minimum fare from 1 Sept 2026)",
+   "source_url": "https://www.patrika.com/en/mumbai-news/mumbai-auto-kaali-peeli-taxi-fare-new-rates-september-20849042",
+   "confidence": "solid"
+  }
+ ],
+ "shoot_notes": [
+  "Record the hook and last beat on a Mumbai street with a current kaali-peeli; get one low-angle shot of the black lower panel and one of a hatchback cab passing.",
+  "Screen-capture the TIME article, the Mid-Day repost, the FPJ/PTI story, the Wikipedia page (no citation) and the Delhi rules PDF rule 71(5) for the receipts beat.",
+  "No licensed V.B. Gandhi portrait was found: use a silhouette or a text card; credit every Commons photo (author + licence) on screen or in the caption.",
+  "Pin a comment: 'V.B. Gandhi, no relation to Mahatma Gandhi or the Nehru-Gandhi family.' Keep Nehru neutral.",
+  "On posting day, recheck the Mumbai minimum fare and whether anyone has published a primary document for the Nehru story; update the receipts beat if so."
+ ]
+}

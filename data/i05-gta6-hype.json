@@ -1,0 +1,2609 @@
+{
+ "id": "i05-gta6-hype",
+ "tab": "Infotainment",
+ "title": "2 weeks later, is GTA 6 worth the hype?",
+ "one_liner": "Critics gave GTA 6 a 99, Metacritic users gave it a 5.6, and in India it costs ₹70,989 to even find out who is right.",
+ "premise_check": {
+  "verdict": "holds",
+  "note": "GTA 6 did launch on schedule on 19 Nov 2026 (12 am IST in India) on PS5 and Xbox Series X|S only. There is no PC, PS4 or Xbox One version, and Rockstar has not announced a PC date (GamesBeat sources say Q1 2027, unconfirmed). Today, 10 Dec 2026, is exactly 3 weeks after launch, so '2 weeks later' is already slightly stale: retitle as '3 weeks later' or keep '2 weeks' only if posted framed as 'after 2 weeks of playing'. The hype question is live: critics scored it 99 on Metacritic (record-tying with Ocarina of Time), Take-Two claims $3.79B first-day retail sales, Sony counts 39M+ PS5 players in 4 days, yet Metacritic users sit around 5.5 to 5.7 (partly review bombing, partly real complaints about the 30fps cap, slow first 8 hours and the Jason/Lucia relationship system). Sales numbers conflict across Take-Two, Sensor Tower and Alinea; flag the source every time you say a number."
+ },
+ "backstory": "Grand Theft Auto VI launched worldwide on 19 November 2026, 13 years after GTA V (September 2013). It reached Indian players at midnight IST. Rockstar first targeted fall 2025, then on 2 May 2025 slipped it to 26 May 2026, then slipped again in November 2025 to 19 November 2026. Al Jazeera put the development cost above $1 billion. The game is set in Leonida, Rockstar's version of Florida, with Vice City as its Miami. You play a criminal couple, Jason Duval and Lucia Caminos, in a Bonnie and Clyde story.\n\nThe hype was unprecedented before a single copy sold. Trailer 1 (December 2023) did 93 million YouTube views in 24 hours and now sits above 314 million. Rockstar said Trailer 2 (6 May 2025) hit 475 million views across platforms in a day. In June 2026 Rockstar set the price at $79.99 standard and $99.99 Ultimate, and said boxed copies would carry only a download code, no disc. That started the first real backlash: no resale, no ownership.\n\nCritics went all in. When embargoes lifted on 18 November, the game landed at 99 on Metacritic from 150+ reviews, tying The Legend of Zelda: Ocarina of Time as the highest-rated game ever. GameSpot and Forbes gave 10/10. Even the positive reviews flagged the same three things: a slow, tutorial-heavy opening, pacing that leans on the relationship story, and a 30fps cap on every console including the PS5 Pro.\n\nThen the money. On 20 November Take-Two said GTA 6 did an estimated $3.79 billion in first-day retail sales, with 32.5 million copies sold before release, calling it the biggest entertainment launch in history. GTA V's first day in 2013 was about $800 million. On 23 November Sony said 39 million+ unique PS5 players spent 683 million hours in Leonida between 19 and 22 November, set an all-time PlayStation concurrent-player record, and that GTA 6 was the first game played on 70% of newly connected PS5s. Call of Duty's daily players fell an estimated 42% that week (Alinea).\n\nPlayers were less unanimous. Metacritic's user score opened at 5.2 and settled around 5.6 from about 97,000 ratings. Part of that is review bombing: Metacritic does not check ownership, new accounts left zeros, and a fan war with the Zelda: Ocarina of Time remake spilled over. But owner-only stores tell a different story: PlayStation Store 4.8/5 from about 270,000 ratings, Xbox 4.7 to 4.9. The real complaints are narrow and repeat everywhere: 30fps, a slow first 8 hours, and a relationship mechanic some call a 'girlfriend simulator'. On 30 November Rockstar shipped patch 930.087.001 with 117 fixes (crashes, stuck weather, autosave, mission bugs). Players then claimed a graphics downgrade; Digital Foundry tested it and found none.\n\nIndia is its own story. The game is ₹5,999 (Standard) and ₹7,499 (Ultimate), around $62.60, the second-cheapest price in the world after Japan. But the console is the wall: a PS5 Digital is ₹64,990, so a first-timer pays about ₹70,989. India's PS5 install base is estimated at only about 750,000 units, and a Lumikai survey says 97% of Indian gamers play on phones. India grew up on pirated GTA Vice City and San Andreas on PCs, and there is no PC version. Even so, cafes in Delhi doubled hourly rates from ₹250 to ₹500, CarryMinati's and Mythpat's launch streams each crossed 19 million views on YouTube, bOAt gave staff the day off, and PM Modi posted a 10-slide 'India is playing a whole new game' carousel comparing India in the GTA V and GTA VI eras.",
+ "key_facts": [
+  {
+   "fact": "GTA 6 launched 19 Nov 2026 on PS5 and Xbox Series X|S, 13 years after GTA V; first main-series GTA since 2013.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/11/19/grand-theft-auto-vi-launches-to-rave-reviews-after-13-year-wait",
+   "date": "2026-11"
+  },
+  {
+   "fact": "Metacritic critic score 99 from 150+ reviews, tying Zelda: Ocarina of Time for the highest Metascore ever.",
+   "source": "Al Jazeera / Dexerto",
+   "url": "https://www.dexerto.com/gta/gta-6-is-the-joint-best-reviewed-game-of-the-all-time-3429300/",
+   "date": "2026-11"
+  },
+  {
+   "fact": "Estimated development cost above $1 billion; release delayed twice from the original 2025 target.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/11/19/grand-theft-auto-vi-launches-to-rave-reviews-after-13-year-wait",
+   "date": "2026-11"
+  },
+  {
+   "fact": "Take-Two: estimated $3.79B in first-day worldwide retail sales (through 19 Nov) and 32.5M copies sold pre-release; called it the biggest entertainment launch in history. Figure is consumer retail spend, not Take-Two net revenue.",
+   "source": "Anadolu Agency",
+   "url": "https://aa.com.tr/en/science-technology/grand-theft-auto-6-breaks-entertainment-launch-record-with-379b-in-first-day-sales/4134139",
+   "date": "2026-11"
+  },
+  {
+   "fact": "GTA V did over $800M in retail sales in its first 24 hours (2013) and $1B in three days; it has shipped nearly 235M copies.",
+   "source": "Anadolu Agency",
+   "url": "https://aa.com.tr/en/science-technology/grand-theft-auto-6-breaks-entertainment-launch-record-with-379b-in-first-day-sales/4134139",
+   "date": "2026-11"
+  },
+  {
+   "fact": "Sony: 39M+ unique PS5 players and 683M hours played between 19 and 22 Nov; all-time PlayStation concurrent-player record (exact peak not disclosed); first game played on 70% of newly connected PS5s.",
+   "source": "Game Informer (citing PlayStation Blog)",
+   "url": "https://gameinformer.com/2026/11/24/grand-theft-auto-vi-reaches-highest-concurrent-player-count-ever-for-ps5-more-than-683",
+   "date": "2026-11"
+  },
+  {
+   "fact": "Metacritic user score opened at 5.2/10 from 13,192 ratings within hours of unlocking, versus 9.0 for RDR2 and 8.5 for GTA V.",
+   "source": "Notebookcheck",
+   "url": "https://www.notebookcheck.net/GTA-6-Metacritic-user-score-opens-at-5-2-10-prompting-review-bombing-accusations.1455598.0.html",
+   "date": "2026-11"
+  },
+  {
+   "fact": "By late November the user score sat at 5.6 from about 97,000 ratings, while PlayStation Store showed 4.8/5 from about 270,000 owner ratings and Xbox Store 4.7/5.",
+   "source": "KitGuru",
+   "url": "https://www.kitguru.net/?p=752447",
+   "date": "2026-11"
+  },
+  {
+   "fact": "GTA 6 runs at 30fps on every console including PS5 Pro, with no 60fps mode; Digital Foundry found base PS5 struggles to hold 30 in some scenes.",
+   "source": "Ynet / Tom's Hardware",
+   "url": "https://www.ynetnews.com/tech-and-digital/article/b142ougj7l",
+   "date": "2026-11"
+  },
+  {
+   "fact": "Title Update 930.087.001 (30 Nov 2026) shipped 117 fixes: crashes, stuck weather, autosave and mission progression bugs; 1.178GB on PS5.",
+   "source": "Digital Trends",
+   "url": "https://digitaltrends.com/gaming/rockstar-rolls-out-117-fixes-for-gta-6-ends-up-downgrading-visuals-on-gaming-consoles",
+   "date": "2026-11"
+  },
+  {
+   "fact": "Players alleged a post-patch graphics downgrade; Digital Foundry tested PS5, PS5 Pro and Series X and found no downgrade, attributing differences to weather.",
+   "source": "TweakTown",
+   "url": "https://www.tweaktown.com/news/115042/digital-foundry-busts-myth-of-gta-6-graphics-downgrade-after-first-patch/index.html",
+   "date": "2026-12"
+  },
+  {
+   "fact": "Pricing set June 2026: $79.99 Standard, $99.99 Ultimate; boxed copies contain a download code, not a disc.",
+   "source": "Fortune",
+   "url": "https://fortune.com/2026/06/25/gta-6-release-date-price-no-disc-rockstar-games/",
+   "date": "2026-06"
+  },
+  {
+   "fact": "India price: ₹5,999 Standard, ₹7,499 Ultimate (PS5). New player with a ₹64,990 PS5 Digital pays about ₹70,989 total. GTA V launched in India at ₹2,999 in 2013, so the price exactly doubled.",
+   "source": "Business Today",
+   "url": "https://www.businesstoday.in/technology/photo/gta-6-costs-rs5999-in-india-but-rs70989-if-you-dont-own-a-ps5-the-full-bill-570808-2026-12-02",
+   "date": "2026-12"
+  },
+  {
+   "fact": "At about $62.60, India is the second-cheapest market for GTA 6 after Japan ($62.42); Israel is the most expensive listed at $103.79.",
+   "source": "The Daily Pioneer (citing IGN India / @loadingdoselord)",
+   "url": "https://dailypioneer.com/technology/gta-vi-is-finally-here-but-can-india-afford-to-play-it",
+   "date": "2026-11"
+  },
+  {
+   "fact": "India's lifetime PS5 install base is estimated at about 750,000 units (100,000 via grey market) and Xbox at about 50,000; no official figures exist.",
+   "source": "The Daily Pioneer (citing ET BrandEquity)",
+   "url": "https://dailypioneer.com/technology/gta-vi-is-finally-here-but-can-india-afford-to-play-it",
+   "date": "2026-11"
+  },
+  {
+   "fact": "Lumikai's 2024-25 survey: 97% of surveyed Indian gamers play on smartphones; 22% have console access.",
+   "source": "Outlook India",
+   "url": "https://www.outlookindia.com/national/gta-6-fever-how-india-is-experiencing-the-worlds-biggest-gaming-phenomenon",
+   "date": "2026-11"
+  },
+  {
+   "fact": "Delhi's Immortal Gaming cafe raised its hourly rate from ₹250 to ₹500 for launch; a Pune cafe sold out launch night with players travelling 50 to 70 km.",
+   "source": "Outlook India",
+   "url": "https://www.outlookindia.com/national/gta-6-fever-how-india-is-experiencing-the-worlds-biggest-gaming-phenomenon",
+   "date": "2026-11"
+  },
+  {
+   "fact": "PM Modi posted a 10-slide carousel 'India is playing a whole new game!' on launch day comparing India between GTA V and GTA VI eras (e.g. extreme poverty 27% to 2.6%, solar 2.82 GW to 175 GW).",
+   "source": "Outlook Respawn",
+   "url": "https://respawn.outlookindia.com/gaming/gaming-news/pm-modis-gta-vi-post-sparks-debate-amid-record-game-sales",
+   "date": "2026-11"
+  },
+  {
+   "fact": "Take-Two filed a DMCA notice on 24 Nov 2026 removing 3,007 GitHub repositories tied to 'Project Leonida', an unofficial PC port built from a leaked Xbox build.",
+   "source": "PC Guide",
+   "url": "https://www.pcguide.com/news/unofficial-gta-6-pc-port-and-over-3000-repositories-taken-down-as-take-two-takes-action/",
+   "date": "2026-11"
+  },
+  {
+   "fact": "Call of Duty's daily active users fell about 42% (7.5M to 4.4M) after GTA 6 launched; Fortnite fell 28% (Alinea estimates).",
+   "source": "Player.one",
+   "url": "https://www.player.one/gta-6-launches-call-dutys-daily-player-count-falls-42-fortnites-drops-28-ea-sports-fc-27-164610",
+   "date": "2026-11"
+  },
+  {
+   "fact": "Arion Kurtaj, the Lapsus$ hacker who leaked about 90 GTA 6 clips in 2022, was sentenced on 23 Nov 2026 to seven years and released on licence.",
+   "source": "Gizbot",
+   "url": "https://www.gizbot.com/gaming/gta-6-has-been-out-for-a-week-and-the-internet-has-been-busy-129919.html",
+   "date": "2026-11"
+  },
+  {
+   "fact": "Rockstar North's Rob Nelson told the NYT he finished the game in about 80 hours; that works out to about ₹75/hour for the game alone, ₹887/hour if you buy a PS5 for it.",
+   "source": "Business Today",
+   "url": "https://www.businesstoday.in/technology/photo/gta-6-costs-rs5999-in-india-but-rs70989-if-you-dont-own-a-ps5-the-full-bill-570808-2026-12-02",
+   "date": "2026-12"
+  },
+  {
+   "fact": "Take-Two CEO Strauss Zelnick on skipping PC: 'Rockstar always starts on console because... you're judged by serving the core.'",
+   "source": "gHacks (Bloomberg interview)",
+   "url": "https://www.ghacks.net/2026/05/05/gta-6-skips-pc-at-launch-to-serve-console-audience-first-take-two-ceo-says/",
+   "date": "2026-05"
+  },
+  {
+   "fact": "Collider's 9 Dec review, 'Three Weeks Later, This Is the Greatest Game of All Time', scored it 10 and called it 'the first game that feels worth calling a quadruple-A title'.",
+   "source": "Collider",
+   "url": "https://collider.com/grand-theft-auto-6-review/",
+   "date": "2026-12"
+  }
+ ],
+ "numbers": [
+  {
+   "value": "99 vs 5.6",
+   "label": "Metacritic critic score vs user score",
+   "context": "Biggest critic-user gap of any blockbuster; owner-only PlayStation Store rating is 4.8/5 from ~270,000 reviews",
+   "url": "https://www.kitguru.net/?p=752447"
+  },
+  {
+   "value": "$3.79 billion",
+   "label": "Take-Two's estimated first-day retail sales",
+   "context": "Nearly 5x GTA V's ~$800M first day in 2013; at the ~₹96/$ rate implied by IGN India's conversion, about ₹36,000 crore in one day",
+   "url": "https://aa.com.tr/en/science-technology/grand-theft-auto-6-breaks-entertainment-launch-record-with-379b-in-first-day-sales/4134139"
+  },
+  {
+   "value": "32.5 million",
+   "label": "Copies sold before release (Take-Two)",
+   "context": "Conflicts: Sensor Tower said 17.07M by 18 Nov; another Sensor Tower cut said 24.5M incl. day one; Alinea later estimated 53M and $4.7B first week. Always name the source.",
+   "url": "https://aa.com.tr/en/science-technology/grand-theft-auto-6-breaks-entertainment-launch-record-with-379b-in-first-day-sales/4134139"
+  },
+  {
+   "value": "39 million+",
+   "label": "Unique PS5 players, 19 to 22 Nov",
+   "context": "683M hours played, about 17.4 hours per player in four days",
+   "url": "https://gameinformer.com/2026/11/24/grand-theft-auto-vi-reaches-highest-concurrent-player-count-ever-for-ps5-more-than-683"
+  },
+  {
+   "value": "₹70,989",
+   "label": "Cost for an Indian first-timer (PS5 Digital ₹64,990 + game ₹5,999)",
+   "context": "The game is only 8.5% of the bill; ₹887 per hour over an 80-hour playthrough",
+   "url": "https://www.businesstoday.in/technology/photo/gta-6-costs-rs5999-in-india-but-rs70989-if-you-dont-own-a-ps5-the-full-bill-570808-2026-12-02"
+  },
+  {
+   "value": "₹5,999",
+   "label": "India Standard Edition price",
+   "context": "Exactly double GTA V's ₹2,999 in 2013; second-cheapest country in the world for GTA 6",
+   "url": "https://www.businesstoday.in/technology/photo/gta-6-costs-rs5999-in-india-but-rs70989-if-you-dont-own-a-ps5-the-full-bill-570808-2026-12-02"
+  },
+  {
+   "value": "~750,000",
+   "label": "Estimated PS5s in India (lifetime)",
+   "context": "vs 39M+ PS5 players worldwide in the first 4 days; no official figure exists",
+   "url": "https://dailypioneer.com/technology/gta-vi-is-finally-here-but-can-india-afford-to-play-it"
+  },
+  {
+   "value": "30 fps",
+   "label": "Frame-rate cap on every console, including PS5 Pro",
+   "context": "No 60fps mode; the number 1 real complaint in user reviews",
+   "url": "https://www.ynetnews.com/tech-and-digital/article/b142ougj7l"
+  },
+  {
+   "value": "117",
+   "label": "Fixes in the first big patch (30 Nov)",
+   "context": "Crashes, stuck weather, autosave, mission bugs",
+   "url": "https://digitaltrends.com/gaming/rockstar-rolls-out-117-fixes-for-gta-6-ends-up-downgrading-visuals-on-gaming-consoles"
+  },
+  {
+   "value": "₹250 to ₹500",
+   "label": "Hourly rate at Delhi's Immortal Gaming cafe during launch",
+   "context": "Cafes became the cheapest way in for most Indians",
+   "url": "https://www.outlookindia.com/national/gta-6-fever-how-india-is-experiencing-the-worlds-biggest-gaming-phenomenon"
+  },
+  {
+   "value": "3,007",
+   "label": "GitHub repos Take-Two took down for an unofficial PC port",
+   "context": "Shows how badly PC players want it; official PC date still unannounced",
+   "url": "https://www.pcguide.com/news/unofficial-gta-6-pc-port-and-over-3000-repositories-taken-down-as-take-two-takes-action/"
+  },
+  {
+   "value": "-42%",
+   "label": "Call of Duty daily players after GTA 6 launch (Alinea est.)",
+   "context": "7.5M to 4.4M; Fortnite -28%",
+   "url": "https://www.player.one/gta-6-launches-call-dutys-daily-player-count-falls-42-fortnites-drops-28-ea-sports-fc-27-164610"
+  },
+  {
+   "value": "97%",
+   "label": "Indian gamers who play on smartphones (Lumikai)",
+   "context": "Only 22% have console access",
+   "url": "https://www.outlookindia.com/national/gta-6-fever-how-india-is-experiencing-the-worlds-biggest-gaming-phenomenon"
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1997",
+   "event": "First Grand Theft Auto releases, a 2D top-down game."
+  },
+  {
+   "date": "17 Sep 2013",
+   "event": "GTA V launches; $800M first day, ₹2,999 in India."
+  },
+  {
+   "date": "Sep 2022",
+   "event": "Hacker Arion Kurtaj leaks about 90 clips of unfinished GTA 6 footage."
+  },
+  {
+   "date": "Dec 2023",
+   "event": "Trailer 1: 93M YouTube views in 24 hours, a non-music record."
+  },
+  {
+   "date": "2 May 2025",
+   "event": "First delay: fall 2025 pushed to 26 May 2026."
+  },
+  {
+   "date": "6 May 2025",
+   "event": "Trailer 2: Rockstar claims 475M cross-platform views in 24 hours."
+  },
+  {
+   "date": "Nov 2025",
+   "event": "Second delay to 19 Nov 2026."
+  },
+  {
+   "date": "24 Jun 2026",
+   "event": "Price announced: $79.99 / $99.99; boxed copies hold only a download code."
+  },
+  {
+   "date": "12 Nov 2026",
+   "event": "Pre-load opens; PS5 needs 212GB free."
+  },
+  {
+   "date": "18 Nov 2026",
+   "event": "Review embargo lifts: Metacritic 99."
+  },
+  {
+   "date": "19 Nov 2026",
+   "event": "Launch at midnight IST. Modi posts GTA-style carousel. bOAt gives staff the day off."
+  },
+  {
+   "date": "20 Nov 2026",
+   "event": "Take-Two announces $3.79B first-day sales; Metacritic user score opens at 5.2."
+  },
+  {
+   "date": "23 Nov 2026",
+   "event": "Sony: 39M+ PS5 players, biggest launch in PlayStation history. Kurtaj sentenced."
+  },
+  {
+   "date": "24 Nov 2026",
+   "event": "Take-Two DMCA takes down 3,007 GitHub repos of the 'Project Leonida' PC port."
+  },
+  {
+   "date": "30 Nov 2026",
+   "event": "Patch 930.087.001 with 117 fixes; 'downgrade' claims follow."
+  },
+  {
+   "date": "Early Dec 2026",
+   "event": "Digital Foundry finds no downgrade; '2 weeks later' and '100 hours later' honest reviews flood YouTube."
+  },
+  {
+   "date": "9 Dec 2026",
+   "event": "Collider: '3 weeks later, this is the greatest game of all time.'"
+  }
+ ],
+ "people": [
+  {
+   "name": "Strauss Zelnick",
+   "role": "Take-Two CEO",
+   "why_matters": "Owns the 'console first, PC later' decision that hits Indian PC players hardest."
+  },
+  {
+   "name": "Rob Nelson",
+   "role": "Rockstar North co-studio head",
+   "why_matters": "His '80 hours to finish' line gives you the cost-per-hour maths."
+  },
+  {
+   "name": "Jason Duval and Lucia Caminos",
+   "role": "The two protagonists",
+   "why_matters": "Jason's blandness and their relationship meter are the biggest story complaint."
+  },
+  {
+   "name": "CarryMinati (Ajey Nagar)",
+   "role": "Indian YouTuber",
+   "why_matters": "His ~10-hour launch stream 'CARRYMINATI PLAYS GTA VI' has 19.1M views; India watched GTA 6 more than it played it."
+  },
+  {
+   "name": "Mythpat (Mithilesh Patankar)",
+   "role": "Indian gaming creator",
+   "why_matters": "Launch livestream at 19.2M views; reportedly earned up to ₹10 lakh in a day (unverified, Dinamani via Gizbot)."
+  },
+  {
+   "name": "Narendra Modi",
+   "role": "Prime Minister of India",
+   "why_matters": "Turned the launch into a 10-slide political carousel, making GTA 6 a mainstream Indian news story."
+  },
+  {
+   "name": "penguinz0 (Charlie)",
+   "role": "US YouTuber",
+   "why_matters": "'Does GTA 6 Live Up to the Hype' (5.3M views) is the defining 'honest hype check' video; comments are the best audience pulse."
+  },
+  {
+   "name": "Digital Foundry",
+   "role": "Technical analysis outlet",
+   "why_matters": "Explained the 30fps cap and debunked the patch downgrade claim."
+  },
+  {
+   "name": "Arion Kurtaj",
+   "role": "Lapsus$ hacker",
+   "why_matters": "Leaked the game in 2022; sentenced in launch week, a neat bookend."
+  },
+  {
+   "name": "Obbe Vermeij",
+   "role": "Ex-Rockstar North technical director",
+   "why_matters": "Called the opening a 'girlfriend-simulator feel' but said 'GTA magic kicks in' later; a credible insider take."
+  }
+ ],
+ "audience_talk": {
+  "summary": "Three weeks in, the conversation has split into two rooms. In the global room, the top fight is critics' 99 versus Metacritic users' 5.6, and most commenters agree the zeros are trolls, culture-war accounts and a Zelda fan war, while owner-only ratings (4.8/5 on PlayStation) show buyers are happy. The real complaints are narrow and repeat everywhere: the 30fps cap even on PS5 Pro, a slow, tutorial-heavy first 8 to 10 hours, and Jason's flat personality ('ok sure sounds good'). A big chunk of commenters push back on the outrage itself, calling it ragebait and engagement farming, and argue no game could survive 13 years of hype. The jokes write themselves: 'Florida man simulator', 'the story picks up after 800 hours', 'maybe the real GTA 6 was the friends we made'. In the Indian room the debate is money, not frame rates. The game at ₹5,999 is cheap by world standards, but the ₹65,000 PS5 is the wall. The top Hindi comments are self-mocking ('Legends watching without money', 'gareebi yaad dilane ke liye'), with a serious undercurrent that gaming has become a luxury for the middle class, and a loud 'PC hi best hai, wait karo' camp. Indians mostly experienced GTA 6 through CarryMinati and Mythpat streams and gaming cafes.",
+  "themes": [
+   {
+    "theme": "No game could survive 13 years of hype",
+    "share": "dominant",
+    "what_they_say": "Expectations were impossible; people wanted GTA 5.5 or a life-changing event and got a very good game.",
+    "quotes": [
+     {
+      "text": "Honestly, no game will live up to the hype after a decade of anticipation.",
+      "platform": "YouTube",
+      "likes": 13000,
+      "url": "https://www.youtube.com/watch?v=Bhti3dZCtXM"
+     },
+     {
+      "text": "I do think a good amount of people just wanted gta 5.5.",
+      "platform": "YouTube",
+      "likes": 12000,
+      "url": "https://www.youtube.com/watch?v=Bhti3dZCtXM"
+     },
+     {
+      "text": "People were legit expecting and hoping for GTA 6 to solve all their life and world problems for them.",
+      "platform": "YouTube",
+      "likes": 1500,
+      "url": "https://www.youtube.com/watch?v=Bhti3dZCtXM"
+     },
+     {
+      "text": "Maybe believing this will be the greatest game of all time isn't the best way to enjoy a game",
+      "platform": "YouTube",
+      "likes": 313,
+      "url": "https://www.youtube.com/watch?v=Bhti3dZCtXM"
+     },
+     {
+      "text": "For an entire generation this is their second GTA game and it shows",
+      "platform": "YouTube",
+      "likes": 1700,
+      "url": "https://www.youtube.com/watch?v=Bhti3dZCtXM"
+     }
+    ]
+   },
+   {
+    "theme": "Slow opening, bland Jason, relationship meter",
+    "share": "common",
+    "what_they_say": "The first 8 to 10 hours feel like chores and a romance sim; Jason is a blank; others love the grounded couple.",
+    "quotes": [
+     {
+      "text": "Jason is a Sims character who escaped and ended up in GTA",
+      "platform": "YouTube",
+      "likes": 6500,
+      "url": "https://www.youtube.com/watch?v=Bhti3dZCtXM"
+     },
+     {
+      "text": "90% of Jason's dialog is \"ok sure sounds good\"",
+      "platform": "YouTube",
+      "likes": 1900,
+      "url": "https://www.youtube.com/watch?v=Bhti3dZCtXM"
+     },
+     {
+      "text": "The start of this game is like if Trevors trailer park section lasted 10 hours",
+      "platform": "YouTube",
+      "likes": 1600,
+      "url": "https://www.youtube.com/watch?v=Bhti3dZCtXM"
+     },
+     {
+      "text": "Jason has the personality of a rock.",
+      "platform": "Reddit",
+      "likes": null,
+      "url": "https://www.esquireindia.co.in/amp/story/tech-and-auto/gaming/gta-6s-jason-and-lucia-no-match-for-michael-trevor-franklin-or-arthur-morgan-reddit-is-split"
+     },
+     {
+      "text": "Probably the best duo I've experienced in a game.",
+      "platform": "Reddit",
+      "likes": null,
+      "url": "https://www.esquireindia.co.in/amp/story/tech-and-auto/gaming/gta-6s-jason-and-lucia-no-match-for-michael-trevor-franklin-or-arthur-morgan-reddit-is-split"
+     },
+     {
+      "text": "Personally, I very much prefer this grounded approach to the characters instead of over the top. It’s why I couldn’t finish gta V recently, every character has the over the top knob cranked to 11 and it’s hard to enjoy imo.",
+      "platform": "YouTube",
+      "likes": 7,
+      "url": "https://www.youtube.com/watch?v=Bhti3dZCtXM"
+     }
+    ]
+   },
+   {
+    "theme": "30fps and performance",
+    "share": "common",
+    "what_they_say": "The 30fps cap on a ₹65k+ console is the one technical complaint everyone shares; RDR2 fans shrug it off.",
+    "quotes": [
+     {
+      "text": "The people who say there's no difference between 30fps and 60fps are just straight up lying.",
+      "platform": "YouTube",
+      "likes": 1000,
+      "url": "https://www.youtube.com/watch?v=Bhti3dZCtXM"
+     },
+     {
+      "text": "To be fair, as a reddead player the 30 fps really doesn’t bother me. Id rather take less frames and have a fully flushed out in depth experience.",
+      "platform": "YouTube",
+      "likes": 22,
+      "url": "https://www.youtube.com/watch?v=Bhti3dZCtXM"
+     },
+     {
+      "text": "making us wait 13 years for an 80-100$ (maybe invisible or stolen) code in a box that only runs at 30 FPS,",
+      "platform": "Metacritic",
+      "likes": null,
+      "url": "https://dexerto.com/gaming/gta-6-and-ocarina-of-time-remake-caught-in-metacritic-review-bomb-war-3430280"
+     },
+     {
+      "text": "a buggy mess at launch.",
+      "platform": "Metacritic",
+      "likes": null,
+      "url": "https://dexerto.com/gaming/gta-6-and-ocarina-of-time-remake-caught-in-metacritic-review-bomb-war-3430280"
+     }
+    ]
+   },
+   {
+    "theme": "Review bombing and ragebait fatigue",
+    "share": "common",
+    "what_they_say": "The 5.6 is trolls and a Zelda fan war; outrage creators are farming engagement; but fanboys also attack fair criticism.",
+    "quotes": [
+     {
+      "text": "what really stands out is the sheer amount of ragebait engagement farming around this release. it's surreal. people act like they were forced to buy it and then the game killed their parents.",
+      "platform": "YouTube",
+      "likes": 661,
+      "url": "https://www.youtube.com/watch?v=Bhti3dZCtXM"
+     },
+     {
+      "text": "Rockstar fans are so aggressive to people saying ANY negative things to GTA 6 that it's kinda hard to say any criticism about the game.",
+      "platform": "YouTube",
+      "likes": 1700,
+      "url": "https://www.youtube.com/watch?v=Bhti3dZCtXM"
+     },
+     {
+      "text": "People like this are so lazy. Metacritic is not the only place that users can rate games.",
+      "platform": "X",
+      "likes": null,
+      "url": "https://dexerto.com/gaming/gta-6-and-ocarina-of-time-remake-caught-in-metacritic-review-bomb-war-3430280"
+     },
+     {
+      "text": "the biggest disappointment in gaming history.",
+      "platform": "Metacritic",
+      "likes": null,
+      "url": "https://dexerto.com/gaming/gta-6-and-ocarina-of-time-remake-caught-in-metacritic-review-bomb-war-3430280"
+     },
+     {
+      "text": "Fan forever GTA 6. Go cry fans of Zelda,",
+      "platform": "Metacritic",
+      "likes": null,
+      "url": "https://dexerto.com/gaming/gta-6-and-ocarina-of-time-remake-caught-in-metacritic-review-bomb-war-3430280"
+     },
+     {
+      "text": "The real problem is most of these people are chronically online. If you enjoy the game, play it. If you don’t enjoy the game, then you have a whole backlog of unfinished games, go play one of them.",
+      "platform": "YouTube",
+      "likes": 33,
+      "url": "https://www.youtube.com/watch?v=Bhti3dZCtXM"
+     }
+    ]
+   },
+   {
+    "theme": "India: the game is cheap, the PS5 is not",
+    "share": "dominant",
+    "what_they_say": "Self-mocking jokes about watching without money; serious point that gaming is now a luxury; PC players say wait.",
+    "quotes": [
+     {
+      "text": "Do i own ps5 - No' Did I watch the video - Yes!🎉",
+      "platform": "YouTube",
+      "likes": 1300,
+      "url": "https://www.youtube.com/watch?v=WwnO4-Yb-V0"
+     },
+     {
+      "text": "Pocket main 20 rs hain phir bhi full video dekh liya🙂",
+      "platform": "YouTube",
+      "likes": 156,
+      "url": "https://www.youtube.com/watch?v=WwnO4-Yb-V0"
+     },
+     {
+      "text": "Legends watching without money 😅",
+      "platform": "YouTube",
+      "likes": 114,
+      "url": "https://www.youtube.com/watch?v=WwnO4-Yb-V0"
+     },
+     {
+      "text": "Gaming has officially become a luxury, something increasingly out of reach for the average middle-class person. Bravo, what an achievement!",
+      "platform": "YouTube",
+      "likes": 32,
+      "url": "https://www.youtube.com/watch?v=WwnO4-Yb-V0"
+     },
+     {
+      "text": "Thank you Bhai gareebi yaad dilane ke liye 😂😢",
+      "platform": "YouTube",
+      "likes": 6,
+      "url": "https://www.youtube.com/watch?v=WwnO4-Yb-V0"
+     },
+     {
+      "text": "Kuch bhi bolo lekin agar aap game enthusiast ho aur games late khelne se apko farak nahi padta toh pc hi best he bhai",
+      "platform": "YouTube",
+      "likes": 23,
+      "url": "https://www.youtube.com/watch?v=WwnO4-Yb-V0"
+     },
+     {
+      "text": "🎉thanks bro graphics card khridunga 30000-45000 par zindagie console nhi khridunga😂.",
+      "platform": "YouTube",
+      "likes": 13,
+      "url": "https://www.youtube.com/watch?v=WwnO4-Yb-V0"
+     },
+     {
+      "text": "11:44 guys he’s absolutely right! My PS5 has been sitting idle for the last 4 months. I bought it for ₹55K just because I wanted to play GTA 6, but the expenses haven’t stopped since then i have spent more than 50k extra",
+      "platform": "YouTube",
+      "likes": 58,
+      "url": "https://www.youtube.com/watch?v=WwnO4-Yb-V0"
+     },
+     {
+      "text": "6:13 free fire hi badiya hai hamare liye to 😢",
+      "platform": "YouTube",
+      "likes": 65,
+      "url": "https://www.youtube.com/watch?v=WwnO4-Yb-V0"
+     },
+     {
+      "text": "Mera to sapna sapna hii rah gaya .... 😅😅😅 Middle class ke log jo ghar ke jimmedari ke saath khud kaa sokh rakhe uske liye ye sokh bhari padega ...",
+      "platform": "YouTube",
+      "likes": 1,
+      "url": "https://www.youtube.com/watch?v=WwnO4-Yb-V0"
+     }
+    ]
+   },
+   {
+    "theme": "'Sims with crime': chores, groceries, home improvement",
+    "share": "common",
+    "what_they_say": "The domestic missions and relationship errands make it feel like a life sim; the sharpest jokes of the launch.",
+    "quotes": [
+     {
+      "text": "You can't afford a real home, but you can pay $ 100 to remodel your virtual home.",
+      "platform": "YouTube",
+      "likes": 1600,
+      "url": "https://www.youtube.com/watch?v=cDVrSn2lm_A"
+     },
+     {
+      "text": "Buying groceries in a game is a luxury in this economy lol",
+      "platform": "YouTube",
+      "likes": 834,
+      "url": "https://www.youtube.com/watch?v=cDVrSn2lm_A"
+     },
+     {
+      "text": "Grand Domestic Life Simulator.",
+      "platform": "YouTube",
+      "likes": 565,
+      "url": "https://www.youtube.com/watch?v=cDVrSn2lm_A"
+     },
+     {
+      "text": "13 years to clean the dishes",
+      "platform": "YouTube",
+      "likes": 912,
+      "url": "https://www.youtube.com/watch?v=JVm5p33LQRw"
+     },
+     {
+      "text": "First 10 minutes of GTA 5 you steal a car. First 10 minutes of GTA 6, you fail to steal a car in a cutscene.",
+      "platform": "YouTube",
+      "likes": 250,
+      "url": "https://www.youtube.com/watch?v=JVm5p33LQRw"
+     },
+     {
+      "text": "I really really really think Jason and Lucia should've started the game as new crime partners and over time YOU THE PLAYER decide if you want them to be romantically involved or just a professional crime duo.",
+      "platform": "YouTube",
+      "likes": 139,
+      "url": "https://www.youtube.com/watch?v=cDVrSn2lm_A"
+     },
+     {
+      "text": "my favorite meme: people taking days off from their real life work only to wake up early and go to work in GTA6.",
+      "platform": "YouTube",
+      "likes": 2000,
+      "url": "https://www.youtube.com/watch?v=JVm5p33LQRw"
+     }
+    ]
+   },
+   {
+    "theme": "Code in a box, never pre-order",
+    "share": "common",
+    "what_they_say": "The disc-less physical edition and the pre-order frenzy are treated as the real lesson of launch.",
+    "quotes": [
+     {
+      "text": "The plastic case being empty but still having a slot for a disc is so fucking funny",
+      "platform": "YouTube",
+      "likes": 1600,
+      "url": "https://www.youtube.com/watch?v=cDVrSn2lm_A"
+     },
+     {
+      "text": "Paying $80.00 for a protective disk case with no disk is wild",
+      "platform": "YouTube",
+      "likes": 310,
+      "url": "https://www.youtube.com/watch?v=cDVrSn2lm_A"
+     },
+     {
+      "text": "Do we once again need to remind people to not preorder products with an unlimited stock?",
+      "platform": "YouTube",
+      "likes": 804,
+      "url": "https://www.youtube.com/watch?v=cDVrSn2lm_A"
+     },
+     {
+      "text": "No joke when PC players said to console players “have fun beta testing”",
+      "platform": "YouTube",
+      "likes": 2200,
+      "url": "https://www.youtube.com/watch?v=JVm5p33LQRw"
+     },
+     {
+      "text": "The glitches would be completely fine if the game wasn't delayed with the explicit purpose of \"polish\" lol",
+      "platform": "YouTube",
+      "likes": 195,
+      "url": "https://www.youtube.com/watch?v=JVm5p33LQRw"
+     },
+     {
+      "text": "People be blowing the bugs and glitches way out of proportion. People see a handful of clips of glitches, and suddenly however much of the game that doesn't glitch just gets ignored.",
+      "platform": "YouTube",
+      "likes": 4,
+      "url": "https://www.youtube.com/watch?v=JVm5p33LQRw"
+     }
+    ]
+   },
+   {
+    "theme": "India watched it on CarryMinati and Mythpat",
+    "share": "dominant",
+    "what_they_say": "The launch was a streaming event in India: record streams, 'before GTA 6' memes retired, Carry praised as the one creator who just enjoyed it.",
+    "quotes": [
+     {
+      "text": "Most viewed stream of carry 💀💀💀",
+      "platform": "YouTube",
+      "likes": 4800,
+      "url": "https://www.youtube.com/watch?v=irNhWMG560k"
+     },
+     {
+      "text": "I think carry is the only one who enjoyed the game...others just complained about the story..well that's why he is carryminati.....",
+      "platform": "YouTube",
+      "likes": 2200,
+      "url": "https://www.youtube.com/watch?v=irNhWMG560k"
+     },
+     {
+      "text": "After 6 Years He Broke His Most Viewed Livestream Record ❤😂",
+      "platform": "YouTube",
+      "likes": 1600,
+      "url": "https://www.youtube.com/watch?v=irNhWMG560k"
+     },
+     {
+      "text": "Before GTA 6 Memes Are Officially Retired Today",
+      "platform": "YouTube",
+      "likes": 6900,
+      "url": "https://www.youtube.com/watch?v=LMbea5SozeM"
+     },
+     {
+      "text": "We got GTA 6 gameplay before GTA 6 USA official launch😂🎉",
+      "platform": "YouTube",
+      "likes": 222,
+      "url": "https://www.youtube.com/watch?v=LMbea5SozeM"
+     },
+     {
+      "text": "मेरे जैसा यहां कितने लोग हैं जो इस गेम के बारे में उतना कुछ जानता ही नहीं",
+      "platform": "YouTube",
+      "likes": 1500,
+      "url": "https://www.youtube.com/watch?v=XA3qYOliZN0"
+     },
+     {
+      "text": "मैं इस गेम के बारे में उतना ही जानता हूँ जितना मुकेश अंबानी जी मेरे बारे में जानते हैं",
+      "platform": "YouTube",
+      "likes": 57,
+      "url": "https://www.youtube.com/watch?v=XA3qYOliZN0"
+     },
+     {
+      "text": "Maine 3 years pehle 31k me 2 nd hand liya tha ps5 2 controller aur 7-8 games ke saath, kya samay tha yaar",
+      "platform": "YouTube",
+      "likes": 37,
+      "url": "https://www.youtube.com/watch?v=s8FQ3Rs0O0w"
+     },
+     {
+      "text": "I really regret buying a PS5 for this game",
+      "platform": "YouTube",
+      "likes": 3,
+      "url": "https://www.youtube.com/watch?v=h4qgQSgEdIc"
+     },
+     {
+      "text": "Yeh sab glitch next patch update me fix ho jayega.. Gta 6 jab pc pe launch hoga toh alg hi level ka hoga",
+      "platform": "YouTube",
+      "likes": 92,
+      "url": "https://www.youtube.com/watch?v=h4qgQSgEdIc"
+     },
+     {
+      "text": "GTA 6 Aa gayi khela par us level ka maja nahi Aa bekar ka kharcha ho Gaya mera toh ☹️",
+      "platform": "YouTube",
+      "likes": 11,
+      "url": "https://www.youtube.com/watch?v=h4qgQSgEdIc"
+     }
+    ]
+   },
+   {
+    "theme": "It gets good: patience defenders",
+    "share": "common",
+    "what_they_say": "Players deep in say the slow start pays off by mid chapter 2; the haters are short-attention streamers.",
+    "quotes": [
+     {
+      "text": "100+ hours in and I’m still in chapter 3. Trust me, don’t rush it, there’s so many different story lines and it’s hilarious",
+      "platform": "YouTube",
+      "likes": 105,
+      "url": "https://www.youtube.com/watch?v=Wytb2VQwynk"
+     },
+     {
+      "text": "This game brought back a feeling that I haven't felt in a video game since San Andreas dropped in 2004.",
+      "platform": "YouTube",
+      "likes": 67,
+      "url": "https://www.youtube.com/watch?v=Wytb2VQwynk"
+     },
+     {
+      "text": "GTA 6 makes GTA 5 look like GTA 3",
+      "platform": "YouTube",
+      "likes": 117,
+      "url": "https://www.youtube.com/watch?v=Wytb2VQwynk"
+     },
+     {
+      "text": "30FPS was traditionally for \"Console-Pushing titles\" and it feels like I have not truly felt one those in years until GTA6.",
+      "platform": "YouTube",
+      "likes": 2100,
+      "url": "https://www.youtube.com/watch?v=zzIwge_vV1o"
+     },
+     {
+      "text": "They basically created a ps6 game and released it on a ps5",
+      "platform": "YouTube",
+      "likes": 132,
+      "url": "https://www.youtube.com/watch?v=zzIwge_vV1o"
+     },
+     {
+      "text": "Regardless of whether or not you like Nick, he does have a good point here, even watching people play the game, the story isn’t exciting like it just seems like a dull tv show set in Miami",
+      "platform": "YouTube",
+      "likes": 51,
+      "url": "https://www.youtube.com/watch?v=0DFtmbwU-aQ"
+     }
+    ]
+   },
+   {
+    "theme": "Distrust of the 99",
+    "share": "niche",
+    "what_they_say": "A vocal crowd reads unanimous 10/10s as a red flag and accuses Metacritic of deleting negative reviews.",
+    "quotes": [
+     {
+      "text": "The fact GTA 6 was nominated for GOTY before release is insane",
+      "platform": "YouTube",
+      "likes": 16000,
+      "url": "https://www.youtube.com/watch?v=NBV_oeNEaxw"
+     },
+     {
+      "text": "Metacritic is in removing the negative reviews doing damage control.",
+      "platform": "YouTube",
+      "likes": 14000,
+      "url": "https://www.youtube.com/watch?v=NBV_oeNEaxw"
+     },
+     {
+      "text": "I mean, all media praised the game… Biggest red flag ever",
+      "platform": "YouTube",
+      "likes": 6700,
+      "url": "https://www.youtube.com/watch?v=NBV_oeNEaxw"
+     },
+     {
+      "text": "Rockstar can now release an enhanced version on next-gen hardware knowing everyone will pay the same £100 again to play it at 60fps.",
+      "platform": "YouTube",
+      "likes": 278,
+      "url": "https://www.youtube.com/watch?v=zzIwge_vV1o"
+     }
+    ]
+   },
+   {
+    "theme": "Memes and running jokes",
+    "share": "common",
+    "what_they_say": "Florida-man jokes, fake spoilers, 'the real GTA 6 was life', sick-leave jokes, end of the 'GTA 6 before X' meme era.",
+    "quotes": [
+     {
+      "text": "Florida man reviews Florida man simulator 2026",
+      "platform": "YouTube",
+      "likes": 37000,
+      "url": "https://www.youtube.com/watch?v=Bhti3dZCtXM"
+     },
+     {
+      "text": "The story really picks up after 800 hours. Yoda kills Dumbledore at the end, by the way.",
+      "platform": "YouTube",
+      "likes": 9000,
+      "url": "https://www.youtube.com/watch?v=Bhti3dZCtXM"
+     },
+     {
+      "text": "Maybe the real GTA 6 is the life we've been living all along",
+      "platform": "YouTube",
+      "likes": 2000,
+      "url": "https://www.youtube.com/watch?v=Bhti3dZCtXM"
+     },
+     {
+      "text": "No more GTA 6 jokes. thats is a posititve",
+      "platform": "YouTube",
+      "likes": 3700,
+      "url": "https://www.youtube.com/watch?v=Bhti3dZCtXM"
+     },
+     {
+      "text": "Expecting a suspicious number of sick leaves over the next few days.",
+      "platform": "X",
+      "likes": null,
+      "url": "https://dailypioneer.com/technology/gta-vi-is-finally-here-but-can-india-afford-to-play-it"
+     },
+     {
+      "text": "an entire era of memes has officially come to an end",
+      "platform": "X",
+      "likes": null,
+      "url": "https://dailypioneer.com/technology/gta-vi-is-finally-here-but-can-india-afford-to-play-it"
+     }
+    ]
+   }
+  ],
+  "questions_people_ask": [
+   "Is GTA 6 actually worth ₹5,999, or should I wait for a discount?",
+   "Should I buy a PS5 now just for GTA 6, or wait for PS6 / the PC version?",
+   "When is GTA 6 coming to PC?",
+   "Why is GTA 6 only 30fps even on PS5 Pro? Will there be a 60fps patch?",
+   "Why does a 99 Metacritic game have a 5.6 user score? Is it review bombing?",
+   "Does the game get better after the slow start? When does it open up?",
+   "Did the 30 Nov patch downgrade the graphics?",
+   "Is the physical edition worth it if it is just a code in a box?",
+   "When is GTA 6 Online coming?",
+   "How long is the story? (Rockstar says about 80 hours with some side content)"
+  ],
+  "search_and_trend_notes": "Spikes: 18 Nov (reviews, '99'), 19 Nov (launch, Modi post, CarryMinati/Mythpat streams), 20 to 23 Nov (user score 5.2, $3.79B, review bombing), 30 Nov to early Dec (patch, 'downgrade' claims, '2 weeks later' and '100 hours later' honest reviews). Running jokes: 'Florida man simulator', 'the game picks up after 800 hours', 'maybe the real GTA 6 was the friends we made', 'GTA 6 before X' meme is officially dead, sick-leave jokes (Blinkit CEO), 'girlfriend simulator'/'Simp City' (TMZ, Patrick Cutler), Mandy side quest. Indian YouTube titles lean on cost ('Do You Really Need ₹1 Lakh?', 'Buying Your First PS5 for GTA 6 - WAIT!') and on '30FPS joke' outrage (Technical Sagar)."
+ },
+ "perception": {
+  "mainstream_view": "GTA 6 is a huge, beautiful, record-breaking game that most buyers love, but it starts slow, runs at 30fps, and for most Indians the PS5 price means they watched it on YouTube rather than played it.",
+  "camps": [
+   {
+    "name": "Greatest game ever",
+    "believes": "It delivered on 13 years of hype; the world is unmatched.",
+    "who": "Critics (99 Metascore), Collider, GameSpot, most PlayStation Store raters, CarryMinati/Mythpat audiences"
+   },
+   {
+    "name": "Great game, overhyped",
+    "believes": "Very good, but the slow start, Jason and 30fps keep it from being a 10.",
+    "who": "penguinz0 commenters, Obbe Vermeij, GTABoom, Mobalytics (9.5)"
+   },
+   {
+    "name": "Disappointed / review bombers",
+    "believes": "'Girlfriend simulator', woke, 30fps scam, code-in-a-box greed.",
+    "who": "Metacritic zero-raters, TMZ's Patrick Cutler, outrage YouTube ('GTA 6 is DYING already?')"
+   },
+   {
+    "name": "Indian PC loyalists",
+    "believes": "Not buying a ₹65k console for one 30fps game; wait for PC or PS6.",
+    "who": "Technology Gyan commenters, r/IndianGaming-style PC crowd, 'graphics card khridunga' camp"
+   },
+   {
+    "name": "Watchers, not players",
+    "believes": "Enjoy GTA 6 through streams and cafes; it's a cultural event, not a purchase.",
+    "who": "Majority of Indian youth (97% mobile gamers), CarryMinati/Mythpat viewers"
+   }
+  ],
+  "myths": [
+   {
+    "myth": "Players hate GTA 6: it has a 5.6 user score.",
+    "reality": "Metacritic does not verify ownership. Owner-only stores show 4.8/5 from ~270,000 PlayStation ratings and 4.7 on Xbox.",
+    "url": "https://www.kitguru.net/?p=752447"
+   },
+   {
+    "myth": "Rockstar secretly downgraded the graphics in the 30 Nov patch.",
+    "reality": "Digital Foundry compared before/after on PS5, PS5 Pro and Series X and found no downgrade; differences came from weather.",
+    "url": "https://www.tweaktown.com/news/115042/digital-foundry-busts-myth-of-gta-6-graphics-downgrade-after-first-patch/index.html"
+   },
+   {
+    "myth": "GTA 6 is overpriced in India.",
+    "reality": "At ₹5,999 (~$62.60) India is the second-cheapest market in the world. The console (₹64,990) is the real cost.",
+    "url": "https://dailypioneer.com/technology/gta-vi-is-finally-here-but-can-india-afford-to-play-it"
+   },
+   {
+    "myth": "GTA 6 is already on PC.",
+    "reality": "No official PC version exists. 'PC downloads' are scams (Netcraft, McAfee warnings) or an unofficial port Take-Two is taking down.",
+    "url": "https://www.gizbot.com/gaming/gta-6-has-been-out-for-a-week-and-the-internet-has-been-busy-129919.html"
+   },
+   {
+    "myth": "$3.79B is what Rockstar earned on day one.",
+    "reality": "It is estimated consumer retail spend, not Take-Two net revenue; platform holders and retailers take a cut.",
+    "url": "https://aa.com.tr/en/science-technology/grand-theft-auto-6-breaks-entertainment-launch-record-with-379b-in-first-day-sales/4134139"
+   }
+  ],
+  "what_nobody_is_saying": [
+   "In India, more people watched GTA 6 than played it: CarryMinati and Mythpat's launch streams alone have ~38M views, against an estimated ~750,000 PS5s in the whole country.",
+   "India's GTA identity was built on pirated PC copies of Vice City and San Andreas in cyber cafes; GTA 6 is the first mainline GTA most Indian fans literally cannot play on the machine they own.",
+   "The game price doubled since GTA V (₹2,999 to ₹5,999) but the entry ticket went from a ~₹25k-30k PS3 era to a ₹65k-70k PS5; the console inflation is the story, not the game.",
+   "Gaming cafes doubling hourly rates (₹250 to ₹500) is a mini-economy story: GTA 6 created a rental market for people locked out of ownership.",
+   "Digital-code-only boxes quietly kill India's huge second-hand disc market (OLX, local shops), which is how many Indians afforded console games.",
+   "Cost-per-hour maths: ₹75/hour for the game is cheaper than a movie ticket; ₹887/hour if you buy a PS5 for it is more expensive than a multiplex."
+  ]
+ },
+ "lenses": [
+  {
+   "name": "99 vs 5.6",
+   "angle": "The scorecard split explained: critics, trolls and real buyers are measuring three different things.",
+   "hook": "Critics gave GTA 6 a 99. Players gave it 5.6.",
+   "structure": "1) The two numbers 2) Why Metacritic users can't be trusted (no ownership check, Zelda war) 3) The owner-only score: 4.8/5 4) The 3 real complaints 5) Verdict",
+   "emotion": "curiosity",
+   "why_it_could_work": "Number-vs-number hook is instantly legible and resolves a question people are actually asking.",
+   "risk": "Already covered heavily in global YouTube; needs the India angle or speed to stand out.",
+   "fit": "data graphic"
+  },
+  {
+   "name": "The ₹70,989 game",
+   "angle": "In India the game is cheap; the ticket to play it is not.",
+   "hook": "GTA 6 costs ₹5,999. Playing it costs ₹70,989.",
+   "structure": "1) India is 2nd-cheapest in the world 2) But the PS5 is ₹64,990 3) Cost per hour: ₹75 vs ₹887 4) Only ~7.5 lakh PS5s in India 5) So who is it really for?",
+   "emotion": "outrage",
+   "why_it_could_work": "Hits the exact pain in the top Hindi comments; numbers are concrete and shareable.",
+   "risk": "Can read as anti-gaming or preachy; keep it funny and fair.",
+   "fit": "green screen"
+  },
+  {
+   "name": "India watched it, didn't play it",
+   "angle": "GTA 6 in India is a spectator sport: streams, cafes and memes, not ownership.",
+   "hook": "38 million Indians watched two guys play GTA 6.",
+   "structure": "1) Carry and Mythpat stream view counts 2) ~7.5 lakh PS5s in India 3) Cafes doubling rates 4) 97% are mobile gamers 5) The new way India consumes AAA",
+   "emotion": "awe",
+   "why_it_could_work": "Fresh insight nobody is framing; flatters the audience instead of shaming them.",
+   "risk": "View counts are not unique viewers; say 'views' precisely.",
+   "fit": "b-roll VO"
+  },
+  {
+   "name": "$3.79B in one day",
+   "angle": "The money: how a video game outsold every movie launch ever, in rupees.",
+   "hook": "One video game made ₹36,000 crore in a single day.",
+   "structure": "1) The number 2) GTA V comparison 3) Pre-orders 4) Sony's 39M players 5) But what that number actually counts",
+   "emotion": "awe",
+   "why_it_could_work": "Business-infotainment crowd loves big rupee numbers.",
+   "risk": "Rupee conversion is approximate; say 'roughly' and show source. Sales figures conflict between Take-Two, Sensor Tower, Alinea.",
+   "fit": "data graphic"
+  },
+  {
+   "name": "Why 30fps",
+   "angle": "Explain the 30fps cap like a teacher: CPU limits, detail trade-off, why PS5 Pro doesn't fix it.",
+   "hook": "Your ₹70,000 PS5 Pro can't run GTA 6 at 60fps. Here's why.",
+   "structure": "1) The cap 2) What fps is (visual demo) 3) CPU bottleneck: Pro has same CPU 4) Rockstar's trade: detail over frames 5) Will PC fix it?",
+   "emotion": "curiosity",
+   "why_it_could_work": "Tech-explainer format performs well with Indian audiences (Technical Guruji style).",
+   "risk": "Technical inaccuracy risk; lean on Digital Foundry and say so.",
+   "fit": "screen recording"
+  },
+  {
+   "name": "Modi played GTA",
+   "angle": "When a video game launch becomes political content: Modi's carousel, the counter-memes.",
+   "hook": "Even the Prime Minister posted about GTA 6.",
+   "structure": "1) The 10 slides 2) Sample stats 3) The counter-graphics on fuel/food prices 4) Why politicians chase gaming moments",
+   "emotion": "humour",
+   "why_it_could_work": "Crossover reach beyond gamers.",
+   "risk": "Political backlash from either side; stay descriptive, show both reactions.",
+   "fit": "talking head"
+  },
+  {
+   "name": "Honest review stages (skit)",
+   "angle": "Parody the '2 weeks later honest review' genre: hype, denial, 30fps rage, Jason jokes, acceptance.",
+   "hook": "Day 1: greatest game ever. Day 14: let me explain.",
+   "structure": "1) Midnight launch hype 2) Hour 3: why am I doing chores 3) Hour 10: 30fps rage 4) Hour 20: it clicks 5) Day 14: 'honestly... it's really good'",
+   "emotion": "humour",
+   "why_it_could_work": "Relatable, meme-native, rewatchable; skits travel on Reels.",
+   "risk": "Needs gameplay footage; copyright and Content ID on Rockstar footage.",
+   "fit": "skit"
+  },
+  {
+   "name": "From Vice City to 'no PC'",
+   "angle": "Nostalgia: Indians grew up on PC GTA in cyber cafes; GTA 6 left that kid behind.",
+   "hook": "Your first GTA was probably a pirated CD.",
+   "structure": "1) Cyber cafe Vice City memories 2) San Andreas cheat codes 3) GTA V on PC 2015 4) GTA 6: console only 5) The wait for 2027",
+   "emotion": "nostalgia",
+   "why_it_could_work": "Emotional hook for 22-35 year-olds; high comment bait ('HESOYAM').",
+   "risk": "Don't glorify piracy; frame as memory, not instruction.",
+   "fit": "b-roll VO"
+  },
+  {
+   "name": "Code in a box",
+   "angle": "The ownership fight: a ₹5,999 box with no disc, and what that means for India's resale culture.",
+   "hook": "I bought GTA 6 in a box. There's no game inside.",
+   "structure": "1) Unbox: just a code 2) Why Rockstar did it 3) What you lose: resale, lending 4) India's OLX disc economy 5) Is this the future?",
+   "emotion": "outrage",
+   "why_it_could_work": "Visual reveal hook; consumer-rights angle beyond gaming.",
+   "risk": "Discs reportedly arrive later; check before posting.",
+   "fit": "talking head"
+  },
+  {
+   "name": "Who actually won",
+   "angle": "The winners of GTA 6 week: Take-Two, Sony, cafes, Blinkit, streamers. Losers: Call of Duty, PC players.",
+   "hook": "GTA 6 made one Delhi cafe double its prices.",
+   "structure": "1) Cafe ₹250 to ₹500 2) Blinkit delivering boxes 3) Mythpat's reported ₹10 lakh day 4) CoD lost 42% players 5) PC players lost most",
+   "emotion": "curiosity",
+   "why_it_could_work": "Business-lens listicle; fast cuts, lots of numbers.",
+   "risk": "Mythpat earnings unverified; label it 'reportedly'.",
+   "fit": "b-roll VO"
+  }
+ ],
+ "hooks": [
+  {
+   "line": "Critics gave GTA 6 a 99. Players gave it 5.6.",
+   "type": "stat"
+  },
+  {
+   "line": "GTA 6 costs ₹5,999. Playing it costs ₹70,989.",
+   "type": "stat"
+  },
+  {
+   "line": "Two weeks later, here's what nobody tells you about GTA 6.",
+   "type": "question"
+  },
+  {
+   "line": "38 million Indians watched two guys play GTA 6.",
+   "type": "stat"
+  },
+  {
+   "line": "Is GTA 6 actually worth the hype? I checked the receipts.",
+   "type": "question"
+  },
+  {
+   "line": "One video game made ₹36,000 crore in a day.",
+   "type": "stat"
+  },
+  {
+   "line": "Your ₹70,000 PS5 Pro can't run GTA 6 at 60fps.",
+   "type": "contrarian"
+  },
+  {
+   "line": "GTA 6 isn't overpriced in India. India is the second-cheapest country.",
+   "type": "contrarian"
+  },
+  {
+   "line": "I bought GTA 6 in a box. There's no game inside.",
+   "type": "visual"
+  },
+  {
+   "line": "Day 1: greatest game ever. Day 14: let me explain.",
+   "type": "story"
+  },
+  {
+   "line": "Even the Prime Minister posted about GTA 6.",
+   "type": "story"
+  },
+  {
+   "line": "Your first GTA was a pirated CD. Your sixth needs ₹65,000.",
+   "type": "story"
+  },
+  {
+   "line": "The 5.6 user score is a lie. Here's the real one.",
+   "type": "contrarian"
+  },
+  {
+   "line": "13 years of waiting. 30 frames per second.",
+   "type": "stat"
+  },
+  {
+   "line": "Why is the best-reviewed game ever getting zeros?",
+   "type": "question"
+  },
+  {
+   "line": "Should you buy a PS5 for GTA 6? Do this maths first.",
+   "type": "question"
+  },
+  {
+   "line": "GTA 6 is ₹75 an hour. Or ₹887. Depends who you are.",
+   "type": "stat"
+  }
+ ],
+ "scripts": [
+  {
+   "lens": "99 vs 5.6",
+   "length_sec": 60,
+   "beats": [
+    {
+     "t": "0-3s",
+     "vo": "Critics gave GTA 6 a 99. Players gave it a 5.6.",
+     "visual": "Split screen: big green 99 vs red 5.6, Metacritic-style tiles slam in",
+     "text_overlay": "99 vs 5.6"
+    },
+    {
+     "t": "3-10s",
+     "vo": "Three weeks after launch, both numbers are real. But they're measuring very different things.",
+     "visual": "Launch trailer b-roll of Vice City, fast cuts",
+     "text_overlay": "Who's lying?"
+    },
+    {
+     "t": "10-22s",
+     "vo": "The 99 is 150-plus critics. Ties Zelda Ocarina of Time, the best-reviewed game ever. The 5.6? Metacritic doesn't check if you own the game. Brand new accounts dropped zeros within hours, and a Zelda fan war started review bombing both games.",
+     "visual": "Screen recording of Metacritic page scroll, zero reviews highlighted; Zelda vs GTA meme graphic",
+     "text_overlay": "No ownership check"
+    },
+    {
+     "t": "22-32s",
+     "vo": "Now look at stores where only buyers can rate. PlayStation: 4.8 out of 5, from 2 lakh 70 thousand people. Xbox: 4.7.",
+     "visual": "Animated bar chart: Metacritic 5.6/10 vs PS Store 4.8/5 vs Xbox 4.7/5, normalised to 100",
+     "text_overlay": "Buyers: 96/100"
+    },
+    {
+     "t": "32-48s",
+     "vo": "So what are real players complaining about? Three things. It's locked at 30 fps, even on PS5 Pro. The first 8 to 10 hours feel like chores. And Jason... has the personality of a rock.",
+     "visual": "Three numbered cards over gameplay; DF 30fps clip; a meme card of the Jason quote",
+     "text_overlay": "1. 30fps  2. Slow start  3. Jason"
+    },
+    {
+     "t": "48-56s",
+     "vo": "And still, 39 million people played it on PS5 in four days. That's not a flop. That's a great game with a slow start.",
+     "visual": "Sony 39M stat card, counter animation",
+     "text_overlay": "39M players in 4 days"
+    },
+    {
+     "t": "56-60s",
+     "vo": "Played it? Comment your real score out of 10.",
+     "visual": "Creator to camera, holding up fingers",
+     "text_overlay": "Your score? 👇"
+    }
+   ]
+  },
+  {
+   "lens": "The ₹70,989 game",
+   "length_sec": 60,
+   "beats": [
+    {
+     "t": "0-3s",
+     "vo": "GTA 6 costs ₹5,999. Playing it costs ₹70,989.",
+     "visual": "Creator in front of green-screen receipt that keeps printing",
+     "text_overlay": "₹5,999 → ₹70,989"
+    },
+    {
+     "t": "3-12s",
+     "vo": "First, good news. India is the second-cheapest country in the world for GTA 6. About 62 dollars. Only Japan is cheaper. In Israel it's 104 dollars.",
+     "visual": "World map, price pins: Japan $62.42, India $62.60, Israel $103.79",
+     "text_overlay": "India: 2nd cheapest 🌍"
+    },
+    {
+     "t": "12-24s",
+     "vo": "Bad news: there's no PC version. Only PS5 or Xbox. PS5 Digital is ₹64,990. So the game is just 8 percent of your bill.",
+     "visual": "Receipt animation: PS5 ₹64,990 + GTA ₹5,999 = ₹70,989; pie chart 92/8",
+     "text_overlay": "Game = 8% of the bill"
+    },
+    {
+     "t": "24-36s",
+     "vo": "Rockstar says the story takes about 80 hours. If you own a PS5, that's ₹75 an hour. Cheaper than a movie. If you buy a PS5 for it, ₹887 an hour.",
+     "visual": "Two meters side by side: ₹75/hr with popcorn icon, ₹887/hr with flaming wallet",
+     "text_overlay": "₹75/hr vs ₹887/hr"
+    },
+    {
+     "t": "36-48s",
+     "vo": "That's why India has an estimated 7.5 lakh PS5s total, and why CarryMinati's and Mythpat's launch streams pulled 19 million views each. India watched GTA 6 more than it played it. Cafes in Delhi even doubled rates, from ₹250 to ₹500 an hour.",
+     "visual": "Stream thumbnails with view counters, cafe b-roll, rate card flipping",
+     "text_overlay": "Cafe: ₹250 → ₹500/hr"
+    },
+    {
+     "t": "48-56s",
+     "vo": "So is it worth the hype? The game, yes. Critics gave it 99. A new PS5 just for it? Wait for the PC version, rumoured for early 2027, not confirmed.",
+     "visual": "Verdict card with two ticks/crosses",
+     "text_overlay": "Game ✅  PS5 just for it ⏳"
+    },
+    {
+     "t": "56-60s",
+     "vo": "Would you spend 70 thousand for one game? Yes or no.",
+     "visual": "Creator to camera",
+     "text_overlay": "₹70k for GTA 6? 👇"
+    }
+   ]
+  }
+ ],
+ "visuals": {
+  "direction": "Vice City neon: hot pink (#FF2E88), teal (#00D1C1) and sunset orange on near-black, echoing GTA 6's key art without copying it. Big condensed sans (Bebas Neue / Anton) for numbers, rupee figures always in bright yellow. Pace: a cut every 1.5 to 2 seconds, numbers that count up, receipts and price tags that print on screen. Reference: Mohak Mangal data cards plus penguinz0's deadpan delivery. Keep Rockstar footage short (under 5s per clip) and transformed with overlays.",
+  "images": [
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Florida_Key_Bow_Channel.jpg/1280px-Florida_Key_Bow_Channel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Florida_Key_Bow_Channel.jpg",
+    "caption": "A boat cruising through the Bow Channel, between Upper Sugar Loaf Key and Cudjoe Key, FL.",
+    "credit": "BellaisabellaS2 (CC BY-SA 4.0)",
+    "use": "Leonida real-world b-roll"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Florida_Keys_anglers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Florida_Keys_anglers.jpg",
+    "caption": "Recreational anglers in the Florida Keys.",
+    "credit": "Matt McIntosh/NOAA (Public domain)",
+    "use": "Leonida real-world b-roll"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/HDR_of_Bridge_in_Florida_Keys.jpg/1280px-HDR_of_Bridge_in_Florida_Keys.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:HDR_of_Bridge_in_Florida_Keys.jpg",
+    "caption": "This is a HDR imaging of a bridge in the Florida Keys. It is based on three exposures.",
+    "credit": "EdoDodo (CC BY-SA 3.0)",
+    "use": "Leonida real-world b-roll"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Little_Money_Key_%2824.6854203%2C_-81.2264655%29_Florida_Keys.jpg/1280px-Little_Money_Key_%2824.6854203%2C_-81.2264655%29_Florida_Keys.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Little_Money_Key_(24.6854203,_-81.2264655)_Florida_Keys.jpg",
+    "caption": "Florida Keys: Little Monkey Key, seen from Overseas Highway.",
+    "credit": "Sharon Hahn Darlin (CC BY 2.0)",
+    "use": "Leonida real-world b-roll"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Molasses_Keys_largest_island.jpg/1280px-Molasses_Keys_largest_island.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Molasses_Keys_largest_island.jpg",
+    "caption": "Largest island of the Molasses Keys as seen from the Seven Mile Bridge",
+    "credit": "Melofors (CC0)",
+    "use": "Leonida real-world b-roll"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/44th_St_6th_Av_td_26_-_1133_Avenue_of_the_Americas.jpg/1280px-44th_St_6th_Av_td_26_-_1133_Avenue_of_the_Americas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:44th_St_6th_Av_td_26_-_1133_Avenue_of_the_Americas.jpg",
+    "caption": "1133 Avenue of the Americas, at the southwest corner of Sixth Avenue and 44th Street in Midtown Manhattan.",
+    "credit": "Tdorante10 (CC BY-SA 4.0)",
+    "use": "Publisher / money beat"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Take-TwoInteractiveBlueLogo.svg/1280px-Take-TwoInteractiveBlueLogo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Take-TwoInteractiveBlueLogo.svg",
+    "caption": "Official logo for Take-Two Interactive Software as of 2003. This logo is still used by Take-Two for some corporate purposes.",
+    "credit": "Take-Two Interactive Software (Public domain)",
+    "use": "Publisher / money beat"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Take-Two_Interactive_Logo.svg/1280px-Take-Two_Interactive_Logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Take-Two_Interactive_Logo.svg",
+    "caption": "Logo of video game company Take-Two Interactive.",
+    "credit": "Take-Two Interactive (Public domain)",
+    "use": "Publisher / money beat"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Take-Two_Interactive_horizontal_logo.svg/1280px-Take-Two_Interactive_horizontal_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Take-Two_Interactive_horizontal_logo.svg",
+    "caption": "Logo of video game company Take-Two Interactive",
+    "credit": "Take-Two Interactive (Public domain)",
+    "use": "Publisher / money beat"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Take-Two_Interactive_logo_1999%E2%80%932005.svg/1280px-Take-Two_Interactive_logo_1999%E2%80%932005.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Take-Two_Interactive_logo_1999%E2%80%932005.svg",
+    "caption": "Logo of Take-Two Interactive from 1999 to 2004",
+    "credit": "Original: Take-Two Interactive; SVG: DraftSaturn15 (Public domain)",
+    "use": "Publisher / money beat"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Michael_DeFranco_%28Lua%29%2C_Strauss_Zelnick_%28Zelnick_Media%29_and_John_Maloney_%28formerly_Tumblr%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Michael_DeFranco_(Lua),_Strauss_Zelnick_(Zelnick_Media)_and_John_Maloney_(formerly_Tumblr).png",
+    "caption": "Strauss Zelnick (CEO, Zelnick Media) and John Maloney (ex-President of Tumblr) with Michael DeFranco on a panel discussing the current state",
+    "credit": "Lua (CC BY-SA 4.0)",
+    "use": "PC decision beat"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Strauss_Zelnick%2C_2015_%2816339090774%29.jpg/1280px-Strauss_Zelnick%2C_2015_%2816339090774%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Strauss_Zelnick,_2015_(16339090774).jpg",
+    "caption": "Photo of American executive Strauss Zelnick, taken in March 2015",
+    "credit": "Christopher Michel (CC BY 2.0)",
+    "use": "PC decision beat"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Korean.culture-PC.bang-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Korean.culture-PC.bang-01.jpg",
+    "caption": "Here's what many young people in Seoul do for fun on a Friday night (and every other night) - go to a \"PC Bang\", which is basically an inter",
+    "credit": "by Hachimaki (CC BY-SA 2.0)",
+    "use": "Gaming cafe beat"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/OmegaSektor-Bham2.JPG/1280px-OmegaSektor-Bham2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:OmegaSektor-Bham2.JPG",
+    "caption": "Omega Sektor, in Birmingham, United Kingdom. Picture taken in the Final Fantasy room. I took the pic with my SEk800i cam, sorry for the bad ",
+    "credit": "Lord Anubis (Public domain)",
+    "use": "Gaming cafe beat"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Boulevard_Hotel_%28Neon_sign%29%2C_Miami_Beach.jpg/1280px-Boulevard_Hotel_%28Neon_sign%29%2C_Miami_Beach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Boulevard_Hotel_(Neon_sign),_Miami_Beach.jpg",
+    "caption": "Neon sign of the Boulevard Hotel on Ocean Drive, Miami Beach Art Deco District, Florida. The building was designed by architect August Swarz",
+    "credit": "Photograph:  Radomianin (Public domain)",
+    "use": "Neon background plate"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Brickell_at_night_%2860052p%29.jpg/1280px-Brickell_at_night_%2860052p%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Brickell_at_night_(60052p).jpg",
+    "caption": "Brickell, Miami at night",
+    "credit": "Rhododendrites (CC BY-SA 4.0)",
+    "use": "Neon background plate"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Downtown_Miami_Florida_from_the_air_at_night%2C_January_2014.jpg/1280px-Downtown_Miami_Florida_from_the_air_at_night%2C_January_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Downtown_Miami_Florida_from_the_air_at_night,_January_2014.jpg",
+    "caption": "Downtown Miami from the air at night",
+    "credit": "Murray Foubister (CC BY-SA 2.0)",
+    "use": "Neon background plate"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Downtown_Miami_skyline_20100305.jpg/1280px-Downtown_Miami_skyline_20100305.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Downtown_Miami_skyline_20100305.jpg",
+    "caption": "Skyline panorama of downtown Miami, Florida. The image was produced using Hugin from 6 shots taken with a Canon EOS 40D camera body and the ",
+    "credit": "Dori (CC BY-SA 3.0)",
+    "use": "Neon background plate"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Las_Vi%C3%B1as_Barbecue_Restaurant_at_night%2C_Miami_FL.jpg/1280px-Las_Vi%C3%B1as_Barbecue_Restaurant_at_night%2C_Miami_FL.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Las_Vi%C3%B1as_Barbecue_Restaurant_at_night,_Miami_FL.jpg",
+    "caption": "Las Viñas Barbecue Restaurant at night, Miami FL",
+    "credit": "Phillip Pessar (CC BY 4.0)",
+    "use": "Neon background plate"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/PlayStation_5_logo_and_wordmark.svg/1280px-PlayStation_5_logo_and_wordmark.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:PlayStation_5_logo_and_wordmark.svg",
+    "caption": "Logo for the PlayStation 5",
+    "credit": "Sony Interactive Entertainment (Public domain)",
+    "use": "Platform beat"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/PlayStation_logo_and_wordmark.svg/1280px-PlayStation_logo_and_wordmark.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:PlayStation_logo_and_wordmark.svg",
+    "caption": "The logo of PlayStation",
+    "credit": "Sony Interactive Entertainment (Public domain)",
+    "use": "Platform beat"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Black_and_white_Playstation_5_base_edition_with_controller.png/1280px-Black_and_white_Playstation_5_base_edition_with_controller.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Black_and_white_Playstation_5_base_edition_with_controller.png",
+    "caption": "A picture of the black and white ps5 on a stand with a controller resting by its side. Thanks to Lemonix for artistic direction.",
+    "credit": "Howardcorn33 (CC0)",
+    "use": "Console cost beat (₹64,990)"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Immagine_Playstation_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Immagine_Playstation_5.jpg",
+    "caption": "Fotografia della Playstation 5 scattata da me.",
+    "credit": "Gianlupisa1 (CC BY-SA 4.0)",
+    "use": "Console cost beat (₹64,990)"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/PlayStation_5_and_DualSense.jpg/1280px-PlayStation_5_and_DualSense.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:PlayStation_5_and_DualSense.jpg",
+    "caption": "PlayStation 5 console set vertically with the stand and DualSense controller charging",
+    "credit": "Osh33m (CC BY-SA 4.0)",
+    "use": "Console cost beat (₹64,990)"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Playstation_5.jpg/1280px-Playstation_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Playstation_5.jpg",
+    "caption": "Photo of a white Playstation 5",
+    "credit": "Ryan Bennett (CC BY-SA 4.0)",
+    "use": "Console cost beat (₹64,990)"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Playstation_5_base_edition_with_controller_%28original%29.jpg/1280px-Playstation_5_base_edition_with_controller_%28original%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Playstation_5_base_edition_with_controller_(original).jpg",
+    "caption": "Playstation 5 base edition with controller (original photo)",
+    "credit": "Howardcorn33 (CC0)",
+    "use": "Console cost beat (₹64,990)"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Biggest_Rockstar_Games_fan_ever_-_Flickr_-_Sergey_Galyonkin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Biggest_Rockstar_Games_fan_ever_-_Flickr_-_Sergey_Galyonkin.jpg",
+    "caption": "Biggest Rockstar Games fan ever",
+    "credit": "Sergey Galyonkin from Kyiv, Ukraine (CC BY-SA 2.0)",
+    "use": "Who made it / studio context"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Former_Rockstar_North_building%2C_shot_from_hill.jpg/1280px-Former_Rockstar_North_building%2C_shot_from_hill.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Former_Rockstar_North_building,_shot_from_hill.jpg",
+    "caption": "Photo of the building which is home to Rockstar North. Taken from Calton Hill in central Edinburgh.",
+    "credit": "Delta-NC from the english wikipedia (Public domain)",
+    "use": "Who made it / studio context"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Rockstar_Games%2C_Game_Developers_Choice_Awards_2019.jpg/1280px-Rockstar_Games%2C_Game_Developers_Choice_Awards_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Rockstar_Games,_Game_Developers_Choice_Awards_2019.jpg",
+    "caption": "Rockstar Games accepting the award for Best Technology at the Game Developers Choice Awards 2019.",
+    "credit": "Official GDC (CC BY 2.0)",
+    "use": "Who made it / studio context"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Rockstar_Games_Social_Club_Logo.svg/1280px-Rockstar_Games_Social_Club_Logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Rockstar_Games_Social_Club_Logo.svg",
+    "caption": "Logo of the Rockstar Games Social Club service",
+    "credit": "Rockstar Games (Public domain)",
+    "use": "Who made it / studio context"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Rockstar_Games_buses_at_E3_2005.jpg/1280px-Rockstar_Games_buses_at_E3_2005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Rockstar_Games_buses_at_E3_2005.jpg",
+    "caption": "Rockstar’s invite-only enclosure at E3 2005, made up of coach buses branded with Rockstar related livery.",
+    "credit": "Cian Ginty (Attribution)",
+    "use": "Who made it / studio context"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Miami_Beach_-_Ocean_Drive_%282023%29.jpg/1280px-Miami_Beach_-_Ocean_Drive_%282023%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Miami_Beach_-_Ocean_Drive_(2023).jpg",
+    "caption": "View along Ocean Drive, with Clevelander Hotel at left, Miami Beach, Florida",
+    "credit": "P. Hughes (CC BY 4.0)",
+    "use": "Vice City is Miami: real-world b-roll"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Miami_Beach_-_Ocean_Drive_01.jpg/1280px-Miami_Beach_-_Ocean_Drive_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Miami_Beach_-_Ocean_Drive_01.jpg",
+    "caption": "Photomechanical print (postcard) : halftone, colored  Divided back   No. 362",
+    "credit": "Tichnor Brothers, Inc. (Public domain)",
+    "use": "Vice City is Miami: real-world b-roll"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Miami_Beach_-_Ocean_Drive_02.jpg/1280px-Miami_Beach_-_Ocean_Drive_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Miami_Beach_-_Ocean_Drive_02.jpg",
+    "caption": "Photomechanical print (postcard) : halftone, colored  Divided back   No. 362",
+    "credit": "Tichnor Brothers, Inc. (Public domain)",
+    "use": "Vice City is Miami: real-world b-roll"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Miami_Beach_-_Ocean_Drive_and_Lummus_Park%2C_1930s.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Miami_Beach_-_Ocean_Drive_and_Lummus_Park,_1930s.jpg",
+    "caption": "Photographic print (postcard)  EKC paper   No. 50",
+    "credit": "R. E. Simpson (Public domain)",
+    "use": "Vice City is Miami: real-world b-roll"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Miami_Beach_-_Ocean_Drive_and_Lummus_Park.jpg/1280px-Miami_Beach_-_Ocean_Drive_and_Lummus_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Miami_Beach_-_Ocean_Drive_and_Lummus_Park.jpg",
+    "caption": "Photomechanical print (postcard) : halftone, colored  Divided back   No. D.C. 153",
+    "credit": "Curt Teich & Co. (Public domain)",
+    "use": "Vice City is Miami: real-world b-roll"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Airboat_in_the_Everglades_-_panoramio.jpg/1280px-Airboat_in_the_Everglades_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Airboat_in_the_Everglades_-_panoramio.jpg",
+    "caption": "Airboat in the Everglades",
+    "credit": "qwesy qwesy (CC BY 3.0)",
+    "use": "Leonida swamps: real-world b-roll"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Airboat_near_Everglades_City_-_panoramio.jpg/1280px-Airboat_near_Everglades_City_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Airboat_near_Everglades_City_-_panoramio.jpg",
+    "caption": "Airboat near Everglades City",
+    "credit": "qwesy qwesy (CC BY 3.0)",
+    "use": "Leonida swamps: real-world b-roll"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Everglades-airboat-tours_960.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Everglades-airboat-tours_960.png",
+    "caption": "Airboat tour in the Everglades at Sunset",
+    "credit": "Angelarbeasley (CC BY-SA 4.0)",
+    "use": "Leonida swamps: real-world b-roll"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Everglades-airboat.jpg/1280px-Everglades-airboat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Everglades-airboat.jpg",
+    "caption": "Airboat tours at the Florida Everglades",
+    "credit": "User:Cacophony (CC BY 2.5)",
+    "use": "Leonida swamps: real-world b-roll"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Everglades_Holiday_Park_Airboat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Everglades_Holiday_Park_Airboat.jpg",
+    "caption": "An airboat operated by Everglades Holiday Park making a speed trail run in the Florida Everglades.",
+    "credit": "Garytroutt (CC BY-SA 4.0)",
+    "use": "Leonida swamps: real-world b-roll"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/20231022_Rockstar_North.jpg/1280px-20231022_Rockstar_North.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:20231022_Rockstar_North.jpg",
+    "caption": "HQ of Rockstar North in Edinburgh, Scotland.",
+    "credit": "Discott no zjzmm, (CC0)",
+    "use": "Studio b-roll (Edinburgh)"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/NT2673_-_Rockstar_North.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:NT2673_-_Rockstar_North.jpg",
+    "caption": "HQ of Rockstar North in Edinburgh, Scotland",
+    "credit": "Richard Webb (CC BY-SA 2.0)",
+    "use": "Studio b-roll (Edinburgh)"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Rockstar_North_-_geograph.org.uk_-_8008927.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Rockstar_North_-_geograph.org.uk_-_8008927.jpg",
+    "caption": "Rockstar North",
+    "credit": "Alexander Kirwin (CC BY-SA 2.0)",
+    "use": "Studio b-roll (Edinburgh)"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Rockstar_North_HQ%2C_Edinburgh%2C_Scotland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Rockstar_North_HQ,_Edinburgh,_Scotland.jpg",
+    "caption": "HQ for Scottish based games developer, Rockstar North, Scotland.",
+    "credit": "Thomas Nugent (CC BY-SA 2.0)",
+    "use": "Studio b-roll (Edinburgh)"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Rockstar_North_Logo.svg/1280px-Rockstar_North_Logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Rockstar_North_Logo.svg",
+    "caption": "Logo of Rockstar North.",
+    "credit": "Take-Two Interactive (Public domain)",
+    "use": "Studio b-roll (Edinburgh)"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/X_Xbox_Series_X_S_black.png/1280px-X_Xbox_Series_X_S_black.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:X_Xbox_Series_X_S_black.png",
+    "caption": "The logo for the Xbox series X and Series S consoles (in black)",
+    "credit": "Microsoft (Public domain)",
+    "use": "Platform beat: the other console"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Xbox_Series_X_Logo.svg/1280px-Xbox_Series_X_Logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Xbox_Series_X_Logo.svg",
+    "caption": "Logo for the Xbox Series X video game system",
+    "credit": "Watson8492 (CC BY-SA 4.0)",
+    "use": "Platform beat: the other console"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Xbox_Series_X_S_black.svg/1280px-Xbox_Series_X_S_black.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Xbox_Series_X_S_black.svg",
+    "caption": "The logo for the Xbox series X and Series S consoles (in black)",
+    "credit": "Microsoft (Public domain)",
+    "use": "Platform beat: the other console"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Xbox_Series_X_S_color.svg/1280px-Xbox_Series_X_S_color.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Xbox_Series_X_S_color.svg",
+    "caption": "The logo for the Xbox Series X and Series S consoles (in the Xbox green color)",
+    "credit": "Microsoft (Public domain)",
+    "use": "Platform beat: the other console"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Xbox_Series_X_logo.svg/1280px-Xbox_Series_X_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Xbox_Series_X_logo.svg",
+    "caption": "The logo of Xbox Series X – video game console developed by Microsoft",
+    "credit": "Microsoft (Public domain)",
+    "use": "Platform beat: the other console"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/DualSense_Controller_Chroma_Pearl.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:DualSense_Controller_Chroma_Pearl.jpg",
+    "caption": "Bild des DualSense Controllers Chroma Pearl für die PlayStation 5",
+    "credit": "Sonson2 (CC BY-SA 4.0)",
+    "use": "Controller close-up for intros"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/KontrolerDualSense.jpg/1280px-KontrolerDualSense.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:KontrolerDualSense.jpg",
+    "caption": "a DualSense controller for the PlayStation5 game console, first shown on the 7th of april 2020.",
+    "credit": "Xephuwu (CC BY-SA 4.0)",
+    "use": "Controller close-up for intros"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Playstation_5_DualSense_controller_in_Midnight_Black%2C_2026-02-07_%28detail_of_joysticks%29.jpg/1280px-Playstation_5_DualSense_controller_in_Midnight_Black%2C_2026-02-07_%28detail_of_joysticks%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Playstation_5_DualSense_controller_in_Midnight_Black,_2026-02-07_(detail_of_joysticks).jpg",
+    "caption": "Playstation 5 DualSense controller in Midnight Black",
+    "credit": "Chris Woodrich (CC BY-SA 4.0)",
+    "use": "Controller close-up for intros"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Playstation_DualSense_Controller.png/1280px-Playstation_DualSense_Controller.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Playstation_DualSense_Controller.png",
+    "caption": "Original White PlayStation 5 Dualsense Controller, from launch day Playstation 5 Console.",
+    "credit": "Alex Cochrane (CC BY-SA 4.0)",
+    "use": "Controller close-up for intros"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Playstation_Dualsense_controller.jpg/1280px-Playstation_Dualsense_controller.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Playstation_Dualsense_controller.jpg",
+    "caption": "The PlayStation Dualsense controller, released with the PlayStation 5",
+    "credit": "Sergey Galyonkin (CC BY-SA 2.0)",
+    "use": "Controller close-up for intros"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/GTA_6_Advertisements_at_Bloor-Yonge_Station%2C_November_13_2026_%2803%29.jpg/1280px-GTA_6_Advertisements_at_Bloor-Yonge_Station%2C_November_13_2026_%2803%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:GTA_6_Advertisements_at_Bloor-Yonge_Station,_November_13_2026_(03).jpg",
+    "caption": "Advertisement for the upcoming release of Grand Theft Auto 6 at Bloor-Yonge Station in Toronto",
+    "credit": "Dillan Payne (CC BY-SA 4.0)",
+    "use": "Hype beat: real-world GTA 6 ad / launch marketing"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/en/e/e2/Grand_Theft_Auto_VI_combat.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://en.wikipedia.org/wiki/File:Grand_Theft_Auto_VI_combat.jpg",
+    "caption": "File:Grand Theft Auto VI combat.jpg",
+    "credit": "Rockstar Games (Fair use)",
+    "use": "Hype beat: real-world GTA 6 ad / launch marketing"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/en/e/e5/Grand_Theft_Auto_VI_screenshot.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://en.wikipedia.org/wiki/File:Grand_Theft_Auto_VI_screenshot.png",
+    "caption": "File:Grand Theft Auto VI screenshot.png",
+    "credit": "Rockstar Games (Fair use)",
+    "use": "Hype beat: real-world GTA 6 ad / launch marketing"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Rockstar_Games.svg/1280px-Rockstar_Games.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Rockstar_Games.svg",
+    "caption": "​R*",
+    "credit": "Rockstar Games (Public domain)",
+    "use": "Who made it / studio context"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Rockstar_Games_Logo.svg/1280px-Rockstar_Games_Logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Rockstar_Games_Logo.svg",
+    "caption": "Logo of Rockstar Games.",
+    "credit": "Take-Two Interativa de (Public domain)",
+    "use": "Who made it / studio context"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Rockstar_India_Logo.svg/1280px-Rockstar_India_Logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Rockstar_India_Logo.svg",
+    "caption": "Logo of Rockstar India.",
+    "credit": "Take-Two Interactive (Public domain)",
+    "use": "Who made it / studio context"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Rockstar_Leeds_Logo.svg/1280px-Rockstar_Leeds_Logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Rockstar_Leeds_Logo.svg",
+    "caption": "Logo of Rockstar Leeds.",
+    "credit": "Take-Two Interactive (Public domain)",
+    "use": "Who made it / studio context"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Rockstar_Lincoln_Logo.svg/1280px-Rockstar_Lincoln_Logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Rockstar_Lincoln_Logo.svg",
+    "caption": "Logo of Rockstar Lincoln.",
+    "credit": "Take-Two Interactive (Public domain)",
+    "use": "Who made it / studio context"
+   }
+  ],
+  "shot_list": [
+   {
+    "shot": "Creator holding a PS5 controller, deadpan, 'is it worth the hype?' opener",
+    "how": "shoot yourself",
+    "note": "Vertical, tight framing, neon RGB light behind"
+   },
+   {
+    "shot": "Metacritic page scroll showing 99 vs user score",
+    "how": "screen record",
+    "note": "Record live page; blur usernames"
+   },
+   {
+    "shot": "PlayStation Store GTA 6 page with ₹5,999 and star rating",
+    "how": "screen record",
+    "note": "Shows 4.8/5 owner rating"
+   },
+   {
+    "shot": "Receipt printing PS5 ₹64,990 + game ₹5,999",
+    "how": "AI generate",
+    "note": "Or a motion-graphics receipt in CapCut"
+   },
+   {
+    "shot": "Official launch trailer clips (Vice City skyline, Jason and Lucia)",
+    "how": "archive",
+    "note": "Rockstar YouTube rz1B4B2yBZY; keep under 5s each"
+   },
+   {
+    "shot": "Digital Foundry 30fps vs 60fps comparison",
+    "how": "archive",
+    "note": "zzIwge_vV1o; credit on screen"
+   },
+   {
+    "shot": "Gaming cafe interior with kids on PS5s",
+    "how": "shoot yourself",
+    "note": "Visit a local cafe; ask the owner about GTA 6 rush and rates"
+   },
+   {
+    "shot": "Unboxing a physical edition that contains only a code",
+    "how": "shoot yourself",
+    "note": "Or use YPM Vlogs unboxing as reference"
+   },
+   {
+    "shot": "CarryMinati and Mythpat stream thumbnails with view counters",
+    "how": "screen record",
+    "note": "Show YouTube view counts, not stream footage"
+   },
+   {
+    "shot": "Modi's GTA-style carousel slides",
+    "how": "screen record",
+    "note": "From his public X post; show 2-3 slides"
+   },
+   {
+    "shot": "Miami/Ocean Drive neon real-world b-roll",
+    "how": "stock",
+    "note": "Commons images listed below; Vice City is Miami"
+   },
+   {
+    "shot": "Everglades airboat real-world b-roll",
+    "how": "stock",
+    "note": "Matches Leonida's swamp areas"
+   },
+   {
+    "shot": "World map with price pins",
+    "how": "AI generate",
+    "note": "Or Flourish map; data from Daily Pioneer"
+   },
+   {
+    "shot": "Counter animation: 39,000,000 players",
+    "how": "AI generate",
+    "note": "Motion graphic"
+   },
+   {
+    "shot": "Old cyber cafe / CRT monitor playing Vice City",
+    "how": "stock",
+    "note": "Nostalgia lens; or AI-generate a 2004 cyber cafe"
+   },
+   {
+    "shot": "Phone screen scrolling Hindi YouTube comments ('Legends watching without money')",
+    "how": "screen record",
+    "note": "Blur usernames"
+   },
+   {
+    "shot": "GitHub DMCA notice page for Project Leonida",
+    "how": "screen record",
+    "note": "github.com/github/dmca repo"
+   }
+  ],
+  "graphics": [
+   {
+    "idea": "Scorecard comparison tiles",
+    "data": "Metacritic critics 99 (150+ reviews) | Metacritic users 5.6/10 (~97,000) | PS Store 4.8/5 (~270,000) | Xbox 4.7/5"
+   },
+   {
+    "idea": "Receipt / stacked bar",
+    "data": "PS5 Digital ₹64,990 + GTA 6 ₹5,999 = ₹70,989; game = 8.5% of total"
+   },
+   {
+    "idea": "Cost per hour meters",
+    "data": "Game only ₹75/hr; with new PS5 ₹887/hr (80-hour playthrough)"
+   },
+   {
+    "idea": "World price map",
+    "data": "Japan $62.42, India $62.60, Norway $98.95, Hungary $99.19, Israel $103.79"
+   },
+   {
+    "idea": "Day-one money bar chart",
+    "data": "GTA V 2013 day one ~$800M vs GTA 6 2026 day one $3.79B (Take-Two est.)"
+   },
+   {
+    "idea": "India scale comparison",
+    "data": "~750,000 PS5s in India (est.) vs 39M+ PS5 players worldwide in 4 days"
+   },
+   {
+    "idea": "Price doubling text card",
+    "data": "GTA V India 2013: ₹2,999 | GTA 6 India 2026: ₹5,999"
+   },
+   {
+    "idea": "Who lost players chart",
+    "data": "Call of Duty -42% (7.5M to 4.4M DAU), Fortnite -28%, EA FC 27 -27% (Alinea est.)"
+   },
+   {
+    "idea": "Timeline strip",
+    "data": "Trailer 1 Dec 2023 → delay May 2025 → delay Nov 2025 → launch 19 Nov 2026 → patch 30 Nov"
+   }
+  ],
+  "image_searches": [
+   {
+    "label": "GTA 6 official key art",
+    "query": "Grand Theft Auto VI official artwork Jason Lucia rockstar newswire"
+   },
+   {
+    "label": "Metacritic 99 screenshot",
+    "query": "GTA 6 metacritic 99 user score 5.6 screenshot"
+   },
+   {
+    "label": "PS Store India price",
+    "query": "GTA 6 PlayStation Store India ₹5,999 screenshot"
+   },
+   {
+    "label": "Indian gaming cafe GTA 6",
+    "query": "gaming cafe Delhi GTA 6 launch night crowd"
+   },
+   {
+    "label": "Physical edition code box",
+    "query": "GTA 6 physical edition download code inside box unboxing India"
+   },
+   {
+    "label": "Modi GTA carousel",
+    "query": "Modi GTA VI post India playing a whole new game slides"
+   },
+   {
+    "label": "CarryMinati GTA 6 stream",
+    "query": "CarryMinati GTA VI livestream thumbnail"
+   },
+   {
+    "label": "Mythpat GTA 6",
+    "query": "Mythpat Welcome to Vice City GTA 6 live"
+   },
+   {
+    "label": "Digital Foundry comparison",
+    "query": "Digital Foundry GTA 6 PS5 vs PS5 Pro comparison"
+   },
+   {
+    "label": "Vice City in-game skyline",
+    "query": "GTA 6 Vice City skyline screenshot sunset 4K"
+   },
+   {
+    "label": "GTA 6 launch midnight queue",
+    "query": "GTA 6 midnight launch queue store November 2026"
+   },
+   {
+    "label": "Retro cyber cafe India",
+    "query": "old cyber cafe India 2005 CRT monitors gaming"
+   },
+   {
+    "label": "GTA Vice City 2002 cover",
+    "query": "GTA Vice City PC cover art 2002"
+   },
+   {
+    "label": "Blinkit GTA 6 delivery",
+    "query": "Blinkit GTA 6 delivery 10 minutes post"
+   }
+  ],
+  "ai_image_prompts": [
+   "Vertical 9:16 neon Miami-style street at dusk, hot pink and teal lights, palm trees, wet asphalt reflections, a giant glowing receipt floating in the sky reading '₹70,989', cinematic, no logos, no real people",
+   "Vertical 9:16 split image: left side a glowing green scoreboard tile '99', right side a cracked red tile '5.6', synthwave background, bold typography, dramatic lighting",
+   "Vertical 9:16 retro Indian cyber cafe in 2004, rows of beige CRT monitors, teenagers playing a crime driving game, warm tungsten light, nostalgic film grain, no logos",
+   "Vertical 9:16 young Indian gamer in a small bedroom staring at a PS5-style white console box on the bed next to a stack of rupee notes, soft evening light, photorealistic, no brand logos",
+   "Vertical 9:16 crowded Indian gaming cafe at midnight, neon signage, rows of gamers with controllers, a handwritten rate board showing '₹500/hr', energetic, photorealistic",
+   "Vertical 9:16 world map in neon line-art style with glowing price pins over Japan, India, Norway and Israel, dark background, infographic aesthetic"
+  ],
+  "sound": [
+   "Synthwave / 80s retro bed (Vice City vibe) for the money and India-cost reels; avoid licensed GTA radio tracks",
+   "Trending Reels audio: 'cha-ching' cash register reveal for price beats; dramatic 'vine boom' on the 5.6",
+   "For the skit lens: trending 'day 1 vs day 14' transition audio",
+   "SFX: receipt printer, rising counter ticks, record scratch on '30 fps'",
+   "Hindi meme audio on the 'Legends watching without money' beat"
+  ]
+ },
+ "videos": [
+  {
+   "id": "QdBZY2fkU-0",
+   "title": "Grand Theft Auto VI Trailer 1",
+   "channel": "Rockstar Games",
+   "views": 314723808,
+   "duration_s": 91,
+   "kind": "source footage",
+   "why": "The trailer that started 3 years of hype; show the view count",
+   "moment": "0:00-0:10 opening"
+  },
+  {
+   "id": "rz1B4B2yBZY",
+   "title": "Grand Theft Auto VI Launch Trailer",
+   "channel": "Rockstar Games",
+   "views": 90150897,
+   "duration_s": 91,
+   "kind": "source footage",
+   "why": "Clean official b-roll of Vice City, Jason, Lucia",
+   "moment": ""
+  },
+  {
+   "id": "_yl5ELcmugI",
+   "title": "Grand Theft Auto VI: Out Now",
+   "channel": "Rockstar Games",
+   "views": 22422700,
+   "duration_s": 30,
+   "kind": "source footage",
+   "why": "30s launch spot; good for a 3s 'it's out' beat",
+   "moment": ""
+  },
+  {
+   "id": "5dPwBWvmcbQ",
+   "title": "Justice - Flower In A Hurricane (ft Tame Impala, SZA, King Gizzard & the Lizard Wizard) [from GTAVI]",
+   "channel": "Justice",
+   "views": 49719674,
+   "duration_s": 225,
+   "kind": "style reference",
+   "why": "Soundtrack culture; do not use as background audio (copyright)",
+   "moment": ""
+  },
+  {
+   "id": "agBEh5aZ_Go",
+   "title": "GTA 6 Review",
+   "channel": "IGN",
+   "views": 8659913,
+   "duration_s": 1658,
+   "kind": "explainer",
+   "why": "The mainstream critic case for 'masterpiece'",
+   "moment": ""
+  },
+  {
+   "id": "qsBU0bcpONA",
+   "title": "[4K HDR] Grand Theft Auto 6: Digital Foundry Tech Review - The Game Of The Generation?",
+   "channel": "Digital Foundry",
+   "views": 2523592,
+   "duration_s": 3441,
+   "kind": "explainer",
+   "why": "Tech authority on visuals and performance",
+   "moment": ""
+  },
+  {
+   "id": "zzIwge_vV1o",
+   "title": "Why Isn't Grand Theft Auto 6 A 60FPS Game?",
+   "channel": "Digital Foundry",
+   "views": 500855,
+   "duration_s": 714,
+   "kind": "explainer",
+   "why": "Source for the 30fps lens: CPU bottleneck explained",
+   "moment": ""
+  },
+  {
+   "id": "RrVtdHvKaZE",
+   "title": "DF Direct Q+A: The GTA 6 \"Downgrade\" Theory Holds No Merit - And Here's The Evidence",
+   "channel": "Digital Foundry",
+   "views": 260215,
+   "duration_s": 3382,
+   "kind": "explainer",
+   "why": "Debunk for the patch downgrade myth",
+   "moment": ""
+  },
+  {
+   "id": "lhx-NZmGAdQ",
+   "title": "Grand Theft Auto 6 - The Big Console Comparison - PS5/PS5 Pro/Xbox Series X|S",
+   "channel": "Digital Foundry",
+   "views": 873679,
+   "duration_s": 1130,
+   "kind": "explainer",
+   "why": "Side-by-side footage for 'which console' questions",
+   "moment": ""
+  },
+  {
+   "id": "Bhti3dZCtXM",
+   "title": "Does GTA 6 Live Up to the Hype",
+   "channel": "penguinz0",
+   "views": 5345638,
+   "duration_s": 1395,
+   "kind": "style reference",
+   "why": "The definitive hype-check video; comments are gold",
+   "moment": ""
+  },
+  {
+   "id": "0-DbFgPfz6k",
+   "title": "GTA 6 Review",
+   "channel": "penguinz0",
+   "views": 2735754,
+   "duration_s": 1114,
+   "kind": "explainer",
+   "why": "His full verdict after more hours",
+   "moment": ""
+  },
+  {
+   "id": "NBV_oeNEaxw",
+   "title": "GTA 6 User Reviews Are Finally Out..",
+   "channel": "Asmongold Clips",
+   "views": 5259407,
+   "duration_s": 217,
+   "kind": "style reference",
+   "why": "Reaction to the user-score crash; short and punchy",
+   "moment": ""
+  },
+  {
+   "id": "vVVIWEGciKk",
+   "title": "GTA 6 - Before You Buy",
+   "channel": "gameranx",
+   "views": 6684926,
+   "duration_s": 1542,
+   "kind": "explainer",
+   "why": "Most-viewed buyer's guide; covers editions and performance",
+   "moment": ""
+  },
+  {
+   "id": "QDUDnv3WbqY",
+   "title": "I Finished GTA 6. Did it Live Up to the Hype? (Spoiler Free)",
+   "channel": "TGG",
+   "views": 1453693,
+   "duration_s": 1031,
+   "kind": "explainer",
+   "why": "Finished-the-game verdict; pairs with '2 weeks later' framing",
+   "moment": ""
+  },
+  {
+   "id": "tVHOUhP7_54",
+   "title": "An Actually Critical Review of Grand Theft Auto VI",
+   "channel": "Writing on Games",
+   "views": 231907,
+   "duration_s": 1305,
+   "kind": "explainer",
+   "why": "Best-argued critical take; mine for the 'overhyped' camp",
+   "moment": ""
+  },
+  {
+   "id": "3XBkQ6iA_84",
+   "title": "GTA 6 Feels Like Something's Off...",
+   "channel": "IAmBeanz",
+   "views": 1829755,
+   "duration_s": 960,
+   "kind": "explainer",
+   "why": "Popular 'something is off' sentiment video",
+   "moment": ""
+  },
+  {
+   "id": "LQ0VNzukA2k",
+   "title": "GTA 6 is DYING already? (Rockstar is Panicking)",
+   "channel": "Could You Survive History?",
+   "views": 1922423,
+   "duration_s": 719,
+   "kind": "style reference",
+   "why": "Example of outrage-bait titles to push back on",
+   "moment": ""
+  },
+  {
+   "id": "gb1TYweHeJM",
+   "title": "Everyone is Abandoning GTA 6 for GTA 5 (Rockstar is Panicking)",
+   "channel": "Could You Survive History?",
+   "views": 894465,
+   "duration_s": 675,
+   "kind": "style reference",
+   "why": "Same; contrast with Sony's 39M figure",
+   "moment": ""
+  },
+  {
+   "id": "Wytb2VQwynk",
+   "title": "MY THOUGHTS ON GTA 6 2 WEEKS LATER",
+   "channel": "iTzRease",
+   "views": 44873,
+   "duration_s": 757,
+   "kind": "style reference",
+   "why": "Literal '2 weeks later' genre example",
+   "moment": ""
+  },
+  {
+   "id": "UDLh0oeDavw",
+   "title": "GTA 6 Before vs. After the Patch",
+   "channel": "AgentBlack",
+   "views": 488542,
+   "duration_s": 980,
+   "kind": "explainer",
+   "why": "Patch comparison footage for downgrade beat",
+   "moment": ""
+  },
+  {
+   "id": "XWuhDP6wc3I",
+   "title": "We NEED To TALK about GTA 6 😱 | Final Review After 100 Hours [SPOILER FREE]",
+   "channel": "The GTA Assassin",
+   "views": 340398,
+   "duration_s": 785,
+   "kind": "explainer",
+   "why": "100-hour verdict from a GTA-specialist channel that also covers India pricing",
+   "moment": ""
+  },
+  {
+   "id": "WwnO4-Yb-V0",
+   "title": "Buying Your First PS5 for GTA 6 - WAIT !",
+   "channel": "Technology Gyan",
+   "views": 1992377,
+   "duration_s": 750,
+   "kind": "explainer",
+   "why": "Hindi ground-reality cost breakdown; top Indian audience voice",
+   "moment": "9:08 total-cost tally"
+  },
+  {
+   "id": "XA3qYOliZN0",
+   "title": "Why Is the World Crazy for GTA 6? 13-Year Wait, $1.5 Billion Preorders, India Price Explained!",
+   "channel": "NewsBook",
+   "views": 1905301,
+   "duration_s": 467,
+   "kind": "explainer",
+   "why": "Hindi infotainment format reference, close to your style",
+   "moment": ""
+  },
+  {
+   "id": "s8FQ3Rs0O0w",
+   "title": "Maine Cheapest PS5 Setup Build Kiya GTA 6 Ke Liye!",
+   "channel": "LevelGuy",
+   "views": 3495619,
+   "duration_s": 1354,
+   "kind": "style reference",
+   "why": "Proof that 'cheapest way' India content is huge",
+   "moment": ""
+  },
+  {
+   "id": "YSrDLpXS3do",
+   "title": "GTA 6 Gaming Setup: Do You Really Need ₹1 Lakh?",
+   "channel": "Gaming Pathshala",
+   "views": 69233,
+   "duration_s": 733,
+   "kind": "explainer",
+   "why": "Setup-cost angle",
+   "moment": ""
+  },
+  {
+   "id": "irNhWMG560k",
+   "title": "CARRYMINATI PLAYS GTA VI",
+   "channel": "CarryisLive",
+   "views": 19129891,
+   "duration_s": 35107,
+   "kind": "source footage",
+   "why": "India watched rather than played: 19.1M views",
+   "moment": "Show view counter only"
+  },
+  {
+   "id": "LMbea5SozeM",
+   "title": "Welcome to Vice City!  GTA 6 LIVE with Mythpat",
+   "channel": "Mythpat",
+   "views": 19225427,
+   "duration_s": 36364,
+   "kind": "source footage",
+   "why": "19.2M views; pair with Carry for '38M views' stat",
+   "moment": "Show view counter only"
+  },
+  {
+   "id": "h4qgQSgEdIc",
+   "title": "I Played GTA 6… And I’m NOT Happy 😭",
+   "channel": "Techno Ruhez",
+   "views": 226313,
+   "duration_s": 484,
+   "kind": "explainer",
+   "why": "Indian disappointed-take example",
+   "moment": ""
+  },
+  {
+   "id": "fmsjx5R3XFY",
+   "title": "GTA 6 on PS5 is a JOKE — 30FPS Only | Sony Lied So You’d Buy Their Dying Console",
+   "channel": "Technical Sagar",
+   "views": 42568,
+   "duration_s": 285,
+   "kind": "style reference",
+   "why": "Indian 30fps outrage framing",
+   "moment": ""
+  },
+  {
+   "id": "k9uWnzyva2E",
+   "title": "PS5 + GTA 6 in India: The Real Price Nobody Is Showing You",
+   "channel": "MehulBest",
+   "views": 7013,
+   "duration_s": 747,
+   "kind": "explainer",
+   "why": "Hidden-cost angle (TV, storage, PS Plus)",
+   "moment": ""
+  },
+  {
+   "id": "GUi442j76E4",
+   "title": "I Visited GTA 6 Fans in India & Was Shocked! 🇮🇳 Mumbai Vlog",
+   "channel": "Smart Kicks",
+   "views": 17836,
+   "duration_s": 1094,
+   "kind": "source footage",
+   "why": "On-ground Indian fan reaction",
+   "moment": ""
+  },
+  {
+   "id": "diNx29-lkGI",
+   "title": "GTA 6 News: \"India Playing Whole New Game\": PM Modi's GTA-Style Dig At Opposition",
+   "channel": "NDTV",
+   "views": 25076,
+   "duration_s": 1140,
+   "kind": "news",
+   "why": "Modi post context and opposition reaction",
+   "moment": ""
+  },
+  {
+   "id": "gCTQTtY-XOo",
+   "title": "PM Modi Uses GTA VI Launch to Highlight India's Progress Since 2013 | Race to Power",
+   "channel": "WION",
+   "views": 10590,
+   "duration_s": 127,
+   "kind": "news",
+   "why": "Short news clip of the carousel",
+   "moment": ""
+  },
+  {
+   "id": "Hcokpvh2kss",
+   "title": "$3.7B in day 1 sales: GTA 6 now one of history’s biggest entertainment launches",
+   "channel": "CNN",
+   "views": 1471437,
+   "duration_s": 620,
+   "kind": "news",
+   "why": "Mainstream credibility for the money lens",
+   "moment": ""
+  },
+  {
+   "id": "mdt81w1-HFM",
+   "title": "GTA 6 Made $3.79 Billion on Day One - IGN Daily Fix",
+   "channel": "IGN",
+   "views": 116939,
+   "duration_s": 289,
+   "kind": "news",
+   "why": "Quick sales recap",
+   "moment": ""
+  },
+  {
+   "id": "mNHUiUW8pSI",
+   "title": "GTA 6 Made $3.79 Billion in One Day. Here's What That Number Counts (A Dev's Honest Answer)",
+   "channel": "The Dev Chair",
+   "views": 6477,
+   "duration_s": 1066,
+   "kind": "explainer",
+   "why": "Explains retail spend vs revenue; myth-buster support",
+   "moment": ""
+  },
+  {
+   "id": "Q2ykjKL2i3w",
+   "title": "$2.3 Billion Sales, Spouse Deals, Employee Leave: GTA 6 Mania Takes Over the World | Vantage | 4K | Firstpost",
+   "channel": "Firstpost",
+   "views": 22046,
+   "duration_s": 488,
+   "kind": "news",
+   "why": "Indian-English news framing of the mania",
+   "moment": ""
+  },
+  {
+   "id": "oJAsAXqXJTA",
+   "title": "GTA 6 Is Getting Review Bombed - Inside Games Daily",
+   "channel": "Inside Games",
+   "views": 105769,
+   "duration_s": 804,
+   "kind": "news",
+   "why": "Review bombing explainer",
+   "moment": ""
+  },
+  {
+   "id": "0DFtmbwU-aQ",
+   "title": "NickEh30 calls GTA VI \"boring,\" claiming it failed to live up to the hype 👀",
+   "channel": "MajesticDrama",
+   "views": 132353,
+   "duration_s": 61,
+   "kind": "short",
+   "why": "Vertical drama-clip format; best-and-worst-takes reel",
+   "moment": ""
+  },
+  {
+   "id": "_UknCZPD3mI",
+   "title": "GTA6 is 30fps",
+   "channel": "Jake Baldino",
+   "views": 598089,
+   "duration_s": 923,
+   "kind": "explainer",
+   "why": "Player-side 30fps take",
+   "moment": ""
+  },
+  {
+   "id": "4AWhD1O_PkA",
+   "title": "GTA6 is really that good",
+   "channel": "Jake Baldino",
+   "views": 1126781,
+   "duration_s": 1402,
+   "kind": "explainer",
+   "why": "Same creator, positive verdict: shows the split even within one channel",
+   "moment": ""
+  },
+  {
+   "id": "cDVrSn2lm_A",
+   "title": "People Aren’t Happy About GTA 6",
+   "channel": "SAMTIME",
+   "views": 895403,
+   "duration_s": 267,
+   "kind": "explainer",
+   "why": "Short complaint roundup",
+   "moment": ""
+  },
+  {
+   "id": "JVm5p33LQRw",
+   "title": "The Sad Reality of GTA 6… ",
+   "channel": "geetooreal",
+   "views": 899172,
+   "duration_s": 475,
+   "kind": "style reference",
+   "why": "Viral-clip roundup format; comments are the best meme source ('13 years to clean the dishes')",
+   "moment": ""
+  },
+  {
+   "id": "MivSz6JpSpA",
+   "title": "How GTA VI Was Playable On PC Two Weeks After Release",
+   "channel": "turn",
+   "views": 7217,
+   "duration_s": 1241,
+   "kind": "documentary",
+   "why": "Project Leonida PC port story",
+   "moment": ""
+  },
+  {
+   "id": "biGQtjcpsP4",
+   "title": "GTA 6 Indian Physical Edition UNBOXING! 😍 - A DREAM COME TRUE After 13 Years! GIVEAWAY ",
+   "channel": "YPM Vlogs",
+   "views": 24205,
+   "duration_s": 318,
+   "kind": "source footage",
+   "why": "Code-in-a-box reveal reference",
+   "moment": ""
+  },
+  {
+   "id": "wglOINHVWWo",
+   "title": "Complete Story of GTA VI Explained in Hindi",
+   "channel": "Jam Ground",
+   "views": 734133,
+   "duration_s": 2424,
+   "kind": "explainer",
+   "why": "Hindi story explainers are a big search niche",
+   "moment": ""
+  }
+ ],
+ "creator_refs": [
+  {
+   "name": "penguinz0 (moistcr1tikal)",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=Bhti3dZCtXM",
+   "steal": "Deadpan 'I expected X, got Y' framing; one-sentence verdicts; let the absurd clip land in silence"
+  },
+  {
+   "name": "Technology Gyan",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=WwnO4-Yb-V0",
+   "steal": "Line-item Hindi cost breakdown with timestamps people quote back ('9:08 Bapere 1,25,000'); 'ground reality' tone"
+  },
+  {
+   "name": "Digital Foundry",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=zzIwge_vV1o",
+   "steal": "Side-by-side comparison frames with a single labelled number; evidence-first debunks"
+  },
+  {
+   "name": "Asmongold Clips",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=NBV_oeNEaxw",
+   "steal": "React-to-a-scoreboard format: put the number on screen, react, explain in under 4 minutes"
+  },
+  {
+   "name": "NewsBook",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=XA3qYOliZN0",
+   "steal": "Hindi infotainment with big numbers in the title (13 years, $1.5B, India price) and quick explainer pacing"
+  },
+  {
+   "name": "Writing on Games",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=tVHOUhP7_54",
+   "steal": "Steelmanned criticism: argue the 'overhyped' side without trolling"
+  },
+  {
+   "name": "The Dev Chair",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=mNHUiUW8pSI",
+   "steal": "'What that number actually counts' myth-buster angle on headline stats"
+  },
+  {
+   "name": "MajesticDrama",
+   "platform": "YouTube Shorts",
+   "url": "https://www.youtube.com/watch?v=0DFtmbwU-aQ",
+   "steal": "61-second vertical drama clip: one streamer quote, caption bar, done"
+  }
+ ],
+ "format_ideas": [
+  {
+   "format": "Two-part series",
+   "how": "Part 1: '99 vs 5.6' global verdict. Part 2: 'The ₹70,989 game' India verdict. Pin Part 2 in comments of Part 1."
+  },
+  {
+   "format": "Carousel companion",
+   "how": "10-slide carousel mirroring Modi's format: 'Between GTA V and GTA VI, here's how gaming in India changed' (price ₹2,999 to ₹5,999, PS3 to PS5, cyber cafe to streams)."
+  },
+  {
+   "format": "Comment-score poll",
+   "how": "Ask viewers to comment a score out of 10; next reel reveals 'Instagram's score' vs Metacritic's 5.6 and critics' 99."
+  },
+  {
+   "format": "Cafe vlog",
+   "how": "Spend an evening in a local gaming cafe; interview 3 players who don't own a PS5 about whether it was worth ₹500/hour."
+  },
+  {
+   "format": "Should you buy a PS5? flowchart reel",
+   "how": "Green-screen flowchart: own a PS5? PC gamer? budget? Ends at 'buy / wait for PC / cafe it'."
+  },
+  {
+   "format": "Best and worst takes countdown",
+   "how": "5 takes from 'greatest game ever' (Collider) to 'Simp City' (TMZ), rated by you; fast cuts."
+  }
+ ],
+ "captions_and_cta": {
+  "captions": [
+   "Critics said 99. Players said 5.6. I checked who's right 👀 #GTA6",
+   "GTA 6 is cheaper in India than almost anywhere. Playing it isn't. ₹70,989 ka sawaal 🎮",
+   "3 weeks after launch: is GTA 6 actually worth the hype? Honest verdict, no fanboying."
+  ],
+  "comment_bait": [
+   "Played it? Rate it out of 10. Haven't? Tell us why (PS5 price counts).",
+   "Would you spend ₹70,000 for one game? Yes or no.",
+   "Your first GTA: Vice City, San Andreas, or GTA V? Drop the cheat code you still remember."
+  ],
+  "hashtags": [
+   "#GTA6",
+   "#GTAVI",
+   "#GrandTheftAuto6",
+   "#GTA6India",
+   "#Rockstar",
+   "#PS5",
+   "#PS5India",
+   "#GamingIndia",
+   "#IndianGamer",
+   "#ViceCity",
+   "#GTA6Review",
+   "#Infotainment",
+   "#Hinglish",
+   "#GamingNews"
+  ]
+ },
+ "risks": [
+  {
+   "risk": "copyright: Rockstar footage and music",
+   "mitigation": "Use short clips (under 5s), transform with commentary/overlays, never use licensed soundtrack songs as background; prefer DF/press comparisons with credit."
+  },
+  {
+   "risk": "factual: conflicting sales numbers",
+   "mitigation": "Always attribute: '$3.79B first-day retail sales, per Take-Two'. Do not mix Take-Two, Sensor Tower (17M / 24.5M) and Alinea (53M / $4.7B) figures."
+  },
+  {
+   "risk": "factual: unverified India figures",
+   "mitigation": "PS5 install base (~750,000) is an ET BrandEquity estimate; Mythpat's ₹10 lakh day is 'reportedly'. Say so on screen."
+  },
+  {
+   "risk": "factual: PC release date",
+   "mitigation": "Q1 2027 is from unnamed GamesBeat sources; Rockstar has not confirmed. Say 'rumoured'."
+  },
+  {
+   "risk": "backlash: fanboy vs hater crossfire",
+   "mitigation": "Present owner-store ratings and real complaints together; avoid calling either side stupid."
+  },
+  {
+   "risk": "backlash: political (Modi lens)",
+   "mitigation": "Describe the post and both supportive and critical reactions; no endorsement or mockery."
+  },
+  {
+   "risk": "backlash: piracy nostalgia",
+   "mitigation": "Mention pirated CDs as a shared memory, never as advice; don't link or show Project Leonida downloads; warn about fake PC download scams."
+  },
+  {
+   "risk": "staleness: '2 weeks later' framing",
+   "mitigation": "Today is 3 weeks post-launch; retitle to '3 weeks later' or 'after 2 weeks of playing' and timestamp scores ('as of 10 Dec')."
+  }
+ ],
+ "sources": [
+  {
+   "title": "Grand Theft Auto VI launches to rave reviews after 13-year wait",
+   "url": "https://www.aljazeera.com/news/2026/11/19/grand-theft-auto-vi-launches-to-rave-reviews-after-13-year-wait",
+   "publisher": "Al Jazeera"
+  },
+  {
+   "title": "Grand Theft Auto 6 breaks entertainment launch record with $3.79B in first-day sales",
+   "url": "https://aa.com.tr/en/science-technology/grand-theft-auto-6-breaks-entertainment-launch-record-with-379b-in-first-day-sales/4134139",
+   "publisher": "Anadolu Agency"
+  },
+  {
+   "title": "GTA 6 costs Rs 5,999 in India but Rs 70,989 if you don't own a PS5",
+   "url": "https://www.businesstoday.in/technology/photo/gta-6-costs-rs5999-in-india-but-rs70989-if-you-dont-own-a-ps5-the-full-bill-570808-2026-12-02",
+   "publisher": "Business Today"
+  },
+  {
+   "title": "GTA 6 Fever: How India Is Experiencing The World's Biggest Gaming Phenomenon",
+   "url": "https://www.outlookindia.com/national/gta-6-fever-how-india-is-experiencing-the-worlds-biggest-gaming-phenomenon",
+   "publisher": "Outlook India"
+  },
+  {
+   "title": "GTA 6 Has Been Out For A Week, And The Internet Has Been Busy",
+   "url": "https://www.gizbot.com/gaming/gta-6-has-been-out-for-a-week-and-the-internet-has-been-busy-129919.html",
+   "publisher": "Gizbot"
+  },
+  {
+   "title": "GTA 6 Metacritic user score opens at 5.2/10",
+   "url": "https://www.notebookcheck.net/GTA-6-Metacritic-user-score-opens-at-5-2-10-prompting-review-bombing-accusations.1455598.0.html",
+   "publisher": "Notebookcheck"
+  },
+  {
+   "title": "GTA 6 is a critical masterpiece. So why all the hate?",
+   "url": "https://www.ynetnews.com/tech-and-digital/article/b142ougj7l",
+   "publisher": "Ynet"
+  },
+  {
+   "title": "The GTA 6 review bombing is mostly AI noise but it is not perfect",
+   "url": "https://www.gtaboom.com/the-gta-6-review-bombing-is-mostly-ai-noise-but-it-is-not-perfect-2507",
+   "publisher": "GTABoom"
+  },
+  {
+   "title": "Rockstar rolls out 117 fixes for GTA 6",
+   "url": "https://digitaltrends.com/gaming/rockstar-rolls-out-117-fixes-for-gta-6-ends-up-downgrading-visuals-on-gaming-consoles",
+   "publisher": "Digital Trends"
+  },
+  {
+   "title": "GTA 6 release date, price, no disc",
+   "url": "https://fortune.com/2026/06/25/gta-6-release-date-price-no-disc-rockstar-games/",
+   "publisher": "Fortune"
+  },
+  {
+   "title": "Grand Theft Auto VI reaches highest concurrent player count ever for PS5",
+   "url": "https://gameinformer.com/2026/11/24/grand-theft-auto-vi-reaches-highest-concurrent-player-count-ever-for-ps5-more-than-683",
+   "publisher": "Game Informer"
+  },
+  {
+   "title": "'Grand Theft Auto VI' Review: 3 Weeks Later, This Is the Greatest Game of All Time",
+   "url": "https://collider.com/grand-theft-auto-6-review/",
+   "publisher": "Collider"
+  },
+  {
+   "title": "PM Modi's GTA VI post sparks debate amid record game sales",
+   "url": "https://respawn.outlookindia.com/gaming/gaming-news/pm-modis-gta-vi-post-sparks-debate-amid-record-game-sales",
+   "publisher": "Outlook Respawn"
+  },
+  {
+   "title": "GTA VI is finally here, but can India afford to play it?",
+   "url": "https://dailypioneer.com/technology/gta-vi-is-finally-here-but-can-india-afford-to-play-it",
+   "publisher": "The Daily Pioneer"
+  },
+  {
+   "title": "As GTA 6 launches, Call of Duty's daily player count falls 42%",
+   "url": "https://www.player.one/gta-6-launches-call-dutys-daily-player-count-falls-42-fortnites-drops-28-ea-sports-fc-27-164610",
+   "publisher": "Player.one"
+  },
+  {
+   "title": "GTA 6 and Ocarina of Time remake caught in Metacritic review bomb war",
+   "url": "https://dexerto.com/gaming/gta-6-and-ocarina-of-time-remake-caught-in-metacritic-review-bomb-war-3430280",
+   "publisher": "Dexerto"
+  },
+  {
+   "title": "GTA VI is the latest game to be review-bombed",
+   "url": "https://www.kitguru.net/?p=752447",
+   "publisher": "KitGuru"
+  },
+  {
+   "title": "GTA 6's Jason and Lucia no match for Michael, Trevor, Franklin or Arthur Morgan? Reddit is split",
+   "url": "https://www.esquireindia.co.in/amp/story/tech-and-auto/gaming/gta-6s-jason-and-lucia-no-match-for-michael-trevor-franklin-or-arthur-morgan-reddit-is-split",
+   "publisher": "Esquire India"
+  },
+  {
+   "title": "Gamer Patrick Cutler says 'GTA' has become 'Simp City'",
+   "url": "https://www.tmz.com/2026/11/20/patrick-cutler-says-grand-theft-auto-6-is-boring/",
+   "publisher": "TMZ"
+  },
+  {
+   "title": "Unofficial GTA 6 PC port and over 3,000 repositories taken down",
+   "url": "https://www.pcguide.com/news/unofficial-gta-6-pc-port-and-over-3000-repositories-taken-down-as-take-two-takes-action/",
+   "publisher": "PC Guide"
+  },
+  {
+   "title": "Digital Foundry busts myth of GTA 6 graphics downgrade after first patch",
+   "url": "https://www.tweaktown.com/news/115042/digital-foundry-busts-myth-of-gta-6-graphics-downgrade-after-first-patch/index.html",
+   "publisher": "TweakTown"
+  },
+  {
+   "title": "Grand Theft Auto VI 53 million units, $4.7 billion first week (Alinea Analytics)",
+   "url": "https://wccftech.com/grand-theft-auto-vi-53-million-units-4-7-billion-first-week-alinea-analytics/",
+   "publisher": "Wccftech"
+  },
+  {
+   "title": "GTA 6 Skips PC at Launch to Serve Console Audience First, Take-Two CEO Says",
+   "url": "https://www.ghacks.net/2026/05/05/gta-6-skips-pc-at-launch-to-serve-console-audience-first-take-two-ceo-says/",
+   "publisher": "gHacks"
+  },
+  {
+   "title": "GTA 6 review",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-review/",
+   "publisher": "GamesRadar+"
+  },
+  {
+   "title": "Grand Theft Auto 6 Launches To Rave Reviews",
+   "url": "https://www.forbes.com/sites/siladityaray/2026/11/18/grand-theft-auto-6-launches-to-rave-reviews-over-15-billion-in-estimated-pre-sales/",
+   "publisher": "Forbes"
+  },
+  {
+   "title": "Rockstar says GTA 6's second trailer is the biggest video launch of all time",
+   "url": "https://pcgamer.com/games/grand-theft-auto/rockstar-says-gta-6s-second-trailer-is-now-the-biggest-video-launch-of-all-time-whatever-that-means",
+   "publisher": "PC Gamer"
+  },
+  {
+   "title": "Sony PlayStation 5 price hiked in India",
+   "url": "https://www.latestly.com/gaming/sony-playstation-5-price-hiked-in-india-check-new-rates-for-ps5-7534065.html/amp",
+   "publisher": "LatestLY"
+  },
+  {
+   "title": "Is India playing a whole new game? GTA VI, political propaganda and the reality of development",
+   "url": "https://countercurrents.org/2026/11/is-india-playing-a-whole-new-game-gta-vi-political-propaganda-and-the-reality-of-development/",
+   "publisher": "Countercurrents"
+  }
+ ],
+ "gaps": "1) YouTube comment scraping was bot-blocked at first; a slow retry loop recovered comments from 20 videos (incl. CarryMinati, Mythpat, Techno Ruhez, NewsBook, Technology Gyan). The NDTV Modi clip had only 5 comments, so reaction to the Modi post rests on articles. 2) Reddit JSON was blocked; Reddit quotes come via Esquire India. 3) No official India sales or PS5 install-base figure exists; ~750,000 is an industry estimate. 4) Sales figures conflict (Take-Two 32.5M pre-release and $3.79B day one; Sensor Tower 17.07M/$1.65B by 18 Nov and 24.5M/$2.36B incl. day one; Alinea 53M/$4.7B first week); Wccftech's Alinea article returned 403, figures taken from search snippet. 5) Exact date of the second delay announcement (Nov 2025) not confirmed from a fetched source. 6) No reliable GTA 6 retention or week-3 player-count data; the 'everyone is quitting' videos have no data behind them. 7) The yt.py 'shorts' search mostly returned long-form videos, so few true Shorts references. 8) No Commons images of GTA 6 itself (copyrighted); in-game visuals must come from Rockstar press assets or gameplay capture."
+}

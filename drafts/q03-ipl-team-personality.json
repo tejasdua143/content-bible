@@ -1,0 +1,169 @@
+{
+  "id": "q03-ipl-team-personality",
+  "working_title": "Your IPL jokes expired: 2026 patch notes for all 10 teams",
+  "lens": "Stereotype update 2026 (patch notes), run rapid-fire across all ten teams in linked pairs",
+  "why_this_lens": "Most viewers still run the old jokes (RCB never won, Dhoni plays, Hardik captains MI), so a patch-notes frame makes ten quick roasts feel current and smart. Pairing teams that share a story (RCB hands the sufferer job to PBKS, Pant links DC and LSG) gives the rapid-fire a spine that the bible's friend-group list lacks.",
+  "length_sec": 55,
+  "word_count": 146,
+  "hooks": [
+    {
+      "type": "contrarian",
+      "vo": "Your IPL jokes expired. Ten teams, 2026 patch notes.",
+      "visual": "Creator to camera holding a phone that shows a fake 'Software update: IPL 2026' screen; ten kit-colour chips sit on the progress bar.",
+      "text_overlay": "IPL STEREOTYPES: 2026 PATCH",
+      "bridge": "",
+      "why": "Tells fans their go-to roasts are stale, which stings a little and promises a fresh set in under a minute."
+    },
+    {
+      "type": "stat",
+      "vo": "Zero titles in 17 seasons. Then two in two years.",
+      "visual": "Red timeline strip: 2009, 2011, 2016 finals greyed out with an X, then 2025 and 2026 light up gold.",
+      "text_overlay": "0 in 17. 2 in 2.",
+      "bridge": "Every IPL stereotype needs an update. Ten teams, go.",
+      "why": "A hard number that flips the oldest joke in the league; RCB fans and haters both stop."
+    },
+    {
+      "type": "question",
+      "vo": "RCB stopped suffering. So which team took the job?",
+      "visual": "Creator holds a 'LOYAL SUFFERER' name badge, peels it off a red shirt and looks around for someone to hand it to.",
+      "text_overlay": "Who's the new sufferer?",
+      "bridge": "",
+      "why": "Opens a loop that beat 1 closes in five seconds (PBKS), then the momentum carries the other eight teams."
+    },
+    {
+      "type": "story",
+      "vo": "17 November: Dhoni quits playing. Your IPL cheat sheet broke.",
+      "visual": "Creator flips through a handwritten 'IPL cheat sheet' notebook; the CSK page reads 'Thala plays forever', and the creator strikes it out.",
+      "text_overlay": "Your IPL cheat sheet: outdated",
+      "bridge": "",
+      "why": "A dated, real event every fan felt last month, framed as the moment the old jokes stopped working."
+    },
+    {
+      "type": "visual",
+      "vo": "Your friend's IPL opinions need a software update. Installing now.",
+      "visual": "Full-screen progress bar fills in ten kit-colour segments with a click per segment; creator's face bubble in the corner, arms crossed.",
+      "text_overlay": "Installing IPL 2026...",
+      "bridge": "",
+      "why": "The progress bar reads on mute and sets up the send: viewers know exactly which friend runs the old version."
+    },
+    {
+      "type": "callout",
+      "vo": "If you still say 'RCB never won', this one's for you.",
+      "visual": "Creator points straight at the lens, then a red stamp '2025 + 2026' slams over the frame.",
+      "text_overlay": "'RCB never won' fans: sit down",
+      "bridge": "",
+      "why": "Calls out a specific, common mistake; viewers tag the friend who still says it."
+    }
+  ],
+  "recommended_hook": 0,
+  "body": [
+    {
+      "t": "3-12s",
+      "vo": "RCB. Old build: loyal sufferer. New build: two titles in a row, zero humility. PBKS took over the suffering. Zero titles, now Hardik and Shreyas.",
+      "visual": "Red RCB trading card flips in, two gold trophy chips stamp on it; hard cut to red-and-silver PBKS card with a 'LOYAL SUFFERER' badge being pinned on. Chinnaswamy panorama (Commons: 'Chinnaswamy panorama') behind the RCB card.",
+      "text_overlay": "RCB: 2 in a row / PBKS: new sufferer"
+    },
+    {
+      "t": "12-21s",
+      "vo": "CSK. Still calm, but Thala retired as a player and the group chat cried. MI. Five trophies, then four wins and ten losses. Traded the captain, kept the attitude.",
+      "visual": "Yellow CSK card over 'MA Chidambaram Stadium in the night during a CSK game' (Commons); creator in yellow stares at a 'MENTOR' badge, gentle beat. Cut to blue MI card with a '4-10' stamp; creator in blue packs a box labelled 'CAPTAIN'.",
+      "text_overlay": "CSK: calm, emotional / MI: 4-10"
+    },
+    {
+      "t": "21-29s",
+      "vo": "KKR. Champion or chaos, nothing in between. Now hiring one captain. SRH. One gear. They made 287 once and call it par.",
+      "visual": "Purple KKR card; creator holds a 'HIRING: CAPTAIN' sign, Eden Gardens bell (Commons: 'The bell at Eden Gardens') rings on cut. Orange SRH card with a '287/3' scoreboard graphic.",
+      "text_overlay": "KKR: hiring / SRH: 287 = par"
+    },
+    {
+      "t": "29-38s",
+      "vo": "RR backed a fifteen-year-old. He won the Orange Cap. GT. Three finals in five seasons, still nobody's main team.",
+      "visual": "Pink RR card with a giant '15' stamp and '776 runs' line (no player likeness). Navy GT card over 'Aerial view of Narendra Modi Stadium' (Commons); creator with a notebook and coconut water.",
+      "text_overlay": "RR: 15 y/o, 776 runs / GT: 3 finals"
+    },
+    {
+      "t": "38-48s",
+      "vo": "DC never won, but got back with the ex. Pant took a 44 percent pay cut. LSG paid him 27 crore, finished last, and now has the biggest purse.",
+      "visual": "Blue-red DC card; fake chat screen: 'back to Delhi?' 'yes, for less'. Price arrow 'Rs 27 cr > Rs 15 cr'. Blue-orange LSG card with a fat wallet chip and 'Rs 47.45 cr' tag next to a '10th' badge.",
+      "text_overlay": "DC: ex back / LSG: rich, 10th"
+    },
+    {
+      "t": "48-55s",
+      "vo": "Tag the friend still running the old version. Which patch hurt you most?",
+      "visual": "Grid of all ten cards, each with its 2026 one-liner; creator points to camera.",
+      "text_overlay": "Which patch hurt most? Comment."
+    }
+  ],
+  "full_vo": "Your IPL jokes expired. Ten teams, 2026 patch notes. RCB. Old build: loyal sufferer. New build: two titles in a row, zero humility. PBKS took over the suffering. Zero titles, now Hardik and Shreyas. CSK. Still calm, but Thala retired as a player and the group chat cried. MI. Five trophies, then four wins and ten losses. Traded the captain, kept the attitude. KKR. Champion or chaos, nothing in between. Now hiring one captain. SRH. One gear. They made 287 once and call it par. RR backed a fifteen-year-old. He won the Orange Cap. GT. Three finals in five seasons, still nobody's main team. DC never won, but got back with the ex. Pant took a 44 percent pay cut. LSG paid him 27 crore, finished last, and now has the biggest purse. Tag the friend still running the old version. Which patch hurt you most?",
+  "cta": "Which patch hurt you most?",
+  "caption": "IPL personality test, 2026 patch. RCB won twice, Dhoni retired as a player, Hardik moved to Punjab, Pant went home. Tag the friend still running the old version. Which update hurt you most?\n\n#IPL #IPL2027 #IPLAuction #RCB #CSK #MumbaiIndians #KKR #SRH #RajasthanRoyals #GujaratTitans #PunjabKings #DelhiCapitals #LSG #CricketMemes #WhichTeamAreYou",
+  "fact_check": [
+    {
+      "claim": "RCB won IPL 2025 and IPL 2026, back-to-back titles",
+      "source_url": "https://www.thestatesman.com/sports/rcb-vs-gt-live-score-ipl-2026-final-updates-royal-challengers-bengaluru-vs-gujarat-titans-ahmedabad-1503600354.html",
+      "confidence": "solid"
+    },
+    {
+      "claim": "RCB had zero titles in their first 17 seasons",
+      "source_url": "https://en.wikipedia.org/wiki/List_of_Indian_Premier_League_seasons_and_results",
+      "confidence": "solid"
+    },
+    {
+      "claim": "PBKS have zero titles; lost the 2025 final to RCB",
+      "source_url": "https://en.wikipedia.org/wiki/List_of_Indian_Premier_League_seasons_and_results",
+      "confidence": "solid"
+    },
+    {
+      "claim": "Hardik Pandya traded from MI to PBKS (11 Nov 2026); Shreyas Iyer is PBKS captain",
+      "source_url": "https://yourstory.com/2026/11/pandya-moves-to-punjab-for-rs-18-cr-arshdeep-heads-to-mi-in-high-profile-ipl-trade",
+      "confidence": "solid"
+    },
+    {
+      "claim": "MS Dhoni retired as an IPL player on 17 Nov 2026 and becomes CSK mentor",
+      "source_url": "https://www.theweek.in/news/sports/2026/11/17/dhoni-retires-ahead-of-ipl-2027-retention-deadline-to-mentor-csk.amp.html",
+      "confidence": "solid"
+    },
+    {
+      "claim": "MI: five titles, 4 wins and 10 losses in 2026",
+      "source_url": "https://www.outlookindia.com/sports/cricket/mi-at-ipl-2026-season-review-what-went-wrong-for-mumbai-indians-and-hardik-pandya",
+      "confidence": "solid"
+    },
+    {
+      "claim": "KKR have no captain after Ajinkya Rahane retired on 30 July 2026",
+      "source_url": "https://www.wionews.com/sports/who-will-captain-kkr-ipl-2027-rinku-singh-sunil-narine-ajinkya-rahane-retirement-1785425805522",
+      "confidence": "solid"
+    },
+    {
+      "claim": "SRH's 287/3 v RCB (15 Apr 2024) is the highest IPL total",
+      "source_url": "https://www.espncricinfo.com/ci/engine/match/1426268.html",
+      "confidence": "solid"
+    },
+    {
+      "claim": "Vaibhav Sooryavanshi (RR) won the 2026 Orange Cap with 776 runs at 15",
+      "source_url": "https://www.onmanorama.com/sports/cricket/2026/06/01/vaibhav-sooryavanshi-caps-dream-ipl-season-with-orange-cap-and-records.html",
+      "confidence": "solid"
+    },
+    {
+      "claim": "GT reached three finals in five seasons (won 2022, runners-up 2023 and 2026)",
+      "source_url": "https://en.wikipedia.org/wiki/List_of_Indian_Premier_League_seasons_and_results",
+      "confidence": "solid"
+    },
+    {
+      "claim": "DC have never won; Pant returned to DC at Rs 15 cr from Rs 27 cr, a 44% pay cut",
+      "source_url": "https://www.businesstoday.in/sports/story/ipls-costliest-player-rishabh-pant-takes-44-pay-cut-returns-to-delhi-capitals-538707-2026-06-23",
+      "confidence": "solid"
+    },
+    {
+      "claim": "LSG finished last in 2026 and holds the biggest 2027 auction purse (Rs 47.45 cr)",
+      "source_url": "https://www.esquireindia.co.in/culture/sports/ipl-2027-retention-list-retained-released-players-remaining-purse-ms-dhoni-csk-mitchell-starc-dc-travis-head-srh-ajinkya-rahane-kkr-ipl-auction",
+      "confidence": "solid"
+    }
+  ],
+  "shoot_notes": [
+    "Post before the 16 Dec auction in Goa. After it, the LSG 'most money at the auction' line goes stale: swap to 'LSG paid him 27 crore and finished last.' Recheck KKR, LSG, MI and DC captains on posting day; do not mention Rohit as MI captain (reported only).",
+    "Give each team the same screen time (about 4.5 seconds per team) so no fan base feels singled out. Every joke stays on results, trades, owners' money or kit colours; no city, language, food or 'people from' lines.",
+    "No RCB jokes about celebrations, parades or crowds (11 people died in the 4 June 2025 Chinnaswamy crush). Do not name a Player of the 2026 Final; sources conflict.",
+    "Shoot costume swaps in one session: red, yellow, blue, purple, orange, pink, navy, red-silver, blue-red, blue-orange tees. Props: 'LOYAL SUFFERER' badge, 'MENTOR' badge, 'CAPTAIN' box, 'HIRING: CAPTAIN' sign, notebook, coconut water.",
+    "Build cards from kit colours (eyedrop hex from 2026 kits; bible values are approximate). No team logos, no Star Sports or JioHotstar footage, no player faces on the cards. Commons stadium images need credit lines in the caption or end card."
+  ]
+}

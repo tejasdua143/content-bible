@@ -1,0 +1,150 @@
+{
+ "id": "r09-loyal-fans",
+ "working_title": "Psychologists have a word for RCB fans",
+ "lens": "The science of suffering",
+ "why_this_lens": "The bible's two scripts take 'Test the claim' and 'The migrant city', and r10/r11 own the brand and the stampede. Sports psychology gives a fresh, explainable reason fans stayed, and lets the reel say plainly that loyalty has no metric.",
+ "length_sec": 56,
+ "word_count": 148,
+ "hooks": [
+  {
+   "type": "question",
+   "vo": "Why would anyone back a team that lost for 17 years?",
+   "visual": "Creator to camera in an old RCB jersey, Chinnaswamy night-match Commons still behind",
+   "text_overlay": "17 years. Why stay?",
+   "bridge": "",
+   "why": "Every cricket fan has asked this about RCB; the answer promises science, not opinion."
+  },
+  {
+   "type": "stat",
+   "vo": "17 seasons, zero titles, and the most-engaged IPL team anyway.",
+   "visual": "Counter graphic: '0 titles' left, '2,000,000,000 engagements' counting up right",
+   "text_overlay": "0 titles. 2 billion engagements.",
+   "bridge": "",
+   "why": "The mismatch between losing and attention is the puzzle the reel solves."
+  },
+  {
+   "type": "contrarian",
+   "vo": "Psychologists say fans abandon losing teams. RCB fans did the opposite.",
+   "visual": "Creator holds a printed journal page (Cialdini 1976 title), then tosses it aside",
+   "text_overlay": "Fans quit losers. Not these.",
+   "bridge": "",
+   "why": "Pits a research finding against a fanbase everyone knows, so both sides want to argue."
+  },
+  {
+   "type": "story",
+   "vo": "1976. American researchers start counting college sweatshirts after football games.",
+   "visual": "Archive-style campus graphic, tally marks appearing beside sweatshirt icons",
+   "text_overlay": "1976: the sweatshirt study",
+   "bridge": "They wanted to know when fans say 'we'. Hold that thought, because RCB played 17 IPL seasons without a title.",
+   "why": "An odd, specific cold-open that seems unrelated to cricket, so viewers wait for the link."
+  },
+  {
+   "type": "visual",
+   "vo": "This jersey survived 17 years of lollipop jokes.",
+   "visual": "Creator holds up a faded RCB jersey with a lollipop taped to it",
+   "text_overlay": "17 years of lollipops",
+   "bridge": "",
+   "why": "A funny physical prop RCB fans recognise from rival trolling."
+  },
+  {
+   "type": "callout",
+   "vo": "If you stayed RCB through 49 all out, psychologists studied you.",
+   "visual": "Creator points at camera; scorecard card 'RCB 49 all out, 2017'",
+   "text_overlay": "Stayed through 49 all out?",
+   "bridge": "",
+   "why": "Names a painful shared memory and flatters the viewer with a scientific label."
+  }
+ ],
+ "recommended_hook": 0,
+ "body": [
+  {
+   "t": "3-9s",
+   "vo": "RCB went 17 IPL seasons without a title. Three lost finals. All out for 49.",
+   "visual": "Three final-scorecard cards (2009, 2011, 2016) then '49 all out vs KKR, 23 Apr 2017'",
+   "text_overlay": "17 seasons | 3 finals lost | 49 all out"
+  },
+  {
+   "t": "9-18s",
+   "vo": "In 1976, Cialdini's team watched American college students. After football wins, more wore university shirts and said 'we won'.",
+   "visual": "Simple graphic: campus, shirt icons multiply after a 'WIN' card; speech bubble 'WE won'",
+   "text_overlay": "Win → more shirts, more 'we'"
+  },
+  {
+   "t": "18-25s",
+   "vo": "They called it BIRGing: basking in reflected glory. After a loss, fans keep their distance. That one is CORFing.",
+   "visual": "Two labelled cards flip in: BIRGing (gold), CORFing (grey)",
+   "text_overlay": "BIRG after wins. CORF after losses."
+  },
+  {
+   "t": "25-34s",
+   "vo": "By that logic RCB fans should have vanished. Instead RCB topped IPL social media five years running, with two billion engagements.",
+   "visual": "Packed Chinnaswamy Commons panorama, '2B engagements | +25% vs CSK (Jan 2025)' stat card",
+   "text_overlay": "5 years #1 on IPL social"
+  },
+  {
+   "t": "34-42s",
+   "vo": "Researchers later named that too. BIRFing: basking in spite of reflected failure. One study found Chicago Cubs diehards do it.",
+   "visual": "Third card flips in: BIRFing (red); small Cubs-style 'diehards' tag",
+   "text_overlay": "BIRFing = proud while losing"
+  },
+  {
+   "t": "42-49s",
+   "vo": "Nobody measures loyalty, and these studies never looked at RCB. Still, fans chanting 'Ee Sala Cup Namde' through losing seasons fit the description.",
+   "visual": "Creator on camera; on-screen disclaimer strip 'No official loyalty metric exists'",
+   "text_overlay": "No loyalty metric exists"
+  },
+  {
+   "t": "49-56s",
+   "vo": "Now RCB have won twice, and BIRGing predicts the bandwagon. Did you become an RCB fan before 2025 or after?",
+   "visual": "Two trophy icons (2025, 2026), then a crowd of fan icons growing; creator asks the question",
+   "text_overlay": "Before 2025 or after? 👇"
+  }
+ ],
+ "full_vo": "Why would anyone back a team that lost for 17 years? RCB went 17 IPL seasons without a title. Three lost finals. All out for 49. In 1976, Cialdini's team watched American college students. After football wins, more wore university shirts and said 'we won'. They called it BIRGing: basking in reflected glory. After a loss, fans keep their distance. That one is CORFing. By that logic RCB fans should have vanished. Instead RCB topped IPL social media five years running, with two billion engagements. Researchers later named that too. BIRFing: basking in spite of reflected failure. One study found Chicago Cubs diehards do it. Nobody measures loyalty, and these studies never looked at RCB. Still, fans chanting 'Ee Sala Cup Namde' through losing seasons fit the description. Now RCB have won twice, and BIRGing predicts the bandwagon. Did you become an RCB fan before 2025 or after?",
+ "cta": "Did you become an RCB fan before 2025 or after?",
+ "caption": "Psychologists found fans wear the shirt after a win and hide it after a loss. RCB fans spent 17 seasons doing the opposite. Nobody measures loyalty, but there is a name for it: BIRFing. Now that RCB win, the bandwagon is coming. When did you join? #RCB #EeSalaCupNamde #12thManArmy #IPL #PlayBold #CricketFans #Bengaluru #Infotainment",
+ "fact_check": [
+  {
+   "claim": "17 IPL seasons without a title (2008-2024); finals lost 2009, 2011, 2016",
+   "source_url": "https://en.wikipedia.org/wiki/Royal_Challengers_Bengaluru",
+   "confidence": "solid"
+  },
+  {
+   "claim": "All out for 49 vs KKR, 23 Apr 2017, lowest IPL total",
+   "source_url": "https://www.espncricinfo.com/print/story/1094150",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Cialdini et al. (1976): students wore university apparel more and used 'we' more after football wins (BIRGing); CORFing is the opposite",
+   "source_url": "https://en.wikipedia.org/wiki/Basking_in_reflected_glory",
+   "confidence": "solid"
+  },
+  {
+   "claim": "RCB most popular IPL team on social media for the fifth straight year; 2 billion engagements, 25% ahead of CSK (club-reported, Social Insider and SEM Rush, Jan 2025)",
+   "source_url": "https://royalchallengers.com/rcb-cricket-news/news/rcb-reign-supreme-as-most-popular-ipl-team-on-social-media-for-5th",
+   "confidence": "reported"
+  },
+  {
+   "claim": "BIRFing proposed (Campbell, Aiken and Kent 2004); a Chicago Cubs fan study found diehards BIRF",
+   "source_url": "https://repository.lsu.edu/kinesiology_pubs/364",
+   "confidence": "reported"
+  },
+  {
+   "claim": "No official loyalty metric exists (premise_check: claim only partly holds)",
+   "source_url": "https://www.exchange4media.com/ipl-2025-news/fan-loyalty-in-ipl-2025-98-have-a-favourite-player-only-37-support-a-team-report-142545.html",
+   "confidence": "solid"
+  },
+  {
+   "claim": "RCB won IPL 2025 and IPL 2026",
+   "source_url": "https://www.skysports.com/cricket/news/12123/13549602/virat-kohli-stars-as-royal-challengers-bengaluru-defend-ipl-title-with-five-wicket-victory-over-gujarat-titans",
+   "confidence": "solid"
+  }
+ ],
+ "shoot_notes": [
+  "Title correction: do not say RCB fans are 'the most loyal' as fact. The premise only partly holds: loyalty has no metric. Keep the 'No loyalty metric exists' strip on screen in beat 6.",
+  "The psychology studies are on US fans: never say 'science proves RCB fans are loyal'. 'Fits the description' is the ceiling.",
+  "The 2 billion figure is club-reported via Social Insider/SEM Rush (Jan 2025): date it on screen.",
+  "This reel stays off the 4 June 2025 stampede (sibling reel r11 covers it). Avoid any 2025 celebration-crowd footage; if a viewer raises it in comments, reply soberly and point to r11.",
+  "Use Commons Chinnaswamy stills and your own prop shots; no IPL broadcast footage. Recheck the Cialdini, BIRFing and Cubs details against the Wikipedia and LSU pages on posting day (bible sourced BIRFing from search summaries)."
+ ]
+}

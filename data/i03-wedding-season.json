@@ -1,0 +1,2329 @@
+{
+ "id": "i03-wedding-season",
+ "tab": "Infotainment",
+ "title": "Great Indian Wedding season",
+ "one_liner": "In the 25 days between Devuthani Ekadashi and Kharmas, India is projected to hold 52 lakh weddings and spend ₹7.5 lakh crore, more than 2 lakh weddings a day, and the calendar, not the economy, decides when that money moves.",
+ "premise_check": {
+  "verdict": "holds",
+  "note": "The season is real and the 2026 window is unusually short: CAIT's projection runs 21 November to 15 December 2026 (25 days, vs about 44 days in 2025), because Chaturmas ended late (Devuthani Ekadashi around 20 November) and Kharmas starts 16 December. Three cautions. (1) Every headline number (₹7.5 lakh crore, 52 lakh weddings, 1.25 crore jobs) is a CAIT trade-body projection built from consultations with traders, not a measured total; no audited count of Indian weddings exists, and annual estimates range from 1 to 10 million. (2) Different sources give very different 'average wedding' costs: CAIT implies about ₹14.4 lakh, Jefferies (2024) about ₹12 lakh, WedMeGood's platform survey ₹40.9 lakh. They measure different populations. (3) The 'gold rush' framing is outdated for 2026: jewellery volumes fell 20% y/y in Q3 2026 and the World Gold Council expects India's full-year demand to hit a six-year low (~650 tonnes), even as rupee spending rises because prices are up about 45% y/y. The 'Wed in India' push got a second life in May 2026 when PM Modi, citing the West Asia war and forex pressure, asked Indians to cancel destination weddings abroad and not buy gold for weddings for one year."
+ },
+ "backstory": "Every year, a large share of Hindu weddings in North and Central India gets squeezed into a few weeks after Diwali. The reason is the calendar. During Chaturmas, the four monsoon months from Devshayani Ekadashi to Devuthani (Prabodhini) Ekadashi, Lord Vishnu is believed to be asleep, so many families avoid weddings, griha pravesh and other auspicious work. In 2026 Chaturmas began around 24-25 July and ended with Devuthani Ekadashi around 20 November. The first big muhurat fell on 21 November. Then a second wall arrives: Kharmas, when the Sun enters Sagittarius (Dhanu), runs from 16 December 2026 to 14 January 2027. Everything has to fit in between. Panchang sites broadly agree on 21, 24-26 November and 2-4 and 11-12 December; South Indian calendars are less strict.\n\nThat squeeze produces the headline. The Confederation of All India Traders (CAIT) projects about 52 lakh weddings and ₹7.5 lakh crore of business between 21 November and 15 December 2026, more than two lakh weddings a day. Goods make up ₹4.05 lakh crore (54%), led by jewellery at ₹1.2 lakh crore and clothing at ₹90,000 crore. Services make up ₹3.45 lakh crore, led by catering at ₹75,000 crore and venues at ₹60,000 crore. Delhi-NCR alone is pegged at 5 lakh weddings and ₹2.5 lakh crore, about a third of the national total, implying roughly ₹50 lakh per Delhi wedding against about ₹10.6 lakh elsewhere. CAIT also expects 1.25 crore temporary jobs.\n\nCAIT's numbers climb every year: ₹3.75 lakh crore (2022), ₹4.74 lakh crore (2023), ₹5.9 lakh crore (2024), ₹6.5 lakh crore (2025, 46 lakh weddings over 1 November to 14 December), ₹7.5 lakh crore (2026). These are projections: CAIT builds them from talks with over 300 trade leaders and 550 associations, and it does not publish a wedding count you can audit. Over a full year, estimates of Indian weddings range from 1 to 10 million, with 8-10 million most often quoted.\n\nThe bigger frame comes from a June 2024 Jefferies report: weddings are roughly a $130 billion (₹10 lakh crore) annual market, second only to food and grocery among consumption categories, nearly double the US ($70 billion) and below China ($170 billion). Jefferies put the average Indian wedding at about $14,500 (₹12 lakh), three times average household income and roughly twice what a family spends on 18 years of a child's education. Wedding loans run at roughly 10-36% a year.\n\nWho pays, and how? WedMeGood's December 2026 report, drawn from its own users and so skewed toward urban, wealthier couples, puts the average at ₹40.9 lakh (up 4%) and a two-day destination wedding at ₹58 lakh. It reports 81% of couples fund weddings mainly from savings and 9% mainly from bank loans. Guest lists average 300 (380 in the South, 280 in the North), and 8% of weddings top 700 guests. Older lender-linked surveys tell a different story: in 2018-19 about 20% of loan applications from 20-30 year olds were for marriage.\n\nGold is the biggest single line item and the most interesting twist in 2026. Domestic prices averaged ₹1,48,891 per 10g in Q3 2026, up 45% y/y. Indians bought 20% less jewellery by weight but spent 16% more. India raised the effective import duty from 6% to 15%, and the WGC expects 2026 demand of about 650 tonnes, the lowest since 2020.\n\nPolitics joined in. In November 2023 PM Modi used Mann Ki Baat to question rich families marrying abroad and later pitched a 'Wed in India' movement, with CAIT-linked estimates of ₹75,000 crore to ₹1 lakh crore spent on about 5,000 overseas weddings a year. In May 2026, with the US-Iran war pushing oil toward $126 and the rupee down, he went further: cancel destination weddings abroad, marry at the Statue of Unity, and 'not buy gold for weddings for one year'. Hotels reported double-digit jumps in domestic wedding bookings (IHCL Goa +25%).\n\nMeanwhile the wedding became content. Vijay Deverakonda and Rashmika Mandanna's Udaipur wedding posts (26 February 2026) drew a reported 36.3 million likes in 24 hours. Couples now hire phone-first 'wedding content creators' at ₹50,000 to ₹4.5 lakh. The backlash is loud: debt stories, food waste, dowry, and comment sections full of 'court marriage karenge'.",
+ "key_facts": [
+  {
+   "fact": "CAIT projects about 52 lakh weddings and ₹7.5 lakh crore of business in the 2026 season, 21 November to 15 December, more than two lakh weddings per day.",
+   "source": "The Pioneer (CAIT release)",
+   "url": "https://dailypioneer.com/business/52-lakh-weddings-to-drive-rs-75-lakh-crore-business-cait",
+   "date": "2026-11"
+  },
+  {
+   "fact": "Of the ₹7.5 lakh crore, goods account for ₹4.05 lakh crore (54%) and services ₹3.45 lakh crore (46%).",
+   "source": "The Pioneer (CAIT release)",
+   "url": "https://dailypioneer.com/business/52-lakh-weddings-to-drive-rs-75-lakh-crore-business-cait",
+   "date": "2026-11"
+  },
+  {
+   "fact": "Jewellery and precious metals are the largest single category at ₹1,20,000 crore, followed by apparel ₹90,000 crore and catering ₹75,000 crore.",
+   "source": "The Pioneer (CAIT release)",
+   "url": "https://dailypioneer.com/business/52-lakh-weddings-to-drive-rs-75-lakh-crore-business-cait",
+   "date": "2026-11"
+  },
+  {
+   "fact": "Delhi-NCR is projected at about 5 lakh weddings and ₹2.5 lakh crore, roughly a third of the national total; Business Today works this out to about ₹50 lakh per Delhi wedding vs ₹10.6 lakh elsewhere.",
+   "source": "Business Today",
+   "url": "https://www.businesstoday.in/latest/trends/photo/jewellery-alone-is-rs1-2-lakh-crore-where-indias-wedding-season-money-goes-569723-2026-11-26",
+   "date": "2026-11"
+  },
+  {
+   "fact": "The 2026 season is 25 days long versus 44 days in 2025.",
+   "source": "Business Today",
+   "url": "https://www.businesstoday.in/latest/trends/photo/jewellery-alone-is-rs1-2-lakh-crore-where-indias-wedding-season-money-goes-569723-2026-11-26",
+   "date": "2026-11"
+  },
+  {
+   "fact": "CAIT expects about 1.25 crore temporary, seasonal and part-time jobs in catering, decoration, photography, hospitality, transport, event management and beauty.",
+   "source": "The Pioneer (CAIT release)",
+   "url": "https://dailypioneer.com/business/52-lakh-weddings-to-drive-rs-75-lakh-crore-business-cait",
+   "date": "2026-11"
+  },
+  {
+   "fact": "CAIT's 2025 season estimate was ₹6.5 lakh crore from 46 lakh weddings (1 November to 14 December), with Delhi at ₹1.8 lakh crore from 4.8 lakh weddings and about ₹75,000 crore in tax revenue.",
+   "source": "CAIT",
+   "url": "https://cait.in/wedding-season-2025-to-generate-₹6-5-lakh-crore-business-from-46-lakh-weddings-across-india-cait-delhi-alone-to-witness-₹1-8-lakh-crore-trade-from-4-8-lakh-weddings-indian/",
+   "date": "2025-10"
+  },
+  {
+   "fact": "CAIT's projections are prepared by its research arm after consulting over 300 trade leaders and 550 trade associations across 25 states; they are not audited totals.",
+   "source": "The Pioneer (CAIT release)",
+   "url": "https://dailypioneer.com/business/52-lakh-weddings-to-drive-rs-75-lakh-crore-business-cait",
+   "date": "2026-11"
+  },
+  {
+   "fact": "Jefferies (June 2024) sized India's wedding market at about $130 billion, second only to food and grocery among consumption categories, nearly double the US ($70 billion) and below China ($170 billion).",
+   "source": "Zee Business / Outlook (Jefferies report)",
+   "url": "https://zeebiz.com/economy-infra/news-indian-weddings-see-grand-average-spending-of-rs-12-lakh-and-130-billion-market-outpacing-gdp-and-household-income-reports-jefferies-298041",
+   "date": "2024-06"
+  },
+  {
+   "fact": "Jefferies: an average Indian wedding costs about $14,500, three times average annual household income (~$4,500) and five times per-capita GDP (~$2,900).",
+   "source": "Benzinga India (Jefferies report)",
+   "url": "https://in.benzinga.com/content/39503756/indian-weddings-cost-3-times-the-average-annual-income-jefferies-sees-opportunity-for-lenders",
+   "date": "2024-06"
+  },
+  {
+   "fact": "Jefferies: Indians spend roughly twice as much on a wedding as on 18 years of a child's education (about $8,000 from pre-primary to graduation).",
+   "source": "Skift",
+   "url": "https://skift.com/2024/07/01/indians-splurge-twice-as-much-on-weddings-as-on-18-years-of-education",
+   "date": "2024-07"
+  },
+  {
+   "fact": "Wedding loan interest rates in India run roughly 10% to 36% a year, per Jefferies.",
+   "source": "ThePrint",
+   "url": "https://theprint.in/economy/wedding-loan-interest-rates-reach-up-to-36-per-cent-annually-in-india-jefferies-report/2153303",
+   "date": "2024-06"
+  },
+  {
+   "fact": "WedMeGood's 2026-27 report puts the average wedding budget at ₹40.9 lakh (up 4%), a two-day destination wedding at ₹58 lakh, average guest count at 300 (South 380, North 280), and 8% of weddings above 700 guests.",
+   "source": "WedMeGood",
+   "url": "https://www.wedmegood.com/blog/wedmegood-annual-wedding-industry-report-2026-2027/",
+   "date": "2026-12"
+  },
+  {
+   "fact": "WedMeGood 2026-27: 81% of couples fund their wedding mainly from savings, 9% mainly through a bank loan; couples are cutting guest counts (47%) and number of functions (37%) while spending more on food (46%) and venues (44%).",
+   "source": "WedMeGood",
+   "url": "https://www.wedmegood.com/blog/wedmegood-annual-wedding-industry-report-2026-2027/",
+   "date": "2026-12"
+  },
+  {
+   "fact": "Chaturmas began with Devshayani Ekadashi in late July 2026; weddings resume after Devuthani Ekadashi (around 20 November), and Kharmas runs 16 December 2026 to 14 January 2027.",
+   "source": "Amar Ujala / Daily Jagran",
+   "url": "https://www.thedailyjagran.com/lite/spiritual/why-are-weddings-avoided-during-kharmas-month-know-its-dates-mythological-significance-and-what-you-should-do-10338440",
+   "date": "2026"
+  },
+  {
+   "fact": "Panchang listings for 2026 broadly agree on 21, 24, 25, 26 November and 2, 3, 4, 11, 12 December as vivah muhurat dates; some add 1, 5, 6 or 13 December.",
+   "source": "The Wedding Focus / VedicFeed",
+   "url": "https://theweddingfocus.com/blog/wedding-dates-2026/",
+   "date": "2026"
+  },
+  {
+   "fact": "India's Q3 2026 jewellery demand was 100 tonnes, down 20% y/y, but worth INR 1,487 bn, up 16% y/y; domestic gold averaged ₹1,48,891 per 10g, up 45% y/y.",
+   "source": "World Gold Council",
+   "url": "https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-india-focus-q3-2026",
+   "date": "2026-10"
+  },
+  {
+   "fact": "The World Gold Council expects India's 2026 gold demand at about 650 tonnes, the lowest since 2020; Q3 total demand was 162.5 tonnes, down 29%.",
+   "source": "Reuters via Kitco",
+   "url": "https://www.kitco.com/news/off-the-wire/2026-11-03/indias-2026-gold-demand-seen-falling-six-year-low-price-rise",
+   "date": "2026-11"
+  },
+  {
+   "fact": "India raised the effective gold import duty from 6% to 15%, which the WGC said could cut 2026 demand by 50-60 tonnes.",
+   "source": "Business Today",
+   "url": "https://www.businesstoday.in/amp/latest/economy/story/indias-higher-gold-import-duty-could-cut-demand-by-up-to-60-tonnes-in-2026-wgc-540366-2026-07-01",
+   "date": "2026-07"
+  },
+  {
+   "fact": "In May 2026 PM Modi, speaking in Hyderabad amid the West Asia crisis, asked Indians to skip foreign holidays, cancel destination weddings abroad and said: 'I would appeal to people not to buy gold for weddings for one year'.",
+   "source": "Business Today",
+   "url": "https://www.businesstoday.in/india/story/from-gold-to-travelling-abroad-how-pm-modis-appeals-could-impact-your-wedding-530802-2026-05-11",
+   "date": "2026-05"
+  },
+  {
+   "fact": "PM Modi pitched the Statue of Unity in Gujarat as a wedding venue instead of overseas locations.",
+   "source": "Republic World",
+   "url": "https://www.republicworld.com/india/sardar-sahab-will-bless-you-pm-modi-urges-indians-to-get-married-at-statue-of-unity-not-abroad",
+   "date": "2026-05"
+  },
+  {
+   "fact": "In the 107th Mann Ki Baat (November 2023), Modi questioned 'big families' holding weddings abroad; CAIT-linked estimates put overseas Indian weddings at about 5,000 a year costing ₹75,000 crore to ₹1 lakh crore.",
+   "source": "Business Today / Organiser",
+   "url": "https://organiser.org/2023/12/09/210157/bharat/pm-modis-wed-in-india-call-aims-to-channel-rs-1-lakh-crore-spent-on-overseas-weddings-back-to-the-nation/",
+   "date": "2023-12"
+  },
+  {
+   "fact": "In June 2026 IHCL reported a 25% rise in wedding bookings at its Goa properties; Leisure Hotels Group saw a 20% jump in wedding enquiries as overseas destination weddings shifted home.",
+   "source": "Business Today (citing ET)",
+   "url": "https://www.businesstoday.in/amp/india/story/indian-hotel-wedding-bookings-rise-as-overseas-destination-weddings-shift-home-536528-2026-06-12",
+   "date": "2026-06"
+  },
+  {
+   "fact": "A WeddingSutra survey of 1,045 planners and influencers (September 2026) found Udaipur's top palace properties in peak season are now largely accessible only to UHNIs; business-family wedding budgets rose from ₹2-4 crore pre-COVID to ₹5-10 crore; luxury destination weddings are under 1% of Indian weddings by volume.",
+   "source": "The Tribune",
+   "url": "https://www.tribuneindia.com/news/business/udaipur-palace-weddings-become-unaffordable-even-for-hnis-during-peak-season-weddingsutra-luxury-survey-2026/",
+   "date": "2026-10"
+  },
+  {
+   "fact": "Vijay Deverakonda and Rashmika Mandanna married in Udaipur on 26 February 2026; their posts reportedly drew 36.3 million combined likes in 24 hours, beating Kiara Advani and Sidharth Malhotra's 2023 record.",
+   "source": "Filmibeat",
+   "url": "https://filmibeat.com/telugu/news/2026/vijay-deverakonda-and-rashmika-mandanna-deliver-biggest-wedding-of-the-year-with-36-3-million-likes-504519.html",
+   "date": "2026-02"
+  },
+  {
+   "fact": "Anant Ambani and Radhika Merchant's July 2024 wedding was estimated at $600 million to $1 billion, sparking sharp criticism over inequality.",
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Wedding_of_Anant_Ambani_and_Radhika_Merchant",
+   "date": "2024-07"
+  },
+  {
+   "fact": "Cricketer Smriti Mandhana's wedding to Palash Muchhal, set for 23 November 2025 in Sangli, was halted and then called off on 7 December 2025.",
+   "source": "Business Today",
+   "url": "https://www.businesstoday.in/india/story/would-like-to-close-this-matter-smriti-mandhana-confirms-wedding-with-palash-muchhal-is-called-off-505455-2025-12-07",
+   "date": "2025-12"
+  },
+  {
+   "fact": "Wedding content agencies charge about ₹50,000 to ₹2.5 lakh for viral reels; larger agencies quote ₹2.5-4.5 lakh for a three-day wedding.",
+   "source": "Mint via Magzter / The Juggernaut",
+   "url": "https://www.magzter.com/en/stories/newspaper/Mint-New-Delhi/VIRAL-REELS-THE-TREND-MAKING-WEDDING-BIZ-A-WHOLE-LOT-BIGGER",
+   "date": "2025-02"
+  },
+  {
+   "fact": "A 2012 University of Agricultural Sciences, Bangalore study found the city's 85,000 weddings a year wasted about 943 tonnes of food worth about ₹339 crore.",
+   "source": "Food Tank",
+   "url": "https://foodtank.com/?p=27150",
+   "date": "2012"
+  },
+  {
+   "fact": "India had Guest Control Orders from the 1960s to curb food use at weddings; a 1977 amendment to Delhi's order set 100 guests for weddings and funerals.",
+   "source": "Scroll / SBS",
+   "url": "https://scroll.in/magazine/830027/scroll_in",
+   "date": "1960s-1977"
+  },
+  {
+   "fact": "A 2019 IndiaLends survey found about 20% of loan applications from Indians aged 20-30 in 2018-19 were for marriage.",
+   "source": "Zerodha Varsity",
+   "url": "https://zerodha.com/varsity/the-dark-side-of-the-big-fat-indian-wedding",
+   "date": "2019"
+  },
+  {
+   "fact": "Estimates of annual Indian weddings range widely; 8-10 million a year is the most quoted figure, with no official count.",
+   "source": "IBEF / Business of Fashion",
+   "url": "https://ibef.org/blogs/examining-the-economic-impact-of-india-s-wedding-industry",
+   "date": "2024"
+  }
+ ],
+ "numbers": [
+  {
+   "value": "₹7.5 lakh crore",
+   "label": "CAIT projected wedding-season business, 21 Nov to 15 Dec 2026",
+   "context": "About ₹30,000 crore a day for 25 days; up from ₹3.75 lakh crore in 2022, double in four years",
+   "url": "https://dailypioneer.com/business/52-lakh-weddings-to-drive-rs-75-lakh-crore-business-cait"
+  },
+  {
+   "value": "52 lakh",
+   "label": "Weddings projected in the 2026 season (CAIT)",
+   "context": "More than 2 lakh weddings every single day of the 25-day window",
+   "url": "https://dailypioneer.com/business/52-lakh-weddings-to-drive-rs-75-lakh-crore-business-cait"
+  },
+  {
+   "value": "₹1.2 lakh crore",
+   "label": "Jewellery and precious metals spend in the 2026 season (CAIT)",
+   "context": "About ₹2.3 lakh of jewellery per wedding, the single biggest line item",
+   "url": "https://www.businesstoday.in/latest/trends/photo/jewellery-alone-is-rs1-2-lakh-crore-where-indias-wedding-season-money-goes-569723-2026-11-26"
+  },
+  {
+   "value": "₹14.4 lakh",
+   "label": "Average spend per wedding implied by CAIT 2026 numbers",
+   "context": "Delhi-NCR averages about ₹50 lakh; rest of India about ₹10.6 lakh",
+   "url": "https://www.businesstoday.in/latest/trends/photo/jewellery-alone-is-rs1-2-lakh-crore-where-indias-wedding-season-money-goes-569723-2026-11-26"
+  },
+  {
+   "value": "1.25 crore",
+   "label": "Temporary jobs CAIT expects in the season",
+   "context": "Catering, tents, bands, decor, photography, beauty, transport",
+   "url": "https://dailypioneer.com/business/52-lakh-weddings-to-drive-rs-75-lakh-crore-business-cait"
+  },
+  {
+   "value": "$130 billion",
+   "label": "India's annual wedding market (Jefferies, 2024)",
+   "context": "Second only to food and grocery; nearly double the US ($70 bn)",
+   "url": "https://zeebiz.com/economy-infra/news-indian-weddings-see-grand-average-spending-of-rs-12-lakh-and-130-billion-market-outpacing-gdp-and-household-income-reports-jefferies-298041"
+  },
+  {
+   "value": "3x",
+   "label": "Average wedding cost vs average annual household income (Jefferies)",
+   "context": "$14,500 wedding vs ~$4,500 household income; 2x the spend on 18 years of education",
+   "url": "https://in.benzinga.com/content/39503756/indian-weddings-cost-3-times-the-average-annual-income-jefferies-sees-opportunity-for-lenders"
+  },
+  {
+   "value": "₹40.9 lakh",
+   "label": "Average wedding budget among WedMeGood users, 2026-27",
+   "context": "Platform sample skews urban and affluent; compare CAIT's ₹14.4 lakh implied average",
+   "url": "https://www.wedmegood.com/blog/wedmegood-annual-wedding-industry-report-2026-2027/"
+  },
+  {
+   "value": "300",
+   "label": "Average guest count (WedMeGood 2026-27)",
+   "context": "South 380, North 280; 8% of weddings exceed 700 guests",
+   "url": "https://www.wedmegood.com/blog/wedmegood-annual-wedding-industry-report-2026-2027/"
+  },
+  {
+   "value": "-20% / +16%",
+   "label": "India Q3 2026 jewellery demand: volume vs value, y/y",
+   "context": "Families bought less gold by weight but spent more because prices were up 45%",
+   "url": "https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-india-focus-q3-2026"
+  },
+  {
+   "value": "₹1,48,891",
+   "label": "Average domestic gold price per 10g, Q3 2026",
+   "context": "Up 45% year on year",
+   "url": "https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-india-focus-q3-2026"
+  },
+  {
+   "value": "10-36%",
+   "label": "Wedding loan interest rates per year (Jefferies)",
+   "context": "vs 9% of WedMeGood couples who mainly use a bank loan",
+   "url": "https://theprint.in/economy/wedding-loan-interest-rates-reach-up-to-36-per-cent-annually-in-india-jefferies-report/2153303"
+  },
+  {
+   "value": "₹75,000 cr to ₹1 lakh cr",
+   "label": "Estimated annual spend on ~5,000 overseas Indian weddings (CAIT-linked estimate, 2023)",
+   "context": "The money 'Wed in India' wants to bring home",
+   "url": "https://organiser.org/2023/12/09/210157/bharat/pm-modis-wed-in-india-call-aims-to-channel-rs-1-lakh-crore-spent-on-overseas-weddings-back-to-the-nation/"
+  },
+  {
+   "value": "36.3 million",
+   "label": "Likes on Vijay-Rashmika wedding posts in 24 hours (reported)",
+   "context": "Beat Sid-Kiara's 2023 record of 27.5 million combined",
+   "url": "https://filmibeat.com/telugu/news/2026/vijay-deverakonda-and-rashmika-mandanna-deliver-biggest-wedding-of-the-year-with-36-3-million-likes-504519.html"
+  },
+  {
+   "value": "25 vs 44 days",
+   "label": "Length of 2026 season vs 2025",
+   "context": "Same money, much tighter calendar: venues, halwais and pandits are double-booked",
+   "url": "https://www.businesstoday.in/latest/trends/photo/jewellery-alone-is-rs1-2-lakh-crore-where-indias-wedding-season-money-goes-569723-2026-11-26"
+  },
+  {
+   "value": "943 tonnes",
+   "label": "Food wasted yearly at Bangalore weddings (2012 study)",
+   "context": "From 85,000 weddings, worth about ₹339 crore",
+   "url": "https://foodtank.com/?p=27150"
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1960",
+   "event": "Guest Control Order introduced to curb food use at weddings during food scarcity."
+  },
+  {
+   "date": "1968-1977",
+   "event": "Delhi Guest Control Orders of 1968, 1972 and 1976; a 1977 amendment sets 100 guests for weddings and funerals."
+  },
+  {
+   "date": "2020-2021",
+   "event": "COVID caps (as low as 25-50 guests in some states) produce a wave of small weddings that commenters still call 'lucky'."
+  },
+  {
+   "date": "2022",
+   "event": "CAIT season estimate: 32 lakh weddings, ₹3.75 lakh crore."
+  },
+  {
+   "date": "Nov 2023",
+   "event": "107th Mann Ki Baat: Modi questions rich families marrying abroad; later calls for a 'Wed in India' movement and pitches Uttarakhand. CAIT season estimate: 38 lakh weddings, ₹4.74 lakh crore."
+  },
+  {
+   "date": "Jun 2024",
+   "event": "Jefferies sizes India's wedding market at $130 billion, second only to food and grocery."
+  },
+  {
+   "date": "Jul 2024",
+   "event": "Anant Ambani and Radhika Merchant wedding, estimated at $600 million to $1 billion."
+  },
+  {
+   "date": "Nov-Dec 2024",
+   "event": "CAIT season estimate: 48 lakh weddings, ₹5.9 lakh crore."
+  },
+  {
+   "date": "1 Nov-14 Dec 2025",
+   "event": "CAIT season estimate: 46 lakh weddings, ₹6.5 lakh crore. Smriti Mandhana's 23 November wedding is halted and called off on 7 December."
+  },
+  {
+   "date": "26 Feb 2026",
+   "event": "Vijay Deverakonda and Rashmika Mandanna marry in Udaipur; posts set an Indian celebrity-wedding like record."
+  },
+  {
+   "date": "Feb-Mar 2026",
+   "event": "Cricketers Shikhar Dhawan (22 Feb) and Kuldeep Yadav (14 Mar, Mussoorie) marry."
+  },
+  {
+   "date": "May 2026",
+   "event": "Amid the US-Iran war and oil near $126, Modi asks Indians to cancel destination weddings abroad and not buy gold for weddings for a year; pitches the Statue of Unity."
+  },
+  {
+   "date": "Jun-Jul 2026",
+   "event": "Hotels report double-digit rise in domestic wedding bookings; India raises effective gold import duty from 6% to 15%."
+  },
+  {
+   "date": "Late Jul 2026",
+   "event": "Devshayani Ekadashi: Chaturmas begins, weddings pause."
+  },
+  {
+   "date": "Oct 2026",
+   "event": "WGC: Q3 jewellery volume down 20% y/y, value up 16%; WeddingSutra survey says Udaipur palaces now out of reach for many HNIs."
+  },
+  {
+   "date": "19 Nov 2026",
+   "event": "CAIT projects ₹7.5 lakh crore and 52 lakh weddings for 21 Nov-15 Dec."
+  },
+  {
+   "date": "~20-21 Nov 2026",
+   "event": "Devuthani Ekadashi ends Chaturmas; first major muhurat on 21 November."
+  },
+  {
+   "date": "3 Dec 2026",
+   "event": "WedMeGood report: average budget ₹40.9 lakh, 300 guests, 81% self-funded."
+  },
+  {
+   "date": "16 Dec 2026-14 Jan 2027",
+   "event": "Kharmas: weddings pause again until mid-January."
+  }
+ ],
+ "people": [
+  {
+   "name": "Praveen Khandelwal",
+   "role": "Secretary General, CAIT",
+   "why_matters": "Face of the season's headline numbers every year; his projections drive every '₹X lakh crore' headline."
+  },
+  {
+   "name": "Narendra Modi",
+   "role": "Prime Minister",
+   "why_matters": "Launched 'Wed in India' (2023) and in May 2026 asked families to cancel weddings abroad and skip wedding gold for a year."
+  },
+  {
+   "name": "Vijay Deverakonda and Rashmika Mandanna",
+   "role": "Actors",
+   "why_matters": "Their February 2026 Udaipur wedding is the most-liked Indian celebrity wedding post; shows weddings as content and as a destination-wedding ad for Udaipur."
+  },
+  {
+   "name": "Anant Ambani and Radhika Merchant",
+   "role": "Reliance heir and spouse",
+   "why_matters": "Benchmark for excess ($600 million to $1 billion est.) and the reference point every backlash video uses."
+  },
+  {
+   "name": "Smriti Mandhana",
+   "role": "India women's cricket vice-captain",
+   "why_matters": "Her called-off November 2025 wedding was the season's biggest cricket-world wedding story; a sensitive but strong hook for a cricket audience."
+  },
+  {
+   "name": "Kuldeep Yadav and Shikhar Dhawan",
+   "role": "India cricketers",
+   "why_matters": "2026 cricketer weddings (Mussoorie, Delhi-NCR) that show the hill-destination and 'Wed in India' trend."
+  },
+  {
+   "name": "Mohak Mangal",
+   "role": "Explainer creator",
+   "why_matters": "His 'Are Indian weddings a waste of money?' (1.3M views) is the template audience reference for this topic."
+  },
+  {
+   "name": "World Gold Council (India research team)",
+   "role": "Gold market data",
+   "why_matters": "Source of the 2026 gold paradox data: volumes down, value up."
+  }
+ ],
+ "audience_talk": {
+  "summary": "The loudest voice in comments is regret and pressure, not celebration. Across Mohak Mangal, Zero1, Jist, DW and PW OnlyIAS videos, the top comments are personal ledgers: land sold for a sister's wedding, a Zomato delivery rider ₹5 lakh in debt after a ₹20 lakh wedding, joint families 'bankrupt 3 times in 7 years'. 'Log kya kahenge' and 'rishtedaar kya kahenge' are the running villains; parents are blamed more than couples, though some commenters push back that couples want big weddings at their parents' expense. A huge sub-thread celebrates COVID weddings ('people who got married in 2020 are very lucky') and asks to 'bring back 25 guests rule'. Court marriage plus a trip is the default fantasy. Dowry hijacks many threads, and international viewers on DW are shocked the bride's side pays for both wedding and dowry. Politics splits sharply: under Modi's 'Wed in India' clips, comments are adoring ('Great Indian P.M.'), while under the May 2026 'don't buy gold, avoid destination wedding' coverage, top comments accuse him of asking only the middle class to sacrifice and point to election spending. A defensive camp exists too: weddings keep big families together, 'MOST OF US HAVE IT ONCE ONLY', and 'Never criticise rich for his enjoyments'. Humour clusters around 'Long weddings, short marriages', the 498A joke and 'Mai toh simple shaadi karunga... Arre mai toh single hu'.",
+  "themes": [
+   {
+    "theme": "Debt and land sold for weddings",
+    "share": "dominant",
+    "what_they_say": "Real stories of loans, land sales and years of repayment, often for a sister's or daughter's wedding.",
+    "quotes": [
+     {
+      "text": "Sir m apni family m akela kmaane wala hu, mummi papa b nhi h, zomato delivery boy ka kam krta hu, due to social pressure muje apni bhn ki saadi m 20 lakh spend krne pde, meri jameen bik gyi h or ab b 5 lakh k karje me hun, byaj bhi nhi de pa rha m.din rat food delivery krta hu or maximum salary udhar utarne m chli jati h, m civil services aspirant tha but ab mera sb kuchh piche chhut gya.bhut pressure m aa chuka hu. Karja kbhi mt lena bhut gndi chij h",
+      "platform": "YouTube",
+      "likes": 419,
+      "url": "https://www.youtube.com/watch?v=E5L5oVl3RkU"
+     },
+     {
+      "text": "At my native place, people usually spend around 50% (sometimes more) of their lifetime savings on marriage (considering they have a single kid, 2-3 bacche hai toh usi hisaab se adjust). I know a few people jinhone apna jameen bech dia shaadi karwane ke lie.\nI have raised this question and they feel proud to have done that. To each their own, but even I find it a lot. Like spend karo, bas jameen bech ke shaadi karne ka sense nhi banta.",
+      "platform": "YouTube",
+      "likes": 2800,
+      "url": "https://www.youtube.com/watch?v=0-H5HtQIwE0"
+     },
+     {
+      "text": "I have joint family and we literally bankrupt 3 times in span of 7  years because of so lavish wedding of my sisters",
+      "platform": "YouTube",
+      "likes": 71,
+      "url": "https://www.youtube.com/watch?v=NBgCDNhyI5E"
+     },
+     {
+      "text": "Mere dost ki shadi hui h abhi 7 may ko. abhi usne btaya 30lakh khtm ho gye . Jbki uska education  loan v clear nhi hua hai . Usko 51 lakh dowry liya or diya gya h . Kafi krza v hai .",
+      "platform": "YouTube",
+      "likes": 85,
+      "url": "https://www.youtube.com/watch?v=IGedosiI1Gc"
+     },
+     {
+      "text": "I was forced into it. Now I'm in debt.",
+      "platform": "YouTube",
+      "likes": 159,
+      "url": "https://www.youtube.com/watch?v=rxtaYJVcU9k"
+     }
+    ]
+   },
+   {
+    "theme": "Log kya kahenge: parents and relatives drive the spend",
+    "share": "dominant",
+    "what_they_say": "Couples say they would go small but parents, in-laws and society block it.",
+    "quotes": [
+     {
+      "text": "The problem is that even if the bride or the groom realises this and wants to avoid overspending, they'll have to convince their partner, their own parents and the in-laws too which will in most of the cases end up being an impossible mission. Unfortunately Indians care more about what the society and relatives will think about them instead of financial planning.",
+      "platform": "YouTube",
+      "likes": 988,
+      "url": "https://www.youtube.com/watch?v=rxtaYJVcU9k"
+     },
+     {
+      "text": "During my wedding my father was scared of society and kept repeating ki \"Rishtedaar kya kahenge?\" My simple reply was \"Why are Rishtedaar even asking this question? If they are family, they will understand. If they are not family then it should hardly matter.\" This gave my father some strength and my wedding was done in mere 3 lakhs in 2018 in New Delhi. Food was one of our priority though, to be adequate, delicious, hygienic and vegetarian. At that time, minimum amount required for a average wedding was 10 lakhs.",
+      "platform": "YouTube",
+      "likes": 1100,
+      "url": "https://www.youtube.com/watch?v=eHyyPfitg64"
+     },
+     {
+      "text": "हमारे यहाँ शादियां खुशियों के लिए नहीं होती दिखावा और लोग क्या कहेंगें इस पर होती है",
+      "platform": "YouTube",
+      "likes": 116,
+      "url": "https://www.youtube.com/watch?v=u7MWN9FrmVM"
+     },
+     {
+      "text": "whenever I tell my mother that I want a simple temple wedding, all she says is that we will have to accommodate the groom's wishes too, follow society's norms, etc etc.",
+      "platform": "YouTube",
+      "likes": 58,
+      "url": "https://www.youtube.com/watch?v=rxtaYJVcU9k"
+     }
+    ]
+   },
+   {
+    "theme": "COVID weddings and nostalgia for guest caps",
+    "share": "common",
+    "what_they_say": "People who married under 25-50 guest limits say they saved enough for a flat or car; many want caps back.",
+    "quotes": [
+     {
+      "text": "People who got married in 2020 are very lucky. They saved a lot due to restrictions on guests.",
+      "platform": "YouTube",
+      "likes": 2600,
+      "url": "https://www.youtube.com/watch?v=rxtaYJVcU9k"
+     },
+     {
+      "text": "Bring back 25 Guests rule….",
+      "platform": "YouTube",
+      "likes": 936,
+      "url": "https://www.youtube.com/watch?v=rxtaYJVcU9k"
+     },
+     {
+      "text": "Mine was a lockdown wedding and 25 was the restriction 👍😁\nBut I am still answering people why they were not invited 😂",
+      "platform": "YouTube",
+      "likes": 2400,
+      "url": "https://www.youtube.com/watch?v=0-H5HtQIwE0"
+     },
+     {
+      "text": "i had an intimate wedding with less than 50 guests. And after 2 years me and my husband were able to buy our own 3bhk Flat.😀also intimate wedding is a very good option to avoid unnecessary and irritating guests",
+      "platform": "YouTube",
+      "likes": 869,
+      "url": "https://www.youtube.com/watch?v=Nsvjmt4wKCg"
+     }
+    ]
+   },
+   {
+    "theme": "Court marriage plus trip as the ideal",
+    "share": "common",
+    "what_they_say": "Register, small lunch, spend the savings on a house, investments or travel.",
+    "quotes": [
+     {
+      "text": "last year i got married. did simple court marriage and small lunch party to only inner circle family members. total cost less than 55k 😂",
+      "platform": "YouTube",
+      "likes": 1700,
+      "url": "https://www.youtube.com/watch?v=rxtaYJVcU9k"
+     },
+     {
+      "text": "For me the idea of a BIG FAT wedding is.\n- Get married in court\n- Spend the money saved on an unforgettable trip with my partner\n- Throw a party for close relatives and friends once I am back",
+      "platform": "YouTube",
+      "likes": 409,
+      "url": "https://www.youtube.com/watch?v=NBgCDNhyI5E"
+     },
+     {
+      "text": "कोर्ट मैरेज करो 4 दोस्त पकड़ो हो गयी शादी. 😂😂😂😂बांकी लाइफ पार्टनर अच्छा होना चाहिए. फालतू के चोचले करने ही क्यों हैं. 😂😂",
+      "platform": "YouTube",
+      "likes": 209,
+      "url": "https://www.youtube.com/watch?v=u7MWN9FrmVM"
+     },
+     {
+      "text": "Hardest part is to find a partner who is going to be fine with court marriage and saving the money for our future home/investments instead.",
+      "platform": "YouTube",
+      "likes": 600,
+      "url": "https://www.youtube.com/watch?v=rxtaYJVcU9k"
+     }
+    ]
+   },
+   {
+    "theme": "Wedding vs education and the bride's family burden",
+    "share": "common",
+    "what_they_say": "The Jefferies 'twice the education spend' stat hits hard; many point out the bride's side pays for both wedding and dowry.",
+    "quotes": [
+     {
+      "text": "The part about the average wedding costing double the amount of what parents pay in their children's education is depressing",
+      "platform": "YouTube",
+      "likes": 1400,
+      "url": "https://www.youtube.com/watch?v=fIsNycDkM1k"
+     },
+     {
+      "text": "बेटी की शादी में 10 लाख खर्च कर देंगे पर उसकी पढ़ाई पर 2 लाख भी नहीं खर्च करेंगे",
+      "platform": "YouTube",
+      "likes": 29,
+      "url": "https://www.youtube.com/watch?v=ckHvDAgwk68"
+     },
+     {
+      "text": "So bride’s family pays dowry and pays for majority of the wedding, while wedding gifts go to the groom? Horrendous.",
+      "platform": "YouTube",
+      "likes": 248,
+      "url": "https://www.youtube.com/watch?v=fIsNycDkM1k"
+     }
+    ]
+   },
+   {
+    "theme": "Modi's appeals: pride vs middle-class resentment",
+    "share": "common",
+    "what_they_say": "2023 'Wed in India' clips draw praise; 2026 'no gold, no foreign wedding' draws accusations of asking only the middle class to sacrifice.",
+    "quotes": [
+     {
+      "text": "We were planning to goto Ireland for our wedding ~_~\nMaybe we should re-consider our plans",
+      "platform": "YouTube",
+      "likes": 76,
+      "url": "https://www.youtube.com/watch?v=m69tIqvnR7A"
+     },
+     {
+      "text": "Sir, dikkat ki baat ye hai ke, humare PM ka saara gyaan, restrictions sirf Middle class waalo ke liye hi hai..  😅",
+      "platform": "YouTube",
+      "likes": 370,
+      "url": "https://www.youtube.com/watch?v=DIYZZ5H5Buw"
+     },
+     {
+      "text": "“Gold kharidna suddenly ‘anti-economy’ kaise ban gaya? Jab years se governments hi gold ko cultural investment bolti aayi hain.”**",
+      "platform": "YouTube",
+      "likes": 11,
+      "url": "https://www.youtube.com/watch?v=DIYZZ5H5Buw"
+     },
+     {
+      "text": "I was planning my wedding im Maldives in 2025 but this video is  an eye opener for me 😊 I'll do it in india only❤ Thank you Great research done and well explained by you 👍👍",
+      "platform": "YouTube",
+      "likes": 14,
+      "url": "https://www.youtube.com/watch?v=-WhaCkHLhRQ"
+     }
+    ]
+   },
+   {
+    "theme": "Defence of the big wedding",
+    "share": "niche",
+    "what_they_say": "Big families, once-in-a-lifetime, and the industry feeds many livelihoods.",
+    "quotes": [
+     {
+      "text": "Indians have big weddings because Indians have big families. Families stay in touch and get together for weddings and festivals. So having 500 people is not a flex, it is just a way to keep your family together. People look for potential mates and meeting distant family members during weddings.",
+      "platform": "YouTube",
+      "likes": 54,
+      "url": "https://www.youtube.com/watch?v=4V1-9GleooI"
+     },
+     {
+      "text": "For the answer why weddings are important in india \n\nThe answer is\n\n \"MOST OF US HAVE IT ONCE ONLY\"",
+      "platform": "YouTube",
+      "likes": 181,
+      "url": "https://www.youtube.com/watch?v=4V1-9GleooI"
+     },
+     {
+      "text": "Kharcha karna galat nahi hai.. Is se inspire hona galat hai! Sabka apna budget, apna style hai! \n\nNever criticise rich for his enjoyments!!",
+      "platform": "YouTube",
+      "likes": 197,
+      "url": "https://www.youtube.com/watch?v=eHyyPfitg64"
+     },
+     {
+      "text": "Titan would not be where it is today if it wasn't for wedding industry",
+      "platform": "YouTube",
+      "likes": 76,
+      "url": "https://www.youtube.com/watch?v=4V1-9GleooI"
+     }
+    ]
+   },
+   {
+    "theme": "Jokes and one-liners",
+    "share": "common",
+    "what_they_say": "Wedding-vs-marriage wordplay and divorce jokes get big likes.",
+    "quotes": [
+     {
+      "text": "Expectation: Long marriages, short weddings\n\nCurrent Reality: Long weddings, short marriages",
+      "platform": "YouTube",
+      "likes": 338,
+      "url": "https://www.youtube.com/watch?v=rxtaYJVcU9k"
+     },
+     {
+      "text": "Weddings are becoming more important than Marriages.",
+      "platform": "YouTube",
+      "likes": 1600,
+      "url": "https://www.youtube.com/watch?v=Nsvjmt4wKCg"
+     },
+     {
+      "text": "Because of 498a, a wedding shouldn't cost more than 498k. 🤨",
+      "platform": "YouTube",
+      "likes": 115,
+      "url": "https://www.youtube.com/watch?v=rxtaYJVcU9k"
+     },
+     {
+      "text": "Our wedding logic: Spend some much money for the wedding so that you wont think about divorce and next marriage. The actual reason for less divorce rate in India is this 😂",
+      "platform": "YouTube",
+      "likes": 98,
+      "url": "https://www.youtube.com/watch?v=NBgCDNhyI5E"
+     }
+    ]
+   }
+  ],
+  "questions_people_ask": [
+   "Why do Indian weddings only happen in Nov-Dec and not in the monsoon?",
+   "Is ₹7.5 lakh crore real or just a CAIT estimate?",
+   "How much does an average Indian wedding actually cost?",
+   "Should I take a personal loan for my wedding?",
+   "Who pays for an Indian wedding, the bride's side or the groom's?",
+   "Why did Modi ask people not to buy gold for weddings?",
+   "Is a destination wedding in India cheaper than Dubai or Thailand?",
+   "How much did the Ambani wedding cost?",
+   "Why is gold so expensive this wedding season?",
+   "Court marriage vs big wedding: which is smarter?",
+   "When are the next shaadi muhurat dates after Kharmas?"
+  ],
+  "search_and_trend_notes": "Searches for 'vivah muhurat' and 'shaadi dates' spike in October-November, then again before Kharmas ends in January. The CAIT number drops each year around 15-20 November and gets copied by dozens of small Hindi explainer channels within days (many 2026 versions have under 2,000 views, so the topic is crowded at the low end but under-served on the sceptical angle). Running jokes: 'Long weddings, short marriages', 'log kya kahenge', 'bring back 25 guests rule', COVID couples as the luckiest generation. Celebrity spikes: Ambani (2024), Vijay-Rashmika (Feb 2026, record likes). Political spike: May 2026 Modi appeal on gold and overseas weddings triggered explainers (Mrunal Patel, Biz Tak) with sharply split comments."
+ },
+ "perception": {
+  "mainstream_view": "Indian weddings are a huge, ever-growing industry that boosts the economy every winter, but they are wasteful and push middle-class families into debt because of social pressure.",
+  "camps": [
+   {
+    "name": "Economy boosters",
+    "believes": "Weddings are a consumption engine that creates crores of seasonal jobs and keeps artisans alive; 'Wed in India' should keep the money home.",
+    "who": "CAIT, traders, hotel chains, government, business news channels"
+   },
+   {
+    "name": "Simplicity reformers",
+    "believes": "Big weddings are dikhawa that drains savings, fuels dowry and debt; court marriage and small functions are smarter.",
+    "who": "Young urban viewers, finance creators (Mohak Mangal, Zero1, Warikoo), UPSC educators"
+   },
+   {
+    "name": "Culture defenders",
+    "believes": "Weddings hold big families together and are a once-in-a-lifetime ritual; criticising spending is elitist.",
+    "who": "Older relatives, many NRI and Bloomberg/BBC commenters, traditional families"
+   },
+   {
+    "name": "Inequality critics",
+    "believes": "Ambani-style spectacles and political weddings flaunt wealth while asking the middle class to sacrifice.",
+    "who": "Commenters on Jist, Deshbhakt, Mrunal Patel videos"
+   },
+   {
+    "name": "Aspirational content-makers",
+    "believes": "The wedding is a once-in-a-life shoot and a personal brand launch; reels and creators are worth paying for.",
+    "who": "Gen Z and millennial couples, wedding content agencies"
+   }
+  ],
+  "myths": [
+   {
+    "myth": "₹7.5 lakh crore is the measured size of the wedding season.",
+    "reality": "It is a CAIT projection based on trader consultations, released before the season starts; no audited total exists.",
+    "url": "https://dailypioneer.com/business/52-lakh-weddings-to-drive-rs-75-lakh-crore-business-cait"
+   },
+   {
+    "myth": "The average Indian wedding costs ₹40 lakh.",
+    "reality": "That is WedMeGood's figure for its own users. CAIT implies ~₹14.4 lakh and Jefferies ~₹12 lakh; CAIT says modest weddings cost ₹4-5 lakh.",
+    "url": "https://www.businesstoday.in/latest/trends/photo/jewellery-alone-is-rs1-2-lakh-crore-where-indias-wedding-season-money-goes-569723-2026-11-26"
+   },
+   {
+    "myth": "Weddings stop in the monsoon because of rain.",
+    "reality": "The main reason is religious: Chaturmas, when Vishnu is believed to sleep, from Devshayani to Devuthani Ekadashi; Kharmas creates a second pause in Dec-Jan.",
+    "url": "https://www.amarujala.com/delhi-ncr/noida/devshayani-ekadashi-chaturmas-begins-tomorrow-a-pause-on-auspicious-activities-noida-news-c-23-1-lko1064-101019-2026-07-23"
+   },
+   {
+    "myth": "Wedding season means Indians are buying record gold.",
+    "reality": "In 2026 jewellery volumes fell 20% y/y in Q3 and full-year demand is forecast at a six-year low; spending rose only because prices rose about 45%.",
+    "url": "https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-india-focus-q3-2026"
+   },
+   {
+    "myth": "Most couples take loans for weddings.",
+    "reality": "WedMeGood finds 9% primarily use bank loans and 81% savings, though informal borrowing from family and moneylenders is not captured and older surveys show marriage as ~20% of young people's loan applications.",
+    "url": "https://www.wedmegood.com/blog/wedmegood-annual-wedding-industry-report-2026-2027/"
+   },
+   {
+    "myth": "Jefferies called weddings India's fourth-largest industry.",
+    "reality": "Jefferies ranked weddings second among consumption categories after food and grocery; the 'fourth-largest' line comes from a 2025 Kotak MF blog.",
+    "url": "https://www.kotakmf.com/Information/blogs/indias-fourth-largest-industry-wedding-blitz"
+   }
+  ],
+  "what_nobody_is_saying": [
+   "Nobody checks CAIT's maths: 52 lakh weddings in 25 days would be roughly half of India's often-quoted 8-10 million annual weddings squeezed into under a month.",
+   "The 2026 gold paradox: families are buying less gold by weight than in years, yet spending more rupees, and the PM explicitly asked them to skip wedding gold.",
+   "A war in West Asia did more for 'Wed in India' than three years of appeals: hotel bookings in Goa jumped 25% in mid-2026.",
+   "Delhi is its own wedding economy: one city projected at a third of national spend, with weddings averaging about ₹50 lakh vs ₹10.6 lakh elsewhere.",
+   "The shorter 25-day calendar is a supply squeeze: the same demand hitting fewer dates means double bookings and surge pricing for halls, halwais and pandits.",
+   "Wedding content creators are a new vendor line item, the first wedding job created by Instagram rather than tradition."
+  ]
+ },
+ "lenses": [
+  {
+   "name": "2 lakh shaadis a day",
+   "angle": "The sheer scale: 52 lakh weddings and ₹7.5 lakh crore in 25 days makes the wedding season one of India's biggest economic events.",
+   "hook": "Aaj India mein do lakh shaadiyan ho rahi hain. Roz.",
+   "structure": "1) Daily count shock 2) ₹ split: jewellery, clothes, food, venue 3) Delhi = a third 4) 1.25 crore temp jobs 5) Asks: is your city in this?",
+   "emotion": "awe",
+   "why_it_could_work": "Big, simple number that viewers can feel during the season; rides news peg.",
+   "risk": "CAIT figures are projections; must say 'estimate'.",
+   "fit": "data graphic"
+  },
+  {
+   "name": "Vishnu ki neend, economy ki chhutti",
+   "angle": "A Hindu calendar decides when ₹7.5 lakh crore moves: Chaturmas, Devuthani Ekadashi and Kharmas create a 25-day funnel.",
+   "hook": "Is saal shaadi ke sirf 25 din kyun the?",
+   "structure": "1) Empty halls July-Nov 2) Devshayani to Devuthani explained 3) Kharmas wall on 16 Dec 4) The squeeze: 44 days last year, 25 now 5) Next window Jan 2027",
+   "emotion": "curiosity",
+   "why_it_could_work": "Most people know 'season' but not why; mix of culture and economics.",
+   "risk": "Religious framing must stay respectful; regional variation (South less strict).",
+   "fit": "b-roll VO"
+  },
+  {
+   "name": "Who counted 52 lakh weddings?",
+   "angle": "The famous number is a trader-body estimate nobody audits; compare it with the 8-10 million annual estimate and the wildly different average costs.",
+   "hook": "Yeh ₹7.5 lakh crore wala number kisne gina?",
+   "structure": "1) Headline everywhere 2) Source: CAIT consultations 3) Annual weddings estimate 1-10M 4) Averages: ₹12L vs ₹14.4L vs ₹40.9L 5) How to read such numbers",
+   "emotion": "curiosity",
+   "why_it_could_work": "Contrarian and smart; positions the creator as the one who checks.",
+   "risk": "Could feel like attacking CAIT; keep tone neutral, not 'fake'.",
+   "fit": "screen recording"
+  },
+  {
+   "name": "Sona kam, kharcha zyada",
+   "angle": "2026's gold paradox: grams down 20%, rupees up 16%, prices up 45%, import duty 15%, and the PM said skip wedding gold for a year.",
+   "hook": "Is shaadi season India ne kam sona khareeda. Phir bhi zyada paisa gaya.",
+   "structure": "1) Jewellery = biggest line item ₹1.2 lakh cr 2) WGC volume vs value 3) Price and duty 4) Modi's appeal 5) Lightweight jewellery, gold exchange",
+   "emotion": "curiosity",
+   "why_it_could_work": "Fresh 2026-only angle with hard data; nobody in the crowded explainer pile is doing it.",
+   "risk": "Gold prices move; date-stamp numbers.",
+   "fit": "data graphic"
+  },
+  {
+   "name": "War ne kiya Wed in India",
+   "angle": "Three years of 'Wed in India' appeals did less than a West Asia war: overseas weddings shifted home in 2026 and Udaipur palaces priced out even HNIs.",
+   "hook": "Modi ki appeal se zyada ek war ne kaam kiya.",
+   "structure": "1) 2023 Mann Ki Baat 2) ₹1 lakh cr abroad estimate 3) May 2026: oil $126, appeal repeated 4) Hotels +25% Goa 5) Udaipur palaces only for UHNIs",
+   "emotion": "curiosity",
+   "why_it_could_work": "News-driven, ties geopolitics to something personal.",
+   "risk": "Political; avoid sounding partisan, present both reactions.",
+   "fit": "green screen"
+  },
+  {
+   "name": "Shaadi vs padhai",
+   "angle": "Jefferies: an Indian wedding costs 3x household income and 2x 18 years of a child's education.",
+   "hook": "Aapki shaadi aapki poori padhai se do guna mehngi hai.",
+   "structure": "1) The comparison 2) Income multiple 3) Who pays (bride's side) 4) Loans at up to 36% 5) What ₹12 lakh invested becomes",
+   "emotion": "outrage",
+   "why_it_could_work": "Most-liked comment theme on DW (1.4K likes); relatable to families.",
+   "risk": "Moralising; let numbers speak.",
+   "fit": "talking head"
+  },
+  {
+   "name": "Do Hindustan, ek season",
+   "angle": "Same season, two worlds: ₹4-5 lakh modest weddings vs ₹4-5 crore premium; Delhi ₹50 lakh avg vs ₹10.6 lakh elsewhere; palaces only for UHNIs.",
+   "hook": "₹4 lakh ki shaadi aur ₹4 crore ki shaadi. Same date.",
+   "structure": "1) Split screen two weddings 2) CAIT tiers 3) Delhi vs rest 4) Business families ₹5-10 cr 5) Where you fall",
+   "emotion": "outrage",
+   "why_it_could_work": "Visual contrast, strong comment bait.",
+   "risk": "Class shaming; avoid naming private families.",
+   "fit": "data graphic"
+  },
+  {
+   "name": "Shaadi ab content hai",
+   "angle": "The wedding is now a shoot: record Instagram likes for Vijay-Rashmika, creators charging up to ₹4.5 lakh, couples planning for the algorithm.",
+   "hook": "Aajkal shaadi mein ek naya vendor hai: content creator.",
+   "structure": "1) Record likes 2) Content creator rate card 3) Reel-first functions (entries, haldi) 4) Is it worth it 5) Ask audience",
+   "emotion": "humour",
+   "why_it_could_work": "Self-aware for a creator audience; meta and shareable.",
+   "risk": "Mocking couples; keep it playful.",
+   "fit": "skit"
+  },
+  {
+   "name": "Jab sarkar guest ginti thi",
+   "angle": "India once legally capped wedding guests (Guest Control Orders, 1960s-1977); COVID did it again; commenters want it back.",
+   "hook": "Ek zamane mein shaadi mein 100 se zyada guest illegal the.",
+   "structure": "1) 1960s food scarcity 2) Delhi order 100 guests 3) COVID 25-50 caps 4) Couples who saved 5) Should we bring it back?",
+   "emotion": "nostalgia",
+   "why_it_could_work": "Surprising history; ties to big comment theme 'Bring back 25 Guests rule'.",
+   "risk": "Exact cap figures vary; cite 1977 Delhi amendment.",
+   "fit": "b-roll VO"
+  },
+  {
+   "name": "Halwai ka saal 25 din mein",
+   "angle": "Seen from the vendor side: 1.25 crore temp jobs and a year's earnings crammed into 25 days.",
+   "hook": "Is halwai ki saal bhar ki kamai 25 din mein hoti hai.",
+   "structure": "1) Meet a vendor 2) Booking calendar 3) Rates in season vs off-season 4) Job numbers 5) What Kharmas means for them",
+   "emotion": "pride",
+   "why_it_could_work": "Ground-level, shootable, positive counterweight to backlash content.",
+   "risk": "Needs real interviews; don't invent rates.",
+   "fit": "b-roll VO"
+  },
+  {
+   "name": "Cricket ki shaadiyan",
+   "angle": "For a cricket audience: cricketer weddings trace every trend: Mussoorie hill weddings, Delhi-NCR, Udaipur, and the called-off Mandhana wedding.",
+   "hook": "Cricketers ki shaadi se samjho India ka wedding trend.",
+   "structure": "1) Kuldeep in Mussoorie 2) Dhawan in Delhi-NCR 3) Destination shift 4) Mandhana: the season's biggest headline 5) Trend wrap",
+   "emotion": "curiosity",
+   "why_it_could_work": "Bridges the creator's two niches.",
+   "risk": "Mandhana story is personal and sensitive; no speculation about cause.",
+   "fit": "green screen"
+  }
+ ],
+ "hooks": [
+  {
+   "line": "Aaj India mein do lakh shaadiyan ho rahi hain. Roz.",
+   "type": "stat"
+  },
+  {
+   "line": "25 din. 52 lakh shaadiyan. ₹7.5 lakh crore.",
+   "type": "stat"
+  },
+  {
+   "line": "Is saal shaadi ke sirf 25 din kyun the?",
+   "type": "question"
+  },
+  {
+   "line": "Bhagwan Vishnu so rahe the, isliye economy ruki hui thi.",
+   "type": "story"
+  },
+  {
+   "line": "Yeh ₹7.5 lakh crore wala number kisne gina?",
+   "type": "contrarian"
+  },
+  {
+   "line": "Is saal Indians ne kam sona khareeda, par zyada paisa diya.",
+   "type": "contrarian"
+  },
+  {
+   "line": "PM ne kaha ek saal shaadi ke liye sona mat kharido.",
+   "type": "story"
+  },
+  {
+   "line": "Aapki shaadi aapki padhai se do guna mehngi hai.",
+   "type": "stat"
+  },
+  {
+   "line": "Delhi ki ek shaadi baaki India ki paanch shaadiyon ke barabar.",
+   "type": "stat"
+  },
+  {
+   "line": "₹4 lakh ki shaadi aur ₹4 crore ki shaadi. Same date.",
+   "type": "visual"
+  },
+  {
+   "line": "Ek war ne Wed in India ko sach kar diya.",
+   "type": "contrarian"
+  },
+  {
+   "line": "Ek zamane mein 100 se zyada guest bulana illegal tha.",
+   "type": "story"
+  },
+  {
+   "line": "Shaadi ka sabse naya vendor: content creator.",
+   "type": "visual"
+  },
+  {
+   "line": "Jewellery par ₹1.2 lakh crore. Har shaadi pe ₹2.3 lakh.",
+   "type": "stat"
+  },
+  {
+   "line": "Wedding loan 36% interest tak jaata hai.",
+   "type": "stat"
+  },
+  {
+   "line": "Is halwai ki saal bhar ki kamai 25 din mein hoti hai.",
+   "type": "story"
+  },
+  {
+   "line": "16 December ke baad ek bhi shaadi kyun nahi hogi?",
+   "type": "question"
+  }
+ ],
+ "scripts": [
+  {
+   "lens": "Vishnu ki neend, economy ki chhutti (calendar + scale)",
+   "length_sec": 60,
+   "beats": [
+    {
+     "t": "0-3s",
+     "vo": "Is saal shaadi ke sirf 25 din the. Aur unme ₹7.5 lakh crore kharch hone wale hain.",
+     "visual": "Fast cut: baraat at night, fireworks, a packed banquet hall",
+     "text_overlay": "25 DIN. ₹7.5 LAKH CRORE."
+    },
+    {
+     "t": "3-10s",
+     "vo": "July se November tak shaadi halls khaali rehte hain. Wajah baarish nahi, calendar hai. Chaturmas.",
+     "visual": "Empty decorated hall, dust on chairs; calendar graphic Jul-Nov greyed out",
+     "text_overlay": "CHATURMAS: JUL to NOV"
+    },
+    {
+     "t": "10-18s",
+     "vo": "Maana jaata hai Devshayani Ekadashi pe Vishnu so jaate hain, aur Devuthani Ekadashi pe jaagte hain. Is saal woh tha 20 November ke aas paas.",
+     "visual": "Temple diya, Tulsi vivah b-roll; calendar marks 20 Nov",
+     "text_overlay": "Devuthani Ekadashi ~20 Nov"
+    },
+    {
+     "t": "18-25s",
+     "vo": "Aur 16 December se Kharmas shuru. Suraj Dhanu mein, shaadi phir band, 14 January tak.",
+     "visual": "Calendar animation: green window 21 Nov to 15 Dec, red wall at 16 Dec",
+     "text_overlay": "KHARMAS: 16 DEC to 14 JAN"
+    },
+    {
+     "t": "25-35s",
+     "vo": "Toh traders' body CAIT ke estimate mein 52 lakh shaadiyan is 25 din ki window mein. Matlab roz do lakh se zyada. Pichle saal yahi season 44 din ka tha.",
+     "visual": "Counter ticking to 52,00,000; bar 44 days vs 25 days",
+     "text_overlay": "2 LAKH+ SHAADIYAN / DIN"
+    },
+    {
+     "t": "35-45s",
+     "vo": "Sabse bada kharcha? Jewellery, ₹1.2 lakh crore. Phir kapde ₹90,000 crore, khana ₹75,000 crore, venue ₹60,000 crore.",
+     "visual": "Stacked bar building up category by category",
+     "text_overlay": "Jewellery ₹1.2L cr | Kapde ₹90K cr | Khana ₹75K cr"
+    },
+    {
+     "t": "45-53s",
+     "vo": "Akele Delhi-NCR mein 5 lakh shaadiyan aur ₹2.5 lakh crore. Poore desh ka ek tihaai.",
+     "visual": "India map, Delhi glowing; Chandni Chowk crowds",
+     "text_overlay": "DELHI = 1/3"
+    },
+    {
+     "t": "53-60s",
+     "vo": "Yeh CAIT ka estimate hai, audited figure nahi. Par itna pakka hai: is season mein calendar decide karta hai ki economy kab chalegi. Aapke ghar mein is saal kitni shaadiyan thi?",
+     "visual": "Creator to camera, wedding invite cards fanned in hand",
+     "text_overlay": "Comment: kitni shaadiyan attend ki?"
+    }
+   ]
+  },
+  {
+   "lens": "Sona kam, kharcha zyada (gold paradox)",
+   "length_sec": 55,
+   "beats": [
+    {
+     "t": "0-3s",
+     "vo": "Is saal Indians ne kam sona khareeda. Phir bhi zyada paisa diya.",
+     "visual": "Close-up gold bangles on a jeweller's scale",
+     "text_overlay": "KAM SONA. ZYADA PAISA."
+    },
+    {
+     "t": "3-12s",
+     "vo": "Shaadi season ka sabse bada kharcha jewellery hai. CAIT ke hisaab se ₹1.2 lakh crore, har shaadi pe lagbhag ₹2.3 lakh.",
+     "visual": "Bridal jewellery tray; stat card",
+     "text_overlay": "₹1.2 LAKH CRORE"
+    },
+    {
+     "t": "12-22s",
+     "vo": "Lekin World Gold Council ka data dekho. July-September 2026 mein jewellery 20% kam tonnes mein biki, par value 16% zyada.",
+     "visual": "Two bars: volume down red, value up green",
+     "text_overlay": "Volume -20% | Value +16%"
+    },
+    {
+     "t": "22-30s",
+     "vo": "Kyunki 10 gram sona average ₹1,48,891 pe tha, ek saal mein 45% upar. Upar se import duty 6 se 15 percent ho gayi.",
+     "visual": "Price line chart climbing; duty card",
+     "text_overlay": "₹1.49 LAKH / 10g | +45%"
+    },
+    {
+     "t": "30-40s",
+     "vo": "May mein PM Modi ne khud kaha: 'I would appeal to people not to buy gold for weddings for one year.' Reason: war, mehenga tel, girta rupaya.",
+     "visual": "News clip still of the appeal, headline screenshot",
+     "text_overlay": "'Ek saal shaadi ke liye sona mat kharido'"
+    },
+    {
+     "t": "40-48s",
+     "vo": "Result: WGC ke hisaab se 2026 mein India ki gold demand chhe saal mein sabse kam, around 650 tonnes.",
+     "visual": "Bar chart of years, 2026 lowest since 2020",
+     "text_overlay": "~650 TONNES: 6-SAAL KA LOW"
+    },
+    {
+     "t": "48-55s",
+     "vo": "Toh shaadi mein gold gaya nahi. Bas halka ho gaya aur mehenga. Aapke ghar mein is baar kitna gold liya gaya?",
+     "visual": "Light-weight jewellery vs heavy set split screen; creator to camera",
+     "text_overlay": "Comment: halka set ya bhaari?"
+    }
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "id": "0-H5HtQIwE0",
+   "title": "Are Indian weddings a waste of money?",
+   "channel": "Mohak Mangal",
+   "views": 1321836,
+   "duration_s": 684,
+   "kind": "explainer",
+   "why": "Benchmark explainer; top comments are the best audience voice for this topic.",
+   "moment": ""
+  },
+  {
+   "id": "ckHvDAgwk68",
+   "title": "I INVESTIGATED India’s ₹10,00,000 Crore WEDDING Industry! 🤯 @mohak_mangal​",
+   "channel": "Zero1 Hindi by Zerodha",
+   "views": 148572,
+   "duration_s": 690,
+   "kind": "explainer",
+   "why": "Hindi version of the industry-size story; pacing reference.",
+   "moment": ""
+  },
+  {
+   "id": "rxtaYJVcU9k",
+   "title": "STOP your parents from expensive Wedding, Do this instead!",
+   "channel": "Zero1 by Zerodha",
+   "views": 466190,
+   "duration_s": 553,
+   "kind": "explainer",
+   "why": "Action-oriented framing; comments full of COVID-wedding and court-marriage stories.",
+   "moment": ""
+  },
+  {
+   "id": "-WhaCkHLhRQ",
+   "title": "क्यों भारत की शादीयाँ है, Economy के लिए च्यवनप्राश ? | Indian Weddings | Rahul Malodia",
+   "channel": "CA Rahul Malodia",
+   "views": 442931,
+   "duration_s": 600,
+   "kind": "explainer",
+   "why": "Pro-economy Hindi framing; category-by-category breakdown.",
+   "moment": ""
+  },
+  {
+   "id": "4V1-9GleooI",
+   "title": "Inside India’s $130 Billion Wedding Economy",
+   "channel": "Bloomberg Television",
+   "views": 115527,
+   "duration_s": 685,
+   "kind": "documentary",
+   "why": "Premium b-roll and the Jefferies market-size comparison.",
+   "moment": ""
+  },
+  {
+   "id": "csH5KnNVfd8",
+   "title": "How big is the business of the big, fat Indian wedding? - BBC News",
+   "channel": "BBC News",
+   "views": 29887,
+   "duration_s": 1469,
+   "kind": "documentary",
+   "why": "Global framing and vendor interviews.",
+   "moment": ""
+  },
+  {
+   "id": "fIsNycDkM1k",
+   "title": "The true cost of big fat Indian weddings | DW Documentary",
+   "channel": "DW Documentary",
+   "views": 533225,
+   "duration_s": 746,
+   "kind": "documentary",
+   "why": "Family budget story; the 'twice education' stat drew the top comment (1.4K likes).",
+   "moment": ""
+  },
+  {
+   "id": "u7MWN9FrmVM",
+   "title": "Are Indian Weddings Becoming a Competition in Showing Off? I Vijender Masijeevi",
+   "channel": "Vijender Masijeevi",
+   "views": 1379308,
+   "duration_s": 1145,
+   "kind": "explainer",
+   "why": "Hindi social commentary; huge reach; dowry and dikhawa comments.",
+   "moment": ""
+  },
+  {
+   "id": "d_h3lFAW23s",
+   "title": "The Dark Reality of Indian Weddings ft. Medha | Jist",
+   "channel": "Jist",
+   "views": 842432,
+   "duration_s": 1242,
+   "kind": "explainer",
+   "why": "Anchors on a viral political wedding; backlash framing.",
+   "moment": ""
+  },
+  {
+   "id": "E5L5oVl3RkU",
+   "title": "Pressure😓 of Expensive Marriage | DEBT TRAP for Middle Class | Sumit Rewri Sir | OnlyIAS",
+   "channel": "PW OnlyIAS",
+   "views": 254679,
+   "duration_s": 861,
+   "kind": "explainer",
+   "why": "Debt-trap angle; contains the delivery rider debt comment.",
+   "moment": ""
+  },
+  {
+   "id": "kIv_EVicZnE",
+   "title": "Big Fat Indian Weddings: A Business for the Rich, a Trap for the Middle Class? | Sanjay Kathuria",
+   "channel": "Sanjay Kathuria ",
+   "views": 86060,
+   "duration_s": 1718,
+   "kind": "podcast clip",
+   "why": "Rich vs middle class framing for the 'Do Hindustan' lens.",
+   "moment": ""
+  },
+  {
+   "id": "IGedosiI1Gc",
+   "title": "Why Indian Weddings are Bankrupting Families",
+   "channel": "MahiNergy",
+   "views": 110553,
+   "duration_s": 1002,
+   "kind": "explainer",
+   "why": "Debt stories; dowry requests in comments.",
+   "moment": ""
+  },
+  {
+   "id": "qJZPxu2x6qo",
+   "title": "The Big Fat Indian Wedding Decoded | Ep. 44",
+   "channel": "Finance With Sharan",
+   "views": 180199,
+   "duration_s": 2208,
+   "kind": "podcast clip",
+   "why": "Long-form finance discussion to mine for clips.",
+   "moment": ""
+  },
+  {
+   "id": "NBgCDNhyI5E",
+   "title": "Why We Love Big Fat Weddings | $75 Billion Wedding Industry Decoded",
+   "channel": "Aevy TV",
+   "views": 167449,
+   "duration_s": 773,
+   "kind": "explainer",
+   "why": "Gen Z-facing tone reference.",
+   "moment": ""
+  },
+  {
+   "id": "Nsvjmt4wKCg",
+   "title": "Indian weddings are a waste of money? | Open Letter",
+   "channel": "Open Letter",
+   "views": 389488,
+   "duration_s": 861,
+   "kind": "explainer",
+   "why": "Comment section full of 'weddings > marriages' one-liners.",
+   "moment": ""
+  },
+  {
+   "id": "RBzBh5LdttI",
+   "title": "Why Indian Weddings are extremely EXPENSIVE?",
+   "channel": "The Social Brains",
+   "views": 230299,
+   "duration_s": 745,
+   "kind": "explainer",
+   "why": "Cause-by-cause structure.",
+   "moment": ""
+  },
+  {
+   "id": "1EnkQHU2HKU",
+   "title": "Why Do Indians Spend So Much on Weddings?",
+   "channel": "The Swaddle",
+   "views": 82118,
+   "duration_s": 267,
+   "kind": "short",
+   "why": "Short, tight format reference.",
+   "moment": ""
+  },
+  {
+   "id": "MlgT1x5Z-6k",
+   "title": "The Big Fat Indian Wedding | CA Rachana Ranade",
+   "channel": "CA Rachana Phadke Ranade",
+   "views": 218763,
+   "duration_s": 740,
+   "kind": "explainer",
+   "why": "Personal-finance planning angle.",
+   "moment": ""
+  },
+  {
+   "id": "Kl7S5ZdwJ74",
+   "title": "How to PLAN for WEDDING and DREAM HOME? | Money Matters Ep. 54 | Ankur Warikoo Hindi",
+   "channel": "warikoo",
+   "views": 624804,
+   "duration_s": 1545,
+   "kind": "explainer",
+   "why": "Practical budgeting tone.",
+   "moment": ""
+  },
+  {
+   "id": "bFjB18-q08Q",
+   "title": "The TRUTH of India’s Wedding Industry in 13 minutes",
+   "channel": "GrowthX",
+   "views": 24395,
+   "duration_s": 797,
+   "kind": "explainer",
+   "why": "Business-model view of vendors.",
+   "moment": ""
+  },
+  {
+   "id": "COFgL_RnQzs",
+   "title": "The Economics of an Indian Wedding Banquet Hall: Can 50 Weddings Pay for the Entire Year?",
+   "channel": "Paisa Decode",
+   "views": 13637,
+   "duration_s": 797,
+   "kind": "explainer",
+   "why": "Supports the 'halwai/banquet year in 25 days' lens.",
+   "moment": ""
+  },
+  {
+   "id": "z6OSwpsBX8c",
+   "title": "Everything you need to know about India’s wedding economy | Markets by Zerodha Hindi",
+   "channel": "Markets by Zerodha Hindi",
+   "views": 7749,
+   "duration_s": 988,
+   "kind": "explainer",
+   "why": "Listed-company angle (Titan, hotels).",
+   "moment": ""
+  },
+  {
+   "id": "NVI651JoVXM",
+   "title": "Wedding Season 2026: 52 लाख शादियों से बाजार में आएगी बहार! ₹7.5 लाख करोड़ की होगी कमाई",
+   "channel": "CNBC Awaaz.",
+   "views": 1117,
+   "duration_s": 168,
+   "kind": "news",
+   "why": "2026 CAIT number in Hindi news form.",
+   "moment": ""
+  },
+  {
+   "id": "XWPKxiwoWwg",
+   "title": "52 Lakh Weddings in 25 Days! Rs 7.5 Lakh Crore Business Explained | India Wedding Season",
+   "channel": "Kannadigaexplains",
+   "views": 1368,
+   "duration_s": 223,
+   "kind": "short",
+   "why": "Shows how small creators covered the 2026 number.",
+   "moment": ""
+  },
+  {
+   "id": "OIm4TxfcrVE",
+   "title": "How Weddings Are Boosting India's Economy? ₹7.5 Lakh Crore Business Explained | R Stream",
+   "channel": "R Stream",
+   "views": 2588,
+   "duration_s": 582,
+   "kind": "explainer",
+   "why": "2026 explainer; gap in sceptical takes.",
+   "moment": ""
+  },
+  {
+   "id": "CqeLzmQV214",
+   "title": "Wedding Season | 44 दिनों में कैसे बदल गया शादी का पूरा Business ? | Wedding Economy",
+   "channel": "CNBC Awaaz.",
+   "views": 436,
+   "duration_s": 170,
+   "kind": "news",
+   "why": "2025's 44-day season coverage for the 44 vs 25 comparison.",
+   "moment": ""
+  },
+  {
+   "id": "IAM3aWhdtxg",
+   "title": "India's Wedding Season Eyes Over $80 Billion | GRAVITAS",
+   "channel": "WION",
+   "views": 8194,
+   "duration_s": 215,
+   "kind": "news",
+   "why": "English news package format.",
+   "moment": ""
+  },
+  {
+   "id": "Itrk3TLDJjk",
+   "title": "'Wed in India’: PM Modi",
+   "channel": "Narendra Modi",
+   "views": 44425,
+   "duration_s": 143,
+   "kind": "source footage",
+   "why": "Official clip of the Wed in India pitch.",
+   "moment": ""
+  },
+  {
+   "id": "m69tIqvnR7A",
+   "title": "Deshhit: शादी पर पीएम मोदी की बड़ी अपील PM Modi on Destination Wedding | India | Devbhoomi Marriage",
+   "channel": "Zee News",
+   "views": 748722,
+   "duration_s": 232,
+   "kind": "news",
+   "why": "Mass-reach coverage of 2023 appeal; supportive comments.",
+   "moment": ""
+  },
+  {
+   "id": "IXw8xeopCd4",
+   "title": "Gravitas Plus: PM Modi's 'Wed in India' Push: A Trillion-Dollar Opportunity | WION",
+   "channel": "WION",
+   "views": 57867,
+   "duration_s": 411,
+   "kind": "explainer",
+   "why": "Pro-Wed-in-India economic framing.",
+   "moment": ""
+  },
+  {
+   "id": "dfD7eUMXzeE",
+   "title": "Uttarakhand Global Investors Summit: PM Modi urges the rich to ‘Wed in India’",
+   "channel": "ANI News",
+   "views": 33137,
+   "duration_s": 189,
+   "kind": "source footage",
+   "why": "December 2023 Uttarakhand summit speech.",
+   "moment": ""
+  },
+  {
+   "id": "DIYZZ5H5Buw",
+   "title": "Modi Economics: Don’t buy gold, Avoid Destination Wedding - idealism vs reality for UPSC Mains!",
+   "channel": "Mrunal Patel Unacademy",
+   "views": 102323,
+   "duration_s": 438,
+   "kind": "explainer",
+   "why": "Best 2026 analysis of the gold and destination-wedding appeal; critical comments.",
+   "moment": ""
+  },
+  {
+   "id": "0F8u5WXYY7Y",
+   "title": "BIZ Adda : पीएम मोदी क्यों बार, बार कर रहे सोना नहीं खरीदने की अपील? | Gold Price | BIZ Tak",
+   "channel": "Biz Tak",
+   "views": 64500,
+   "duration_s": 517,
+   "kind": "news",
+   "why": "Explains the repeated 2026 gold appeal.",
+   "moment": ""
+  },
+  {
+   "id": "UH0gsseKUNI",
+   "title": "PM Modi Appeal: पीएम मोदी ने Gujrat में फिर की बचत की अपील। Gold। Petrol।   Destination Wedding",
+   "channel": "News Nation",
+   "views": 25351,
+   "duration_s": 170,
+   "kind": "news",
+   "why": "Footage of the repeated austerity appeal.",
+   "moment": ""
+  },
+  {
+   "id": "K-3avK8lafE",
+   "title": "Modi’s ‘Need Of The Hour’ Warning Amid Mid-East Oil Crisis: ‘Use Petrol, Gas, Diesel With Restraint’",
+   "channel": "Hindustan Times India",
+   "views": 75401,
+   "duration_s": 1176,
+   "kind": "source footage",
+   "why": "Context for the West Asia crisis behind the appeal.",
+   "moment": ""
+  },
+  {
+   "id": "eHyyPfitg64",
+   "title": "Anant Ambani's 'Low Cost' Wedding Celebrations - What India Needs to Learn from it | Akash Banerjee",
+   "channel": "The Deshbhakt",
+   "views": 2196342,
+   "duration_s": 822,
+   "kind": "explainer",
+   "why": "Satirical Ambani benchmark; 0.1% of assets comment (3.6K likes).",
+   "moment": ""
+  },
+  {
+   "id": "HIPfC_3yeHs",
+   "title": "How Much The Ambani Wedding Really cost?",
+   "channel": "Unfiltered India",
+   "views": 379987,
+   "duration_s": 707,
+   "kind": "explainer",
+   "why": "Ambani cost estimate breakdown.",
+   "moment": ""
+  },
+  {
+   "id": "6jUbnVu3wpM",
+   "title": "Most Expensive Wedding in India || Anant Ambani, Radhika Merchant's pre-wedding",
+   "channel": "C-Ompare",
+   "views": 2694418,
+   "duration_s": 211,
+   "kind": "short",
+   "why": "Short-form spectacle reference with very high views.",
+   "moment": ""
+  },
+  {
+   "id": "vjyBC702tN8",
+   "title": "Rashmika Mandanna's grand Entry with Vijay Deverakonda at Wedding in Udaipur💍",
+   "channel": "Eros Zooming",
+   "views": 420784,
+   "duration_s": 94,
+   "kind": "source footage",
+   "why": "Celebrity wedding b-roll reference (check rights).",
+   "moment": ""
+  },
+  {
+   "id": "1btJR7b7tOU",
+   "title": "Vijay Deverakonda 💞 Rashmika Wedding Sangeet Video | VIROSH Dance Video | Udaipur Palace Wedding",
+   "channel": "News Tamil Glitz",
+   "views": 292180,
+   "duration_s": 121,
+   "kind": "source footage",
+   "why": "Udaipur palace wedding visuals.",
+   "moment": ""
+  },
+  {
+   "id": "szwoPcXLGm8",
+   "title": "Marriage Muhurat 2026 | Shubh Vivah Dates & Time in Hindi",
+   "channel": "The Rudra Astrology",
+   "views": 111167,
+   "duration_s": 708,
+   "kind": "explainer",
+   "why": "Muhurat date demand; shows audience interest in dates.",
+   "moment": ""
+  },
+  {
+   "id": "nRfzYK-uDb4",
+   "title": "Dev Uthani Ekadashi 2026: देवउठनी एकादशी के दिन तुलसी विवाह कर सकते है,सही नियम ?",
+   "channel": "Boldsky",
+   "views": 125085,
+   "duration_s": 168,
+   "kind": "short",
+   "why": "Devuthani Ekadashi 2026 context.",
+   "moment": ""
+  },
+  {
+   "id": "xu7fH26EPns",
+   "title": "Brides of India ft. Alia Bhatt – Diamond Bride | Malabar Gold & Diamonds",
+   "channel": "Malabar Gold and Diamonds",
+   "views": 25639338,
+   "duration_s": 60,
+   "kind": "style reference",
+   "why": "Jewellery-brand bridal aesthetic; 25M views.",
+   "moment": ""
+  },
+  {
+   "id": "iU6qI92Nt-Q",
+   "title": "AIB : Honest Indian Weddings (Part 1)",
+   "channel": "All India Bakchod",
+   "views": 28414419,
+   "duration_s": 654,
+   "kind": "style reference",
+   "why": "Skit reference for the humour lens.",
+   "moment": ""
+  },
+  {
+   "id": "fCCta6QcPXI",
+   "title": "10K meals distributed from wedding leftovers | WedFm India Short Clips | Wedding Podcast",
+   "channel": "WED FM INDIA - India’s 1st Wedding Podcast",
+   "views": 13847,
+   "duration_s": 238,
+   "kind": "podcast clip",
+   "why": "Food-waste solution angle.",
+   "moment": ""
+  },
+  {
+   "id": "a8HHJh14Utc",
+   "title": "Extra Food From Weddings Now Feeds 40K People!",
+   "channel": "The Better India",
+   "views": 2040,
+   "duration_s": 98,
+   "kind": "short",
+   "why": "Positive food-rescue story.",
+   "moment": ""
+  },
+  {
+   "id": "YHsW6sAE_as",
+   "title": "Life of a wedding content creator | House of Social Media l Ludhiana Wedding Part 2",
+   "channel": "House of Social Media | Wedding Content Creators",
+   "views": 222,
+   "duration_s": 846,
+   "kind": "style reference",
+   "why": "BTS of a wedding content creator for the 'shaadi ab content hai' lens.",
+   "moment": ""
+  },
+  {
+   "id": "9oM9RMYcFsU",
+   "title": "Wedding Filmmaking VLOG (BTS + RESULT) (HINDI)",
+   "channel": "Abhishek Kanani",
+   "views": 93731,
+   "duration_s": 799,
+   "kind": "style reference",
+   "why": "Wedding filmmaker BTS.",
+   "moment": ""
+  },
+  {
+   "id": "fm_v8K1w9gI",
+   "title": "Why Indian weddings are getting costlier, and where families are cutting back",
+   "channel": "Business Standard",
+   "views": 9766,
+   "duration_s": 173,
+   "kind": "news",
+   "why": "Where families cut back; pairs with WedMeGood guest-count cuts.",
+   "moment": ""
+  },
+  {
+   "id": "akzFwZqDM0s",
+   "title": "Anant Singh Daughter Wedding: बिहार की सबसे बड़ी शादी, 5 लाख मेहमान, 500 हलवाई | Royal Wedding",
+   "channel": "Republic Bharat",
+   "views": 180792,
+   "duration_s": 616,
+   "kind": "news",
+   "why": "Extreme guest-count example (claimed 5 lakh guests); handle as claim.",
+   "moment": ""
+  },
+  {
+   "id": "sFRv1oFyqHQ",
+   "title": "UP के सिद्धार्थनगर की शादी में हुई नोटो की बारिश। दुल्ह के परिवार ने JCB पर चढ़कर उड़ाए नोट",
+   "channel": "News 24",
+   "views": 133213,
+   "duration_s": 159,
+   "kind": "news",
+   "why": "Viral dikhawa clip for the backlash beat.",
+   "moment": ""
+  },
+  {
+   "id": "AF_y6EoFACs",
+   "title": "Destination Wedding Price-Per-Head, Decoration/Catering Costs, Rooms for 100 people 2026",
+   "channel": "Garima Kamboj",
+   "views": 6044,
+   "duration_s": 1686,
+   "kind": "explainer",
+   "why": "2026 destination-wedding per-head costs.",
+   "moment": ""
+  },
+  {
+   "id": "ImN4i4eTBQs",
+   "title": "How much does a wedding cost? Best Video how to calculate Indian Wedding cost middle-upper middle...",
+   "channel": "Smita | Wedding Insight from years of experience",
+   "views": 276896,
+   "duration_s": 644,
+   "kind": "explainer",
+   "why": "Planner's cost calculator; real middle-class numbers.",
+   "moment": ""
+  }
+ ],
+ "creator_refs": [
+  {
+   "name": "Mohak Mangal",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=0-H5HtQIwE0",
+   "steal": "Personal disclosure opener plus calm data walk-through; admitting privilege earned trust in comments."
+  },
+  {
+   "name": "Zero1 by Zerodha",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=rxtaYJVcU9k",
+   "steal": "Turn a cost stat into a 'do this instead' action (invest the wedding budget) for a utility payoff."
+  },
+  {
+   "name": "CA Rahul Malodia",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=-WhaCkHLhRQ",
+   "steal": "Desi metaphors ('economy ke liye chyawanprash') and Hindi business framing for mass reach."
+  },
+  {
+   "name": "Jist (Medha)",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=d_h3lFAW23s",
+   "steal": "Anchor the topic to one viral news wedding, then zoom out to the system."
+  },
+  {
+   "name": "Mrunal Patel",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=DIYZZ5H5Buw",
+   "steal": "'Idealism vs reality' framing for a political appeal; tight 7-minute policy explainer."
+  },
+  {
+   "name": "DW Documentary",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=fIsNycDkM1k",
+   "steal": "Follow one family's budget across the wedding for emotional stakes."
+  },
+  {
+   "name": "The Deshbhakt (Akash Banerjee)",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=eHyyPfitg64",
+   "steal": "Contrast a billionaire spectacle with 'what we should learn' to channel outrage into a takeaway."
+  },
+  {
+   "name": "Bloomberg Television",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=4V1-9GleooI",
+   "steal": "Premium b-roll and global comparison graphics (India vs US vs China market size)."
+  }
+ ],
+ "format_ideas": [
+  {
+   "format": "Season tracker series",
+   "how": "Three reels: Day 1 of season (21 Nov), peak muhurat (25-26 Nov), last day before Kharmas (15 Dec), each with one new number."
+  },
+  {
+   "format": "Carousel companion",
+   "how": "10-slide carousel: where ₹7.5 lakh crore goes, one category per slide with CAIT figures."
+  },
+  {
+   "format": "Comment-reply part 2",
+   "how": "Reply to the top 'court marriage' or 'COVID wedding' comment with the Guest Control Order history reel."
+  },
+  {
+   "format": "Calculator reel",
+   "how": "Screen-record: what ₹12 lakh (Jefferies average) becomes in an index fund over 20 years vs a wedding loan at 15-36%."
+  },
+  {
+   "format": "Wedding vendor street interviews",
+   "how": "Ask halwais, band wallahs and tent owners: how many bookings this season and what happens after 16 December."
+  },
+  {
+   "format": "January follow-up",
+   "how": "After Kharmas ends 14 Jan 2027, a 'did the ₹7.5 lakh crore happen?' check with WGC Q4 data and hotel results."
+  }
+ ],
+ "captions_and_cta": {
+  "captions": [
+   "25 din, 52 lakh shaadiyan, ₹7.5 lakh crore (CAIT estimate). Aur sab kuch calendar ne decide kiya.",
+   "Kam sona, zyada paisa: 2026 ki shaadiyon ka gold paradox, WGC data ke saath.",
+   "Shaadi padhai se do guna mehngi? Numbers dekho, phir decide karo."
+  ],
+  "comment_bait": [
+   "Is season aapne kitni shaadiyan attend ki? Number likho.",
+   "Court marriage + trip, ya poori baraat? Ek word mein jawab do.",
+   "Aapke area mein ek normal shaadi ka kharcha kitna hai?"
+  ],
+  "hashtags": [
+   "#WeddingSeason",
+   "#ShaadiSeason",
+   "#IndianWedding",
+   "#BigFatIndianWedding",
+   "#WeddingEconomy",
+   "#CAIT",
+   "#GoldPrice",
+   "#WedInIndia",
+   "#Muhurat",
+   "#Kharmas",
+   "#DestinationWedding",
+   "#PersonalFinance",
+   "#Infotainment",
+   "#ShaadiKharcha"
+  ]
+ },
+ "risks": [
+  {
+   "risk": "Factual: presenting CAIT projections as measured data",
+   "mitigation": "Say 'CAIT estimate' on screen; show the 2022-2026 series as projections; note no official wedding count exists."
+  },
+  {
+   "risk": "Factual: conflicting average costs (₹12L vs ₹14.4L vs ₹40.9L)",
+   "mitigation": "Name the source and sample each time; never call WedMeGood's figure the national average."
+  },
+  {
+   "risk": "Backlash: religious framing of Chaturmas/Kharmas",
+   "mitigation": "Use 'maana jaata hai'; note South Indian and other communities follow different calendars; no mockery."
+  },
+  {
+   "risk": "Political: Modi's gold and wedding appeals",
+   "mitigation": "Quote verbatim with date; show both supportive and critical reactions; avoid editorialising."
+  },
+  {
+   "risk": "Sensitive: Smriti Mandhana's called-off wedding, dowry, suicides in DW documentary",
+   "mitigation": "Only state confirmed facts (dates, her statement); no speculation on cause; avoid dowry-death footage without context."
+  },
+  {
+   "risk": "Privacy: showing ordinary families' weddings",
+   "mitigation": "Use stock, Commons or your own footage with consent; blur faces of private guests."
+  },
+  {
+   "risk": "Copyright: celebrity wedding photos and news clips",
+   "mitigation": "Use headline screenshots under fair dealing with commentary, Commons images, or AI-generated stand-ins; do not repost full celebrity photos."
+  },
+  {
+   "risk": "Dated numbers: gold prices move daily",
+   "mitigation": "Date-stamp every gold figure ('Q3 2026 average')."
+  }
+ ],
+ "sources": [
+  {
+   "title": "52 lakh weddings to drive Rs 7.5 lakh crore business: CAIT",
+   "url": "https://dailypioneer.com/business/52-lakh-weddings-to-drive-rs-75-lakh-crore-business-cait",
+   "publisher": "The Pioneer"
+  },
+  {
+   "title": "Jewellery alone is ₹1.2 lakh crore: where India's wedding season money goes",
+   "url": "https://www.businesstoday.in/latest/trends/photo/jewellery-alone-is-rs1-2-lakh-crore-where-indias-wedding-season-money-goes-569723-2026-11-26",
+   "publisher": "Business Today"
+  },
+  {
+   "title": "Wedding season 2025 to generate ₹6.5 lakh crore business from 46 lakh weddings",
+   "url": "https://cait.in/wedding-season-2025-to-generate-₹6-5-lakh-crore-business-from-46-lakh-weddings-across-india-cait-delhi-alone-to-witness-₹1-8-lakh-crore-trade-from-4-8-lakh-weddings-indian/",
+   "publisher": "CAIT"
+  },
+  {
+   "title": "Nov-Dec wedding season will generate business of Rs 5.9 lakh crore: CAIT",
+   "url": "https://theprint.in/economy/nov-dec-wedding-season-will-generate-business-of-rs-5-9-lakh-crore-cait/2290265",
+   "publisher": "ThePrint"
+  },
+  {
+   "title": "Grand wedding season anticipation: Rs 4.74 lakh crore boost",
+   "url": "https://organiser.org/2023/11/22/207284/bharat/grand-wedding-season-anticipation-rs-4-74-lakh-crore-boost-to-indian-markets/",
+   "publisher": "Organiser"
+  },
+  {
+   "title": "WedMeGood Annual Wedding Industry Report 2026-2027",
+   "url": "https://www.wedmegood.com/blog/wedmegood-annual-wedding-industry-report-2026-2027/",
+   "publisher": "WedMeGood"
+  },
+  {
+   "title": "Big fat weddings cost couples their savings, only 15 per cent use loans",
+   "url": "https://www.outlookmoney.com/banking/loan/big-fat-weddings-cost-couples-their-hard-earned-savings-only-15-per-cent-use-loans-report",
+   "publisher": "Outlook Money"
+  },
+  {
+   "title": "Weddings now $130 billion industry in India (Jefferies)",
+   "url": "https://zeebiz.com/economy-infra/news-indian-weddings-see-grand-average-spending-of-rs-12-lakh-and-130-billion-market-outpacing-gdp-and-household-income-reports-jefferies-298041",
+   "publisher": "Zee Business"
+  },
+  {
+   "title": "Indians splurge twice as much on weddings as on 18 years of education",
+   "url": "https://skift.com/2024/07/01/indians-splurge-twice-as-much-on-weddings-as-on-18-years-of-education",
+   "publisher": "Skift"
+  },
+  {
+   "title": "Indian weddings cost 3 times the average annual income: Jefferies",
+   "url": "https://in.benzinga.com/content/39503756/indian-weddings-cost-3-times-the-average-annual-income-jefferies-sees-opportunity-for-lenders",
+   "publisher": "Benzinga India"
+  },
+  {
+   "title": "Wedding loan interest rates reach up to 36 per cent annually: Jefferies",
+   "url": "https://theprint.in/economy/wedding-loan-interest-rates-reach-up-to-36-per-cent-annually-in-india-jefferies-report/2153303",
+   "publisher": "ThePrint"
+  },
+  {
+   "title": "Gold Demand Trends: India focus Q3 2026",
+   "url": "https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-india-focus-q3-2026",
+   "publisher": "World Gold Council"
+  },
+  {
+   "title": "India's 2026 gold demand seen falling to six-year low on price rise",
+   "url": "https://www.kitco.com/news/off-the-wire/2026-11-03/indias-2026-gold-demand-seen-falling-six-year-low-price-rise",
+   "publisher": "Reuters via Kitco"
+  },
+  {
+   "title": "India's higher gold import duty could cut demand by up to 60 tonnes: WGC",
+   "url": "https://www.businesstoday.in/amp/latest/economy/story/indias-higher-gold-import-duty-could-cut-demand-by-up-to-60-tonnes-in-2026-wgc-540366-2026-07-01",
+   "publisher": "Business Today"
+  },
+  {
+   "title": "From gold to travelling abroad: how PM Modi's appeals could impact your wedding",
+   "url": "https://www.businesstoday.in/india/story/from-gold-to-travelling-abroad-how-pm-modis-appeals-could-impact-your-wedding-530802-2026-05-11",
+   "publisher": "Business Today"
+  },
+  {
+   "title": "PM Modi urges Indians to get married at Statue of Unity, not abroad",
+   "url": "https://www.republicworld.com/india/sardar-sahab-will-bless-you-pm-modi-urges-indians-to-get-married-at-statue-of-unity-not-abroad",
+   "publisher": "Republic World"
+  },
+  {
+   "title": "PM Modi's 'Swadeshi' appeal sparks debate over foreign travel, gold purchases",
+   "url": "https://www.freepressjournal.in/india/pm-modis-swadeshi-appeal-sparks-debate-over-foreign-travel-gold-purchases-economic-priorities",
+   "publisher": "Free Press Journal"
+  },
+  {
+   "title": "Is foreign wedding necessary? PM Modi advises big families",
+   "url": "https://businesstoday.in/latest/trends/story/is-foreign-wedding-necessary-pm-modi-advises-big-families-to-conduct-marriages-on-indian-soil-407155-2023-11-26",
+   "publisher": "Business Today"
+  },
+  {
+   "title": "PM Modi's 'Wed in India' call aims to channel Rs 1 lakh crore",
+   "url": "https://organiser.org/2023/12/09/210157/bharat/pm-modis-wed-in-india-call-aims-to-channel-rs-1-lakh-crore-spent-on-overseas-weddings-back-to-the-nation/",
+   "publisher": "Organiser"
+  },
+  {
+   "title": "West Asia crisis: Indian hotels see double-digit rise in wedding bookings",
+   "url": "https://www.businesstoday.in/amp/india/story/indian-hotel-wedding-bookings-rise-as-overseas-destination-weddings-shift-home-536528-2026-06-12",
+   "publisher": "Business Today"
+  },
+  {
+   "title": "Udaipur palace weddings become unaffordable even for HNIs: WeddingSutra survey 2026",
+   "url": "https://www.tribuneindia.com/news/business/udaipur-palace-weddings-become-unaffordable-even-for-hnis-during-peak-season-weddingsutra-luxury-survey-2026/",
+   "publisher": "The Tribune"
+  },
+  {
+   "title": "India sees a 16-40% rise in hotel prices this wedding season",
+   "url": "https://www.traveltrendstoday.in/india-sees-a-16-40-rise-in-hotel-prices-this-wedding-season",
+   "publisher": "Travel Trends Today"
+  },
+  {
+   "title": "India's $72 billion wedding season is reshaping travel, again",
+   "url": "https://skift.com/2025/12/10/indias-72-billion-wedding-season-is-reshaping-travel-again/",
+   "publisher": "Skift"
+  },
+  {
+   "title": "Vijay Deverakonda and Rashmika Mandanna deliver biggest wedding of the year with 36.3 million likes",
+   "url": "https://filmibeat.com/telugu/news/2026/vijay-deverakonda-and-rashmika-mandanna-deliver-biggest-wedding-of-the-year-with-36-3-million-likes-504519.html",
+   "publisher": "Filmibeat"
+  },
+  {
+   "title": "Wedding of Anant Ambani and Radhika Merchant",
+   "url": "https://en.wikipedia.org/wiki/Wedding_of_Anant_Ambani_and_Radhika_Merchant",
+   "publisher": "Wikipedia"
+  },
+  {
+   "title": "Smriti Mandhana confirms wedding with Palash Muchhal is called off",
+   "url": "https://www.businesstoday.in/india/story/would-like-to-close-this-matter-smriti-mandhana-confirms-wedding-with-palash-muchhal-is-called-off-505455-2025-12-07",
+   "publisher": "Business Today"
+  },
+  {
+   "title": "Inside Kuldeep Yadav's wedding: Mussoorie",
+   "url": "https://www.ibtimes.co.in/inside-kuldeep-yadavs-wedding-mehendi-haldi-mussoorie-wedding-card-goes-viral-rinku-singh-899363",
+   "publisher": "IBTimes India"
+  },
+  {
+   "title": "Shikhar Dhawan marries Sophie Shine",
+   "url": "https://udaipurtimes.com/sports/shikhar-dhawan-sophie-shine-wedding/cid18276050.htm",
+   "publisher": "Udaipur Times"
+  },
+  {
+   "title": "When did South Asian weddings become 'content'?",
+   "url": "https://www.thejuggernaut.com/south-asian-wedding-content-creators",
+   "publisher": "The Juggernaut"
+  },
+  {
+   "title": "Indian wedding content creation agencies and viral reels",
+   "url": "https://thenodmag.com/content/indian-wedding-content-creation-agencies-viral-reels",
+   "publisher": "The NOD Mag"
+  },
+  {
+   "title": "Viral reels: the trend making wedding biz a whole lot bigger",
+   "url": "https://www.magzter.com/en/stories/newspaper/Mint-New-Delhi/VIRAL-REELS-THE-TREND-MAKING-WEDDING-BIZ-A-WHOLE-LOT-BIGGER",
+   "publisher": "Mint (via Magzter)"
+  },
+  {
+   "title": "Devshayani Ekadashi: Chaturmas begins, a pause on auspicious activities",
+   "url": "https://www.amarujala.com/delhi-ncr/noida/devshayani-ekadashi-chaturmas-begins-tomorrow-a-pause-on-auspicious-activities-noida-news-c-23-1-lko1064-101019-2026-07-23",
+   "publisher": "Amar Ujala"
+  },
+  {
+   "title": "Why are weddings avoided during Kharmas",
+   "url": "https://www.thedailyjagran.com/lite/spiritual/why-are-weddings-avoided-during-kharmas-month-know-its-dates-mythological-significance-and-what-you-should-do-10338440",
+   "publisher": "Daily Jagran"
+  },
+  {
+   "title": "List of auspicious wedding dates 2026",
+   "url": "https://theweddingfocus.com/blog/wedding-dates-2026/",
+   "publisher": "The Wedding Focus"
+  },
+  {
+   "title": "Shubh marriage dates December 2026",
+   "url": "https://vedicfeed.com/shubh-marriage-dates/december-2026/",
+   "publisher": "VedicFeed"
+  },
+  {
+   "title": "Food waste at Indian weddings",
+   "url": "https://foodtank.com/?p=27150",
+   "publisher": "Food Tank"
+  },
+  {
+   "title": "India considers wedding guest limit",
+   "url": "https://www.sbs.com.au/news/article/india-considers-wedding-guest-limit/9i5rjawh3",
+   "publisher": "SBS News"
+  },
+  {
+   "title": "Delhi's Guest Control Orders history",
+   "url": "https://scroll.in/magazine/830027/scroll_in",
+   "publisher": "Scroll"
+  },
+  {
+   "title": "The dark side of the big fat Indian wedding",
+   "url": "https://zerodha.com/varsity/the-dark-side-of-the-big-fat-indian-wedding",
+   "publisher": "Zerodha Varsity"
+  },
+  {
+   "title": "Parents' ₹50 lakh wedding demand sparks debate over marriage costs",
+   "url": "https://newskarnataka.com/india/parents-%e2%82%b950-lakh-wedding-demand-sparks-debate-over-marriage-costs/21092026/",
+   "publisher": "News Karnataka"
+  },
+  {
+   "title": "Examining the economic impact of India's wedding industry",
+   "url": "https://ibef.org/blogs/examining-the-economic-impact-of-india-s-wedding-industry",
+   "publisher": "IBEF"
+  },
+  {
+   "title": "India's fourth-largest industry: the 45-day wedding blitz",
+   "url": "https://www.kotakmf.com/Information/blogs/indias-fourth-largest-industry-wedding-blitz",
+   "publisher": "Kotak Mahindra MF"
+  }
+ ],
+ "gaps": "1) Reddit was blocked (JSON endpoints redirect), so audience voice is YouTube-only; the one 2026 Reddit story (parents demanding a ₹50 lakh wedding with a ₹45 lakh loan) comes via News Karnataka and is unverified. 2) No 2026 data yet on how the season actually went: CAIT's figure is a pre-season projection and WGC Q4 2026 numbers publish in early 2027. 3) No primary source for CAIT methodology or an official national wedding count; annual estimates range 1-10 million. 4) No 2026 food-waste study found; the best hard figure is the 2012 Bangalore study. 5) Couldn't confirm 2026 wedding loan disbursement data from banks or RBI. 6) Jefferies report itself not accessed; figures come from press coverage (Skift cites $120 bn, others $130 bn). 7) ThePrint pages were behind a bot check, so those facts rely on search snippets. 8) No confirmed celebrity or cricketer weddings inside the Nov-Dec 2026 window were found. 9) Instagram/X audience quotes not reachable.",
+ "visuals": {
+  "direction": "Warm wedding palette (marigold, maroon, gold) against clean off-white data cards. Fast 1-2s cuts during scale beats, slower holds on numbers. Bold condensed sans for numbers (e.g. Anton or Bebas), clean Hindi/Latin body (Mukta or Poppins). Rupee figures always in gold. Reference: Mohak Mangal's clean data overlays plus Bloomberg's premium wedding b-roll. Calendar animation is the signature graphic.",
+  "images": [
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/A_fancy_Indian_wedding_taking_place_in_Puducherry%2C_Tamil_Nadu%2C_India.jpg/1280px-A_fancy_Indian_wedding_taking_place_in_Puducherry%2C_Tamil_Nadu%2C_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:A_fancy_Indian_wedding_taking_place_in_Puducherry,_Tamil_Nadu,_India.jpg",
+    "caption": "A lavish decorated Indian wedding stage in Puducherry",
+    "credit": "Matthew T Rader / CC BY-SA 4.0 via Wikimedia Commons",
+    "use": "Opening montage, scale beat"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Flower_decorations_at_a_wedding_in_India_04.jpg/1280px-Flower_decorations_at_a_wedding_in_India_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Flower_decorations_at_a_wedding_in_India_04.jpg",
+    "caption": "Flower decor at an Indian wedding",
+    "credit": "Kritzolina / CC BY-SA 4.0 via Wikimedia Commons",
+    "use": "Decor ₹37,500 crore stat card background"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Indian_Telugu_Hindu_wedding.jpg/1280px-Indian_Telugu_Hindu_wedding.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Indian_Telugu_Hindu_wedding.jpg",
+    "caption": "Telugu Hindu wedding ritual",
+    "credit": "Doctorpori / CC BY-SA 4.0 via Wikimedia Commons",
+    "use": "South India guest-count beat (380 avg)"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Indian_Wedding_Accessories.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Indian_Wedding_Accessories.jpg",
+    "caption": "Bridal accessories and jewellery laid out",
+    "credit": "Sanket Oswal / CC BY-SA 4.0 via Wikimedia Commons",
+    "use": "Gifts and accessories ₹37,500 crore"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Indian_wedding.jpg/1280px-Indian_wedding.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Indian_wedding.jpg",
+    "caption": "Indian wedding couple and guests",
+    "credit": "Yann Forget / CC BY-SA 4.0 via Wikimedia Commons",
+    "use": "General b-roll"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/A_Hindu_wedding_ritual_in_progress_b.jpg/1280px-A_Hindu_wedding_ritual_in_progress_b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:A_Hindu_wedding_ritual_in_progress_b.jpg",
+    "caption": "Hindu wedding ritual in progress",
+    "credit": "Alicia Nijdam / CC BY 2.0 via Wikimedia Commons",
+    "use": "Muhurat / calendar beat"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Diya_at_a_wedding_in_Tamil_Nadu_01.jpg/1280px-Diya_at_a_wedding_in_Tamil_Nadu_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Diya_at_a_wedding_in_Tamil_Nadu_01.jpg",
+    "caption": "Diya lit at a Tamil Nadu wedding",
+    "credit": "Kritzolina / CC BY-SA 4.0 via Wikimedia Commons",
+    "use": "Chaturmas and Devuthani Ekadashi beat"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Hindu_wedding_ceremony_fire.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Hindu_wedding_ceremony_fire.jpg",
+    "caption": "Sacred fire at a Hindu wedding",
+    "credit": "Ranveig (assumed) / Public domain via Wikimedia Commons",
+    "use": "Pheras / muhurat beat"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Baraat_%C3%A0_Varanasi_%281%29.jpg/1280px-Baraat_%C3%A0_Varanasi_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Baraat_%C3%A0_Varanasi_(1).jpg",
+    "caption": "Baraat procession in Varanasi",
+    "credit": "Ji-Elle / CC BY-SA 4.0 via Wikimedia Commons",
+    "use": "2 lakh weddings a day beat"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Baraat_%C3%A0_Varanasi_%282%29.jpg/1280px-Baraat_%C3%A0_Varanasi_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Baraat_%C3%A0_Varanasi_(2).jpg",
+    "caption": "Baraat procession in Varanasi, band and lights",
+    "credit": "Ji-Elle / CC BY-SA 4.0 via Wikimedia Commons",
+    "use": "Jobs beat: band-baaja crews"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Gold_Jewellery_Manufacturer_Exporter_Kolkata_India.jpg/1280px-Gold_Jewellery_Manufacturer_Exporter_Kolkata_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Gold_Jewellery_Manufacturer_Exporter_Kolkata_India.jpg",
+    "caption": "Gold jewellery display in Kolkata",
+    "credit": "www.samantajewellers.com / CC BY-SA 4.0 via Wikimedia Commons",
+    "use": "Gold paradox reel, jewellery ₹1.2 lakh crore"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/20191207_City_Palace%2C_Udaipur%2C_1422_7187.jpg/1280px-20191207_City_Palace%2C_Udaipur%2C_1422_7187.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:20191207_City_Palace,_Udaipur,_1422_7187.jpg",
+    "caption": "City Palace, Udaipur",
+    "credit": "Jakub Hałun / CC BY-SA 4.0 via Wikimedia Commons",
+    "use": "Destination wedding / Udaipur palaces beat"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/20191207_City_Palace%2C_Udaipur_1701_7325.jpg/1280px-20191207_City_Palace%2C_Udaipur_1701_7325.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:20191207_City_Palace,_Udaipur_1701_7325.jpg",
+    "caption": "City Palace, Udaipur interiors",
+    "credit": "Jakub Hałun / CC BY-SA 4.0 via Wikimedia Commons",
+    "use": "Udaipur premium enquiries +88%"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/20191207_Lake_Pichola%2C_City_Palace%2C_Udaipur%2C_1516_7254.jpg/1280px-20191207_Lake_Pichola%2C_City_Palace%2C_Udaipur%2C_1516_7254.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:20191207_Lake_Pichola,_City_Palace,_Udaipur,_1516_7254.jpg",
+    "caption": "Lake Pichola and City Palace, Udaipur",
+    "credit": "Jakub Hałun / CC BY-SA 4.0 via Wikimedia Commons",
+    "use": "Vijay-Rashmika Udaipur wedding beat"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/City_Palace%2C_Udaipur%2C_20191207_0501_6900.jpg/1280px-City_Palace%2C_Udaipur%2C_20191207_0501_6900.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:City_Palace,_Udaipur,_20191207_0501_6900.jpg",
+    "caption": "City Palace, Udaipur courtyard",
+    "credit": "Jakub Hałun / CC BY-SA 4.0 via Wikimedia Commons",
+    "use": "Palace weddings only for UHNIs"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/City_Palace%2C_Udaipur%2C_20191207_1542_7282.jpg/1280px-City_Palace%2C_Udaipur%2C_20191207_1542_7282.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:City_Palace,_Udaipur,_20191207_1542_7282.jpg",
+    "caption": "City Palace, Udaipur exterior",
+    "credit": "Jakub Hałun / CC BY-SA 4.0 via Wikimedia Commons",
+    "use": "Wed in India beat"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/City_Palace_Udaipur_Rajasthan_India.JPG/1280px-City_Palace_Udaipur_Rajasthan_India.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:City_Palace_Udaipur_Rajasthan_India.JPG",
+    "caption": "City Palace Udaipur skyline",
+    "credit": "Hirumon / CC BY 3.0 via Wikimedia Commons",
+    "use": "Destination wedding cost ₹58 lakh"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Chandni_Chowk%2C_2008_%2818%29.JPG/1280px-Chandni_Chowk%2C_2008_%2818%29.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Chandni_Chowk,_2008_(18).JPG",
+    "caption": "Crowded Chandni Chowk street",
+    "credit": "Bahnfrend / CC BY-SA 3.0 via Wikimedia Commons",
+    "use": "Delhi = a third of spend beat"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Chandni_Chowk%2C_Delhi%2C_1863-67.jpg/1280px-Chandni_Chowk%2C_Delhi%2C_1863-67.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Chandni_Chowk,_Delhi,_1863-67.jpg",
+    "caption": "Chandni Chowk, Delhi, 1863-67 archive photo",
+    "credit": "Samuel Bourne / Public domain via Wikimedia Commons",
+    "use": "History / Guest Control Order era transition"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Naughara_mansions_in_Kinari_Bazaar.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Naughara_mansions_in_Kinari_Bazaar.jpg",
+    "caption": "Kinari Bazaar, Old Delhi, the wedding-trim market",
+    "credit": "Ramesh Lalwani / CC BY 2.0 via Wikimedia Commons",
+    "use": "Wedding shopping markets beat"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Laddu_preparation_for_Punjabi_wedding_06.jpg/1280px-Laddu_preparation_for_Punjabi_wedding_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Laddu_preparation_for_Punjabi_wedding_06.jpg",
+    "caption": "Halwais preparing laddus for a Punjabi wedding",
+    "credit": "Satdeep Gill / CC BY-SA 4.0 via Wikimedia Commons",
+    "use": "Halwai lens / catering ₹75,000 crore"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Rasgulla_preparation_for_Indian_wedding_09.jpg/1280px-Rasgulla_preparation_for_Indian_wedding_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Rasgulla_preparation_for_Indian_wedding_09.jpg",
+    "caption": "Rasgulla being made for a wedding",
+    "credit": "Satdeep Gill / CC BY-SA 4.0 via Wikimedia Commons",
+    "use": "Catering and sweets ₹30,000 crore"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Rasgulla_preparation_for_Indian_wedding_11.jpg/1280px-Rasgulla_preparation_for_Indian_wedding_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Rasgulla_preparation_for_Indian_wedding_11.jpg",
+    "caption": "Cooks at work for a wedding feast",
+    "credit": "Satdeep Gill / CC BY-SA 4.0 via Wikimedia Commons",
+    "use": "1.25 crore temp jobs beat"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Rasgulla_preparation_for_Indian_wedding_12.jpg/1280px-Rasgulla_preparation_for_Indian_wedding_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Rasgulla_preparation_for_Indian_wedding_12.jpg",
+    "caption": "Large wedding kitchen vessels",
+    "credit": "Satdeep Gill / CC BY-SA 4.0 via Wikimedia Commons",
+    "use": "Food waste beat"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Traditional_food_Indian_wedding_1.jpg/1280px-Traditional_food_Indian_wedding_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Traditional_food_Indian_wedding_1.jpg",
+    "caption": "Traditional wedding food spread",
+    "credit": "Yugaljoshi / CC BY-SA 4.0 via Wikimedia Commons",
+    "use": "Catering ₹75,000 crore"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Traditional_food_Indian_wedding_2.jpg/1280px-Traditional_food_Indian_wedding_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Traditional_food_Indian_wedding_2.jpg",
+    "caption": "Wedding buffet dishes",
+    "credit": "Yugaljoshi / CC BY-SA 4.0 via Wikimedia Commons",
+    "use": "250-300 dish buffets / food waste beat"
+   }
+  ],
+  "shot_list": [
+   {
+    "shot": "Night baraat with dhol and lights on a city road",
+    "how": "shoot yourself",
+    "note": "Plenty during season; ask permission, avoid faces of private guests."
+   },
+   {
+    "shot": "Banquet hall being decorated in the afternoon",
+    "how": "shoot yourself",
+    "note": "Time-lapse from empty to full."
+   },
+   {
+    "shot": "Empty banquet hall with stacked chairs (off-season feel)",
+    "how": "shoot yourself",
+    "note": "For the Chaturmas beat; shoot after 16 Dec for authenticity."
+   },
+   {
+    "shot": "Jeweller weighing gold bangles on a scale",
+    "how": "shoot yourself",
+    "note": "Gold paradox reel hero shot."
+   },
+   {
+    "shot": "Halwai frying jalebis or making laddus in large kadhai",
+    "how": "shoot yourself",
+    "note": "Catering and jobs beat."
+   },
+   {
+    "shot": "Wedding card stack fanned in hand",
+    "how": "shoot yourself",
+    "note": "CTA beat: how many weddings did you attend."
+   },
+   {
+    "shot": "Panchang / calendar pages with muhurat dates circled",
+    "how": "shoot yourself",
+    "note": "Use a printed Hindi calendar."
+   },
+   {
+    "shot": "Screen recording of CAIT release and Business Today breakdown",
+    "how": "screen record",
+    "note": "For the 'who counted' lens."
+   },
+   {
+    "shot": "Screen recording of WGC Q3 2026 India page",
+    "how": "screen record",
+    "note": "Show volume -20%, value +16%."
+   },
+   {
+    "shot": "Udaipur palace and Lake Pichola aerials",
+    "how": "stock",
+    "note": "Destination wedding beat."
+   },
+   {
+    "shot": "Chandni Chowk and Kinari Bazaar crowds",
+    "how": "stock",
+    "note": "Delhi wedding shopping."
+   },
+   {
+    "shot": "Modi May 2026 appeal clip",
+    "how": "archive",
+    "note": "Use short news excerpt with commentary; cite date."
+   },
+   {
+    "shot": "Mann Ki Baat November 2023 'Wed in India' clip",
+    "how": "archive",
+    "note": "From the official Narendra Modi channel video."
+   },
+   {
+    "shot": "Vijay-Rashmika Udaipur wedding headline screenshots",
+    "how": "screen record",
+    "note": "Headlines only, no full celebrity photos."
+   },
+   {
+    "shot": "Wedding content creator filming a reel on a phone gimbal",
+    "how": "shoot yourself",
+    "note": "Shaadi ab content hai lens."
+   },
+   {
+    "shot": "Leftover food at a buffet being cleared",
+    "how": "stock",
+    "note": "Food waste beat; avoid identifiable venues."
+   },
+   {
+    "shot": "Creator to camera holding a gold coin and a wedding invite",
+    "how": "shoot yourself",
+    "note": "Talking-head opener."
+   },
+   {
+    "shot": "1960s-style ration card / old invitation with guest-limit footnote",
+    "how": "AI generate",
+    "note": "Label as illustration."
+   }
+  ],
+  "graphics": [
+   {
+    "idea": "Calendar strip Jul 2026 to Jan 2027",
+    "data": "Chaturmas ~24/25 Jul to ~20 Nov (grey); wedding window 21 Nov to 15 Dec (green); Kharmas 16 Dec to 14 Jan (red); muhurats 21, 24, 25, 26 Nov; 2, 3, 4, 11, 12 Dec"
+   },
+   {
+    "idea": "Bar chart: CAIT season estimates",
+    "data": "2022 ₹3.75L cr (32L weddings); 2023 ₹4.74L cr (38L); 2024 ₹5.9L cr (48L); 2025 ₹6.5L cr (46L); 2026 ₹7.5L cr (52L)"
+   },
+   {
+    "idea": "Stacked bar: where ₹7.5 lakh crore goes",
+    "data": "Jewellery ₹1.2L cr; Apparel ₹90K cr; Catering ₹75K cr; Venues ₹60K cr; Gifts ₹37.5K cr; Grocery ₹37.5K cr; Event mgmt ₹37.5K cr; Decor ₹37.5K cr; Electronics ₹30K cr; Dry fruits/sweets ₹30K cr; Furniture ₹30K cr; Travel ₹30K cr; Music ₹30K cr; Photo ₹22.5K cr; Beauty ₹22.5K cr"
+   },
+   {
+    "idea": "Map: Delhi vs rest of India",
+    "data": "Delhi-NCR 5L weddings, ₹2.5L cr, ~₹50L avg; rest ~₹10.6L avg"
+   },
+   {
+    "idea": "Gold paradox two-bar",
+    "data": "Q3 2026 jewellery: volume 100t (-20% y/y), value INR 1,487 bn (+16% y/y); MCX avg ₹1,48,891/10g (+45%); 2026 demand ~650t, lowest since 2020"
+   },
+   {
+    "idea": "Comparison card: wedding vs income vs education (Jefferies)",
+    "data": "Wedding $14,500; household income $4,500 (3x); per-capita GDP $2,900 (5x); 18 years education $8,000 (~2x)"
+   },
+   {
+    "idea": "Three averages, three samples",
+    "data": "Jefferies ~₹12L; CAIT implied ₹14.4L; WedMeGood users ₹40.9L; CAIT modest ₹4-5L; premium ₹4-5 cr"
+   },
+   {
+    "idea": "Market size comparison",
+    "data": "India $130 bn; US $70 bn; China $170 bn"
+   },
+   {
+    "idea": "Funding pie (WedMeGood 2026-27)",
+    "data": "Savings 81%; bank loan 9%; other 10%"
+   },
+   {
+    "idea": "Guest count card",
+    "data": "Avg 300; South 380; North 280; 8% above 700; COVID caps 25-50; 1977 Delhi order 100"
+   }
+  ],
+  "image_searches": [
+   {
+    "label": "Night baraat",
+    "query": "Indian baraat night procession dhol lights"
+   },
+   {
+    "label": "Empty banquet hall",
+    "query": "empty banquet hall India chairs stacked"
+   },
+   {
+    "label": "Gold on scale",
+    "query": "gold bangles jeweller weighing scale India"
+   },
+   {
+    "label": "Udaipur palace wedding",
+    "query": "Udaipur palace wedding Lake Pichola night"
+   },
+   {
+    "label": "Halwai",
+    "query": "halwai wedding kitchen large kadhai jalebi"
+   },
+   {
+    "label": "Wedding cards",
+    "query": "Indian wedding invitation cards stack"
+   },
+   {
+    "label": "Panchang muhurat",
+    "query": "Hindi panchang calendar vivah muhurat"
+   },
+   {
+    "label": "Devuthani Ekadashi",
+    "query": "Devuthani Ekadashi Tulsi Vivah puja"
+   },
+   {
+    "label": "Chandni Chowk wedding shopping",
+    "query": "Chandni Chowk lehenga shopping crowd"
+   },
+   {
+    "label": "Food waste",
+    "query": "Indian wedding buffet leftover food waste"
+   },
+   {
+    "label": "Wedding content creator",
+    "query": "wedding content creator filming reel phone gimbal India"
+   },
+   {
+    "label": "Vijay Rashmika wedding",
+    "query": "Vijay Deverakonda Rashmika Mandanna wedding Udaipur"
+   },
+   {
+    "label": "Statue of Unity",
+    "query": "Statue of Unity Kevadia aerial"
+   },
+   {
+    "label": "Modi wedding appeal",
+    "query": "PM Modi destination wedding appeal May 2026"
+   },
+   {
+    "label": "Ambani wedding",
+    "query": "Anant Ambani Radhika Merchant wedding Jio World Centre"
+   }
+  ],
+  "ai_image_prompts": [
+   "Vertical 9:16 cinematic photo of an empty Indian banquet hall during monsoon, marigold garlands drooping, chairs stacked, rain on windows, muted tones, soft light, no people",
+   "Vertical 9:16 overhead shot of a giant calendar from July to January, July-November greyed, 21 November to 15 December glowing marigold, 16 December blocked in red, clean flat design",
+   "Vertical 9:16 macro photo of gold bangles on a jeweller's digital scale reading 100.00 g, warm golden light, shallow depth of field, Indian jewellery shop background",
+   "Vertical 9:16 split image: left a simple temple wedding with a few family members, right a palace wedding with fireworks over a lake, same couple silhouette, editorial style",
+   "Vertical 9:16 vintage 1960s Indian wedding invitation card printed in Hindi and English with a small footnote about a government guest limit, aged paper texture, illustrative",
+   "Vertical 9:16 photo of a halwai in a busy wedding kitchen at night stirring a huge kadhai, steam and orange light, documentary style",
+   "Vertical 9:16 illustration of India map made of marigold flowers with Delhi glowing brightest, dark background, data-viz style"
+  ],
+  "sound": [
+   "Open on dhol hit or shehnai sting, cut to silence on the first number.",
+   "Trending Bollywood wedding track instrumental (e.g. a 'Kala Chashma' or 'London Thumakda' style beat) under the scale montage; check Instagram audio library for licensed versions.",
+   "Cash-register 'ka-ching' SFX on each rupee figure; ticking clock SFX during the 25-day countdown.",
+   "Temple bell or conch for the Devuthani Ekadashi beat.",
+   "Low, serious pad for the debt and backlash beats; drop music entirely for the commenter-quote beat.",
+   "Fireworks crackle for the closing CTA."
+  ]
+ }
+}

@@ -1,0 +1,186 @@
+{
+ "id": "r03-rcb-sale",
+ "working_title": "Why a liquor company sold the IPL champions for ₹16,660 crore",
+ "lens": "Debt math (the seller's side)",
+ "why_this_lens": "The title asks why Diageo let RCB go, and the answer sits in Diageo's numbers: 1.9% of revenue, $20.5B of debt, a halved dividend. Neither bible script tells it from the seller's balance sheet, and the buyer story belongs to the Aryaman Birla reel.",
+ "length_sec": 58,
+ "word_count": 147,
+ "hooks": [
+  {
+   "type": "stat",
+   "vo": "1.9%. That's RCB's share of Diageo India's revenue.",
+   "visual": "Full-screen pie chart, red RCB sliver at 1.9% against a grey Diageo India circle.",
+   "text_overlay": "RCB = 1.9% of revenue",
+   "bridge": "",
+   "why": "Fans think of RCB as huge. A tiny sliver on a pie flips that in one frame."
+  },
+  {
+   "type": "question",
+   "vo": "Why would anyone sell the IPL champions?",
+   "visual": "Creator to camera, IPL logo (Ipl.svg) and a SOLD stamp graphic behind.",
+   "text_overlay": "Why sell the champions?",
+   "bridge": "",
+   "why": "Everyone saw the headline. Few know the seller's side."
+  },
+  {
+   "type": "contrarian",
+   "vo": "To Diageo, RCB was worth more as cash than trophies.",
+   "visual": "Balance-scale graphic: trophy icon on one side, stack of rupee notes labelled ₹16,660 cr on the other, scale tips to cash.",
+   "text_overlay": "Cash > trophy",
+   "bridge": "",
+   "why": "Goes against the fan instinct that nobody sells a winner."
+  },
+  {
+   "type": "story",
+   "vo": "March 2026. A whisky giant agrees to sell the IPL champions.",
+   "visual": "News package b-roll (YouTube W8rqcJriE60) with the ₹16,660 crore headline, United Spirits logo (United-spirits-logo_2.png).",
+   "text_overlay": "March 2026: RCB for sale",
+   "bridge": "The seller is United Spirits, Diageo's Indian company. Price: ₹16,660 crore, about 16 times what Vijay Mallya paid in 2008.",
+   "why": "Drops the viewer into the deal week with an odd seller: a liquor company."
+  },
+  {
+   "type": "visual",
+   "vo": "See this thin slice? That's RCB to its owner.",
+   "visual": "Creator holds a printed pie chart up to the lens, taps the 1.9% sliver with a red marker.",
+   "text_overlay": "This slice = RCB",
+   "bridge": "",
+   "why": "A physical prop and a pointing finger in frame 1."
+  },
+  {
+   "type": "callout",
+   "vo": "If you think RCB's owner sold in a panic, watch this.",
+   "visual": "Creator points at camera, 'PANIC SALE?' text crossed out behind.",
+   "text_overlay": "Panic sale? Check the numbers.",
+   "bridge": "",
+   "why": "Calls out the common stampede-panic assumption and promises numbers instead."
+  }
+ ],
+ "recommended_hook": 2,
+ "body": [
+  {
+   "t": "3-11s",
+   "vo": "In March 2026, United Spirits, Diageo's Indian company, agreed to sell RCB for ₹16,660 crore. About 16 times what Vijay Mallya paid in 2008.",
+   "visual": "Growth bar graphic: $111.6M (2008) to $1.78B (2026). Vijay Mallya portrait (Vijay_Mallya_300.jpg) beside the 2008 bar.",
+   "text_overlay": "₹16,660 cr · ~16x"
+  },
+  {
+   "t": "11-18s",
+   "vo": "Mallya named it after his Royal Challenge whisky, a way round India's liquor-ad ban.",
+   "visual": "Royal Challenge whisky bottle Commons photo (Royal_Challenge_whisky_bottle.jpg) as a still beside the 2008 kit colours (Royal_Challengers_Bangalore_colours_2008.svg). No pouring or drinking.",
+   "text_overlay": "Royal Challenge → Royal Challengers"
+  },
+  {
+   "t": "18-23s",
+   "vo": "In March 2025, the health ministry asked the IPL to ban alcohol and surrogate ads.",
+   "visual": "Headline card: The Tribune, 'Ban direct, indirect ads related to tobacco, alcohol'.",
+   "text_overlay": "Health ministry, Mar 2025"
+  },
+  {
+   "t": "23-33s",
+   "vo": "Diageo's CEO left in July 2025. Net debt: $20.5 billion. The new boss halved the dividend.",
+   "visual": "Diageo stress dashboard graphic: CEO exit Jul 2025, net debt $20.5B, dividend 40.5c → 20c. Reuters clip on Dave Lewis appointment (YouTube Wz7oYCqMg_g) for 1s.",
+   "text_overlay": "Debt $20.5B · Dividend 40.5c → 20c"
+  },
+  {
+   "t": "33-41s",
+   "vo": "RCB earned ₹504 crore in FY25, 1.9% of Diageo India's revenue. United Spirits called it non-core.",
+   "visual": "Pie chart with the 1.9% sliver. Quote card: 'a valuable and strategic asset... non-core to our alcobev business', Praveen Someshwar, Nov 2025.",
+   "text_overlay": "'Non-core'"
+  },
+  {
+   "t": "41-47s",
+   "vo": "Many fans link the sale to the 4 June crush that killed 11 people. No company statement says that.",
+   "visual": "Plain black card, white text: '11 lives lost, 4 June 2025'. No crowd or crush footage.",
+   "text_overlay": "Stated reason: non-core"
+  },
+  {
+   "t": "47-55s",
+   "vo": "Diageo says the RCB money helps cut its debt ratio to about 2.75 times. By October, Sportico valued RCB at $1.85 billion. Diageo got $1.78.",
+   "visual": "Leverage bar dropping from 3.1x to ~2.75x, then a two-bar card: sale $1.78B (Mar 2026) vs Sportico $1.85B (Oct 2026).",
+   "text_overlay": "Sold $1.78B · Valued $1.85B"
+  },
+  {
+   "t": "55-58s",
+   "vo": "Smart exit, or did they sell too soon?",
+   "visual": "Creator to camera.",
+   "text_overlay": "Smart exit or too soon? 👇"
+  }
+ ],
+ "full_vo": "To Diageo, RCB was worth more as cash than trophies. In March 2026, United Spirits, Diageo's Indian company, agreed to sell RCB for ₹16,660 crore. About 16 times what Vijay Mallya paid in 2008. Mallya named it after his Royal Challenge whisky, a way round India's liquor-ad ban. In March 2025, the health ministry asked the IPL to ban alcohol and surrogate ads. Diageo's CEO left in July 2025. Net debt: $20.5 billion. The new boss halved the dividend. RCB earned ₹504 crore in FY25, 1.9% of Diageo India's revenue. United Spirits called it non-core. Many fans link the sale to the 4 June crush that killed 11 people. No company statement says that. Diageo says the RCB money helps cut its debt ratio to about 2.75 times. By October, Sportico valued RCB at $1.85 billion. Diageo got $1.78. Smart exit, or did they sell too soon?",
+ "cta": "Smart exit, or did they sell too soon?",
+ "caption": "United Spirits agreed to sell RCB for ₹16,660 crore in March 2026. The team brought in 1.9% of Diageo India's revenue, while Diageo carried $20.5B of net debt and halved its dividend. CCI cleared the deal in July; by October Sportico valued RCB at $1.85B. Smart exit or too soon? #RCB #Diageo #IPLBusiness #BusinessOfCricket #RoyalChallengersBengaluru #SportsBusiness",
+ "fact_check": [
+  {
+   "claim": "USL agreed to sell 100% of RCSPL for INR 166.6 bn (₹16,660 cr), March 2026",
+   "source_url": "https://www.diageo.com/en/news-and-media/press-releases/2026/diageo-subsidiary-united-spirits-limited-announces-full-divesture-of-its-stake-in-royal-challengers-sports-pvt-ltd",
+   "confidence": "solid"
+  },
+  {
+   "claim": "About 16x Mallya's 2008 price of $111.6m (sale ~$1.78bn)",
+   "source_url": "https://africa.espn.com/cricket/story/_/id/46859483/ipl-diageo-take-first-steps-towards-divesting-stake-rcb",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Mallya named the franchise to build the Royal Challenge brand",
+   "source_url": "https://gulfnews.com/sport/cricket/ipl/most-people-laughed-at-me-vijay-mallya-says-after-rcbs-blockbuster-sale-1.500486901",
+   "confidence": "solid"
+  },
+  {
+   "claim": "5 March 2025: health ministry asked IPL to ban direct and surrogate alcohol and tobacco ads",
+   "source_url": "https://www.tribuneindia.com/news/sports/ban-direct-indirect-ads-related-to-tobacco-alcohol-health-ministry-to-ipl",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Diageo CEO Debra Crew exited July 2025; Dave Lewis named 10 Nov 2025",
+   "source_url": "https://rte.ie/news/business/2025/1110/1543085-diageo/",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Diageo net debt $20.5bn at 30 June 2026 (3.1x EBITDA)",
+   "source_url": "https://www.diageo.com/en/news-and-media/press-releases/2026/2026-preliminary-results-year-ended-30-june-2026",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Interim dividend cut from 40.5 cents to 20 cents",
+   "source_url": "https://www.irishtimes.com/business/2026/02/25/new-diageo-boss-cuts-dividend-as-guinness-makers-sales-slide",
+   "confidence": "solid"
+  },
+  {
+   "claim": "RCSPL FY25 revenue ₹504 cr, about 1.9% of Diageo India's topline",
+   "source_url": "https://dailypioneer.com/news/rcb-deal-nears-2-billion-with-rs-540-crore-payout-for-wpl",
+   "confidence": "reported"
+  },
+  {
+   "claim": "Someshwar: 'a valuable and strategic asset' that is 'non-core to our alcobev business'",
+   "source_url": "https://africa.espn.com/cricket/story/_/id/46859483/ipl-diageo-take-first-steps-towards-divesting-stake-rcb",
+   "confidence": "solid"
+  },
+  {
+   "claim": "11 people died in the 4 June 2025 crush; no company statement ties the sale to it",
+   "source_url": "https://www.aljazeera.com/sports/2025/7/18/indian-state-blames-cricket-team-for-deadly-stampede",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Diageo: with EABL and RCB disposals, leverage around 2.75x in fiscal 27",
+   "source_url": "https://www.diageo.com/en/investors/results-reports-and-events/annual-report-2026/chief-executives-statement",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Sportico valued RCB at $1.85bn in Oct 2026 vs ~$1.78bn sale value",
+   "source_url": "https://gulfnews.com/sport/mumbai-indians-lead-ipl-valuations-at-21-billion-rcb-worth-more-than-shah-rukh-khans-kkr-1.500727776",
+   "confidence": "reported"
+  },
+  {
+   "claim": "CCI approved the acquisition (reported 1-2 July 2026)",
+   "source_url": "https://www.scconline.com/blog/post/2026/07/02/cci-approves-acquisition-of-royal-challengers-bengaluru-parent-company/",
+   "confidence": "solid"
+  }
+ ],
+ "shoot_notes": [
+  "Posting day: check USL's NSE/BSE filings for BCCI clearance or closing. Until then say 'agreed to sell' and 'CCI cleared', never 'completed'.",
+  "Say ₹16,660 crore. Do not use the sheet's ₹16,600 figure; it is a rounding.",
+  "Stampede beat stays sober: black card, no crowd footage, no music swell, no jokes either side of it.",
+  "Show the whisky bottle only as a Commons still for history. No real bottle, no pouring, no brand praise (ASCI surrogate rules apply to creators).",
+  "Mallya is an accused in ongoing cases: state facts only, no praise. Build all charts yourself from the bible numbers; use news packages (W8rqcJriE60) for 1-2s at most."
+ ]
+}

@@ -1,0 +1,165 @@
+{
+ "id": "r14-spain-plan",
+ "working_title": "My theory: RCB is running Spain's 2010 playbook",
+ "lens": "The Barca blueprint, told as the creator's own analogy with both studies",
+ "why_this_lens": "The 7-of-11 Barca count is the strongest hook in the bible, and the IPL-data study gives the analogy real support. This version beats bible script 1 by framing the comparison in first person, as the premise check requires, and by landing on the 2025 counter-study and Spain's 2026 win, so the payoff is an honest debate.",
+ "length_sec": 56,
+ "word_count": 150,
+ "hooks": [
+  {
+   "type": "stat",
+   "vo": "Seven players from one club won Spain a World Cup.",
+   "visual": "Spain 2010 final XI on a flat pitch graphic; seven dots flip to Barca blaugrana one by one",
+   "text_overlay": "7 of 11: Barcelona",
+   "bridge": "That was the 2010 final: Puyol, Pique, Busquets, Xavi, Iniesta, Pedro, and Villa, who had just signed. Xavi made 544 passes, more than anyone at that World Cup.",
+   "why": "A clean, surprising count from the biggest stage in sport; football fans repeat it in comments."
+  },
+  {
+   "type": "question",
+   "vo": "What do Spain's 2010 World Cup winners and RCB share?",
+   "visual": "Split screen: Commons 'Spain celebrate with the 2010 World Cup trophy' and an RCB-colour graphic of two IPL trophies",
+   "text_overlay": "Spain 2010 = RCB?",
+   "bridge": "",
+   "why": "An odd pairing of two fan bases forces a second look."
+  },
+  {
+   "type": "contrarian",
+   "vo": "RCB never said this. I think they're copying Spain.",
+   "visual": "Creator to camera holding a Spain scarf in one hand and an RCB cap in the other",
+   "text_overlay": "My theory: RCB = Spain",
+   "bridge": "",
+   "why": "A first-person theory invites agreement and pushback, and it flags up front that the analogy is the creator's."
+  },
+  {
+   "type": "story",
+   "vo": "July 2010, Johannesburg. Iniesta scores in the 116th minute.",
+   "visual": "Commons 'Spain and Netherlands line up before the 2010 final', then 2s of the Iniesta goal from YouTube b2dtG5lkhvQ",
+   "text_overlay": "116': Iniesta",
+   "bridge": "Look at who stood around him.",
+   "why": "Opens on one of football's most famous goals; viewers know the moment and want the angle."
+  },
+  {
+   "type": "visual",
+   "vo": "Count the colours. Seven of these eleven shared a club.",
+   "visual": "Top-down on a table pitch mat: creator places 11 bottle caps, seven in blaugrana, four in other colours",
+   "text_overlay": "Count the colours",
+   "bridge": "",
+   "why": "A hands-on prop count pulls the eye before the viewer knows the topic."
+  },
+  {
+   "type": "callout",
+   "vo": "If you watch football and cricket, this theory's for you.",
+   "visual": "Creator to camera, football under one arm and cricket ball in hand",
+   "text_overlay": "Football + cricket fans",
+   "bridge": "",
+   "why": "Names the crossover audience and promises a link they haven't heard."
+  }
+ ],
+ "recommended_hook": 2,
+ "body": [
+  {
+   "t": "3-11s",
+   "vo": "In the 2010 World Cup final, seven of Spain's starters played for Barcelona. Puyol, Pique, Busquets, Xavi, Iniesta, Pedro, and Villa, who had just signed.",
+   "visual": "Pitch graphic of the 2010 final XI, seven dots in blaugrana with names; small note on Villa: 'signed for Barca before the tournament'",
+   "text_overlay": "7 of 11 = Barca"
+  },
+  {
+   "t": "11-16s",
+   "vo": "Xavi made 544 passes, more than anyone at that World Cup.",
+   "visual": "Commons 'Xavi in Barcelona colours' with a 544 counter",
+   "text_overlay": "Xavi: 544 passes"
+  },
+  {
+   "t": "16-24s",
+   "vo": "Now my analogy, and RCB have never made it. RCB won two IPL titles in a row. They kept 17 players, then 20.",
+   "visual": "Creator to camera, then two RCB-red trophy icons and a retention counter 17 > 20",
+   "text_overlay": "My analogy. Retained: 17, then 20"
+  },
+  {
+   "t": "24-33s",
+   "vo": "In the off-season, three of them played together for Baroda: Krunal Pandya, Jitesh Sharma and Rasikh Salam. On 6 December they won the Mushtaq Ali Trophy.",
+   "visual": "Venn graphic: RCB circle overlapping a Baroda circle with three faces (Commons Krunal crop), then 2s of Baroda celebrating from YouTube i5WreSvXdUs",
+   "text_overlay": "RCB 3 = Baroda champions"
+  },
+  {
+   "t": "33-42s",
+   "vo": "A 2018 study tested IPL data. When it counted teammates' past wins together, correct predictions rose from 71 to 78 percent.",
+   "visual": "Paper cover card 'Nature Human Behaviour, 2018' and a bar rising 71% to 78%",
+   "text_overlay": "IPL predictions: 71% to 78%"
+  },
+  {
+   "t": "42-51s",
+   "vo": "A 2025 study of 19,721 internationals found no effect on results once it counted team strength. And Spain won again this July with three Barca starters.",
+   "visual": "Second paper card '19,721 matches: no effect'; 2026 final XI graphic with three blaugrana dots; 2s of the Ferran Torres goal from YouTube 6HaHNYjnghE",
+   "text_overlay": "2010: 7 Barca. 2026: 3."
+  },
+  {
+   "t": "51-56s",
+   "vo": "So is RCB cricket's Barcelona, or am I reaching?",
+   "visual": "Creator to camera, holding scarf and cap again",
+   "text_overlay": "RCB = Barca? Comment"
+  }
+ ],
+ "full_vo": "RCB never said this. I think they're copying Spain. In the 2010 World Cup final, seven of Spain's starters played for Barcelona. Puyol, Pique, Busquets, Xavi, Iniesta, Pedro, and Villa, who had just signed. Xavi made 544 passes, more than anyone at that World Cup. Now my analogy, and RCB have never made it. RCB won two IPL titles in a row. They kept 17 players, then 20. In the off-season, three of them played together for Baroda: Krunal Pandya, Jitesh Sharma and Rasikh Salam. On 6 December they won the Mushtaq Ali Trophy. A 2018 study tested IPL data. When it counted teammates' past wins together, correct predictions rose from 71 to 78 percent. A 2025 study of 19,721 internationals found no effect on results once it counted team strength. And Spain won again this July with three Barca starters. So is RCB cricket's Barcelona, or am I reaching?",
+ "cta": "So is RCB cricket's Barcelona, or am I reaching?",
+ "caption": "Spain won the 2010 World Cup with seven Barcelona starters. RCB kept 17 players, then 20, and three of them won the Mushtaq Ali Trophy together for Baroda. This is my analogy, RCB have never said it. One study says shared wins predict IPL results. Another says no effect. Spain won 2026 with three Barca starters. Am I reaching? #RCB #IPL2027 #Spain #Barcelona #TikiTaka #WorldCup2026 #KrunalPandya #CricketVsFootball",
+ "fact_check": [
+  {
+   "claim": "Seven Barcelona players started the 2010 final: Puyol, Pique, Busquets, Xavi, Iniesta, Pedro, Villa",
+   "source_url": "https://www.fcbarcelona.com/en/news/1123445/2010-world-cup-finals-and-fc-barcelona-vii",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Villa had signed for Barcelona just before the 2010 tournament",
+   "source_url": "https://www.fcbarcelona.com/en/news/1123445/2010-world-cup-finals-and-fc-barcelona-vii",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Xavi made 544 passes at the 2010 World Cup, the most of any player",
+   "source_url": "https://inside.fifa.com/en/news/spain-s-2010-conquerors-in-numbers",
+   "confidence": "solid"
+  },
+  {
+   "claim": "RCB won IPL 2025 and 2026",
+   "source_url": "https://www.cricket.com.au/news/4512147/royal-challengers-bengaluru-beat-gujarat-titans-ipl-2026-final-virat-kohli-75-runs-josh-hazlewood-tim-david-sooryavanshi-mvp",
+   "confidence": "solid"
+  },
+  {
+   "claim": "RCB retained 17 players before IPL 2026 and 20 before IPL 2027",
+   "source_url": "https://www.freepressjournal.in/sports/defending-champions-royal-challengers-bengaluru-retain-core-squad-ahead-of-ipl-2027-auction",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Krunal, Jitesh and Rasikh played for Baroda, which won the SMAT on 6 Dec 2026",
+   "source_url": "https://news24online.com/sports/rasikh-salam-safvan-patel-shine-as-baroda-clinch-third-syed-mushtaq-ali-trophy-title/960514/",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Nobody at RCB has compared its approach to Spain; the analogy is the creator's",
+   "source_url": "https://royalchallengers.com/rcb-cricket-news/news/right-balance-between-continuity-and-stability-mo-bobat-as-rcb-retain-17",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Mukherjee et al. (2018): prior shared success raised correct IPL 2013 predictions from 71% to 78%",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6446935",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Le Coz et al. (2025): across 19,721 internationals, shared experience had no independent effect on results",
+   "source_url": "https://library.kab.ac.ug/Record/doaj-art-73fa02071c92416dad6ac592ea1c885d",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Spain won the 2026 World Cup on 19 July; only Cubarsi, Olmo and Yamal (Barca) started the final",
+   "source_url": "https://www.beinsports.com/en-us/soccer/fifa-world-cup-2026/articles/confirmed-lineups-for-spain-and-argentina-in-the-fifa-world-cup-final-2026-07-19",
+   "confidence": "solid"
+  }
+ ],
+ "shoot_notes": [
+  "Shoot the scarf-and-cap hook and the closing line in one setup so the bookends match.",
+  "Keep the on-screen Villa note ('signed for Barca before the tournament'), per the bible's risk section.",
+  "Say 'my analogy' clearly in beat 3 and keep the overlay; RCB has never described a Spain-style plan.",
+  "FIFA and IPL clips (b2dtG5lkhvQ, 6HaHNYjnghE, i5WreSvXdUs): under 3s each with VO over them, or swap for Commons stills.",
+  "The 19,721-match study adds a caveat: shared experience did help pass success when earlier passes had worked. Pin that in a comment if study nerds push back."
+ ]
+}

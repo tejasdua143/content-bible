@@ -1,0 +1,166 @@
+{
+ "id": "i16-gaurav-kapoor-funniest",
+ "working_title": "Is Gaurav Kapoor India's funniest comic? The trial",
+ "lens": "The courtroom",
+ "why_this_lens": "'Funniest' can't be proven, so the reel has to argue it both ways; a trial puts the fan case and the reach case on screen and lets the viewer vote. Tighter than the bible's 75s version: four exhibits, one number each, and the views-per-sub caveat built in.",
+ "length_sec": 58,
+ "word_count": 150,
+ "hooks": [
+  {
+   "type": "contrarian",
+   "vo": "India's funniest comic might have the fewest subscribers on this list.",
+   "visual": "Subscriber leaderboard (Samay 12.4M, Zakir 8.51M, Upmanyu ~5.3M, Bassi 5.28M, Harsh 2.96M, Kapoor 1.73M) with Kapoor's saffron bar at the bottom, creator points at it",
+   "text_overlay": "Funniest. Fewest subscribers?",
+   "bridge": "",
+   "why": "Flips the usual ranking logic; Kapoor fans and Samay/Bassi fans both want to argue."
+  },
+  {
+   "type": "question",
+   "vo": "Is Gaurav Kapoor India's funniest comic? Let's hold a trial.",
+   "visual": "Gavel SFX, Blessed thumbnail (HxjDgR8itZM) dropped into a 'defendant' frame",
+   "text_overlay": "THE CHARGE: India's funniest?",
+   "bridge": "",
+   "why": "Courtroom format promises a verdict, so viewers stay for it."
+  },
+  {
+   "type": "stat",
+   "vo": "Samay has 12.4 million subscribers. Gaurav Kapoor has 1.7.",
+   "visual": "Two counters side by side, Samay's spinning up, Kapoor's stopping early",
+   "text_overlay": "12.4M vs 1.73M",
+   "bridge": "",
+   "why": "A 7x gap sets up the question of why his fans still call him number one."
+  },
+  {
+   "type": "story",
+   "vo": "In 2015, his Pantaloons office called him their funniest guy.",
+   "visual": "Office desk b-roll, sticky note reading 'funniest guy in office', cut to open mic stage",
+   "text_overlay": "2015: office funny guy",
+   "bridge": "Eleven years later, his fans say funniest in India. First, the right man.",
+   "why": "Relatable office origin; the jump from cubicle to country pulls people in."
+  },
+  {
+   "type": "visual",
+   "vo": "Two Gaurav Kapoors. Only one is a stand-up comic.",
+   "visual": "Split screen: Breakfast with Champions still (IwUAHIeP_Uc) vs No Ball thumbnail (zsdYLTQ74W4), red X lands on the presenter",
+   "text_overlay": "Wrong Gaurav?",
+   "bridge": "Quick ID check. Comedian Gaurav Kapoor, not Gaurav Kapur, the cricket presenter. His fans call him India's funniest comic.",
+   "why": "Real name mix-up; cricket viewers stop to see which one they had in mind."
+  },
+  {
+   "type": "callout",
+   "vo": "If you think Bassi is India's funniest comic, hear this case.",
+   "visual": "Bassi's Roommate thumbnail (qkxuFKqJXWY) slides off, Kapoor's No Ball slides in",
+   "text_overlay": "Bassi fans, one minute",
+   "bridge": "",
+   "why": "Calls out the biggest rival fanbase directly; they comment to defend him."
+  }
+ ],
+ "recommended_hook": 0,
+ "body": [
+  {
+   "t": "3-8s",
+   "vo": "First, the right man. Comedian Gaurav Kapoor. Not Gaurav Kapur, the cricket presenter.",
+   "visual": "Split card: comedian (No Ball thumbnail zsdYLTQ74W4) vs presenter (Breakfast with Champions IwUAHIeP_Uc), red X on the presenter",
+   "text_overlay": "Comedian. Not the cricket guy."
+  },
+  {
+   "t": "8-18s",
+   "vo": "Exhibit A. His main channel has 568 million views on 1.73 million subscribers. That's 329 views per subscriber. Bassi's is 93.",
+   "visual": "Navy exhibit card, numbers count up in monospace; second bar chart re-sorts with Kapoor on top",
+   "text_overlay": "EXHIBIT A: 329 views per sub"
+  },
+  {
+   "t": "18-27s",
+   "vo": "Exhibit B, range. No Ball, a story set, 12.9 million views. Blessed, 27 minutes on IVF, 9.3 million. Doctors thanked him in the comments.",
+   "visual": "No Ball (zsdYLTQ74W4) and Blessed (HxjDgR8itZM) thumbnails with view counters; blurred-username comment screenshots from Blessed",
+   "text_overlay": "EXHIBIT B: 12.9M | 9.3M"
+  },
+  {
+   "t": "27-37s",
+   "vo": "Now the prosecution. Bassi's Roommate has 98.8 million views, about eight times Kapoor's best. Kapoor has one streaming special, from 2018.",
+   "visual": "Roommate thumbnail (qkxuFKqJXWY) towering over No Ball; HahaKaar trailer card (f1hkr-H8tjI) stamped 2018",
+   "text_overlay": "EXHIBIT C: 98.8M vs 12.9M"
+  },
+  {
+   "t": "37-44s",
+   "vo": "That 329 has a catch. He's posted 224 videos. Bassi, 8.",
+   "visual": "Two stacks of video cards: tall pile of 224, eight cards on the other side",
+   "text_overlay": "EXHIBIT D: 224 vs 8"
+  },
+  {
+   "t": "44-55s",
+   "vo": "His fans picked a word: underrated. One top comment says he's better than Bassi. 4,700 likes. If funniest means the most people laughing, Samay and Bassi win. If it means fans who keep coming back, Kapoor has a case.",
+   "visual": "Comment screenshot from the Prakhar Gupta podcast (3Ov1nfIR6nA), username blurred; creator to camera for the verdict",
+   "text_overlay": "Most laughs or most loyal?"
+  },
+  {
+   "t": "55-58s",
+   "vo": "Guilty or not guilty? Your verdict goes in the comments.",
+   "visual": "Gavel SFX, creator to camera, poll sticker",
+   "text_overlay": "GUILTY / NOT GUILTY?"
+  }
+ ],
+ "full_vo": "India's funniest comic might have the fewest subscribers on this list. First, the right man. Comedian Gaurav Kapoor. Not Gaurav Kapur, the cricket presenter. Exhibit A. His main channel has 568 million views on 1.73 million subscribers. That's 329 views per subscriber. Bassi's is 93. Exhibit B, range. No Ball, a story set, 12.9 million views. Blessed, 27 minutes on IVF, 9.3 million. Doctors thanked him in the comments. Now the prosecution. Bassi's Roommate has 98.8 million views, about eight times Kapoor's best. Kapoor has one streaming special, from 2018. That 329 has a catch. He's posted 224 videos. Bassi, 8. His fans picked a word: underrated. One top comment says he's better than Bassi. 4,700 likes. If funniest means the most people laughing, Samay and Bassi win. If it means fans who keep coming back, Kapoor has a case. Guilty or not guilty? Your verdict goes in the comments.",
+ "cta": "Guilty or not guilty? Your verdict goes in the comments.",
+ "caption": "1.73M subscribers. 568M views. One streaming special. Is Gaurav Kapoor India's funniest comic? Numbers as of 10 Dec 2026. You're the jury. #GauravKapoor #IndianStandUp #StandUpComedy #Bassi #SamayRaina #ComedyDebate #HindiComedy",
+ "fact_check": [
+  {
+   "claim": "Kapoor main channel: 1.73M subscribers, 568.6M views, 224 videos",
+   "source_url": "https://www.youtube.com/@GauravKapoor/about",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Samay Raina 12.4M, Zakir Khan 8.51M, Bassi 5.28M (8 videos, 490.8M views), Harsh Gujral 2.96M subscribers",
+   "source_url": "https://www.youtube.com/@SamayRainaOfficial/about",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Abhishek Upmanyu about 5.3M subscribers (Jul 2026, third-party tracker)",
+   "source_url": "https://qoruz.com/AbhiUpmanyu/youtube",
+   "confidence": "estimate"
+  },
+  {
+   "claim": "329 views per subscriber for Kapoor vs about 93 for Bassi (derived: views / subscribers); skewed by upload volume",
+   "source_url": "https://www.youtube.com/@GauravKapoor/about",
+   "confidence": "estimate"
+  },
+  {
+   "claim": "No Ball 12.9M views; Blessed 9.3M views, a set about IVF released Feb 2025",
+   "source_url": "https://www.youtube.com/watch?v=HxjDgR8itZM",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Doctors and IVF patients thanked him in Blessed's comments",
+   "source_url": "https://www.youtube.com/watch?v=HxjDgR8itZM",
+   "confidence": "reported"
+  },
+  {
+   "claim": "Bassi's Roommate has 98.8M views",
+   "source_url": "https://www.youtube.com/watch?v=qkxuFKqJXWY",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Only streaming special is HahaKaar, Amazon Prime Video, July 2018",
+   "source_url": "https://brownpant.com/comedians/gaurav-kapoor/",
+   "confidence": "reported"
+  },
+  {
+   "claim": "Top podcast comment 'Unpopular opinion but gaurav kapoor is better than bassi and harsh gujral', 4,700 likes",
+   "source_url": "https://www.youtube.com/watch?v=3Ov1nfIR6nA",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Comedian Gaurav Kapoor is a different person from cricket presenter Gaurav Kapur",
+   "source_url": "https://en.wikipedia.org/wiki/Gaurav_Kapur",
+   "confidence": "solid"
+  }
+ ],
+ "shoot_notes": [
+  "Re-pull all subscriber and view counts on posting day and keep an 'as of <date>' tag on every number card.",
+  "Blessed runs about 27 minutes on YouTube (1,621 s); one press source says 25. Say '27 minutes' only if the upload still shows that length.",
+  "Check every photo: no frame of presenter Gaurav Kapur may sit in a Kapoor slot. The split card in beat 1 needs a clear label on each side.",
+  "Screenshot comments with usernames blurred; for Blessed pick comments that mention doctors or IVF without health details of a named person.",
+  "Use thumbnails and text cards, not long clips (copyright). If you use a No Ball clip, keep it under 3 seconds with commentary over it.",
+  "Do not call him 'India's funniest' as fact anywhere in caption or overlays; keep the question mark."
+ ]
+}

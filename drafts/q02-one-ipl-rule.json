@@ -1,0 +1,155 @@
+{
+ "id": "q02-one-ipl-rule",
+ "working_title": "Don't scrap the Impact Player. Make it uncapped-only.",
+ "lens": "Keep it, but make it uncapped-only",
+ "why_this_lens": "Every creator says 'scrap the Impact Player'; arguing for a specific fix stands out while still agreeing with the all-rounder data fans care about. Both bible scripts take other lenses (scrap it, overseas pay cap), and this one has fan backing in the top comment on Ashwin's debate video.",
+ "length_sec": 55,
+ "word_count": 146,
+ "hooks": [
+  {
+   "type": "stat",
+   "vo": "Washington Sundar bowled three overs a game. Now: zero point six.",
+   "visual": "Sundar name card (no free-licence photo in the bible), bar drops 3.0 to 0.6",
+   "text_overlay": "Sundar: 3.0 to 0.6 overs",
+   "bridge": "Blame the Impact Player. I still wouldn't scrap it. I'd change who gets to be one.",
+   "why": "A sharp fall tied to a named player; fans already blame the rule, so the twist comes in the bridge."
+  },
+  {
+   "type": "question",
+   "vo": "What if the Impact Player had to be uncapped?",
+   "visual": "Creator to camera holding a card that reads 'IMPACT PLAYER', then writes 'UNCAPPED' on it with a marker",
+   "text_overlay": "Impact Player: uncapped only?",
+   "bridge": "",
+   "why": "A concrete 'what if' fans can vote on in one word."
+  },
+  {
+   "type": "contrarian",
+   "vo": "Don't scrap the Impact Player. Change who gets to be one.",
+   "visual": "Creator to camera, holds up a 'SCRAP IT' sign, crosses it out, flips it to 'FIX IT'",
+   "text_overlay": "Don't scrap it. Fix it.",
+   "bridge": "",
+   "why": "Goes against the comment-section consensus while promising a specific fix."
+  },
+  {
+   "type": "story",
+   "vo": "Sachin, before the 2026 final: the Impact Player must go.",
+   "visual": "Commons 'Sachin smiling (Melbourne 2007)' with quote bar: 'the impact player needs to go away' and date 30 May 2026",
+   "text_overlay": "Sachin: 'needs to go away'",
+   "bridge": "I'd keep it, with one change.",
+   "why": "Tendulkar's name and a dated quote stop the scroll; the creator's disagreement adds tension."
+  },
+  {
+   "type": "visual",
+   "vo": "Eleven players, plus this one. I'd change who he can be.",
+   "visual": "Top-down: creator lines up 11 player tokens and slides a 12th, glowing token in from the side",
+   "text_overlay": "Player 12: change him",
+   "bridge": "",
+   "why": "The extra token explains the rule in one image before a word of jargon."
+  },
+  {
+   "type": "callout",
+   "vo": "If you hate the Impact Player rule, hear my fix first.",
+   "visual": "Creator points at camera, 'IMPACT PLAYER' sticker on a whiteboard behind",
+   "text_overlay": "Hate the Impact Player?",
+   "bridge": "",
+   "why": "Speaks to the biggest camp in IPL comments and asks for one more beat of patience."
+  }
+ ],
+ "recommended_hook": 2,
+ "body": [
+  {
+   "t": "3-9s",
+   "vo": "Since 2023, IPL teams can bring a 12th player into the match. Most fans want that gone.",
+   "visual": "Graphic: 11 player icons plus one glowing sub; '2023' stamp",
+   "text_overlay": "Impact Player, since 2023"
+  },
+  {
+   "t": "9-18s",
+   "vo": "I get why. Top-seven batters bowled 8.3 overs a match before the rule. Now, 5.6. Sundar went from three overs a game to 0.6.",
+   "visual": "Bar chart 8.3 to 5.6 (source: Cricket Unpacked, Cricsheet data), then Sundar bar 3.0 to 0.6",
+   "text_overlay": "Top-7 overs: 8.3 to 5.6"
+  },
+  {
+   "t": "18-26s",
+   "vo": "Scrapping it costs something too. The Impact Player earns the Rs 7.5 lakh match fee. Cut him, and someone loses a paid game.",
+   "visual": "Rule card from the 2025-27 IPL player regulations: 'Rs 7.5 lakh per match, Impact Player included'",
+   "text_overlay": "Rs 7.5 lakh per match"
+  },
+  {
+   "t": "26-36s",
+   "vo": "My rule: only an uncapped Indian can be the Impact Player. All-rounders bowl again, and a young Indian gets a game.",
+   "visual": "Creator to camera; on-screen card 'IMPACT PLAYER = UNCAPPED INDIAN ONLY'",
+   "text_overlay": "My rule: uncapped Indians only"
+  },
+  {
+   "t": "36-42s",
+   "vo": "Sure, a team could pick an uncapped batter. Then he has to earn it.",
+   "visual": "Creator shrugs; small text card listing the trade-off",
+   "text_overlay": "Trade-off: uncapped batter allowed"
+  },
+  {
+   "t": "42-48s",
+   "vo": "The top comment on Ashwin's Impact Player debate, 453 likes, asks for an uncapped sub.",
+   "visual": "Screen-record of the comment under YouTube bXUQqqPX81E, likes highlighted",
+   "text_overlay": "453 likes agree"
+  },
+  {
+   "t": "48-55s",
+   "vo": "It's reported to stay for 2027, so the 2028 mega auction is the window. Scrap it, keep it, or fix it?",
+   "visual": "Calendar graphic: 2027 padlocked, 2028 circled; creator to camera",
+   "text_overlay": "Scrap, keep or fix?"
+  }
+ ],
+ "full_vo": "Don't scrap the Impact Player. Change who gets to be one. Since 2023, IPL teams can bring a 12th player into the match. Most fans want that gone. I get why. Top-seven batters bowled 8.3 overs a match before the rule. Now, 5.6. Sundar went from three overs a game to 0.6. Scrapping it costs something too. The Impact Player earns the Rs 7.5 lakh match fee. Cut him, and someone loses a paid game. My rule: only an uncapped Indian can be the Impact Player. All-rounders bowl again, and a young Indian gets a game. Sure, a team could pick an uncapped batter. Then he has to earn it. The top comment on Ashwin's Impact Player debate, 453 likes, asks for an uncapped sub. It's reported to stay for 2027, so the 2028 mega auction is the window. Scrap it, keep it, or fix it?",
+ "cta": "Scrap it, keep it, or fix it?",
+ "caption": "One IPL rule I'd change: the Impact Player stays, but only an uncapped Indian can be it. All-rounders bowl again, a young Indian gets a paid game. Top-7 batters' overs fell from 8.3 to 5.6 a match since 2023. Reported to stay for 2027; the 2028 mega auction is the window. Scrap, keep or fix? #IPL #IPL2027 #ImpactPlayer #IPLRules #IndianCricket #CricketReels #BCCI",
+ "fact_check": [
+  {
+   "claim": "Impact Player introduced in IPL 2023",
+   "source_url": "https://www.iplt20.com/news/4109/ipl-governing-council-announces-tata-ipl-player-regulations-2025-27",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Overs bowled by top-seven batters fell from 8.3 to 5.6 per match in the Impact era",
+   "source_url": "https://nihalmoidu.substack.com/p/the-almost-all-rounder",
+   "confidence": "reported"
+  },
+  {
+   "claim": "Sundar's overs per IPL match fell from 3.0 (2022) to 0.6 (partial 2026)",
+   "source_url": "https://nihalmoidu.substack.com/p/the-almost-all-rounder",
+   "confidence": "reported"
+  },
+  {
+   "claim": "Rs 7.5 lakh match fee for every playing member including the Impact Player",
+   "source_url": "https://www.iplt20.com/news/4109/ipl-governing-council-announces-tata-ipl-player-regulations-2025-27",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Top comment on Ashwin's 'Impact Player: Yes or No?' video (453 likes) asks for an uncapped-only Impact Player",
+   "source_url": "https://www.youtube.com/watch?v=bXUQqqPX81E",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Rule reported to stay for IPL 2027; no official written notice yet",
+   "source_url": "https://www.crictracker.com/cricket-news/ipls-impact-player-rule-to-continue-into-the-2027-season-1786/",
+   "confidence": "reported"
+  },
+  {
+   "claim": "16 Dec 2026 is the last mini-auction; a mega auction comes before 2028",
+   "source_url": "https://www.businesstoday.in/sports/ipl/story/ipl-2027-auction-mini-auction-set-for-december-16-in-goa-all-you-need-to-know-563837-2026-10-27",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Tendulkar on the eve of the 2026 final: 'the impact player needs to go away' (story hook only)",
+   "source_url": "https://www.youtube.com/watch?v=lpEkfDfDiJU",
+   "confidence": "reported"
+  }
+ ],
+ "shoot_notes": [
+  "Shoot the SCRAP IT / FIX IT sign flip for the recommended hook; marker-on-card version for the question hook.",
+  "Screen-record the 453-like comment under bXUQqqPX81E on posting day; the like count may have changed, so update the VO and overlay.",
+  "Check news on posting day: if BCCI confirms or scraps the rule for 2027, change beat 7's 'reported to stay' line.",
+  "The commenter asked for 'uncapped, Indian or foreign'; the creator's rule is narrower (uncapped Indian), so the VO says 'asks for an uncapped sub'. Keep that wording.",
+  "No IPL broadcast footage: use graphics, quote cards and Commons photos. Label the 8.3 to 5.6 chart 'Cricsheet analysis, Cricket Unpacked'."
+ ]
+}

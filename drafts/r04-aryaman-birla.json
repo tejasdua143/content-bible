@@ -1,0 +1,170 @@
+{
+ "id": "r04-aryaman-birla",
+ "working_title": "₹30 lakh benchwarmer to ₹16,660 crore chairman",
+ "lens": "Bench to boardroom (both sides of the auction price tag)",
+ "why_this_lens": "One man carries two IPL price tags, ₹30 lakh as a player and ₹16,660 crore as the team he now chairs, so the reversal fits in under a minute. The bible scripts already did the Patidar reunion and a nepo-baby vote; this one tells his own arc and still puts the surname question on screen.",
+ "length_sec": 57,
+ "word_count": 148,
+ "hooks": [
+  {
+   "type": "stat",
+   "vo": "The IPL priced him at ₹30 lakh. Now he chairs RCB.",
+   "visual": "Aryaman Birla Commons portrait (Aryaman_Birla.jpg), a ₹30 LAKH price tag swings off it and a CHAIRMAN, RCB name plate slides in.",
+   "text_overlay": "₹30 lakh → RCB chairman",
+   "bridge": "",
+   "why": "A tiny price and a top job on the same face in one frame."
+  },
+  {
+   "type": "question",
+   "vo": "Which IPL owner has sat on an IPL bench?",
+   "visual": "Creator to camera, empty dugout-bench graphic in RR pink behind.",
+   "text_overlay": "Owner. Ex-benchwarmer.",
+   "bridge": "",
+   "why": "A trivia question most fans can't answer, paid off in the first beat."
+  },
+  {
+   "type": "contrarian",
+   "vo": "RCB's chairman never played an IPL game. He knows the bench.",
+   "visual": "Career card flashes 'IPL: 0 matches' in red, then Aryaman_Birla.jpg.",
+   "text_overlay": "0 IPL games. Chairman.",
+   "bridge": "",
+   "why": "Turns the main jibe against him into the reason to keep watching."
+  },
+  {
+   "type": "story",
+   "vo": "January 2018. A billionaire's son goes for ₹30 lakh.",
+   "visual": "Outlook India 2018 headline screenshot ('Billionaire Kumar Mangalam Birla's son Aryaman picked by Rajasthan Royals'), auction gavel SFX.",
+   "text_overlay": "Jan 2018 · ₹30 lakh",
+   "bridge": "Rajasthan Royals buy Aryaman Birla, Kumar Mangalam Birla's son, after he goes unsold in round one.",
+   "why": "Opens on a real headline with a number that sounds too small for the surname."
+  },
+  {
+   "type": "visual",
+   "vo": "Same man. Both price tags.",
+   "visual": "Creator holds two printed cards side by side: '₹30 LAKH' (left hand) and '₹16,660 CRORE' (right hand), looks from one to the other.",
+   "text_overlay": "₹30 lakh vs ₹16,660 cr",
+   "bridge": "",
+   "why": "Two physical cards and a gap of four zeroes the eye can't miss."
+  },
+  {
+   "type": "callout",
+   "vo": "If you think Aryaman Birla played IPL, check this.",
+   "visual": "Creator points down at a scorecard graphic: 'IPL matches: 0'.",
+   "text_overlay": "IPL matches: 0",
+   "bridge": "",
+   "why": "Corrects a myth many viewers hold (bible myths) and promises proof."
+  }
+ ],
+ "recommended_hook": 0,
+ "body": [
+  {
+   "t": "3-9s",
+   "vo": "Rajasthan Royals buy Aryaman Birla at the 2018 auction for ₹30 lakh. Two seasons in their squad. Zero matches.",
+   "visual": "RR team colours 2019 (Rajasthan_Royals_colours_2019.png) as background, 2018 ESPN Chat clip of Birla in RR kit (YouTube cvPDhFpn2us) for 1.5s, counter lands on 0.",
+   "text_overlay": "2018-19: 0 IPL matches"
+  },
+  {
+   "t": "9-20s",
+   "vo": "In domestic cricket, he scores. 602 runs in the Under-23 Nayudu Trophy. Then 103 not out at Eden Gardens, batting through a follow-on to save the match.",
+   "visual": "U-23 text card (602 @ 75.25, 3 hundreds), then Oneindia Hindi century report (YouTube 2yKG_dnT1AA) for 1s, '103* (189)' card.",
+   "text_overlay": "103* off 189 · Eden Gardens"
+  },
+  {
+   "t": "20-31s",
+   "vo": "December 2019. He's 22. He writes, \"I've been coping with severe anxiety related to the sport for a while now. I felt trapped.\" He steps away.",
+   "visual": "Slow push on his statement text in white on black. No music, room tone only.",
+   "text_overlay": "\"Undefined sabbatical\" · Dec 2019"
+  },
+  {
+   "t": "31-39s",
+   "vo": "Then business. He founds the group's venture fund, joins the Grasim board and finishes a Harvard MBA.",
+   "visual": "Timeline strip: Aditya Birla Ventures · Grasim board Feb 2023 · HBS 2025. Clip from India Today interview (YouTube teZtdSGNpug) for 1s.",
+   "text_overlay": "VC fund · Grasim · Harvard"
+  },
+  {
+   "t": "39-48s",
+   "vo": "March 2026. His family's group leads a four-partner consortium that agrees to buy RCB for ₹16,660 crore. He becomes chairman.",
+   "visual": "Consortium card: Aditya Birla Group, Times of India Group, Bolt Ventures, Blackstone BXPE, labelled 'stake split not disclosed'. Deal news clip (YouTube W8rqcJriE60) for 1s.",
+   "text_overlay": "₹16,660 cr · Chairman"
+  },
+  {
+   "t": "48-54s",
+   "vo": "₹30 lakh for the player. ₹16,660 crore for the team. He's stood on both sides of the auction.",
+   "visual": "Price-tag comparison bar: ₹30 lakh sliver vs ₹16,660 crore bar (~55,500x).",
+   "text_overlay": "~55,500x"
+  },
+  {
+   "t": "54-57s",
+   "vo": "Does sitting on a bench make him a better owner?",
+   "visual": "Creator to camera.",
+   "text_overlay": "Better owner? Tell me 👇"
+  }
+ ],
+ "full_vo": "The IPL priced him at ₹30 lakh. Now he chairs RCB. Rajasthan Royals buy Aryaman Birla at the 2018 auction for ₹30 lakh. Two seasons in their squad. Zero matches. In domestic cricket, he scores. 602 runs in the Under-23 Nayudu Trophy. Then 103 not out at Eden Gardens, batting through a follow-on to save the match. December 2019. He's 22. He writes, \"I've been coping with severe anxiety related to the sport for a while now. I felt trapped.\" He steps away. Then business. He founds the group's venture fund, joins the Grasim board and finishes a Harvard MBA. March 2026. His family's group leads a four-partner consortium that agrees to buy RCB for ₹16,660 crore. He becomes chairman. ₹30 lakh for the player. ₹16,660 crore for the team. He's stood on both sides of the auction. Does sitting on a bench make him a better owner?",
+ "cta": "Does sitting on a bench make him a better owner?",
+ "caption": "Rajasthan Royals bought Aryaman Birla for ₹30 lakh in 2018 and played him zero times. He scored a Ranji hundred at Eden Gardens, stepped away citing severe anxiety at 22, and in 2026 became chairman of the ₹16,660 crore RCB. Does bench time make a better owner? #RCB #AryamanBirla #IPL #RoyalChallengersBengaluru #IPL2027 #CricketStories",
+ "fact_check": [
+  {
+   "claim": "Rajasthan Royals bought him for ₹30 lakh at the IPL 2018 auction",
+   "source_url": "https://www.outlookindia.com/sports/billionaire-kumar-mangalam-birlas-son-aryaman-picked-by-rajasthan-royals-for-rs--news-307565",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Two seasons (2018, 2019) with RR, 0 matches",
+   "source_url": "https://www.wisden.com/cricket-news/who-is-aryaman-birla-former-rajasthan-royals-batter-and-new-rcb-chair",
+   "confidence": "solid"
+  },
+  {
+   "claim": "602 runs at 75.25 in the 2017-18 CK Nayudu U-23 Trophy",
+   "source_url": "https://www.espn.in/cricket/story/_/id/25328138",
+   "confidence": "solid"
+  },
+  {
+   "claim": "103* off 189 vs Bengal at Eden Gardens after MP followed on; match drawn",
+   "source_url": "https://www.thequint.com/sports/cricket/aryaman-birla-century-ranji-trophy",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Dec 2019 statement quoting severe anxiety and 'I felt trapped'; undefined sabbatical, aged 22",
+   "source_url": "https://newsable.asianetnews.com/amp/cricket-sports/aryaman-birla-takes-indefinite-sabbatical-from-cricket-full-statement-q2umqa",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Founded Aditya Birla Ventures",
+   "source_url": "https://www.adityabirla.com/businesses/companies/aditya-birla-ventures/",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Joined Grasim board 6 Feb 2023",
+   "source_url": "https://www.business-standard.com/amp/article/news-cm/board-of-grasim-industries-appoints-director-123020601077_1.html",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Harvard Business School MBA, joined 2023, graduated 2025",
+   "source_url": "https://www.iwmbuzz.com/sports/news-sports/former-cricketer-aryaman-birla-graduates-from-harvard-business-school/2025/06/03",
+   "confidence": "reported"
+  },
+  {
+   "claim": "Aditya Birla Group, Times Group, Bolt Ventures, Blackstone agreed to buy 100% of RCB for ₹16,660 cr; Aryaman named chairman (March 2026)",
+   "source_url": "https://www.adityabirla.com/media/press-releases/aditya-birla-group-the-times-of-india-group-bolt-ventures-and-blackstone-to-acquire-cricket-franchise-royal-challengers-bengaluru/",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Consortium stake split not disclosed",
+   "source_url": "https://www.blackstone.com/news/press/aditya-birla-group-the-times-of-india-group-bolt-ventures-and-blackstone-acquire-cricket-franchise-royal-challengers-bengaluru/",
+   "confidence": "solid"
+  },
+  {
+   "claim": "₹16,660 cr is about 55,500x ₹30 lakh",
+   "source_url": "https://www.adityabirla.com/media/press-releases/aditya-birla-group-the-times-of-india-group-bolt-ventures-and-blackstone-to-acquire-cricket-franchise-royal-challengers-bengaluru/",
+   "confidence": "solid"
+  }
+ ],
+ "shoot_notes": [
+  "Never say he 'played IPL'. Say 'in their squad' and show 0 matches on screen.",
+  "Anxiety beat: read his statement word for word, no music, no commentary on his health. Add a helpline card in the caption or end slate if comments turn on it.",
+  "Use ₹16,660 crore (official). Don't use ₹16,706 cr or any '₹70,000 crore richest cricketer' net-worth figure.",
+  "Say 'agreed to buy' and 'became chairman'. No closing date is public; recheck for a BCCI or USL completion notice on posting day.",
+  "Commons portrait (Aryaman_Birla.jpg) needs a re-check (bible notes 429 errors on some images). Use team colours and text names, not official RR or RCB logos."
+ ]
+}

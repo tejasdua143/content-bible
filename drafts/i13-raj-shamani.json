@@ -1,0 +1,149 @@
+{
+ "id": "i13-raj-shamani",
+ "working_title": "Which No. 1 is Raj Shamani?",
+ "lens": "Which No. 1?",
+ "why_this_lens": "The premise check says 'best in the world' rests on one metric, so the tightest answer is to put that metric next to the three he does not lead. It credits the real win first, so the pride camp stays, and every number has a date and source.",
+ "length_sec": 52,
+ "word_count": 144,
+ "hooks": [
+  {
+   "type": "contrarian",
+   "vo": "Raj Shamani beat Joe Rogan. Joe Rogan also beat Raj Shamani.",
+   "visual": "Split screen: Raj Shamani (Commons, CC0) left, Joe Rogan (Commons) right. A crown flips from one head to the other on each sentence.",
+   "text_overlay": "Who's actually No. 1?",
+   "bridge": "",
+   "why": "Two true statements that sound like they cancel out. The viewer stays for how both can hold."
+  },
+  {
+   "type": "stat",
+   "vo": "22 million subscribers. Still not No. 1 on Spotify.",
+   "visual": "Subscriber counter ticking to 22.0M, then a Spotify-green card slams over it: 'Global No. 1: Joe Rogan'.",
+   "text_overlay": "22M. Still not No. 1?",
+   "bridge": "",
+   "why": "A record number followed by an immediate 'but' sets up the whole argument in three seconds."
+  },
+  {
+   "type": "question",
+   "vo": "Best podcaster in the world? Depends which app you open.",
+   "visual": "Talking head holding a phone, swiping between the YouTube and Spotify icons.",
+   "text_overlay": "Best? Depends which app",
+   "bridge": "",
+   "why": "It is the exact question people are searching after the 22M headline, and it promises a short, specific answer."
+  },
+  {
+   "type": "story",
+   "vo": "November 2026. An Indian podcast passes Joe Rogan on YouTube.",
+   "visual": "Raj Shamani Commons portrait (CC0), a YouTube subscriber counter ticking past Rogan's 21.2M, then past Bartlett's 21.9M.",
+   "text_overlay": "Nov 2026: past Rogan",
+   "bridge": "Figuring Out hit 22 million YouTube subscribers. Diary of a CEO had 21.9. Rogan, 21.2. That's a real win.",
+   "why": "An Indian creator overtaking the biggest name in podcasting is a moment viewers already feel proud of, so they lean in."
+  },
+  {
+   "type": "visual",
+   "vo": "Three podcast giants. One crown. Watch it move.",
+   "visual": "Prop: a paper crown on a desk between three printed photos (Shamani, Bartlett, Rogan). You move the crown to Shamani's photo on the last word.",
+   "text_overlay": "One crown, three heads",
+   "bridge": "",
+   "why": "A physical crown moving between faces reads on mute and sets up the reel's structure."
+  },
+  {
+   "type": "callout",
+   "vo": "If you shared 'Raj Shamani beat Joe Rogan', check this first.",
+   "visual": "Talking head; behind you, a collage of 'Raj beats Joe Rogan' video titles (e.g. ZatssDrh4Fw) blurred.",
+   "text_overlay": "Shared the headline?",
+   "bridge": "",
+   "why": "Targets everyone who saw or forwarded the November headline and promises the part they missed."
+  }
+ ],
+ "recommended_hook": 0,
+ "body": [
+  {
+   "t": "3-11s",
+   "vo": "In November 2026, Figuring Out hit 22 million YouTube subscribers. Diary of a CEO had 21.9. Rogan, 21.2. That's a real win.",
+   "visual": "Three-bar race chart, Figuring Out in red, rivals in grey, '13 Nov 2026' date stamp.",
+   "text_overlay": "22M vs 21.9M vs 21.2M"
+  },
+  {
+   "t": "11-18s",
+   "vo": "In February he told Macron, 'We are at No. 25.' He promised No. 1 in eighteen months. It took about nine.",
+   "visual": "Macron episode thumbnail (9QXCkMTbrSk), then a calendar graphic striking out 18 and circling 9.",
+   "text_overlay": "Promised 18 months. Took 9."
+  },
+  {
+   "t": "18-27s",
+   "vo": "Now switch apps. On Spotify's global Wrapped 2026, Joe Rogan is No. 1 for the seventh straight year. Raj tops Spotify in India only.",
+   "visual": "Screen-record of the Variety Spotify Wrapped 2026 article, Rogan line highlighted, then a smaller 'India No. 1: Figuring Out' card.",
+   "text_overlay": "Spotify global: Rogan, 7 years"
+  },
+  {
+   "t": "27-35s",
+   "vo": "Then check views. In the 30 days to 12 November, Diary of a CEO pulled 124 million YouTube views. Raj pulled 114.",
+   "visual": "Split card: subscribers (Raj ahead) vs views (Bartlett ahead), Steven Bartlett Commons photo.",
+   "text_overlay": "Views: 124M vs 114M"
+  },
+  {
+   "t": "35-43s",
+   "vo": "About 78 percent of his subscribers are in India. And the No. 1 ranking came from his own team's press release.",
+   "visual": "World map, India glowing; then a press-release graphic with 'Source: Figuring Out' tag.",
+   "text_overlay": "Ranking source: his own release"
+  },
+  {
+   "t": "43-52s",
+   "vo": "So Raj Shamani runs the most-subscribed podcast on YouTube. Rogan owns Spotify. Bartlett gets more views. Which number decides No. 1 for you?",
+   "visual": "Three podiums: YouTube subs (Shamani), Spotify global (Rogan), monthly views (Bartlett). You point at camera on the question.",
+   "text_overlay": "Subs, views or Spotify?"
+  }
+ ],
+ "full_vo": "Raj Shamani beat Joe Rogan. Joe Rogan also beat Raj Shamani. In November 2026, Figuring Out hit 22 million YouTube subscribers. Diary of a CEO had 21.9. Rogan, 21.2. That's a real win. In February he told Macron, 'We are at No. 25.' He promised No. 1 in eighteen months. It took about nine. Now switch apps. On Spotify's global Wrapped 2026, Joe Rogan is No. 1 for the seventh straight year. Raj tops Spotify in India only. Then check views. In the 30 days to 12 November, Diary of a CEO pulled 124 million YouTube views. Raj pulled 114. About 78 percent of his subscribers are in India. And the No. 1 ranking came from his own team's press release. So Raj Shamani runs the most-subscribed podcast on YouTube. Rogan owns Spotify. Bartlett gets more views. Which number decides No. 1 for you?",
+ "cta": "Which number decides No. 1 for you?",
+ "caption": "No. 1 on YouTube by subscribers. No. 1 on Spotify in India. Rogan still No. 1 on Spotify worldwide, Bartlett still ahead on monthly views. Raj Shamani's win is real. 'Best in the world' depends on which scoreboard you pick. Numbers as of Nov-Dec 2026.\n\n#RajShamani #FiguringOut #JoeRogan #DiaryOfACEO #Podcast #IndianPodcast #CreatorEconomy #SpotifyWrapped #Infotainment",
+ "fact_check": [
+  {
+   "claim": "Figuring Out 22M YouTube subscribers vs Diary of a CEO 21.9M and JRE 21.2M (13 Nov 2026, per Shamani's press release)",
+   "source_url": "https://www.netinfluencer.com/raj-shamani-figuring-out-passes-diary-of-a-ceo-joe-rogan-youtube-subscribers/",
+   "confidence": "reported"
+  },
+  {
+   "claim": "On the Macron episode (Feb 2026) he said 'We are at No. 25 currently' and targeted No. 1 in 18 months",
+   "source_url": "https://www.buzzincontent.com/news/raj-shamani-sets-18-month-goal-to-become-the-worlds-no-1-podcaster-11137132",
+   "confidence": "solid"
+  },
+  {
+   "claim": "No. 25 to No. 1 by subscribers took about nine months",
+   "source_url": "https://www.buzzincontent.com/news/raj-shamani-sets-18-month-goal-to-become-the-worlds-no-1-podcaster-11137132",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Joe Rogan was Spotify's No. 1 global podcast in Wrapped 2026, seventh straight year",
+   "source_url": "https://au.variety.com/2026/digital/news/spotify-wrapped-2026-podcasts-joe-rogan-43149/",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Figuring Out was Spotify India's No. 1 podcast in Wrapped 2026",
+   "source_url": "https://t2online.in/music/indian/bairan-becomes-the-first-haryanvi-song-to-lead-spotify-india-s-annual-list/2009586",
+   "confidence": "solid"
+  },
+  {
+   "claim": "30 days to 12 Nov 2026: Diary of a CEO 124M YouTube views vs Figuring Out 114M (ThoughtLeaders data)",
+   "source_url": "https://www.netinfluencer.com/raj-shamani-figuring-out-passes-diary-of-a-ceo-joe-rogan-youtube-subscribers/",
+   "confidence": "solid"
+  },
+  {
+   "claim": "22% of subscribers are outside India (so about 78% in India), company figure",
+   "source_url": "https://inc42.com/?p=580500",
+   "confidence": "reported"
+  },
+  {
+   "claim": "The No. 1 ranking came from Shamani's own press release, which does not explain the comparison set",
+   "source_url": "https://www.netinfluencer.com/raj-shamani-figuring-out-passes-diary-of-a-ceo-joe-rogan-youtube-subscribers/",
+   "confidence": "solid"
+  }
+ ],
+ "shoot_notes": [
+  "Date-stamp every number card ('13 Nov 2026', '30 days to 12 Nov 2026', 'Wrapped 2026'). Subscriber counts move daily: re-pull Figuring Out, DOAC and JRE counts on posting day and update beat 1 if the order changed.",
+  "Keep the tone curious. Beat 1 credits the win in full before any 'but'; the pride camp is the biggest audience on this topic.",
+  "Screen-record the Variety Wrapped article and the Net Influencer piece for proof shots. Use Commons photos for Shamani (CC0), Rogan and Bartlett; credit on screen.",
+  "No Mallya, Kher or 'paid PR' claims in this cut; they belong to a craft reel. If comments raise them, reply with documented facts only.",
+  "The 78% figure is derived from the company's own 22% outside-India number; keep 'about' in the VO."
+ ]
+}

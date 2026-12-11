@@ -1,0 +1,175 @@
+{
+ "id": "r13-year-round-3peat",
+ "working_title": "RCB's off-season overlaps: what's planned, what's luck",
+ "lens": "Strategy or Coincidence? (myth-buster)",
+ "why_this_lens": "The premise only partly holds: the overlaps are real, but RCB has never called them a 3-peat plan. Scoring each overlap as planned, draft luck or friendship tells the true story and stays clear of r12's trophy recap and r14's Spain analogy. Neither bible script uses this lens.",
+ "length_sec": 56,
+ "word_count": 150,
+ "hooks": [
+  {
+   "type": "stat",
+   "vo": "No IPL team has won three straight. RCB have two.",
+   "visual": "Two trophy icons in RCB red, an empty dotted third slot; CSK and MI bars stop at two beside them",
+   "text_overlay": "IPL three-peats: 0",
+   "bridge": "",
+   "why": "A clean zero with RCB one step away; every RCB fan already wants the third."
+  },
+  {
+   "type": "question",
+   "vo": "Is RCB keeping its people together all year on purpose?",
+   "visual": "Creator to camera, dark map behind with three red pins blinking: London, Abu Dhabi, Vadodara",
+   "text_overlay": "RCB's off-season plan?",
+   "bridge": "",
+   "why": "Fans already suspect a hidden plan (comments ask if Spirit has RCB's owners); the reel answers it."
+  },
+  {
+   "type": "contrarian",
+   "vo": "RCB has no 3-peat masterplan. The overlaps happened anyway.",
+   "visual": "Text 'MASTERPLAN' on screen gets a red strike-through, then three pins drop on a map",
+   "text_overlay": "No masterplan. Still overlapping.",
+   "bridge": "",
+   "why": "Cuts against the 'secret dynasty' story fans tell each other, which earns trust and argument."
+  },
+  {
+   "type": "story",
+   "vo": "August 2025. RCB's director takes a second job, at Lord's.",
+   "visual": "Commons '2025 Hundred final at Lord's' still, a red RCB-colour pin drops on London",
+   "text_overlay": "Aug 2025: Bobat to Lord's",
+   "bridge": "That was the first of three overlaps. No IPL team has won three in a row, and RCB have two.",
+   "why": "Opens on a specific date and a surprising job move most fans missed."
+  },
+  {
+   "type": "visual",
+   "vo": "Three cities. Same RCB faces. Which ones did RCB plan?",
+   "visual": "Dark map: red lines draw from Bengaluru to London, Abu Dhabi and Vadodara; faces of Flower, Tim David and Krunal pop on each pin",
+   "text_overlay": "Planned or coincidence?",
+   "bridge": "",
+   "why": "The people map is the reel's key graphic; showing it first promises the scoring that follows."
+  },
+  {
+   "type": "callout",
+   "vo": "If you think London Spirit is RCB's sister team, stop.",
+   "visual": "Creator holds up phone with London Spirit's squad page, shakes head",
+   "text_overlay": "Spirit is not RCB's",
+   "bridge": "",
+   "why": "Corrects a myth sitting in Spirit's own comment section; fans who believe it will want to argue."
+  }
+ ],
+ "recommended_hook": 1,
+ "body": [
+  {
+   "t": "3-9s",
+   "vo": "No IPL team has won three in a row. RCB have two. This off-season, RCB people turned up in three places.",
+   "visual": "Two RCB-red trophy icons and an empty third slot, then the dark map with three pins (London, Abu Dhabi, Vadodara)",
+   "text_overlay": "3 places. Same people."
+  },
+  {
+   "t": "9-20s",
+   "vo": "One: Lord's. RCB director Mo Bobat also took the top job at London Spirit, then hired coach Andy Flower and mentor Dinesh Karthik. Bobat chose that.",
+   "visual": "Commons Lord's 2025 Hundred final still; photos of Flower (Commons 'Andy Flower coaching') and Karthik (Commons 'Dinesh Karthik') join a red line to London",
+   "text_overlay": "PLANNED (by Bobat)"
+  },
+  {
+   "t": "20-24s",
+   "vo": "MCC owns Spirit, not RCB. Spirit went out early.",
+   "visual": "Ownership card: MCC 51%, Tech Titans 49%, RCB 0%",
+   "text_overlay": "Owner: MCC. RCB: 0%"
+  },
+  {
+   "t": "24-34s",
+   "vo": "Two: Abu Dhabi. The UAE Bulls drafted Phil Salt, Tim David and Romario Shepherd. David hit 98 not out off 30 in the final. RCB can't pick a T10 draft.",
+   "visual": "3s of Tim David sixes from YouTube IIJstZAy63s over Commons 'Sheikh Zayed Cricket Stadium' still",
+   "text_overlay": "DRAFT LUCK"
+  },
+  {
+   "t": "34-42s",
+   "vo": "Three: Baroda. Jitesh Sharma and Rasikh Salam switched states to join Krunal Pandya, reportedly with his help. They won the Mushtaq Ali Trophy.",
+   "visual": "Map arrows Nagpur and J&K to Vadodara, then 2s of Rasikh's innings from YouTube FkYufZzdv60",
+   "text_overlay": "FRIENDSHIP"
+  },
+  {
+   "t": "42-50s",
+   "vo": "RCB's owners? Co-owner Satyan Gajwani on overseas teams: \"Don't think we have any plans as of now.\"",
+   "visual": "Quote card with Reuters/The Star source line, June 2026",
+   "text_overlay": "Owners: 'no plans as of now'"
+  },
+  {
+   "t": "50-56s",
+   "vo": "One choice, one draft, one friendship. Does that time together win RCB a third?",
+   "visual": "Scorecard on screen: Planned 1, Draft 1, Friendship 1; cut to creator to camera",
+   "text_overlay": "Helps the 3-peat? Comment"
+  }
+ ],
+ "full_vo": "Is RCB keeping its people together all year on purpose? No IPL team has won three in a row. RCB have two. This off-season, RCB people turned up in three places. One: Lord's. RCB director Mo Bobat also took the top job at London Spirit, then hired coach Andy Flower and mentor Dinesh Karthik. Bobat chose that. MCC owns Spirit, not RCB. Spirit went out early. Two: Abu Dhabi. The UAE Bulls drafted Phil Salt, Tim David and Romario Shepherd. David hit 98 not out off 30 in the final. RCB can't pick a T10 draft. Three: Baroda. Jitesh Sharma and Rasikh Salam switched states to join Krunal Pandya, reportedly with his help. They won the Mushtaq Ali Trophy. RCB's owners? Co-owner Satyan Gajwani on overseas teams: \"Don't think we have any plans as of now.\" One choice, one draft, one friendship. Does that time together win RCB a third?",
+ "cta": "Does that time together win RCB a third?",
+ "caption": "RCB's director, coach and mentor ran London Spirit at Lord's. Three RCB players sat in the UAE Bulls' T10 draft squad. Krunal, Jitesh and Rasikh won the Mushtaq Ali for Baroda. One of those was a choice, one was a draft, one was friendship. RCB's owners: 'no plans as of now' for overseas teams. 3-peat help or coincidence? #RCB #IPL2027 #3Peat #AndyFlower #LondonSpirit #AbuDhabiT10 #KrunalPandya #CricketExplained",
+ "fact_check": [
+  {
+   "claim": "No IPL team has won three titles in a row; RCB won 2025 and 2026",
+   "source_url": "https://zeenews.india.com/cricket/rcb-create-history-become-3rd-team-after-csk-mi-to-win-back-to-back-ipl-titles-3051861",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Mo Bobat became London Spirit director of cricket while keeping his RCB role",
+   "source_url": "https://www.crictracker.com/cricket-news/the-hundred-2025-mo-bobat-appointed-as-london-spirits-director-of-cricket/",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Spirit appointed Andy Flower men's head coach (Oct 2025), reuniting him with Bobat",
+   "source_url": "https://www.lords.org/lords/news-stories/andy-flower-appointed-as-head-coach-of-london-spirit-men",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Dinesh Karthik named Spirit mentor and batting coach, same role as at RCB",
+   "source_url": "https://africa.espn.com/cricket/story/_/id/47263913/the-hundred-former-india-cricketer-dinesh-karthik-appointed-london-spirit-mentor-batting-coach",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Bobat made the hires (premise_check: 'a deliberate people choice, made by Bobat')",
+   "source_url": "https://africa.espn.com/cricket/story/_/id/47263913/the-hundred-former-india-cricketer-dinesh-karthik-appointed-london-spirit-mentor-batting-coach",
+   "confidence": "reported"
+  },
+  {
+   "claim": "MCC owns London Spirit, with 49% sold to the Tech Titans consortium; RCB has no stake",
+   "source_url": "https://www.espncricinfo.com/ci/content/story/1498736.html",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Spirit went out of the 2026 Hundred early, after losing to MI London",
+   "source_url": "https://www.tapmad.com/blog/mi-london-defeat-london-spirit-in-the-hundred-2026/7420-5-0",
+   "confidence": "solid"
+  },
+  {
+   "claim": "UAE Bulls' 2025 T10 draft squad had Salt, Tim David and Shepherd",
+   "source_url": "https://wisden.com/cricket-news/abu-dhabi-t10-2025-full-squads-for-each-team-after-the-draft",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Tim David 98* off 30 in the 2025 Abu Dhabi T10 final",
+   "source_url": "https://www.crictracker.com/cricket-news/abu-dhabi-t10-is-so-challenging-huge-achievement-we-won-it-tim-david-1076/",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Jitesh and Rasikh moved to Baroda in July 2025; reports credit Krunal's influence",
+   "source_url": "https://ianslive.in/rasikh-salam-moves-to-baroda-from-jammu-kashmir-ahead-of-202526-domestic-season--20250709165115",
+   "confidence": "reported"
+  },
+  {
+   "claim": "Baroda won the SMAT 2026 final",
+   "source_url": "https://khelnow.com/cricket/how-rcb-players-perform-final-smat-202612",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Gajwani: 'Don't think we have any plans as of now' on overseas teams",
+   "source_url": "https://www.thestar.com.my/sport/cricket/2026/06/18/cricket-rcb-in-no-rush-to-join-overseas-leagues-says-co-owner",
+   "confidence": "solid"
+  }
+ ],
+ "shoot_notes": [
+  "Build the dark people map once (Bengaluru, London, Abu Dhabi, Vadodara) and reuse it in the hook and beats 1-5; stamp PLANNED / DRAFT LUCK / FRIENDSHIP on each pin.",
+  "Do not say Flower coached the Bulls' 2025 title team: sources conflict. The script names only the 2025 draft and Tim David's final.",
+  "Say 'went out early' for Spirit; the season record conflicts (1 win in 6 vs 3-5).",
+  "Screen-record the Reuters/The Star Gajwani quote and the Lord's Flower announcement for proof frames.",
+  "Use colour icons, not MI/RCB/Spirit logos. T10 and SMAT clips: keep each under 3s with VO on top. Recheck on posting day whether RCB's owners have announced any overseas team."
+ ]
+}

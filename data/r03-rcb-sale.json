@@ -1,0 +1,1996 @@
+{
+ "id": "r03-rcb-sale",
+ "tab": "RCB",
+ "title": "RCB sold for ₹16,600 crore: why a liquor company let it go",
+ "one_liner": "Diageo sold the IPL champions for ₹16,660 crore, about 16x what Mallya paid, because a cricket team that cannot advertise whisky, carries stampede baggage and earns 1.9% of its Indian revenue is worth more to a debt-heavy London drinks giant as cash than as a trophy.",
+ "premise_check": {
+  "verdict": "partly holds",
+  "note": "The sale is real. On 24 March 2026 United Spirits Ltd (USL), Diageo's listed Indian subsidiary (Diageo owns about 56%), signed definitive agreements to sell 100% of Royal Challengers Sports Pvt Ltd (owner of the RCB IPL and WPL teams) to a consortium of Aditya Birla Group, The Times of India Group, Bolt Ventures and Blackstone's BXPE. The official figure is INR 166.6 billion, i.e. ₹16,660 crore (about US$1.78 billion), all cash. '₹16,600 crore' is a rounding some outlets used; others print ₹16,706 cr or ₹16,739 cr because of exchange-rate conversion, and an all-in figure of about ₹18,776 cr (adding a ₹540 cr WPL-linked payout and the 5% BCCI fee) also circulates. Fix the headline to ₹16,660 crore. 'Let it go' needs care: this was a voluntary, auction-style exit at a record price, not a distress sale, and the seller called RCB 'valuable and strategic' but 'non-core'. Status as of December 2026: the CCI cleared the deal on 30 June / 1 July 2026; a May 2026 amended SPA was reported; completion still needed BCCI clearance and I found no confirmed closing announcement. Twist since the deal: RCB won the IPL again in May 2026 and Sportico valued it at $1.85 billion in October 2026, slightly above the sale price."
+ },
+ "backstory": "In January 2008, Vijay Mallya's United Spirits paid US$111.6 million for the Bangalore franchise in the first IPL auction, the second-highest bid after Reliance's Mumbai. He named it Royal Challengers after his Royal Challenge whisky. Mallya said it himself in March 2026: \"Behind my much touted madnesses was building the Royal Challenge brand and hence I named the franchise RCB.\" India bans direct liquor advertising, so a cricket team named after a whisky was a legal billboard. Mallya also picked a teenage Virat Kohli, who stayed for every season that followed.\n\nThen the owner changed. In November 2012 Diageo agreed a ₹11,166 crore deal to take control of USL, and after open offers it became the majority owner. Mallya's empire collapsed with Kingfisher Airlines; he stepped down from USL in 2016 and left India. RCB, held through a USL subsidiary called RCSPL, quietly became a British company's asset. USL is still fighting fund-diversion cases from the Mallya era.\n\nFor 17 seasons RCB was the most famous team never to win. On 3 June 2025 it finally beat Punjab Kings in the final. The next day, 4 June, a crush outside the Chinnaswamy Stadium during the victory celebrations killed 11 people. A judicial commission headed by Justice John Michael Cunha later found fault with the police, RCB and the event organisers, and an RCB official was arrested and later bailed. Days later, Bloomberg-sourced reports said Diageo was weighing a sale; USL called those reports 'speculative' in a June filing.\n\nDiageo itself was in trouble. CEO Debra Crew left in July 2025 after a sales slump, a November 2025 profit warning sent the shares to 2015 levels, and US tariffs cost about $200 million. Ex-Tesco boss Dave Lewis was named CEO on 10 November 2025 and, in his first results in February 2026, halved the interim dividend. Net debt sat at about $20.5 billion. Diageo was also selling its East African Breweries stake. On 5 November 2025 USL announced a 'strategic review' of RCSPL. CEO Praveen Someshwar called it 'a valuable and strategic asset' that is 'non-core to our alcobev business'. India's health ministry had also written to the IPL in March 2025 asking it to ban alcohol and surrogate ads, which made the team's original purpose harder to defend.\n\nThe auction drew a crowd: Adar Poonawalla publicly promised a 'strong and competitive' bid, and other bidders included Aditya Mittal, Premji Invest with EQT, and a Ranjan Pai, KKR and Temasek group. On 24 March 2026 the Aditya Birla, Times, Bolt and Blackstone consortium won at INR 166.6 billion for both the men's and women's teams. Aryaman Birla became chairman and Satyan Gajwani vice-chairman. The same week, Rajasthan Royals went for about $1.63 billion; that deal later fell through and the team was sold to the Mittal family and Poonawalla for about $1.65 billion.\n\nFor scale: RCB's FY25 revenue was ₹504 crore, about 1.9% of Diageo India's topline. The price beats the ₹12,715 crore the BCCI got for Lucknow and Ahmedabad combined in 2021. Diageo's 56% share of USL means roughly $1 billion could flow up if USL pays it out, and Diageo says the RCB and EABL sales help it get leverage to about 2.75x. Then RCB won the IPL again in May 2026 under the outgoing owner's watch, and Sportico valued the team at $1.85 billion in October. Diageo sold at a record price and still may have sold a little early.",
+ "key_facts": [
+  {
+   "fact": "USL signed definitive agreements to sell 100% of Royal Challengers Sports Pvt Ltd (RCSPL) for a total consideration of INR 166.6 billion, ending the strategic review it disclosed on 5 November 2025.",
+   "source": "Diageo plc press release",
+   "url": "https://www.diageo.com/en/news-and-media/press-releases/2026/diageo-subsidiary-united-spirits-limited-announces-full-divesture-of-its-stake-in-royal-challengers-sports-pvt-ltd",
+   "date": "2026-03"
+  },
+  {
+   "fact": "Buyers: Aditya Birla Group, The Times of India Group, Bolt Ventures (David Blitzer) and Blackstone's perpetual private equity strategy BXPE.",
+   "source": "Diageo plc press release",
+   "url": "https://www.diageo.com/en/news-and-media/press-releases/2026/diageo-subsidiary-united-spirits-limited-announces-full-divesture-of-its-stake-in-royal-challengers-sports-pvt-ltd",
+   "date": "2026-03"
+  },
+  {
+   "fact": "The transaction values the franchise at INR 166.6 billion, approximately US$1.78 billion; Aryaman Vikram Birla becomes Chairman and Satyan Gajwani Vice Chairman.",
+   "source": "Aditya Birla Group press release",
+   "url": "https://www.adityabirla.com/media/press-releases/aditya-birla-group-the-times-of-india-group-bolt-ventures-and-blackstone-to-acquire-cricket-franchise-royal-challengers-bengaluru/",
+   "date": "2026-03"
+  },
+  {
+   "fact": "The deal is all-cash and includes both RCB teams, IPL and WPL, held through RCSPL.",
+   "source": "ESPNcricinfo",
+   "url": "https://africa.espn.com/cricket/story/_/id/48297351/utils",
+   "date": "2026-03"
+  },
+  {
+   "fact": "The price exceeds the combined ₹12,715 crore (about $1.69bn) the BCCI got for the Lucknow and Ahmedabad franchises in 2021.",
+   "source": "ESPNcricinfo",
+   "url": "https://africa.espn.com/cricket/story/_/id/48297351/utils",
+   "date": "2026-03"
+  },
+  {
+   "fact": "Losing bidders included Adar Poonawalla, Aditya Mittal, Premji Invest with EQT, and a Ranjan Pai (Manipal), KKR and Temasek consortium.",
+   "source": "Business Today",
+   "url": "https://www.businesstoday.in/latest/corporate/story/rcb-sold-for-nearly-19-cr-as-ipl-franchise-valuations-surge-rajasthan-royals-deal-also-sets-record-522184-2026-03-24",
+   "date": "2026-03"
+  },
+  {
+   "fact": "On 5 November 2025 USL told SEBI it was running a strategic review of RCSPL; CEO Praveen Someshwar called it 'a valuable and strategic asset' that is 'non-core to our alcobev business'.",
+   "source": "ESPNcricinfo",
+   "url": "https://africa.espn.com/cricket/story/_/id/46859483/ipl-diageo-take-first-steps-towards-divesting-stake-rcb",
+   "date": "2025-11"
+  },
+  {
+   "fact": "In a June 2025 filing USL called reports of an RCB sale 'speculative'.",
+   "source": "ESPNcricinfo",
+   "url": "https://africa.espn.com/cricket/story/_/id/46859483/ipl-diageo-take-first-steps-towards-divesting-stake-rcb",
+   "date": "2025-11"
+  },
+  {
+   "fact": "Including a ₹540 crore WPL-linked payout and a 5% BCCI commission, the all-in deal is put at about ₹18,776 crore; RCSPL's FY25 revenue was ₹504 crore, about 1.9% of Diageo India's topline.",
+   "source": "The Pioneer",
+   "url": "https://dailypioneer.com/news/rcb-deal-nears-2-billion-with-rs-540-crore-payout-for-wpl",
+   "date": "2026-03"
+  },
+  {
+   "fact": "Completion was 'expected to occur within 6 months', subject to extension under the share purchase agreement.",
+   "source": "The Pioneer",
+   "url": "https://dailypioneer.com/news/rcb-deal-nears-2-billion-with-rs-540-crore-payout-for-wpl",
+   "date": "2026-03"
+  },
+  {
+   "fact": "The Competition Commission of India approved the 100% acquisition of RCSPL (reported 1-2 July 2026).",
+   "source": "SCC Online",
+   "url": "https://www.scconline.com/blog/post/2026/07/02/cci-approves-acquisition-of-royal-challengers-bengaluru-parent-company/",
+   "date": "2026-07"
+  },
+  {
+   "fact": "An amended SPA was signed in May 2026; USL now reports the sports business as discontinued (Q1 FY27 profit ₹226 cr from it) and completion still needed BCCI clearance.",
+   "source": "Indian Television",
+   "url": "https://indiantelevision.com/mam/united-spirits-q1-profit-climbs-to-rs-463-crore-as-rcb-sale-gains-pace-amid-legal-overhang/",
+   "date": "2026-07"
+  },
+  {
+   "fact": "Mallya bought the franchise for $111.6 million, the second most expensive of the eight original teams; he stepped down as a USL director in 2016.",
+   "source": "ESPNcricinfo",
+   "url": "https://africa.espn.com/cricket/story/_/id/46859483/ipl-diageo-take-first-steps-towards-divesting-stake-rcb",
+   "date": "2025-11"
+  },
+  {
+   "fact": "Mallya: 'Behind my much touted madnesses was building the Royal Challenge brand and hence I named the franchise RCB.' He put his 2008 outlay at INR 450 crore.",
+   "source": "Gulf News",
+   "url": "https://gulfnews.com/sport/cricket/ipl/most-people-laughed-at-me-vijay-mallya-says-after-rcbs-blockbuster-sale-1.500486901",
+   "date": "2026-03"
+  },
+  {
+   "fact": "Diageo agreed in November 2012 to take control of USL in a ₹11,166 crore deal targeting 53.4%.",
+   "source": "Business Standard (PTI)",
+   "url": "https://www.business-standard.com/article/pti-stories/mallya-seals-rs-11-166-cr-deal-with-diageo-112110900447_1.html",
+   "date": "2012-11"
+  },
+  {
+   "fact": "11 people died in the 4 June 2025 crush outside Chinnaswamy Stadium during RCB's title celebrations; the Karnataka government's report blamed RCB.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/sports/2025/7/18/indian-state-blames-cricket-team-for-deadly-stampede",
+   "date": "2025-07"
+  },
+  {
+   "fact": "The Justice Cunha commission found fault with the police, RCB and the event organisers.",
+   "source": "The News Minute",
+   "url": "https://www.thenewsminute.com/karnataka/bengaluru-stampede-commission-finds-fault-with-police-rcb-organisers",
+   "date": "2025-07"
+  },
+  {
+   "fact": "On 5 March 2025 the health ministry (DGHS Atul Goel) asked the IPL to ban direct and surrogate tobacco and alcohol ads in stadiums and on telecasts.",
+   "source": "The Tribune",
+   "url": "https://www.tribuneindia.com/news/sports/ban-direct-indirect-ads-related-to-tobacco-alcohol-health-ministry-to-ipl",
+   "date": "2025-03"
+  },
+  {
+   "fact": "Diageo named ex-Tesco CEO Dave Lewis as chief executive on 10 November 2025 after Debra Crew's July exit.",
+   "source": "RTE",
+   "url": "https://rte.ie/news/business/2025/1110/1543085-diageo/",
+   "date": "2025-11"
+  },
+  {
+   "fact": "In his first results Lewis cut the interim dividend to 20 cents from 40.5 cents as sales slid.",
+   "source": "The Irish Times",
+   "url": "https://www.irishtimes.com/business/2026/02/25/new-diageo-boss-cuts-dividend-as-guinness-makers-sales-slide",
+   "date": "2026-02"
+  },
+  {
+   "fact": "Diageo net debt was $20.5bn at 30 June 2026, 3.1x adjusted EBITDA.",
+   "source": "Diageo FY26 preliminary results",
+   "url": "https://www.diageo.com/en/news-and-media/press-releases/2026/2026-preliminary-results-year-ended-30-june-2026",
+   "date": "2026-08"
+  },
+  {
+   "fact": "Diageo says that with the EABL and RCB disposals, leverage should be around 2.75x in fiscal 27.",
+   "source": "Diageo Annual Report 2026",
+   "url": "https://www.diageo.com/en/investors/results-reports-and-events/annual-report-2026/chief-executives-statement",
+   "date": "2026"
+  },
+  {
+   "fact": "Houlihan Lokey's 2025 study made RCB the most valuable IPL brand at $269m, up 18.5% after the first title.",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/cricket/ipl/rcb-dethrones-csk-to-become-ipl-s-most-valuable-franchise-at-269-million-125070801417_1.html",
+   "date": "2025-07"
+  },
+  {
+   "fact": "RCB beat Gujarat Titans in the IPL 2026 final to win back-to-back titles.",
+   "source": "IPLT20.com",
+   "url": "https://www.iplt20.com/news/4377/tata-ipl-2026-final-rcb-v-gt-match-report",
+   "date": "2026-05"
+  },
+  {
+   "fact": "Sportico's first IPL valuations put RCB at $1.85bn, second only to Mumbai Indians at $2.1bn.",
+   "source": "Gulf News",
+   "url": "https://gulfnews.com/sport/mumbai-indians-lead-ipl-valuations-at-21-billion-rcb-worth-more-than-shah-rukh-khans-kkr-1.500727776",
+   "date": "2026-10"
+  },
+  {
+   "fact": "Rajasthan Royals went to the Mittal family (75%) and Adar Poonawalla (18%) for about $1.65bn after an earlier Kal Somani deal fell through.",
+   "source": "Sportcal",
+   "url": "https://www.sportcal.com/newsletters/mittal-acquires-ipls-royals-in-1-63bn-deal-after-somani-bid-falls-through",
+   "date": "2026-05"
+  },
+  {
+   "fact": "Lakers controlling stake sold to Mark Walter at a $10bn valuation in 2025, a record for a sports team.",
+   "source": "PBS NewsHour (AP)",
+   "url": "https://www.pbs.org/newshour/nation/buss-family-to-sell-controlling-stake-of-lakers-to-mark-walter-at-10b-valuation-source-tells-ap",
+   "date": "2025-06"
+  }
+ ],
+ "numbers": [
+  {
+   "value": "₹16,660 cr (INR 166.6 bn)",
+   "label": "Official sale price for 100% of RCSPL",
+   "context": "₹16,600 cr is a rounding; ₹16,706 cr and ₹16,739 cr are exchange-rate conversions. Use ₹16,660 cr.",
+   "url": "https://www.diageo.com/en/news-and-media/press-releases/2026/diageo-subsidiary-united-spirits-limited-announces-full-divesture-of-its-stake-in-royal-challengers-sports-pvt-ltd"
+  },
+  {
+   "value": "US$1.78 bn",
+   "label": "Dollar value at announcement",
+   "context": "Most expensive IPL franchise deal so far, above Rajasthan Royals' ~$1.63-1.65bn",
+   "url": "https://www.adityabirla.com/media/press-releases/aditya-birla-group-the-times-of-india-group-bolt-ventures-and-blackstone-to-acquire-cricket-franchise-royal-challengers-bengaluru/"
+  },
+  {
+   "value": "$111.6 m",
+   "label": "Mallya's 2008 price",
+   "context": "About 16x in dollars; Mallya's rupee version is ₹450 cr to ₹16,500 cr, roughly 37x",
+   "url": "https://africa.espn.com/cricket/story/_/id/46859483/ipl-diageo-take-first-steps-towards-divesting-stake-rcb"
+  },
+  {
+   "value": "~₹18,776 cr",
+   "label": "All-in figure incl. ₹540 cr WPL payout and 5% BCCI fee",
+   "context": "Why some say the deal 'nears $2 billion'",
+   "url": "https://dailypioneer.com/news/rcb-deal-nears-2-billion-with-rs-540-crore-payout-for-wpl"
+  },
+  {
+   "value": "₹504 cr",
+   "label": "RCSPL FY25 revenue",
+   "context": "About 1.9% of Diageo India's topline: why the parent calls it 'non-core'",
+   "url": "https://dailypioneer.com/news/rcb-deal-nears-2-billion-with-rs-540-crore-payout-for-wpl"
+  },
+  {
+   "value": "$20.5 bn / 3.1x",
+   "label": "Diageo net debt and leverage, 30 June 2026",
+   "context": "RCB proceeds cut leverage by about 0.1x; target ~2.75x in FY27 with EABL sale",
+   "url": "https://www.diageo.com/en/news-and-media/press-releases/2026/2026-preliminary-results-year-ended-30-june-2026"
+  },
+  {
+   "value": "~$1 bn",
+   "label": "Estimated cash reaching Diageo via its ~55.9% of USL",
+   "context": "Only if USL pays proceeds out; analysts expect a one-time dividend of ₹100-200 per share",
+   "url": "https://theprint.in/economy/london-based-spirits-maker-diageos-cricket-bet-pays-off-rcb-sale-to-bring-in-1-billion-windfall/2888622"
+  },
+  {
+   "value": "11",
+   "label": "Deaths in the 4 June 2025 Chinnaswamy stampede",
+   "context": "One day after the first title; the review was announced five months later",
+   "url": "https://www.aljazeera.com/sports/2025/7/18/indian-state-blames-cricket-team-for-deadly-stampede"
+  },
+  {
+   "value": "₹12,715 cr",
+   "label": "Combined price of Lucknow + Ahmedabad franchises in 2021",
+   "context": "RCB alone sold for more than both new teams together",
+   "url": "https://africa.espn.com/cricket/story/_/id/48297351/utils"
+  },
+  {
+   "value": "₹7,090 cr",
+   "label": "Goenka's LSG bid in 2021",
+   "context": "RCB fetched about 2.35x the record new-team price five years earlier",
+   "url": "https://www.businesstoday.in/latest/corporate/story/sanjiv-goenkas-rpsg-group-mulls-sale-of-15-20-percent-stake-in-lucknow-super-giants-report-559872-2026-10-06"
+  },
+  {
+   "value": "~$900 m",
+   "label": "Gujarat Titans valuation in Torrent's 67% buy (2025)",
+   "context": "RCB's price is roughly double a title-winning team valued 13 months earlier",
+   "url": "https://www.businesstoday.in/latest/corporate/story/rcb-sold-for-nearly-19-cr-as-ipl-franchise-valuations-surge-rajasthan-royals-deal-also-sets-record-522184-2026-03-24"
+  },
+  {
+   "value": "$269 m",
+   "label": "RCB brand value 2025 (Houlihan Lokey)",
+   "context": "Top in IPL, up from $227m; brand value is not enterprise value",
+   "url": "https://www.business-standard.com/cricket/ipl/rcb-dethrones-csk-to-become-ipl-s-most-valuable-franchise-at-269-million-125070801417_1.html"
+  },
+  {
+   "value": "$1.85 bn",
+   "label": "Sportico valuation of RCB, Oct 2026",
+   "context": "Slightly above the sale price after the 2026 title",
+   "url": "https://gulfnews.com/sport/mumbai-indians-lead-ipl-valuations-at-21-billion-rcb-worth-more-than-shah-rukh-khans-kkr-1.500727776"
+  },
+  {
+   "value": "$10 bn",
+   "label": "Lakers valuation in 2025 sale",
+   "context": "RCB is about one-sixth of the top NBA deal",
+   "url": "https://www.pbs.org/newshour/nation/buss-family-to-sell-controlling-stake-of-lakers-to-mark-walter-at-10b-valuation-source-tells-ap"
+  },
+  {
+   "value": "20c vs 40.5c",
+   "label": "Diageo interim dividend cut, Feb 2026",
+   "context": "The cash-squeeze backdrop to the sale",
+   "url": "https://www.irishtimes.com/business/2026/02/25/new-diageo-boss-cuts-dividend-as-guinness-makers-sales-slide"
+  }
+ ],
+ "timeline": [
+  {
+   "date": "Jan 2008",
+   "event": "Mallya's USL buys the Bangalore franchise for $111.6m and names it after Royal Challenge whisky."
+  },
+  {
+   "date": "Apr 2008",
+   "event": "IPL begins; RCB includes a teenage Virat Kohli."
+  },
+  {
+   "date": "Nov 2012",
+   "event": "Diageo agrees ₹11,166 cr deal to take control of USL."
+  },
+  {
+   "date": "Jul 2013 / Apr 2014",
+   "event": "Diageo completes a first purchase (about 25% of USL), then launches a second open offer for 26% more to reach majority control."
+  },
+  {
+   "date": "2016",
+   "event": "Mallya steps down from USL and leaves India; Diageo becomes RCB's ultimate owner."
+  },
+  {
+   "date": "5 Mar 2025",
+   "event": "Health ministry asks IPL to ban direct and surrogate alcohol and tobacco ads."
+  },
+  {
+   "date": "3 Jun 2025",
+   "event": "RCB beat Punjab Kings to win their first IPL title after 18 years."
+  },
+  {
+   "date": "4 Jun 2025",
+   "event": "Stampede outside Chinnaswamy Stadium kills 11; sale rumours follow; USL calls them 'speculative'."
+  },
+  {
+   "date": "Jul 2025",
+   "event": "Diageo CEO Debra Crew exits; Cunha commission faults police, RCB and organisers."
+  },
+  {
+   "date": "5 Nov 2025",
+   "event": "USL announces strategic review of RCSPL, calls it non-core."
+  },
+  {
+   "date": "10 Nov 2025",
+   "event": "Diageo names Dave Lewis CEO."
+  },
+  {
+   "date": "22 Jan 2026",
+   "event": "Adar Poonawalla says he will make a 'strong and competitive' bid."
+  },
+  {
+   "date": "25 Feb 2026",
+   "event": "Lewis halves Diageo interim dividend."
+  },
+  {
+   "date": "24-25 Mar 2026",
+   "event": "USL agrees to sell 100% of RCSPL to Birla-Times-Bolt-Blackstone for INR 166.6bn."
+  },
+  {
+   "date": "May 2026",
+   "event": "Amended SPA signed; RCB win IPL 2026 final vs Gujarat Titans."
+  },
+  {
+   "date": "30 Jun-1 Jul 2026",
+   "event": "CCI clears the acquisition."
+  },
+  {
+   "date": "Oct 2026",
+   "event": "Sportico values RCB at $1.85bn. BCCI clearance and closing not confirmed in sources found as of Dec 2026."
+  }
+ ],
+ "people": [
+  {
+   "name": "Vijay Mallya",
+   "role": "Founder-owner 2008, ex-USL chairman",
+   "why_matters": "Bought the team to advertise Royal Challenge whisky; his 'most people laughed at me' post after the sale is a ready-made hook. Fugitive in UK: handle carefully."
+  },
+  {
+   "name": "Praveen Someshwar",
+   "role": "MD and CEO, United Spirits",
+   "why_matters": "Gave the official reason: 'non-core to our alcobev business'."
+  },
+  {
+   "name": "Sir Dave Lewis",
+   "role": "Diageo CEO from 2026",
+   "why_matters": "'Drastic Dave' of Tesco fame; cut the dividend and pushes disposals. UBS called the sale well timed for him."
+  },
+  {
+   "name": "Debra Crew",
+   "role": "Former Diageo CEO",
+   "why_matters": "Exited July 2025 after the sales slump that set up the asset sales."
+  },
+  {
+   "name": "Kumar Mangalam Birla",
+   "role": "Chairman, Aditya Birla Group",
+   "why_matters": "Lead buyer; 'delighted to become custodians'."
+  },
+  {
+   "name": "Aryaman Vikram Birla",
+   "role": "New RCB chairman",
+   "why_matters": "Ex-first-class cricketer and ex-RR squad member. Covered in sibling reel; mention only."
+  },
+  {
+   "name": "Satyan Gajwani",
+   "role": "Vice chairman; Times Internet chairman",
+   "why_matters": "Times Group also bid for RR; owning a team and a media house raises questions."
+  },
+  {
+   "name": "David Blitzer",
+   "role": "Founder, Bolt Ventures",
+   "why_matters": "US multi-team investor; shows global sports money entering IPL."
+  },
+  {
+   "name": "Adar Poonawalla",
+   "role": "Losing bidder, later RR co-owner",
+   "why_matters": "Public frontrunner who lost RCB, then took 18% of Rajasthan Royals."
+  },
+  {
+   "name": "Virat Kohli",
+   "role": "RCB's only ever-present player",
+   "why_matters": "Most fans think he is the asset; the valuation debate hinges on life after Kohli."
+  }
+ ],
+ "audience_talk": {
+  "summary": "On YouTube, fans care less about Diageo's balance sheet than about who the new owner is and what happens to the name and Kohli. Before the deal, comment sections were a ballot for a 'Bengaluru boy' owner: Nikhil Kamath topped the likes, and Adani and Poonawalla drew hostility ('Royal Challenges Mundra', 'Royal covishield Bengaluru'). After the deal, the fights moved to value. Was RCB underpriced next to Rajasthan Royals? Is the brand only Kohli? One camp says business valuations ignore stars; another says RCB's worth collapses when Kohli retires. A minority calls IPL 'jua' (gambling) or a black-money circus. Stampede videos carry the angriest comments: 'blood ki trophy', calls to ban RCB, and arguments over whether blame lies with RCB management, the government or the crowd. Running jokes: the 'lollipop' trophy meme, 'the owner took longer than RCB's wait for the trophy', and viewers offering to buy RCB for 500 rupees. Almost nobody connects the sale to Diageo's debt or the alcohol-ad crackdown, which leaves that angle open.",
+  "themes": [
+   {
+    "theme": "Who should own RCB: local hero vs billionaire villain",
+    "share": "dominant",
+    "what_they_say": "Fans want a Bengaluru owner (Nikhil Kamath) and reject Adani or Poonawalla, often politically.",
+    "quotes": [
+     {
+      "text": "Nikhil Kamath should take it😊",
+      "platform": "YouTube",
+      "likes": 98,
+      "url": "https://www.youtube.com/watch?v=xyA91nI6M1Q"
+     },
+     {
+      "text": "I want Nikhil to take it and add human touch and tech to make the experience better.. starting with stadiums and beyond",
+      "platform": "YouTube",
+      "likes": 74,
+      "url": "https://www.youtube.com/watch?v=xyA91nI6M1Q"
+     },
+     {
+      "text": "want Nikhil but know ultimately will go to adar Poonawalla",
+      "platform": "YouTube",
+      "likes": 14,
+      "url": "https://www.youtube.com/watch?v=xyA91nI6M1Q"
+     },
+     {
+      "text": "Royal Challenges Mundra",
+      "platform": "YouTube",
+      "likes": 12,
+      "url": "https://www.youtube.com/watch?v=SsNakgtlzuM"
+     },
+     {
+      "text": "Royal covishield Bengaluru",
+      "platform": "YouTube",
+      "likes": 6,
+      "url": "https://www.youtube.com/watch?v=TDLAvYk7g24"
+     },
+     {
+      "text": "Adani should not buy RCB the whole fan base will be against it that crook will spoil the name of RCB qnd its fans . We already had another crook Vijay Malya . No more crooks",
+      "platform": "YouTube",
+      "likes": 0,
+      "url": "https://www.youtube.com/watch?v=fcsCXsVODCw"
+     },
+     {
+      "text": "Aditya Birla ne khreed li h kya agr aisa h to mza a jyega🤗🤗",
+      "platform": "YouTube",
+      "likes": 9,
+      "url": "https://www.youtube.com/watch?v=3xT5PBgz8vs"
+     }
+    ]
+   },
+   {
+    "theme": "Don't touch the name, Kohli is the brand",
+    "share": "common",
+    "what_they_say": "Fear the new owners will rename the team; Kohli is seen as the real value.",
+    "quotes": [
+     {
+      "text": "Just don't change the name , it will lose the charm",
+      "platform": "YouTube",
+      "likes": 29,
+      "url": "https://www.youtube.com/watch?v=xyA91nI6M1Q"
+     },
+     {
+      "text": "RCB name change hoga😢",
+      "platform": "YouTube",
+      "likes": 1,
+      "url": "https://www.youtube.com/watch?v=3xT5PBgz8vs"
+     },
+     {
+      "text": "Malik koi bhi bs team me kohli hona chahiye",
+      "platform": "YouTube",
+      "likes": 1,
+      "url": "https://www.youtube.com/watch?v=SgkQxIhhHs0"
+     },
+     {
+      "text": "RCB को लोग इस लिया खरीद रहे हैं क्योंकि उसमें विराट कोहली है इसलिए लोग RCB का दाम लगा रहे हैं",
+      "platform": "YouTube",
+      "likes": 0,
+      "url": "https://www.youtube.com/watch?v=SsNakgtlzuM"
+     },
+     {
+      "text": "No matter who buy or change name, this team is an Emotion.",
+      "platform": "YouTube",
+      "likes": 0,
+      "url": "https://www.youtube.com/watch?v=Wb63seIghEM"
+     }
+    ]
+   },
+   {
+    "theme": "Was the price right? RCB vs RR and life after Kohli",
+    "share": "common",
+    "what_they_say": "Debate over why RCB fetched only a bit more than RR, and whether RCB's value depends on Kohli.",
+    "quotes": [
+     {
+      "text": "RR ke pass future superstar like vaibhav suryavanshi aur jaiswal h 🔥💗 \nAur RCB ke pass kohli ke retirement ke baad koi bhi brand nhi h 😂🤣",
+      "platform": "YouTube",
+      "likes": 16,
+      "url": "https://www.youtube.com/watch?v=k5sGixMX3Bs"
+     },
+     {
+      "text": "Valuations and business deals at this level don't work on Kohli and non Kohli. If all the IPL teams go on sale, most of them will be sold for 1.5-2 billion dollars on an average even though none of them have Kohli in it. I am a Bangalorean, RCB fan and Kohli fan. But facts are right in front of us.",
+      "platform": "YouTube",
+      "likes": 15,
+      "url": "https://www.youtube.com/watch?v=k5sGixMX3Bs"
+     },
+     {
+      "text": "The actual total amount RCB was sold for is 1.94 billion as 5% commission goes to BCCI and around 70 million for WPL and the amount Diageo gets is 1.78 billion. There is a difference of 1508 crores between the two teams and if some people find that too be small then I don't know what their expectations are 😂😂😂",
+      "platform": "YouTube",
+      "likes": 2,
+      "url": "https://www.youtube.com/watch?v=k5sGixMX3Bs"
+     },
+     {
+      "text": "7:03 A bit undervalued compared to Rajasthan 🥲 but masterstroke 🙌",
+      "platform": "YouTube",
+      "likes": 0,
+      "url": "https://www.youtube.com/watch?v=ibdNmmQ7Klk"
+     },
+     {
+      "text": "Rcb is not worth 50 million , let alone 2 billion . 2 billion is the asking price of best football clubs in the world , not for a chapri league",
+      "platform": "YouTube",
+      "likes": 0,
+      "url": "https://www.youtube.com/watch?v=fcsCXsVODCw"
+     }
+    ]
+   },
+   {
+    "theme": "Stampede guilt: 'blood ki trophy'",
+    "share": "common",
+    "what_they_say": "Anger at RCB and fans over the 11 deaths; split on who is to blame.",
+    "quotes": [
+     {
+      "text": "Our heroes should only be armed forces not cricketers not celebs not politicians.",
+      "platform": "YouTube",
+      "likes": 60,
+      "url": "https://www.youtube.com/watch?v=pEhNdiUp0Xc"
+     },
+     {
+      "text": "Yeh trophy nahi blood ki trophy h...virat ess beach flying kiss kar rahe the...same on you virat",
+      "platform": "YouTube",
+      "likes": 17,
+      "url": "https://www.youtube.com/watch?v=pEhNdiUp0Xc"
+     },
+     {
+      "text": "RCB management 70%, Government 30% responsible for it. Local administrative do not allow permission to RCB management after that they are calling to CM allow permission so big fault of RCB management. So RCB management accept there responsibility. Life is more important & valuable from anything",
+      "platform": "YouTube",
+      "likes": 12,
+      "url": "https://www.youtube.com/watch?v=pEhNdiUp0Xc"
+     },
+     {
+      "text": "This joker of a team has blood in its hand 😡😡😡",
+      "platform": "YouTube",
+      "likes": 1,
+      "url": "https://www.youtube.com/watch?v=xyA91nI6M1Q"
+     }
+    ]
+   },
+   {
+    "theme": "Money cynicism: billionaires, betting, black money",
+    "share": "common",
+    "what_they_say": "IPL as a rich man's toy; contrast with neglected sports; betting apps.",
+    "quotes": [
+     {
+      "text": "No sponsors for ISL, but billionaires for RCB. Truth of our country.",
+      "platform": "YouTube",
+      "likes": 15,
+      "url": "https://www.youtube.com/watch?v=xyA91nI6M1Q"
+     },
+     {
+      "text": "Bhai ye sb bikege kyuki satta app band ho gye to ab utna profit nhi hoga😂😂",
+      "platform": "YouTube",
+      "likes": 0,
+      "url": "https://www.youtube.com/watch?v=SgkQxIhhHs0"
+     },
+     {
+      "text": "Jab indian team paise ke liye pakistan se match khel skti hai to RCB sold ho gyi isme kon si badi baat ho gyi😂😂",
+      "platform": "YouTube",
+      "likes": 19,
+      "url": "https://www.youtube.com/watch?v=SgkQxIhhHs0"
+     }
+    ]
+   },
+   {
+    "theme": "Jokes and memes",
+    "share": "niche",
+    "what_they_say": "Lollipop trophy meme, slow-sale jokes, fans 'buying' RCB.",
+    "quotes": [
+     {
+      "text": "Bruh, the owner took longer than RCB’s wait for the trophy lol!!😂",
+      "platform": "YouTube",
+      "likes": 0,
+      "url": "https://www.youtube.com/watch?v=DpmAFPzu8UY"
+     },
+     {
+      "text": "Bhaii Esme Fans Ka Dil KYu Tutega Thodi N Team Ban Ho Rahi Hai 😅",
+      "platform": "YouTube",
+      "likes": 16,
+      "url": "https://www.youtube.com/watch?v=SgkQxIhhHs0"
+     },
+     {
+      "text": "0:57 Owner bhale koi bhi ho, second trophy loading",
+      "platform": "YouTube",
+      "likes": 0,
+      "url": "https://www.youtube.com/watch?v=ibdNmmQ7Klk"
+     }
+    ]
+   },
+   {
+    "theme": "Finance-curious viewers",
+    "share": "niche",
+    "what_they_say": "Interest in IPL teams as trophy assets and global comparisons.",
+    "quotes": [
+     {
+      "text": "Brilliant breakdown by @Parth Sir! It perfectly illustrates how sports leagues are fundamentally structured for financial success. The concept of an IPL team as a 'Trophy Asset' is fascinating. When you combine the extreme scarcity of having only 10 franchises with the predictable, stable cash flow from BCCI's media rights, it's easy to see why valuations completely bypass traditional DCF models. The cost discipline enforced by auction caps is the real unsung hero of this business model, ensuring long-term profitability regardless of on-field performance.",
+      "platform": "YouTube",
+      "likes": 2,
+      "url": "https://www.youtube.com/watch?v=VbTgEKMgIQM"
+     },
+     {
+      "text": "Nice video explaining the numbers behind IPL. Also, the comparison between the market value of IPL teams to NFL/EPL teams is not quite an apples to apples comparison because IPL has reached these astounding numbers in just 18 years. NFL and EPL have been there for more than 70 years.",
+      "platform": "YouTube",
+      "likes": 1,
+      "url": "https://www.youtube.com/watch?v=J9qLQQGrOD0"
+     },
+     {
+      "text": "Real madrid and Barcelona is not franchise, it's a club owned by fans",
+      "platform": "YouTube",
+      "likes": 20,
+      "url": "https://www.youtube.com/watch?v=xyA91nI6M1Q"
+     }
+    ]
+   }
+  ],
+  "questions_people_ask": [
+   "Who is the new owner of RCB?",
+   "Will RCB's name change under the Birlas?",
+   "Does the ₹16,660 crore price include the WPL women's team?",
+   "Why did Diageo sell RCB right after winning the title?",
+   "Why did RCB sell for only a little more than Rajasthan Royals?",
+   "How much did Vijay Mallya pay for RCB in 2008?",
+   "Will Virat Kohli stay with RCB under new owners?",
+   "How do IPL team owners make money?",
+   "How much would CSK or MI sell for?",
+   "Did the stampede force the sale?"
+  ],
+  "search_and_trend_notes": "Three spikes: June 2025 (title plus stampede plus first sale rumours), 5 November 2025 (strategic review), and 24-26 March 2026 (deal plus Mallya's 'most people laughed at me' post, the most reposted line). A smaller bump on 1 July 2026 (CCI nod) and after the May 2026 back-to-back title. Hindi search phrasing is 'RCB bik gayi'. Running jokes: 'lollipop' trophy meme, 'Royal Challenges Mundra' (Adani), 'Royal covishield' (Poonawalla), 'ee sala cup namde' callbacks."
+ },
+ "perception": {
+  "mainstream_view": "A rich company sold Virat Kohli's team to another rich family for an unimaginable number, probably because of the stampede, and fans mostly care whether the name and Kohli stay.",
+  "camps": [
+   {
+    "name": "Smart-exit camp",
+    "believes": "Diageo sold at peak value after the title to fix its balance sheet; a liquor firm gains little from a team it cannot advertise.",
+    "who": "Finance YouTubers, brokers (Nuvama, UBS), business press"
+   },
+   {
+    "name": "Stampede-blame camp",
+    "believes": "The 11 deaths made RCB toxic for a listed multinational, and the sale is about liability.",
+    "who": "Angry commenters, some press framing"
+   },
+   {
+    "name": "Sold-too-early camp",
+    "believes": "RCB won again in 2026 and Sportico now rates it at $1.85bn; Diageo left money on the table.",
+    "who": "RCB fans, valuation watchers"
+   },
+   {
+    "name": "Overhyped camp",
+    "believes": "RCB's value is Kohli plus PR; once he retires, the brand falls.",
+    "who": "Rival fans (RR, CSK), cynics"
+   },
+   {
+    "name": "Local-owner camp",
+    "believes": "RCB should be owned by a Bengaluru figure (Nikhil Kamath), not a conglomerate.",
+    "who": "Bengaluru fans"
+   }
+  ],
+  "myths": [
+   {
+    "myth": "RCB sold for ₹16,600 crore.",
+    "reality": "The official figure is INR 166.6 billion = ₹16,660 crore (about $1.78bn). Other numbers are rounding or conversions.",
+    "url": "https://www.diageo.com/en/news-and-media/press-releases/2026/diageo-subsidiary-united-spirits-limited-announces-full-divesture-of-its-stake-in-royal-challengers-sports-pvt-ltd"
+   },
+   {
+    "myth": "Diageo sold because of the stampede.",
+    "reality": "No company statement says so. USL's stated reason was 'non-core'; Diageo was also cutting debt and selling other assets like EABL. Press linked the stampede to added caution.",
+    "url": "https://africa.espn.com/cricket/story/_/id/46859483/ipl-diageo-take-first-steps-towards-divesting-stake-rcb"
+   },
+   {
+    "myth": "Vijay Mallya still owned RCB until the sale.",
+    "reality": "Diageo took control of USL from 2012-2014 and Mallya left USL in 2016.",
+    "url": "https://africa.espn.com/cricket/story/_/id/46859483/ipl-diageo-take-first-steps-towards-divesting-stake-rcb"
+   },
+   {
+    "myth": "The price was only for the men's IPL team.",
+    "reality": "RCSPL owns both the IPL and WPL teams, and both are in the deal.",
+    "url": "https://www.diageo.com/en/news-and-media/press-releases/2026/diageo-subsidiary-united-spirits-limited-announces-full-divesture-of-its-stake-in-royal-challengers-sports-pvt-ltd"
+   },
+   {
+    "myth": "The deal closed in March 2026.",
+    "reality": "March was signing. CCI cleared it in July 2026; BCCI clearance and closing were still pending in the reports I found.",
+    "url": "https://indiantelevision.com/mam/united-spirits-q1-profit-climbs-to-rs-463-crore-as-rcb-sale-gains-pace-amid-legal-overhang/"
+   }
+  ],
+  "what_nobody_is_saying": [
+   "RCB was founded as a whisky ad. India's ban on liquor advertising made the team valuable to Mallya, and the 2025 surrogate-ad crackdown took away that purpose.",
+   "RCB made only about 1.9% of Diageo India's revenue: big for fans, small for the seller.",
+   "The money may never fully reach Diageo: USL has to pay it out, and minority USL shareholders get about 44%.",
+   "Diageo sold at $1.78bn in March, RCB won again in May, and Sportico valued it at $1.85bn in October. The seller's timing was good but not perfect.",
+   "A media group (Times) now co-owns the team it covers."
+  ]
+ },
+ "lenses": [
+  {
+   "name": "Whisky ad that became a ₹16,660 cr asset",
+   "angle": "RCB was created to promote Royal Challenge whisky; once alcohol ads were squeezed, a liquor company had no reason to keep it.",
+   "hook": "RCB was never a cricket team. It was a whisky ad.",
+   "structure": "Mallya names team after whisky -> legal billboard under ad ban -> Diageo inherits -> health ministry crackdown -> sold as 'non-core'",
+   "emotion": "curiosity",
+   "why_it_could_work": "A surprising origin story with a clear payoff.",
+   "risk": "The surrogate-ad link is inference; say 'one reason'.",
+   "fit": "b-roll VO"
+  },
+  {
+   "name": "Debt math",
+   "angle": "Diageo has $20.5bn of debt and cut its dividend. RCB was cash it could unlock.",
+   "hook": "Guinness ka maalik karze mein hai. Isliye RCB biki.",
+   "structure": "Diageo troubles -> CEO exits, new 'Drastic Dave' -> dividend cut -> sells EABL and RCB -> leverage target",
+   "emotion": "curiosity",
+   "why_it_could_work": "Explains the 'why' nobody covers.",
+   "risk": "Numbers-heavy; needs graphics.",
+   "fit": "data graphic"
+  },
+  {
+   "name": "Mallya laughed last",
+   "angle": "Called a vanity project, ₹450 cr became ₹16,660 cr. But Mallya didn't get a rupee.",
+   "hook": "Sab hanse the. Aaj woh 450 crore, 16,660 crore hai.",
+   "structure": "2008 auction -> 'vanity project' -> Mallya falls, Diageo takes over -> 2026 sale -> who actually cashed in",
+   "emotion": "irony",
+   "why_it_could_work": "Mallya's quote is viral and polarising.",
+   "risk": "Glorifying a fugitive; add balance about pending cases.",
+   "fit": "talking head"
+  },
+  {
+   "name": "Sold at the peak?",
+   "angle": "Diageo sold after title one; RCB then won title two and is now valued higher.",
+   "hook": "Diageo ne RCB becha. Do mahine baad RCB phir champion.",
+   "structure": "Peak after 2025 -> sale March 2026 -> May 2026 title -> Sportico $1.85bn -> did Diageo blink?",
+   "emotion": "curiosity",
+   "why_it_could_work": "Fresh, counterintuitive and fan-pleasing.",
+   "risk": "The valuation gap is small (~4%); don't overclaim.",
+   "fit": "green screen"
+  },
+  {
+   "name": "The stampede shadow",
+   "angle": "The day after the first title, 11 died. Five months later, the owner put the team up for review.",
+   "hook": "Jis din trophy aayi, usi din 11 log mare.",
+   "structure": "Title -> stampede -> commission blames RCB -> sale rumours -> 'non-core' review",
+   "emotion": "sombre",
+   "why_it_could_work": "Emotional and widely remembered.",
+   "risk": "Causation unproven; sensitive; must be respectful and present both sides.",
+   "fit": "b-roll VO"
+  },
+  {
+   "name": "Price tag vs the world",
+   "angle": "₹16,660 cr is the costliest IPL team, but one-sixth of the Lakers.",
+   "hook": "16,660 crore bahut lagta hai? Lakers 83,000 crore ke the.",
+   "structure": "RCB price -> vs LSG, GT, RR -> vs Celtics, Lakers -> why IPL is still cheap",
+   "emotion": "awe",
+   "why_it_could_work": "Comparisons work as visuals.",
+   "risk": "Convert FX carefully; label approximate.",
+   "fit": "data graphic"
+  },
+  {
+   "name": "Who got the money",
+   "angle": "Follow ₹16,660 cr: USL, Diageo's 56%, minority shareholders, BCCI's 5%.",
+   "hook": "16,660 crore. Diageo ko kitna mila? Pura nahi.",
+   "structure": "Headline price -> BCCI fee -> USL -> dividend expectations -> Diageo's ~$1bn",
+   "emotion": "curiosity",
+   "why_it_could_work": "Finance-explainer appeal.",
+   "risk": "Payout not yet declared; say 'estimated'.",
+   "fit": "screen recording"
+  },
+  {
+   "name": "Bidder war",
+   "angle": "Poonawalla, Mittal, Premji, KKR, Glazers: who wanted RCB and who won.",
+   "hook": "Adani, Poonawalla, Mittal sab line mein the. Jeeta kaun?",
+   "structure": "Sale announced -> bidder parade -> Poonawalla goes public -> Birla consortium wins -> losers buy RR",
+   "emotion": "drama",
+   "why_it_could_work": "Fans love the auction narrative.",
+   "risk": "Some bidder reports are unconfirmed; cite.",
+   "fit": "skit"
+  },
+  {
+   "name": "Liquor brand, cricket's loss",
+   "angle": "Short sketch: a whisky bottle 'breaking up' with a cricket bat.",
+   "hook": "Whisky aur cricket ka breakup ho gaya.",
+   "structure": "Bottle and bat in love 2008 -> ad ban -> stampede fight -> bottle needs money -> new partner arrives",
+   "emotion": "humour",
+   "why_it_could_work": "Funny and shareable while still explaining.",
+   "risk": "Must not look like alcohol promotion.",
+   "fit": "skit"
+  }
+ ],
+ "hooks": [
+  {
+   "line": "RCB was never a cricket team. It was a whisky ad.",
+   "type": "contrarian"
+  },
+  {
+   "line": "16,660 crore mein RCB biki. Becha ek sharaab company ne.",
+   "type": "stat"
+  },
+  {
+   "line": "Mallya ne 450 crore diye. Aaj 16,660 crore.",
+   "type": "stat"
+  },
+  {
+   "line": "Champion banne ke 10 mahine baad RCB bik gayi. Kyun?",
+   "type": "question"
+  },
+  {
+   "line": "Guinness ka maalik karze mein hai. Bill RCB ne bhara.",
+   "type": "contrarian"
+  },
+  {
+   "line": "Jis din trophy aayi, agle din 11 log mare.",
+   "type": "story"
+  },
+  {
+   "line": "Diageo ne becha. Do mahine baad RCB phir jeet gayi.",
+   "type": "story"
+  },
+  {
+   "line": "RCB Lakers ka sirf ek-chhatha hissa hai.",
+   "type": "stat"
+  },
+  {
+   "line": "Most people laughed at me: Vijay Mallya.",
+   "type": "story"
+  },
+  {
+   "line": "Liquor ads banned. Toh liquor company cricket team kyun rakhe?",
+   "type": "question"
+  },
+  {
+   "line": "16,660 crore mein se Diageo ko kitna mila? Pura nahi.",
+   "type": "question"
+  },
+  {
+   "line": "Ek whisky bottle, ek teenager Kohli, aur 18 saal.",
+   "type": "visual"
+  },
+  {
+   "line": "RCB ne Diageo India ka sirf 1.9% revenue kamaya.",
+   "type": "stat"
+  },
+  {
+   "line": "Lucknow aur Ahmedabad dono mila ke bhi RCB se saste.",
+   "type": "stat"
+  },
+  {
+   "line": "Poonawalla, Mittal, Glazers. Sab haare.",
+   "type": "story"
+  },
+  {
+   "line": "Ye 16,600 nahi, 16,660 crore hai. Aur farak padta hai.",
+   "type": "contrarian"
+  }
+ ],
+ "scripts": [
+  {
+   "lens": "Whisky ad that became a ₹16,660 cr asset",
+   "length_sec": 60,
+   "beats": [
+    {
+     "t": "0-3s",
+     "vo": "RCB was never a cricket team. It was a whisky ad.",
+     "visual": "Royal Challenge bottle next to RCB jersey, slow push-in",
+     "text_overlay": "RCB = Royal Challenge whisky"
+    },
+    {
+     "t": "3-12s",
+     "vo": "2008. Vijay Mallya pays 111.6 million dollars for Bangalore and names it after his whisky. Liquor ads are banned in India, so the team becomes a legal billboard.",
+     "visual": "2008 auction archive, Mallya photo, whisky bottle",
+     "text_overlay": "$111.6M | 2008"
+    },
+    {
+     "t": "12-22s",
+     "vo": "Mallya said it himself: he bought RCB to build the Royal Challenge brand. Then Diageo, the makers of Johnnie Walker and Guinness, took over his company.",
+     "visual": "Mallya quote card; USL logo; Diageo logo",
+     "text_overlay": "\"I named the franchise RCB\""
+    },
+    {
+     "t": "22-34s",
+     "vo": "Now look at 2025. The health ministry asks the IPL to ban alcohol and surrogate ads. Diageo is cutting costs, its CEO is gone, and it has 20 billion dollars of debt.",
+     "visual": "Ministry letter headline, Diageo share chart",
+     "text_overlay": "Net debt $20.5B"
+    },
+    {
+     "t": "34-46s",
+     "vo": "RCB brings in 504 crore a year. That is 1.9 percent of Diageo India. So in November it is called 'non-core'.",
+     "visual": "Pie chart 1.9%",
+     "text_overlay": "'Non-core'"
+    },
+    {
+     "t": "46-56s",
+     "vo": "March 2026: sold to Birla, Times, Bolt and Blackstone for 16,660 crore. That's about 16 times what Mallya paid.",
+     "visual": "Deal card with four logos as text, growth bar",
+     "text_overlay": "₹16,660 cr | ~16x"
+    },
+    {
+     "t": "56-60s",
+     "vo": "The whisky ad grew up. It just doesn't need the whisky anymore.",
+     "visual": "Bottle fades, jersey stays",
+     "text_overlay": "Part 2: who got the money?"
+    }
+   ]
+  },
+  {
+   "lens": "Sold at the peak?",
+   "length_sec": 50,
+   "beats": [
+    {
+     "t": "0-3s",
+     "vo": "Diageo ne RCB becha. Do mahine baad RCB phir champion ban gayi.",
+     "visual": "Creator green screen over 2026 final celebration",
+     "text_overlay": "Sold in March. Champions in May."
+    },
+    {
+     "t": "3-12s",
+     "vo": "June 2025: 18 saal baad pehli trophy. Brand value 269 million dollars, IPL mein number one.",
+     "visual": "2025 trophy lift b-roll, brand value bar",
+     "text_overlay": "$269M brand value"
+    },
+    {
+     "t": "12-22s",
+     "vo": "But the next day, 11 people died outside Chinnaswamy. Diageo's own business is slipping. November mein review, March mein sale: 1.78 billion dollars.",
+     "visual": "Respectful stadium still, Diageo headlines",
+     "text_overlay": "$1.78B | Mar 2026"
+    },
+    {
+     "t": "22-34s",
+     "vo": "Phir May 2026: Kohli 75 not out, RCB back-to-back champions. October mein Sportico ne RCB ko 1.85 billion dollars ka bataya.",
+     "visual": "Final scorecard graphic, valuation comparison",
+     "text_overlay": "$1.78B -> $1.85B"
+    },
+    {
+     "t": "34-44s",
+     "vo": "Matlab Diageo ne thoda jaldi becha? Gap sirf 4 percent hai, aur Diageo ko cash chahiye tha. Record price tha.",
+     "visual": "Scale graphic: cash vs trophy",
+     "text_overlay": "Smart exit or early exit?"
+    },
+    {
+     "t": "44-50s",
+     "vo": "Aap batao: aap hote toh bechte ya rakhte?",
+     "visual": "Creator to camera",
+     "text_overlay": "Comment: Bechte ya rakhte?"
+    }
+   ]
+  }
+ ],
+ "visuals": {
+  "direction": "Red-black-gold RCB palette with a cold 'boardroom' grey for Diageo segments. Fast cuts (1.5-2s) on the history beats, slower on numbers. Big condensed sans numbers (Bebas/Anton) with rupee and dollar figures side by side. Reference style: Finshots/Zerodha Varsity-style money graphics mixed with sports-highlight energy. For stampede beats, desaturate and slow down; no crowd-crush footage.",
+  "images": [
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Royal_challengers_bangalore.JPG/1280px-Royal_challengers_bangalore.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Royal_challengers_bangalore.JPG",
+    "caption": "Royal Challengers Bangalore (early era)",
+    "credit": "Schumrossi, Public domain",
+    "use": "2008 origin beat"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Rahul_dravid_Bangalore_Royal_Challengers_%28cropped%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Rahul_dravid_Bangalore_Royal_Challengers_(cropped).jpg",
+    "caption": "Rahul Dravid in early RCB kit",
+    "credit": "Chubby Chandru, CC BY 2.0",
+    "use": "2008 first-season nostalgia"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Royal_Challengers_Bangalore_colours_2008.svg/1280px-Royal_Challengers_Bangalore_colours_2008.svg.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Royal_Challengers_Bangalore_colours_2008.svg",
+    "caption": "RCB 2008 kit colours",
+    "credit": "Juwe at English Wikipedia, CC BY-SA 3.0",
+    "use": "Then vs now kit transition"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Royal_Challengers_Bangalore_colours.svg/1280px-Royal_Challengers_Bangalore_colours.svg.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Royal_Challengers_Bangalore_colours.svg",
+    "caption": "RCB kit colours (later)",
+    "credit": "Juwe at English Wikipedia, CC BY-SA 3.0",
+    "use": "Then vs now kit transition"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Royal_Challenge_whisky_bottle.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Royal_Challenge_whisky_bottle.jpg",
+    "caption": "Royal Challenge whisky bottle",
+    "credit": "BigJolly9, CC BY-SA 3.0",
+    "use": "Hook: 'RCB was a whisky ad' (show briefly, no consumption)"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/United-spirits-logo_2.png",
+    "page": "https://commons.wikimedia.org/wiki/File:United-spirits-logo_2.png",
+    "caption": "United Spirits logo",
+    "credit": "United Spirits Limited, Public domain (per Commons)",
+    "use": "Seller identity card"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Vijay_Mallya_300.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Vijay_Mallya_300.jpg",
+    "caption": "Vijay Mallya portrait",
+    "credit": "Franciscojuanlago, CC BY-SA 4.0",
+    "use": "Mallya quote beat"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Vijaymallya.jpg/1280px-Vijaymallya.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Vijaymallya.jpg",
+    "caption": "Vijay Mallya at World Economic Forum",
+    "credit": "World Economic Forum, CC BY-SA 2.0",
+    "use": "Mallya-era tycoon beat"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Kingfisher_Towers_Bangalore.jpg/1280px-Kingfisher_Towers_Bangalore.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Kingfisher_Towers_Bangalore.jpg",
+    "caption": "Kingfisher Towers, Bengaluru",
+    "credit": "Manoharhd, CC BY-SA 4.0",
+    "use": "Mallya empire / fall beat"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Chinnaswamy_Cricket_Stadium.jpg/1280px-Chinnaswamy_Cricket_Stadium.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Chinnaswamy_Cricket_Stadium.jpg",
+    "caption": "Chinnaswamy Stadium",
+    "credit": "Roving-Aye!, CC BY-SA 2.0",
+    "use": "Home ground establishing shot"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Chinnaswamy_Stadium_MI_vs_RCB.jpg/1280px-Chinnaswamy_Stadium_MI_vs_RCB.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Chinnaswamy_Stadium_MI_vs_RCB.jpg",
+    "caption": "Chinnaswamy during MI vs RCB",
+    "credit": "Ashwin Kumar, CC BY-SA 2.0",
+    "use": "Fan-power beat"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Chinnaswamy_Stadium_May_2014.jpg/1280px-Chinnaswamy_Stadium_May_2014.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Chinnaswamy_Stadium_May_2014.jpg",
+    "caption": "Chinnaswamy, May 2014",
+    "credit": "Visdaviva, CC BY-SA 3.0",
+    "use": "Background for numbers"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Chinnaswamy_Stadium_during_India_vs_New_Zealand_Test_Match%2COctober_2024_2.jpg/1280px-Chinnaswamy_Stadium_during_India_vs_New_Zealand_Test_Match%2COctober_2024_2.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Chinnaswamy_Stadium_during_India_vs_New_Zealand_Test_Match,October_2024_2.jpg",
+    "caption": "Chinnaswamy, October 2024",
+    "credit": "Raghavan2010, CC0",
+    "use": "Sombre stampede beat (empty stands, desaturated)"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Chinnaswamy_Stadium_panoramic_view2.jpg/1280px-Chinnaswamy_Stadium_panoramic_view2.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Chinnaswamy_Stadium_panoramic_view2.jpg",
+    "caption": "Chinnaswamy panorama",
+    "credit": "Indrashis, CC BY-SA 4.0",
+    "use": "Crop to 9:16 for opener"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/M._Chinnaswamy_Stadium_%288697937415%29.jpg/1280px-M._Chinnaswamy_Stadium_%288697937415%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:M._Chinnaswamy_Stadium_(8697937415).jpg",
+    "caption": "Chinnaswamy Stadium exterior/stands",
+    "credit": "Ashwin Kumar from Bangalore, CC BY-SA 2.0",
+    "use": "B-roll"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/M._Chinnaswamy_Stadium_%288699061202%29.jpg/1280px-M._Chinnaswamy_Stadium_%288699061202%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:M._Chinnaswamy_Stadium_(8699061202).jpg",
+    "caption": "Chinnaswamy Stadium",
+    "credit": "Ashwin Kumar from Bangalore, CC BY-SA 2.0",
+    "use": "B-roll"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/IPL_2014_RR_vs_RCB_11th_May_2014_%2813996262488%29.jpg/1280px-IPL_2014_RR_vs_RCB_11th_May_2014_%2813996262488%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:IPL_2014_RR_vs_RCB_11th_May_2014_(13996262488).jpg",
+    "caption": "RR vs RCB, IPL 2014",
+    "credit": "Ramesh NG, CC BY-SA 2.0",
+    "use": "RCB vs RR valuation comparison"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Ipl.svg/1280px-Ipl.svg.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Ipl.svg",
+    "caption": "IPL logo",
+    "credit": "User:Dpkpm007, Public domain (per Commons)",
+    "use": "League valuation graphic"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Bangalore_Palace.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Bangalore_Palace.jpg",
+    "caption": "Bangalore Palace",
+    "credit": "Nikkul at English Wikipedia, CC BY-SA 3.0",
+    "use": "'Royal' Bengaluru identity / local-owner beat"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Virat_Kohli%27s_bat_at_Blades_of_Glory_Cricket_Museum%2C_Pune.jpg/1280px-Virat_Kohli%27s_bat_at_Blades_of_Glory_Cricket_Museum%2C_Pune.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Virat_Kohli%27s_bat_at_Blades_of_Glory_Cricket_Museum,_Pune.jpg",
+    "caption": "Virat Kohli's bat in a museum",
+    "credit": "DesiBoy101, CC BY 4.0",
+    "use": "'Kohli is the brand' beat"
+   }
+  ],
+  "shot_list": [
+   {
+    "shot": "Royal Challenge bottle beside RCB jersey on a table",
+    "how": "shoot yourself",
+    "note": "No pouring or drinking; product as prop only"
+   },
+   {
+    "shot": "2008 IPL auction footage",
+    "how": "archive",
+    "note": "InsideSports clip vK45kcdcTDE as reference; license or use stills"
+   },
+   {
+    "shot": "Mallya addressing team (old RCB video)",
+    "how": "archive",
+    "note": "RCB official video 0rIpvF-dWuU, fair-use length only"
+   },
+   {
+    "shot": "Screen recording of Diageo press release and USL BSE filing",
+    "how": "screen record",
+    "note": "Highlight 'INR 166.6 billion'"
+   },
+   {
+    "shot": "Diageo share price chart 2023-2026",
+    "how": "screen record",
+    "note": "Google Finance DGE.L"
+   },
+   {
+    "shot": "2025 final winning moment, Kohli crying",
+    "how": "archive",
+    "note": "Use official RCB/IPL clips under fair use limits"
+   },
+   {
+    "shot": "Empty Chinnaswamy gates, slow pan",
+    "how": "stock",
+    "note": "No crush footage; respectful"
+   },
+   {
+    "shot": "Health ministry letter headline",
+    "how": "screen record",
+    "note": "Tribune article"
+   },
+   {
+    "shot": "Mallya's March 2026 X post",
+    "how": "screen record",
+    "note": "'Most people laughed at me'"
+   },
+   {
+    "shot": "Deal card: four buyers as text tiles",
+    "how": "AI generate",
+    "note": "Avoid real logos unless licensed"
+   },
+   {
+    "shot": "Bar race: LSG, GT, RR, RCB prices",
+    "how": "stock",
+    "note": "Build in After Effects/Canva"
+   },
+   {
+    "shot": "Pie chart: RCB = 1.9% of Diageo India revenue",
+    "how": "AI generate",
+    "note": "Simple flat chart"
+   },
+   {
+    "shot": "2026 final: Kohli 75* finish",
+    "how": "archive",
+    "note": "For 'sold at the peak' lens"
+   },
+   {
+    "shot": "Creator holding a ₹500 note, 'main kharid lunga' joke",
+    "how": "shoot yourself",
+    "note": "Callback to comment jokes"
+   },
+   {
+    "shot": "Lakers/Celtics comparison card",
+    "how": "AI generate",
+    "note": "Text-only, no team logos"
+   },
+   {
+    "shot": "Money-flow diagram: ₹16,660 cr to BCCI 5%, USL, Diageo 56%",
+    "how": "AI generate",
+    "note": "Sankey style"
+   },
+   {
+    "shot": "Bengaluru street fan with RCB flag",
+    "how": "shoot yourself",
+    "note": "Vox-pop 'name change hona chahiye?'"
+   }
+  ],
+  "graphics": [
+   {
+    "idea": "Growth bar 2008 to 2026",
+    "data": "$111.6M (2008) -> $1.78B (2026), ~16x; Mallya's ₹450 cr -> ₹16,660 cr"
+   },
+   {
+    "idea": "IPL franchise price ladder",
+    "data": "GT ~$900M (2025, 67% deal) | LSG ₹7,090 cr (2021) | Lucknow+Ahmedabad ₹12,715 cr (2021) | RR ~$1.65B (2026) | RCB ₹16,660 cr / $1.78B (2026)"
+   },
+   {
+    "idea": "Diageo stress dashboard",
+    "data": "Net debt $20.5B | leverage 3.1x | dividend 40.5c -> 20c | CEO change Jul/Nov 2025 | target 2.75x FY27"
+   },
+   {
+    "idea": "Pie: RCB share of Diageo India",
+    "data": "RCSPL revenue ₹504 cr = 1.9% of Diageo India topline (FY25)"
+   },
+   {
+    "idea": "Price confusion text card",
+    "data": "₹16,600 (rounded) | ₹16,660 (official INR 166.6 bn) | ₹16,706 / ₹16,739 (FX conversions) | ~₹18,776 (all-in with WPL payout + BCCI 5%)"
+   },
+   {
+    "idea": "Sold vs valued later",
+    "data": "Sale $1.78B (Mar 2026) vs Sportico $1.85B (Oct 2026); MI $2.1B, CSK $1.75B, KKR $1.73B"
+   },
+   {
+    "idea": "Global comparison",
+    "data": "RCB $1.78B | Celtics $6.1B (2025) | Lakers $10B (2025)"
+   },
+   {
+    "idea": "Timeline strip",
+    "data": "2008 buy -> 2012 Diageo deal -> 2016 Mallya exits -> Jun 2025 title + stampede -> Nov 2025 review -> Mar 2026 sale -> Jul 2026 CCI"
+   }
+  ],
+  "image_searches": [
+   {
+    "label": "2008 IPL auction Mallya",
+    "query": "Vijay Mallya IPL auction 2008 Bangalore franchise"
+   },
+   {
+    "label": "Royal Challenge whisky",
+    "query": "Royal Challenge whisky bottle United Spirits"
+   },
+   {
+    "label": "Mallya with RCB team",
+    "query": "Vijay Mallya RCB dugout 2010 Getty"
+   },
+   {
+    "label": "Kohli young RCB",
+    "query": "Virat Kohli 2008 Royal Challengers Bangalore debut"
+   },
+   {
+    "label": "RCB 2025 trophy",
+    "query": "RCB IPL 2025 trophy lift Kohli Patidar"
+   },
+   {
+    "label": "Chinnaswamy stampede gates",
+    "query": "Chinnaswamy stadium gate June 4 2025 crowd"
+   },
+   {
+    "label": "Diageo HQ",
+    "query": "Diageo headquarters London building"
+   },
+   {
+    "label": "Dave Lewis Diageo",
+    "query": "Dave Lewis Diageo CEO 2026"
+   },
+   {
+    "label": "Birla family RCB",
+    "query": "Kumar Mangalam Birla Aryaman Birla RCB 2026"
+   },
+   {
+    "label": "Mallya post",
+    "query": "Vijay Mallya most people laughed at me RCB post"
+   },
+   {
+    "label": "RCB 2026 final",
+    "query": "RCB vs GT IPL 2026 final Kohli 75 celebration"
+   },
+   {
+    "label": "Health ministry IPL ads",
+    "query": "health ministry IPL surrogate alcohol advertisement letter 2025"
+   },
+   {
+    "label": "USL BSE filing",
+    "query": "United Spirits BSE disclosure RCSPL sale March 2026"
+   },
+   {
+    "label": "Blackstone and Bolt",
+    "query": "David Blitzer Bolt Ventures cricket"
+   }
+  ],
+  "ai_image_prompts": [
+   "Vertical 9:16, a crystal whisky bottle on a dark boardroom table slowly turning into a red-and-gold cricket helmet, dramatic rim lighting, cinematic, no text, no brand labels",
+   "Vertical 9:16, a giant rupee-symbol cheque reading 16,660 crore floating above a packed night cricket stadium in red and gold, photoreal, shallow depth of field, no logos",
+   "Vertical 9:16, a London glass office tower with a gold cricket trophy on a desk being handed across to another hand, overcast light, editorial photo style, no logos",
+   "Vertical 9:16, minimal flat infographic background, black and red gradient, gold accent lines, space for a bar chart, clean modern style",
+   "Vertical 9:16, a lone cricket fan in a red jersey sitting on empty stadium steps at dusk, contemplative, muted colours, photoreal",
+   "Vertical 9:16, auction gavel striking over a stack of cricket bats and dollar notes, warm spotlight, black background, high detail"
+  ],
+  "sound": [
+   "Opener: low cinematic boom on the hook, then a ticking-clock bed for the money beats",
+   "Mallya beat: retro 2008 Bollywood-style brass sting for nostalgia",
+   "Stampede beat: drop music to near silence, soft piano only",
+   "Sold-at-peak lens: trending 'plot twist' audio or the stadium 'RCB RCB' chant",
+   "SFX: cash-register ding on each number, gavel hit on 'sold', glass clink cut short on the whisky line"
+  ]
+ },
+ "videos": [
+  {
+   "id": "W8rqcJriE60",
+   "title": "IPL Champions RCB Sold To Aditya Birla Group-Led Consortium For Rs 16,660 Crore",
+   "channel": "Business Today",
+   "views": 9616,
+   "duration_s": 195,
+   "kind": "news",
+   "why": "Clean English news package of the deal",
+   "moment": ""
+  },
+  {
+   "id": "U3_40HJv2Oo",
+   "title": "RCB Sold For ₹16,660 Cr! Aditya Birla Group-Led Consortium Takes Over IPL Giants | IPL 2026 | News9",
+   "channel": "NEWS9 Live",
+   "views": 7354,
+   "duration_s": 225,
+   "kind": "news",
+   "why": "Deal facts and studio graphics",
+   "moment": ""
+  },
+  {
+   "id": "J9qLQQGrOD0",
+   "title": "RCB Sold for ₹16,660 Crore. Where Did the Money Go?",
+   "channel": "But why?",
+   "views": 1450,
+   "duration_s": 975,
+   "kind": "explainer",
+   "why": "Closest existing take on the 'who got the money' lens; compare to avoid duplication",
+   "moment": ""
+  },
+  {
+   "id": "0O71lDEHzzU",
+   "title": "RCB Sold For $1.78 Billion To Aditya Birla-Times Consortium; Rajasthan Royals Fetches $1.63 Bn",
+   "channel": "India Today",
+   "views": 2054,
+   "duration_s": 1289,
+   "kind": "news",
+   "why": "RCB and RR deals discussed together; comparison soundbites",
+   "moment": ""
+  },
+  {
+   "id": "ZU-DZLhIgpc",
+   "title": "A record IPL deal of ₹16,660 crore, who is the new owner of RCB? He was a former RR player.",
+   "channel": "Lallantop Sports",
+   "views": 6634,
+   "duration_s": 179,
+   "kind": "style reference",
+   "why": "Hindi hook construction around a twist",
+   "moment": ""
+  },
+  {
+   "id": "Jlr-uuykSP8",
+   "title": "RCB SOLD for ₹16,706 Crore! Aditya Birla, TOI Group, Blackstone, Bolt Take Over IPL Champions!",
+   "channel": "RCBIANS Official and Sports Talk With Rohit",
+   "views": 3617,
+   "duration_s": 836,
+   "kind": "explainer",
+   "why": "Fan-channel reaction; shows the ₹16,706 cr variant in circulation",
+   "moment": ""
+  },
+  {
+   "id": "7aj5Tb0Hot4",
+   "title": "Diageo बेचने वाली है अपनी RCB फ्रैंचाइज, जानिए कब होगी डील?",
+   "channel": "Lallantop Sports",
+   "views": 1272,
+   "duration_s": 158,
+   "kind": "news",
+   "why": "Nov 2025 strategic-review coverage in Hindi",
+   "moment": ""
+  },
+  {
+   "id": "DpmAFPzu8UY",
+   "title": "RCB Sale | Royal Challengers Bangalore की फ्रेंचाइजी बिकेगी, कौन होगा नया मालिक? | BIZ Tak",
+   "channel": "Biz Tak",
+   "views": 35628,
+   "duration_s": 249,
+   "kind": "news",
+   "why": "Hindi business framing of the sale",
+   "moment": ""
+  },
+  {
+   "id": "9otswj-C9jk",
+   "title": "Virat Kohli की Royal Challengers Bengaluru बिक जाएगी, कौन बनेगा नया मालिक? | BIZ Tak",
+   "channel": "Biz Tak",
+   "views": 23692,
+   "duration_s": 262,
+   "kind": "news",
+   "why": "Kohli-led framing that drives clicks",
+   "moment": ""
+  },
+  {
+   "id": "SsNakgtlzuM",
+   "title": "RCB को ख़रीदने के लिए Adani क्यों बेताब हैं? Vijay Mallya | Virat Kohli",
+   "channel": "Khabargaon",
+   "views": 38341,
+   "duration_s": 432,
+   "kind": "explainer",
+   "why": "Bidder-war narrative; comments show anti-Adani sentiment",
+   "moment": ""
+  },
+  {
+   "id": "MW0L9izUoOg",
+   "title": "RCB Sale Update: USL Invites Bids | KKR–Ranjan Pai Talks, Temasek Interest",
+   "channel": "moneycontrol",
+   "views": 2434,
+   "duration_s": 160,
+   "kind": "news",
+   "why": "Bidder details for the bidder-war lens",
+   "moment": ""
+  },
+  {
+   "id": "Iaqn4M-ubt4",
+   "title": "RCB For Sale? | Diageo Announces Strategic Review Of IPL Team Ownership | Breaking News",
+   "channel": "ET Now",
+   "views": 987,
+   "duration_s": 83,
+   "kind": "news",
+   "why": "5 Nov 2025 announcement clip",
+   "moment": ""
+  },
+  {
+   "id": "TDLAvYk7g24",
+   "title": "RCB ON SALE: ADAR POONAWALLA TO PLACE A STRONG BID FOR RCB TEAM | IPL 2026 | Cricket | Sports Tak",
+   "channel": "Sports Tak",
+   "views": 57868,
+   "duration_s": 269,
+   "kind": "news",
+   "why": "Poonawalla bid moment",
+   "moment": ""
+  },
+  {
+   "id": "fcsCXsVODCw",
+   "title": "What If RCB Was Actually Sold for $2 Billion?",
+   "channel": "CREX - Just Cricket",
+   "views": 7795,
+   "duration_s": 259,
+   "kind": "style reference",
+   "why": "'What if' explainer format",
+   "moment": ""
+  },
+  {
+   "id": "xyA91nI6M1Q",
+   "title": "RCB Officially Up For Auction; Who Will Ultimately Secure Ownership Of The Franchise? | RCB Auction",
+   "channel": "NDTV Profit",
+   "views": 103764,
+   "duration_s": 362,
+   "kind": "news",
+   "why": "Most-viewed pre-deal explainer; comments are the best audience source",
+   "moment": ""
+  },
+  {
+   "id": "VbTgEKMgIQM",
+   "title": "RCB Sold for ₹16,600 Cr, But Why? | The Unusual Logic of RCB Investment | The Valuation School",
+   "channel": "The Valuation School",
+   "views": 27478,
+   "duration_s": 2063,
+   "kind": "podcast clip",
+   "why": "Long-form valuation logic; trophy-asset framing",
+   "moment": ""
+  },
+  {
+   "id": "Ht8r8BFSRi4",
+   "title": "IPL Business Decoded: From $100M To $1.8B Valuations | How Franchises Make ₹120-140 Cr Profit | N18V",
+   "channel": "CNBC-TV18",
+   "views": 3672,
+   "duration_s": 223,
+   "kind": "explainer",
+   "why": "Profit per franchise numbers",
+   "moment": ""
+  },
+  {
+   "id": "k5sGixMX3Bs",
+   "title": "Why RCB and Rajasthan Royals Sold at Similar Prices Despite Huge Brand Gap Full IPL Business Model",
+   "channel": "CricketNews247",
+   "views": 19401,
+   "duration_s": 246,
+   "kind": "explainer",
+   "why": "RCB vs RR debate starter",
+   "moment": ""
+  },
+  {
+   "id": "ibdNmmQ7Klk",
+   "title": "BIGGEST MISTAKE OF RCB? |Inside IPL’s Biggest Deal",
+   "channel": "CREX - Just Cricket",
+   "views": 2559,
+   "duration_s": 437,
+   "kind": "explainer",
+   "why": "Deal breakdown with timestamps fans reference",
+   "moment": "0:57, 7:03"
+  },
+  {
+   "id": "Wb63seIghEM",
+   "title": "RCB sold even after winning the trophy 😳 | Adani Deal Explained",
+   "channel": "digitalOdd by Deepak Roy ",
+   "views": 43281,
+   "duration_s": 581,
+   "kind": "explainer",
+   "why": "'Sold even after winning' angle",
+   "moment": ""
+  },
+  {
+   "id": "SgkQxIhhHs0",
+   "title": "IPL : RCB TEAM SOLD, बिकने को ऐसे हुई तैयार | Franchise Price | Virat Kohli | Auction |Rajat Patidar",
+   "channel": "News24 Sports and News 24",
+   "views": 127360,
+   "duration_s": 286,
+   "kind": "news",
+   "why": "High-view Hindi news; comments show joke culture",
+   "moment": ""
+  },
+  {
+   "id": "3xT5PBgz8vs",
+   "title": "Breaking News : IPL Franchise RCB Is Sold Finally | New Owner | Most Expensive Team | Price | Value",
+   "channel": "News24 Sports and News 24",
+   "views": 52698,
+   "duration_s": 260,
+   "kind": "news",
+   "why": "Fan reaction in comments",
+   "moment": ""
+  },
+  {
+   "id": "b2lNnYnsuOw",
+   "title": "Aditya Birla-Led Consortium Set To Buy RCB For $1.8 Billion | RCB To Be Sold For Over ₹16000 Cr",
+   "channel": "NDTV Profit",
+   "views": 15264,
+   "duration_s": 143,
+   "kind": "short",
+   "why": "Short-form news template",
+   "moment": ""
+  },
+  {
+   "id": "knvNnbQVuAA",
+   "title": "Birla-Led Consortium Buys RCB For $1.8 Billion | IPL | Royal Challengers Bengaluru | N18V",
+   "channel": "CNBC-TV18",
+   "views": 7715,
+   "duration_s": 181,
+   "kind": "short",
+   "why": "Business-channel short format",
+   "moment": ""
+  },
+  {
+   "id": "yHyTRuDT_vk",
+   "title": "RCB News | RCB Sold For ₹16,000 Crore, Becomes Most Valuable IPL Franchise",
+   "channel": "NDTV",
+   "views": 28825,
+   "duration_s": 90,
+   "kind": "short",
+   "why": "90s news short pacing",
+   "moment": ""
+  },
+  {
+   "id": "d-pDUu90EeY",
+   "title": "From Rejection to Ownership: RCB Sold for ₹16,706 Crore | Aryaman Birla to Take Charge as Chairman",
+   "channel": "Sakshi TV Sports",
+   "views": 79628,
+   "duration_s": 143,
+   "kind": "short",
+   "why": "Aryaman angle (sibling reel territory)",
+   "moment": ""
+  },
+  {
+   "id": "nLQDj0pilFY",
+   "title": "Rajasthan Royals Sold At $1.63 Bn (24x Returns)| RCB Bought By Times, Birla, Blackstone, Bolt | N18V",
+   "channel": "CNBC-TV18",
+   "views": 1728,
+   "duration_s": 191,
+   "kind": "news",
+   "why": "'24x returns' framing for RR, mirror it for RCB",
+   "moment": ""
+  },
+  {
+   "id": "I8lnoOtpwxU",
+   "title": "RCB & RR Sold in Billion-Dollar Deals | New RCB Owners: Birla, Times Group & Blackstone | GRAVITAS",
+   "channel": "WION",
+   "views": 2541,
+   "duration_s": 224,
+   "kind": "news",
+   "why": "International framing",
+   "moment": ""
+  },
+  {
+   "id": "WUYTgXeqnfw",
+   "title": "RCB Team बिकने पर Vijay Mallya का Emotional Reaction : Virat Kohli से लगायी आखरी गुहार !",
+   "channel": "Oneindia Hindi | वनइंडिया हिंदी",
+   "views": 30519,
+   "duration_s": 239,
+   "kind": "news",
+   "why": "Mallya reaction beat",
+   "moment": ""
+  },
+  {
+   "id": "yaa_G0slU9k",
+   "title": "నా పెట్టుబడి 37 రెట్లు పెరిగింది : Vijay Mallya reacts to blockbuster RCB sale",
+   "channel": "NTV Sports",
+   "views": 3229,
+   "duration_s": 98,
+   "kind": "news",
+   "why": "'37x' framing of Mallya's rupee math",
+   "moment": ""
+  },
+  {
+   "id": "0rIpvF-dWuU",
+   "title": "Dr Vijay Mallya addresses the team",
+   "channel": "Royal Challengers Bengaluru",
+   "views": 490106,
+   "duration_s": 110,
+   "kind": "source footage",
+   "why": "Archive Mallya with RCB players",
+   "moment": ""
+  },
+  {
+   "id": "vK45kcdcTDE",
+   "title": "First Ever IPL Auction (IPL 2008) First Time Ever",
+   "channel": "InsideSports",
+   "views": 350858,
+   "duration_s": 151,
+   "kind": "source footage",
+   "why": "2008 auction visuals",
+   "moment": ""
+  },
+  {
+   "id": "GlPYxfCyoF8",
+   "title": "RCB Full Documentary | From Rock Bottom to Back-to-Back Champions 🏆",
+   "channel": "TFV-Cricket Long and TFV-Cricket",
+   "views": 286779,
+   "duration_s": 1311,
+   "kind": "documentary",
+   "why": "Full RCB history for backstory b-roll",
+   "moment": ""
+  },
+  {
+   "id": "WZPY3xVedQc",
+   "title": "Virat Kohli talks about the IPL 2025 win, Rajat Patidar, Jitesh Sharma and more",
+   "channel": "Royal Challengers Bengaluru",
+   "views": 3193093,
+   "duration_s": 187,
+   "kind": "interview",
+   "why": "Emotional title context",
+   "moment": ""
+  },
+  {
+   "id": "KntOGN-KEx8",
+   "title": "RCB  Winning Moment in IPL Final 2025 Vs PBKS🔥 | Virat Kohli #rcbians #rcb #ipl2025 #ipl",
+   "channel": "Stadium Yatra",
+   "views": 871820,
+   "duration_s": 203,
+   "kind": "source footage",
+   "why": "2025 winning moment",
+   "moment": ""
+  },
+  {
+   "id": "pEhNdiUp0Xc",
+   "title": "🔴 BREAKING: 11 dead in RCB's Stampede victory, yet why did the celebrations continue? Vikrant Gupta",
+   "channel": "Sports Tak",
+   "views": 284536,
+   "duration_s": 585,
+   "kind": "news",
+   "why": "Stampede context; comment section shows blame debate",
+   "moment": ""
+  },
+  {
+   "id": "HSRlL6eydlA",
+   "title": "‘Kohli Kohli’ Chants Turn to Cries: Virat Kholi's RCB Victory Parade Ends in Stampede Tragedy",
+   "channel": "moneycontrol",
+   "views": 136782,
+   "duration_s": 214,
+   "kind": "news",
+   "why": "Stampede reporting",
+   "moment": ""
+  },
+  {
+   "id": "asH0nci2lkU",
+   "title": "RCB victory IPL parade stampede in Bengaluru: Overcrowding, free passes among causes",
+   "channel": "The Hindu",
+   "views": 6218,
+   "duration_s": 157,
+   "kind": "news",
+   "why": "Causes explained, sober tone",
+   "moment": ""
+  },
+  {
+   "id": "Wz7oYCqMg_g",
+   "title": "Spirits giant Diageo taps former Tesco chief Dave Lewis for CEO role | REUTERS",
+   "channel": "Reuters",
+   "views": 15084,
+   "duration_s": 66,
+   "kind": "news",
+   "why": "Diageo leadership change b-roll",
+   "moment": ""
+  },
+  {
+   "id": "TcuXDIhgJ0s",
+   "title": "Diageo cuts guidance after reporting a weak quarter",
+   "channel": "CNBC Television",
+   "views": 2451,
+   "duration_s": 168,
+   "kind": "news",
+   "why": "Diageo troubles soundbite",
+   "moment": ""
+  },
+  {
+   "id": "aN4ebFZ5ThQ",
+   "title": "Sir Dave Lewis on Diageo’s strategy",
+   "channel": "Diageo",
+   "views": 182,
+   "duration_s": 99,
+   "kind": "interview",
+   "why": "Lewis on strategy, official source",
+   "moment": ""
+  },
+  {
+   "id": "4DhK260KYzQ",
+   "title": "Business Model of IPL | How IPL Teams Make Money? | Dhruv Rathee",
+   "channel": "Dhruv Rathee",
+   "views": 9471165,
+   "duration_s": 840,
+   "kind": "explainer",
+   "why": "Format reference for money explainers",
+   "moment": ""
+  },
+  {
+   "id": "EHlnbqZMSlI",
+   "title": "Mittal Family To Hold 75% Stake & Adar Poonawalla 18% | Rajasthan Royals | IPL | CNBC TV18",
+   "channel": "not returned by yt.py (title cites CNBC TV18)",
+   "views": 0,
+   "duration_s": 188,
+   "kind": "news",
+   "why": "RR resale details for the comparison",
+   "moment": ""
+  }
+ ],
+ "creator_refs": [
+  {
+   "name": "Dhruv Rathee",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=4DhK260KYzQ",
+   "steal": "Clean money-flow diagrams explaining IPL business (9.4M views on 'Business Model of IPL')"
+  },
+  {
+   "name": "The Valuation School (Parth Verma)",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=VbTgEKMgIQM",
+   "steal": "'Trophy asset' framing and DCF-doesn't-apply argument; viewers quote it back"
+  },
+  {
+   "name": "CNBC-TV18 N18V",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=Ht8r8BFSRi4",
+   "steal": "Headline stat in the title ('From $100M To $1.8B'), 4-minute pace"
+  },
+  {
+   "name": "Lallantop Sports",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=ZU-DZLhIgpc",
+   "steal": "Hindi storytelling with a twist hook ('He was a former RR player')"
+  },
+  {
+   "name": "CREX - Just Cricket",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=fcsCXsVODCw",
+   "steal": "'What if' framing and a trusted presenter face; comments mention trust"
+  },
+  {
+   "name": "Khabargaon",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=SsNakgtlzuM",
+   "steal": "Question-led Hindi title naming a polarising figure to drive comments"
+  },
+  {
+   "name": "CricketNews247",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=k5sGixMX3Bs",
+   "steal": "Comparison hook (RCB vs RR price) that sparks fan-war comments"
+  }
+ ],
+ "format_ideas": [
+  {
+   "format": "3-part series",
+   "how": "Part 1 whisky origin, Part 2 why Diageo sold (debt + ad ban + stampede), Part 3 who got the money."
+  },
+  {
+   "format": "Carousel companion",
+   "how": "8 slides: price ladder, timeline, Mallya quote, Diageo dashboard, price-confusion card, comments poll."
+  },
+  {
+   "format": "Poll reel",
+   "how": "End on 'Bechte ya rakhte?' and pin a comment poll; follow with results reel."
+  },
+  {
+   "format": "Duet/stitch",
+   "how": "Stitch Mallya's 'most people laughed at me' post with a 'but here is what he did not say' fact-check."
+  },
+  {
+   "format": "Myth-buster",
+   "how": "Five fast myths (₹16,600, stampede-caused, Mallya owned it, men's only, deal closed) with red X / green tick."
+  },
+  {
+   "format": "Update reel",
+   "how": "When BCCI clearance or closing is announced, post a 20s 'it's official' follow-up."
+  }
+ ],
+ "captions_and_cta": {
+  "captions": [
+   "RCB was born as a whisky ad. 18 years later a liquor giant sold it for ₹16,660 crore. Here's why.",
+   "Mallya paid $111.6M. Diageo sold for $1.78B. Then RCB won again. Smart exit or early exit?",
+   "Debt, an ad ban and a tragedy: the real reasons a liquor company let RCB go."
+  ],
+  "comment_bait": [
+   "Aap Diageo hote toh RCB bechte ya rakhte?",
+   "Kohli ke baad RCB ki value badhegi ya giregi?",
+   "RCB ka naam badalna chahiye ya nahi?"
+  ],
+  "hashtags": [
+   "#RCB",
+   "#RoyalChallengersBengaluru",
+   "#IPL",
+   "#Diageo",
+   "#VijayMallya",
+   "#ViratKohli",
+   "#IPLBusiness",
+   "#BusinessOfCricket",
+   "#AdityaBirla",
+   "#EeSalaCupNamde",
+   "#CricketExplained",
+   "#Finshorts",
+   "#IPL2026",
+   "#SportsBusiness"
+  ]
+ },
+ "risks": [
+  {
+   "risk": "factual: price confusion",
+   "mitigation": "Say ₹16,660 crore (INR 166.6 bn, ~$1.78bn) and explain that other figures are rounding/FX. Do not use ₹16,600 as the official number."
+  },
+  {
+   "risk": "factual: deal status",
+   "mitigation": "Say 'agreed in March, cleared by CCI in July'; do not say 'completed' unless BCCI clearance/closing is confirmed at publish time."
+  },
+  {
+   "risk": "factual/legal: stampede causation",
+   "mitigation": "No company statement links the sale to the stampede. Use 'reports linked' and present the stated 'non-core' reason. Commission findings are contested; the matter is in court."
+  },
+  {
+   "risk": "sensitivity: 11 deaths",
+   "mitigation": "No crush footage, no jokes near this beat, name it as a tragedy, consider on-screen condolence."
+  },
+  {
+   "risk": "legal: Vijay Mallya",
+   "mitigation": "He is an accused in ongoing cases; describe him factually and avoid celebrating him."
+  },
+  {
+   "risk": "regulatory: alcohol promotion",
+   "mitigation": "Show bottles only as historical props, no consumption or brand praise; ASCI surrogate rules apply to creators too."
+  },
+  {
+   "risk": "copyright: IPL/RCB footage",
+   "mitigation": "Use short clips with commentary, stills from Commons, or shoot your own b-roll; avoid full broadcast segments."
+  },
+  {
+   "risk": "backlash: fan anger",
+   "mitigation": "Avoid calling RCB 'just a whisky ad' dismissively; frame it as origin story."
+  }
+ ],
+ "sources": [
+  {
+   "title": "Diageo subsidiary USL announces full divesture of its stake in RCSPL",
+   "url": "https://www.diageo.com/en/news-and-media/press-releases/2026/diageo-subsidiary-united-spirits-limited-announces-full-divesture-of-its-stake-in-royal-challengers-sports-pvt-ltd",
+   "publisher": "Diageo plc"
+  },
+  {
+   "title": "Aditya Birla Group, TOI Group, Bolt Ventures and Blackstone to acquire RCB",
+   "url": "https://www.adityabirla.com/media/press-releases/aditya-birla-group-the-times-of-india-group-bolt-ventures-and-blackstone-to-acquire-cricket-franchise-royal-challengers-bengaluru/",
+   "publisher": "Aditya Birla Group"
+  },
+  {
+   "title": "RCB sale (consortium, price, history)",
+   "url": "https://africa.espn.com/cricket/story/_/id/48297351/utils",
+   "publisher": "ESPNcricinfo"
+  },
+  {
+   "title": "Diageo take first steps towards divesting stake in RCB",
+   "url": "https://africa.espn.com/cricket/story/_/id/46859483/ipl-diageo-take-first-steps-towards-divesting-stake-rcb",
+   "publisher": "ESPNcricinfo"
+  },
+  {
+   "title": "RCB sold as IPL franchise valuations surge; RR deal also sets record",
+   "url": "https://www.businesstoday.in/latest/corporate/story/rcb-sold-for-nearly-19-cr-as-ipl-franchise-valuations-surge-rajasthan-royals-deal-also-sets-record-522184-2026-03-24",
+   "publisher": "Business Today"
+  },
+  {
+   "title": "RCB deal nears $2 billion with Rs 540 crore payout for WPL",
+   "url": "https://dailypioneer.com/news/rcb-deal-nears-2-billion-with-rs-540-crore-payout-for-wpl",
+   "publisher": "The Pioneer"
+  },
+  {
+   "title": "CCI approves acquisition of RCB parent company",
+   "url": "https://www.scconline.com/blog/post/2026/07/02/cci-approves-acquisition-of-royal-challengers-bengaluru-parent-company/",
+   "publisher": "SCC Online"
+  },
+  {
+   "title": "United Spirits Q1 profit climbs as RCB sale gains pace amid legal overhang",
+   "url": "https://indiantelevision.com/mam/united-spirits-q1-profit-climbs-to-rs-463-crore-as-rcb-sale-gains-pace-amid-legal-overhang/",
+   "publisher": "Indian Television"
+  },
+  {
+   "title": "Most people laughed at me, Vijay Mallya says after RCB's sale",
+   "url": "https://gulfnews.com/sport/cricket/ipl/most-people-laughed-at-me-vijay-mallya-says-after-rcbs-blockbuster-sale-1.500486901",
+   "publisher": "Gulf News"
+  },
+  {
+   "title": "Mumbai Indians lead IPL valuations at $2.1 billion (Sportico)",
+   "url": "https://gulfnews.com/sport/mumbai-indians-lead-ipl-valuations-at-21-billion-rcb-worth-more-than-shah-rukh-khans-kkr-1.500727776",
+   "publisher": "Gulf News"
+  },
+  {
+   "title": "Mittal acquires IPL's Royals in $1.63bn deal after Somani bid falls through",
+   "url": "https://www.sportcal.com/newsletters/mittal-acquires-ipls-royals-in-1-63bn-deal-after-somani-bid-falls-through",
+   "publisher": "Sportcal"
+  },
+  {
+   "title": "Diageo 2026 preliminary results",
+   "url": "https://www.diageo.com/en/news-and-media/press-releases/2026/2026-preliminary-results-year-ended-30-june-2026",
+   "publisher": "Diageo plc"
+  },
+  {
+   "title": "Chief Executive's statement, Annual Report 2026",
+   "url": "https://www.diageo.com/en/investors/results-reports-and-events/annual-report-2026/chief-executives-statement",
+   "publisher": "Diageo plc"
+  },
+  {
+   "title": "New Diageo boss cuts dividend as Guinness maker's sales slide",
+   "url": "https://www.irishtimes.com/business/2026/02/25/new-diageo-boss-cuts-dividend-as-guinness-makers-sales-slide",
+   "publisher": "The Irish Times"
+  },
+  {
+   "title": "Diageo names Dave Lewis CEO",
+   "url": "https://rte.ie/news/business/2025/1110/1543085-diageo/",
+   "publisher": "RTE"
+  },
+  {
+   "title": "RCB dethrones CSK to become IPL's most valuable franchise at $269 million",
+   "url": "https://www.business-standard.com/cricket/ipl/rcb-dethrones-csk-to-become-ipl-s-most-valuable-franchise-at-269-million-125070801417_1.html",
+   "publisher": "Business Standard"
+  },
+  {
+   "title": "Ban direct, indirect ads related to tobacco, alcohol: Health Ministry to IPL",
+   "url": "https://www.tribuneindia.com/news/sports/ban-direct-indirect-ads-related-to-tobacco-alcohol-health-ministry-to-ipl",
+   "publisher": "The Tribune"
+  },
+  {
+   "title": "Indian state blames RCB for deadly IPL stampede",
+   "url": "https://www.aljazeera.com/sports/2025/7/18/indian-state-blames-cricket-team-for-deadly-stampede",
+   "publisher": "Al Jazeera"
+  },
+  {
+   "title": "Bengaluru stampede: Commission finds fault with police, RCB, organisers",
+   "url": "https://www.thenewsminute.com/karnataka/bengaluru-stampede-commission-finds-fault-with-police-rcb-organisers",
+   "publisher": "The News Minute"
+  },
+  {
+   "title": "Mallya seals Rs 11,166-cr deal with Diageo",
+   "url": "https://www.business-standard.com/article/pti-stories/mallya-seals-rs-11-166-cr-deal-with-diageo-112110900447_1.html",
+   "publisher": "Business Standard"
+  },
+  {
+   "title": "Diageo's cricket bet pays off: RCB sale to bring in $1 billion windfall",
+   "url": "https://theprint.in/economy/london-based-spirits-maker-diageos-cricket-bet-pays-off-rcb-sale-to-bring-in-1-billion-windfall/2888622",
+   "publisher": "ThePrint"
+  },
+  {
+   "title": "Nuvama says one-time dividend likely after RCB sale",
+   "url": "https://www.businesstoday.in/markets/stocks/story/rcb-sale-nuvama-retains-buy-on-united-spirits-says-one-time-dividend-likely-522245-2026-03-25",
+   "publisher": "Business Today"
+  },
+  {
+   "title": "Diageo weighing RCB stake sale at $2B valuation",
+   "url": "https://stocktwits.com/news-articles/markets/equity/diageo-said-to-be-weighing-stake-sale-in-indian-premier-league-cricket-team-rcb-at-2b-valuation/chl7IZQRbyM",
+   "publisher": "Stocktwits (Bloomberg report)"
+  },
+  {
+   "title": "TATA IPL 2026 Final: RCB v GT match report",
+   "url": "https://www.iplt20.com/news/4377/tata-ipl-2026-final-rcb-v-gt-match-report",
+   "publisher": "IPLT20.com"
+  },
+  {
+   "title": "Buss family to sell Lakers stake to Mark Walter at $10B valuation",
+   "url": "https://www.pbs.org/newshour/nation/buss-family-to-sell-controlling-stake-of-lakers-to-mark-walter-at-10b-valuation-source-tells-ap",
+   "publisher": "PBS NewsHour / AP"
+  },
+  {
+   "title": "Torrent Group set to buy majority stake in Gujarat Titans",
+   "url": "https://global.espn.com/cricket/story/_/id/43781979/ipl-2025-torrent-group-set-buy-majority-stake-gujarat-titans",
+   "publisher": "ESPNcricinfo"
+  },
+  {
+   "title": "Adar Poonawalla confirms strong and competitive RCB bid",
+   "url": "https://www.businesstoday.in/amp/latest/corporate/story/rcb-ownership-shake-up-adar-poonawalla-confirms-strong-and-competitive-ipl-bid-512461-2026-01-22",
+   "publisher": "Business Today"
+  },
+  {
+   "title": "Experts slam Health Ministry's call for IPL ad ban",
+   "url": "https://www.storyboard18.com/amp/brand-marketing/ipl-ad-ban-experts-slam-health-ministrys-call-for-an-ad-ban-on-tobacco-alcohol-including-surrogate-ads-58958.htm",
+   "publisher": "Storyboard18"
+  }
+ ],
+ "gaps": "1) Closing: I found the CCI nod (July 2026) and a May 2026 amended SPA but no BCCI clearance or completion announcement as of Dec 2026; check USL's NSE/BSE filings before publishing. 2) Consortium stake split is undisclosed (Times reportedly second-largest). 3) No company statement ties the sale to the stampede or to surrogate-ad rules; both links are press inference or my analysis. 4) Diageo's exact take after USL minority holders and tax is an estimate (~$1bn, ThePrint); USL had not declared the special dividend in sources found. 5) Diageo's year of majority control of USL: 2012 deal and 2014 open offer sourced, exact closing percentage not confirmed. 6) Reddit blocked (JSON returned non-JSON) and web search surfaced no Reddit threads; audience voice is YouTube-only. Several high-view news videos (NDTV, Business Today, Oneindia) returned zero comments, and comment sections skew to jokes and politics. 7) Wikimedia rate-limited (429) the later image searches, so there are no verified Diageo, Birla or Kohli-in-RCB-kit photos; 4 extra Kohli/RCB images failed verification and were left out. 8) ThePrint and Deccan Herald pages blocked fetching; their figures come from search snippets."
+}

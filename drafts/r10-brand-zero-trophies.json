@@ -1,0 +1,155 @@
+{
+ "id": "r10-brand-zero-trophies",
+ "working_title": "RCB's best signing was a radio prank-caller",
+ "lens": "Mr Nags is the real MVP (the content machine)",
+ "why_this_lens": "The bible's scripts take the logo teardown and 'losing is a business model'; r03 owns the sale. The content-machine angle explains the brand with one memorable person, and it lets the reel apply the premise correction: RCB led engagement before trophies, but only led value after them.",
+ "length_sec": 55,
+ "word_count": 145,
+ "hooks": [
+  {
+   "type": "contrarian",
+   "vo": "RCB's best signing in the losing years was a radio prank-caller.",
+   "visual": "Creator to camera holding an old-school radio mic; RCB Insider thumbnail (TpLh9vB02MM) pops up beside",
+   "text_overlay": "Best signing: a prank-caller",
+   "bridge": "",
+   "why": "A cricket team's best signing who never played cricket is a puzzle fans want solved."
+  },
+  {
+   "type": "stat",
+   "vo": "2017: RCB finish last. Their brand value goes up 31%.",
+   "visual": "Points-table graphic with RCB at the bottom, then a gold arrow '+31%' rising beside it",
+   "text_overlay": "Last place. Brand +31%.",
+   "bridge": "",
+   "why": "A result and a number that point in opposite directions."
+  },
+  {
+   "type": "question",
+   "vo": "How does a team that never wins become a top-three brand?",
+   "visual": "Creator talking head; empty trophy cabinet graphic behind",
+   "text_overlay": "0 trophies. Top-3 brand?",
+   "bridge": "",
+   "why": "Every RCB joke lands on the trophy cabinet; the question flips it into business curiosity."
+  },
+  {
+   "type": "story",
+   "vo": "2015. A Bengaluru radio host famous for prank calls joins RCB.",
+   "visual": "Retro radio-studio graphic, 'ON AIR' light, then an RCB lanyard drops into frame",
+   "text_overlay": "2015: the prank-caller joins",
+   "bridge": "His name is Danish Sait. In 2017 RCB finished last, and Duff and Phelps still ranked the brand third.",
+   "why": "Opens on a strange hire, so viewers wait to see why it mattered."
+  },
+  {
+   "type": "visual",
+   "vo": "Five million views. One episode. Hosted by a made-up character.",
+   "visual": "Creator holds a phone to the lens showing the RCB Insider 2023 episode view count (5,189,183)",
+   "text_overlay": "5,189,183 views",
+   "bridge": "",
+   "why": "A real view counter in hand is proof on screen and teases who the character is."
+  },
+  {
+   "type": "callout",
+   "vo": "If you think RCB's brand is only Virat Kohli, watch this.",
+   "visual": "Creator points at camera; Kohli Insider episode thumbnail slides out, Mr Nags slides in",
+   "text_overlay": "Only Kohli? Watch.",
+   "bridge": "",
+   "why": "Calls out the top comment under every RCB business video, so both camps stay to argue."
+  }
+ ],
+ "recommended_hook": 0,
+ "body": [
+  {
+   "t": "3-11s",
+   "vo": "RCB went 17 seasons without an IPL title. In 2017 they finished last, and Duff and Phelps still ranked the brand third.",
+   "visual": "2017 points table, RCB at the foot; Duff & Phelps report cover with '$88M | #3' card",
+   "text_overlay": "2017: last place, #3 brand ($88M)"
+  },
+  {
+   "t": "11-16s",
+   "vo": "The same report named two social media hits: the PlayBold hashtag and Mr Nags.",
+   "visual": "Report page with '#PlayBold' and 'Mr Nags' highlighted in gold",
+   "text_overlay": "#PlayBold + Mr Nags"
+  },
+  {
+   "t": "16-25s",
+   "vo": "Mr Nags is Danish Sait, a radio prank-caller. His RCB Insider episodes with Kohli pull up to five million views.",
+   "visual": "Short credited excerpt from RCB Insider IPL 2023 (TpLh9vB02MM), view counter overlay",
+   "text_overlay": "Up to 5.2M views an episode"
+  },
+  {
+   "t": "25-33s",
+   "vo": "In April 2021 RCB was the most-interacted sports team on earth. 265 million interactions, more than Barcelona.",
+   "visual": "Bar race: RCB 265M, FC Barcelona 244M, CSK 205M",
+   "text_overlay": "RCB 265M > Barça 244M"
+  },
+  {
+   "t": "33-41s",
+   "vo": "In 2022 Brand Finance called RCB the IPL's strongest brand. Still zero IPL titles.",
+   "visual": "Brand Finance '70.6 AA' badge over an empty trophy shelf",
+   "text_overlay": "Strongest brand. 0 titles."
+  },
+  {
+   "t": "41-49s",
+   "vo": "RCB only topped the value tables after winning. Houlihan Lokey ranked it second in 2023 and 2024, then first: 312 million dollars by 2026.",
+   "visual": "Houlihan Lokey rank ladder: #2 (2023), #2 (2024), #1 (2025), #1 $312M (2026)",
+   "text_overlay": "#2 → #1 after the trophies"
+  },
+  {
+   "t": "49-55s",
+   "vo": "The trophies made RCB number one. Mr Nags kept you watching until they came. Who built this brand more: Kohli or Mr Nags?",
+   "visual": "Split card: Kohli Insider still left, Mr Nags right; creator back on camera",
+   "text_overlay": "Kohli or Mr Nags? 👇"
+  }
+ ],
+ "full_vo": "RCB's best signing in the losing years was a radio prank-caller. RCB went 17 seasons without an IPL title. In 2017 they finished last, and Duff and Phelps still ranked the brand third. The same report named two social media hits: the PlayBold hashtag and Mr Nags. Mr Nags is Danish Sait, a radio prank-caller. His RCB Insider episodes with Kohli pull up to five million views. In April 2021 RCB was the most-interacted sports team on earth. 265 million interactions, more than Barcelona. In 2022 Brand Finance called RCB the IPL's strongest brand. Still zero IPL titles. RCB only topped the value tables after winning. Houlihan Lokey ranked it second in 2023 and 2024, then first: 312 million dollars by 2026. The trophies made RCB number one. Mr Nags kept you watching until they came. Who built this brand more: Kohli or Mr Nags?",
+ "cta": "Who built this brand more: Kohli or Mr Nags?",
+ "caption": "RCB finished last in 2017 and Duff & Phelps still ranked its brand third, naming #PlayBold and Mr Nags as social hits. By 2021 RCB out-interacted Barcelona. The value tables only put RCB at No.1 after the 2025 title. So who built the brand: Kohli or Mr Nags? #RCB #MrNags #PlayBold #SportsMarketing #BrandStrategy #IPL #CricketBusiness",
+ "fact_check": [
+  {
+   "claim": "RCB had no men's IPL title for 17 seasons (2008-2024)",
+   "source_url": "https://en.wikipedia.org/wiki/Royal_Challengers_Bengaluru",
+   "confidence": "solid"
+  },
+  {
+   "claim": "2017: RCB finished last; Duff & Phelps brand value US$88M (up 31% from US$67M), ranked 3rd",
+   "source_url": "https://www.kroll.com/-/media/assets/pdfs-international/in/ipl-the-decade-edition-1.pdf",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Duff & Phelps 2017 named #PlayBold and RCB Insider with Mr Nags as major social media hits",
+   "source_url": "https://www.kroll.com/-/media/assets/pdfs-international/in/ipl-the-decade-edition-1.pdf",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Danish Sait's RCB stint began in 2015; Mr Nags grew out of a prank call on his Fever 104 FM show",
+   "source_url": "https://www.ibtimes.co.uk/how-danish-sait-reinvented-himself-being-radio-host-mr-nags-rcb-insider-show-1623802",
+   "confidence": "solid"
+  },
+  {
+   "claim": "RCB Insider episodes with Kohli: 2 to 5.2M views (IPL 2023 episode 5,189,183)",
+   "source_url": "https://www.youtube.com/watch?v=TpLh9vB02MM",
+   "confidence": "solid"
+  },
+  {
+   "claim": "April 2021: RCB most-interacted sports team in the world, 265M interactions vs Barcelona 244M (Deportes & Finanzas)",
+   "source_url": "https://sportskeeda.com/cricket/news-ipl-rcb-csk-top-10-highest-social-media-engagement-2021",
+   "confidence": "reported"
+  },
+  {
+   "claim": "Brand Finance 2022: RCB strongest IPL brand (BSI 70.6, AA)",
+   "source_url": "https://static.brandirectory.com/reports/brand-finance-ipl-10-2022-full-report.pdf",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Houlihan Lokey: RCB No.2 in 2023 and 2024; No.1 after the 2025 title (US$269M), US$312M in 2026",
+   "source_url": "https://hl.com/media/20mp5jrj/hl-ipl-valuation-study-2026-press-release.pdf",
+   "confidence": "solid"
+  }
+ ],
+ "shoot_notes": [
+  "Premise correction is on screen: RCB was a top-3 brand and No.1 in engagement before trophies, but No.1 by value only after the 2025 title. Name the firm on every valuation graphic and never mix firms' dollar figures in one chart.",
+  "No victory-parade or 4 June 2025 celebration footage anywhere (11 people died outside the Chinnaswamy that day). The reel ends on valuation tables, not crowds.",
+  "Mr Nags/Insider clips belong to RCB: use 2-3 second excerpts with on-screen credit, editorial use only. Logos only as small reference, not merch-style.",
+  "Kohli vs Kannada-pride credit fight: the closing question invites it; pin a neutral comment and moderate abuse.",
+  "On posting day recheck the Insider view counts on TpLh9vB02MM (they keep rising) and the Houlihan Lokey 2026 figure."
+ ]
+}

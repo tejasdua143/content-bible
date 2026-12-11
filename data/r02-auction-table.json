@@ -1,0 +1,2173 @@
+{
+ "id": "r02-auction-table",
+ "tab": "RCB",
+ "title": "How RCB won the IPL at the auction table",
+ "one_liner": "Pundits rated RCB's Nov 2024 auction among the weakest, it spread ₹82 crore across 19 role-players instead of chasing one ₹25 crore star, and that \"boring\" squad won back-to-back IPL titles in 2025 and 2026.",
+ "premise_check": {
+  "verdict": "holds",
+  "note": "True: RCB won IPL 2025 (beat PBKS by 6 runs, 3 June 2025, Ahmedabad) and IPL 2026 (beat GT by 5 wickets, 31 May 2026, Ahmedabad), and Mo Bobat and Andy Flower both credit the Nov 2024 mega auction philosophy. Nuance: the \"everyone panned it\" story is partly true. Robin Uthappa, Mohammad Kaif, CricTracker (6/10) and Shubhankar Mishra's NewsBook (\"सबसे कमजोर Team\") were harsh, but Wisden ranked RCB's squad No. 1 right after the auction and R Ashwin praised it. Also, the auction alone did not win it: the RCB 2025 title run also leaned on Kohli (657 runs, retained at ₹21 cr), Patidar's captaincy and in-season replacements (Mayank Agarwal for Padikkal). Several buys flopped (Livingstone 112 runs for ₹8.75 cr). Frame it as \"the auction built the base\", not \"the auction alone\"."
+ },
+ "backstory": "Before November 2024, RCB had a reputation as the IPL's most famous underachiever. Seventeen seasons, three finals (2009, 2011, 2016), zero titles. Their auction habit was star-shaped: Yuvraj Singh for ₹14 crore in 2014, Tymal Mills for ₹12 crore in 2017, Kyle Jamieson for ₹15 crore and Glenn Maxwell for ₹14.25 crore in 2021, Alzarri Joseph for ₹11.5 crore in 2024. Fans joked the team had \"dil, gurde, fefde\" but no cup. Even in 2023, analyst Dodda Ganesh tweeted that RCB fans with half the purse would \"select a much balanced team\".\n\nThe reset came in 2024. Mo Bobat, England's former performance director, became Director of Cricket, Andy Flower became head coach, and Dinesh Karthik retired and returned on 1 July 2024 as batting coach and mentor. Before the Jeddah mega auction (24-25 Nov 2024) they retained only three players: Virat Kohli (₹21 cr), Rajat Patidar (₹11 cr) and uncapped Yash Dayal (₹5 cr). They released every overseas player, including Faf du Plessis, Glenn Maxwell, Will Jacks and Cameron Green, and also let go of Mohammed Siraj, the player Bobat says they \"spent the longest deliberating over\". They walked in with ₹83 crore and three RTM cards.\n\nDay 1 looked like a disaster to the outside world. RCB bid up to ₹23.5 crore for Venkatesh Iyer and pulled out, never went hard for KL Rahul, Rishabh Pant or Shreyas Iyer, and watched Siraj go to GT. Robin Uthappa said he \"genuinely\" did not understand how a team with the second-biggest purse made one pick. Then on Day 2 they refused to use RTM on Will Jacks at ₹5.25 crore, and Akash Ambani walked over to shake the RCB table's hand. Mohammad Kaif called it \"a massive miss\". Bobat replied that you \"got to stay calm when a few of the egos are flying around.\"\n\nWhat they actually bought was a role map. Openers: Phil Salt (₹11.5 cr) to replace du Plessis. New ball and death: Josh Hazlewood (₹12.5 cr) and Bhuvneshwar Kumar (₹10.75 cr), chosen over Siraj because Bobat wanted someone for \"two ends of the innings\". Finisher with gloves: Jitesh Sharma (₹11 cr), \"someone who might be able to replicate DK's finishing\". Spin and control: Krunal Pandya (₹5.75 cr) and Suyash Sharma (₹2.6 cr). Power at 6-7: Tim David (₹3 cr) and Romario Shepherd (₹1.5 cr). Depth: Liam Livingstone (₹8.75 cr), Rasikh Dar (₹6 cr), Devdutt Padikkal (₹2 cr), Jacob Bethell (₹2.6 cr), Lungi Ngidi (₹1 cr). Nineteen buys, ₹0.75 crore left. Flower later summed it up: Bobat's philosophy was \"to distribute the value a little more equitably\" instead of paying for big-name batters.\n\nIt worked. In 2025 RCB finished 2nd in the league, became the first IPL side to win all its away league games, and won the final by six runs. Hazlewood took 22 wickets, Krunal and Bhuvi 17 each, Salt made 403 runs, Jitesh smashed 85* off 33 to seal a top-two finish, and Krunal was Player of the Final. Not every buy landed: Livingstone made 112 runs and was released. The celebrations turned tragic when 11 fans died in a crush outside Chinnaswamy on 4 June 2025.\n\nIn the Dec 2025 mini auction (Abu Dhabi, ₹16.4 crore purse), RCB bought Venkatesh Iyer for ₹7 crore, the same player they had bid ₹23.5 crore for a year earlier, plus Jacob Duffy (₹2 cr) and Mangesh Yadav (₹5.2 cr). In 2026 they topped the league and beat GT in the final, with Kohli 75* off 42, becoming the third team ever to defend the IPL title. Bhuvi took 28 wickets, Padikkal (a ₹2 crore buy once called \"perhaps the worst buy in the IPL auction\") made 464 runs. Now, ahead of the 16 Dec 2026 auction in Goa, Star Sports' Aakash Chopra and Abhinav Mukund say RCB should just be \"auction spectators\".",
+ "key_facts": [
+  {
+   "fact": "RCB beat Punjab Kings by 6 runs in the IPL 2025 final in Ahmedabad (RCB 190/9, PBKS 184/7) for their first title in 18 seasons.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/sports/2025/6/3/ipl-final-2025-rcb-punjab-kings",
+   "date": "2025-06"
+  },
+  {
+   "fact": "RCB beat Gujarat Titans by 5 wickets in the IPL 2026 final (GT 155/8, RCB 161/5) on 31 May 2026; Kohli 75* off 42 and hit the winning six.",
+   "source": "cricket.com.au",
+   "url": "https://www.cricket.com.au/news/4512147/royal-challengers-bengaluru-beat-gujarat-titans-ipl-2026-final-virat-kohli-75-runs-josh-hazlewood-tim-david-sooryavanshi-mvp",
+   "date": "2026-05"
+  },
+  {
+   "fact": "RCB became the third team to defend an IPL title, after CSK (2010, 2011) and MI (2019, 2020).",
+   "source": "CricTracker",
+   "url": "https://www.crictracker.com/cricket-news/ipl-2026-list-of-award-winners-and-prize-money-details-2719/",
+   "date": "2026-06"
+  },
+  {
+   "fact": "RCB retained Kohli (₹21 cr), Rajat Patidar (₹11 cr) and Yash Dayal (₹5 cr) and entered the Jeddah mega auction (24-25 Nov 2024) with ₹83 crore of a ₹120 crore purse.",
+   "source": "Wikipedia (2025 RCB season)",
+   "url": "https://en.wikipedia.org/wiki/2025_Royal_Challengers_Bengaluru_season",
+   "date": "2024-11"
+  },
+  {
+   "fact": "RCB bought 19 players at the auction, finished with 22 players, 8 overseas, and ₹0.75 crore left (₹119.25 crore used including retentions).",
+   "source": "myKhel",
+   "url": "https://www.mykhel.com/cricket/rcb-ipl-2025-squad-royal-challengers-bengaluru-players-list-auction-buys-with-price-purse-322563.html",
+   "date": "2024-11"
+  },
+  {
+   "fact": "Most expensive buys: Hazlewood ₹12.5 cr, Salt ₹11.5 cr, Jitesh ₹11 cr, Bhuvneshwar ₹10.75 cr, Livingstone ₹8.75 cr.",
+   "source": "myKhel",
+   "url": "https://www.mykhel.com/cricket/rcb-ipl-2025-squad-royal-challengers-bengaluru-players-list-auction-buys-with-price-purse-322563.html",
+   "date": "2024-11"
+  },
+  {
+   "fact": "Mo Bobat after Day 1: \"RCB has never won the IPL and we've always gone with a strategy of spending a large amount of money on a small number of players. And we wanted to change that to build a more balanced squad this year.\"",
+   "source": "myKhel",
+   "url": "https://www.mykhel.com/cricket/ipl-mega-auction-2025-straying-away-from-spending-big-on-small-number-of-players-mo-bobat-on-rcb-322527.html",
+   "date": "2024-11"
+  },
+  {
+   "fact": "Bobat on the backlash: \"You got to stay calm when a few of the egos are flying around\" and Jitesh was \"someone who might be able to replicate DK's finishing\".",
+   "source": "CricTracker",
+   "url": "https://www.crictracker.com/cricket-news/got-to-stay-calm-when-a-few-of-the-egos-are-flying-around-mo-bobat-sums-up-rcbs-auction-5893",
+   "date": "2024-11"
+  },
+  {
+   "fact": "Bobat to ESPNcricinfo: \"We actually didn't want to overspend on any one individual\" and \"it's like a game of poker, to hold your nerve\". On data: \"The precursor to your data is the vision.\"",
+   "source": "ESPNcricinfo",
+   "url": "https://global.espn.com/cricket/story/_/id/43051450/winning-ipl-our-target-way-play-our-obsession",
+   "date": "2024-12"
+  },
+  {
+   "fact": "Andy Flower after the 2025 final: Bobat's philosophy \"right up front, was to distribute the value... a little more equitably\" rather than spend heavily on big-name batters.",
+   "source": "Inshorts",
+   "url": "https://inshorts.com/en/news/how-mo-bobat-s-auction-philosophy-guided-rcb-to-maiden-ipl-title-1749033636042",
+   "date": "2025-06"
+  },
+  {
+   "fact": "Bobat: \"Siraj is probably the player that we spent the longest deliberating over\" and \"We were keen to try and get Bhuvi (for two ends of the innings)\".",
+   "source": "CricTracker",
+   "url": "https://www.crictracker.com/cricket-news/we-were-keen-to-try-and-get-bhuvneshwar-kumar-rcb-director-explains-reason-behind-not-retaining-mohammed-siraj/?amp=1",
+   "date": "2025-08"
+  },
+  {
+   "fact": "RCB did not use RTM on Will Jacks; MI bought him for ₹5.25 crore and Akash Ambani walked over to shake hands with the RCB table.",
+   "source": "CricTracker",
+   "url": "https://www.crictracker.com/social-tracker-cricket/watch-akash-ambani-shakes-hands-with-rcb-management-after-they-refuse-to-use-rtm-card-for-will-jacks",
+   "date": "2024-11"
+  },
+  {
+   "fact": "Robin Uthappa after Day 1: \"I genuinely do not understand how you have the second-biggest purse... You did not make more than one pick.\"",
+   "source": "Cricxtasy",
+   "url": "https://cricxtasy.com/indian-premier-league-ipl/rcb-let-their-fans-down-robin-uthappa-after-day-1-of-ipl-2025-auction",
+   "date": "2024-11"
+  },
+  {
+   "fact": "Mohammad Kaif: \"Jacks saved their honor last year. RCB came in the top four because of him... I believe not taking Jacks is a massive miss.\"",
+   "source": "Sportskeeda",
+   "url": "https://sportskeeda.com/cricket/news-they-went-bad-worse-mohammad-kaif-says-rcb-using-rtm-will-jacks-ipl-2025-auction-massive-miss",
+   "date": "2024-11"
+  },
+  {
+   "fact": "OneCricket named Krunal, Tim David and Padikkal RCB's three worst buys and called Padikkal \"Perhaps the worst buy in the IPL auction\".",
+   "source": "OneCricket",
+   "url": "https://cricket.one/cricket-analysis/devdutt-padikkal-and-rcbs-worst-buys-in-ipl-2025-mega-auction/67459d22c63a1968aab4c41a",
+   "date": "2024-11"
+  },
+  {
+   "fact": "CricTracker rated RCB's squad 6/10 (9th listed); Wisden ranked it 1st of 10, calling it \"one of the most dangerous-looking sides\".",
+   "source": "CricTracker / Wisden",
+   "url": "https://www.wisden.com/series/ipl-2025/cricket-news/rcb-at-the-top-ranking-each-squad-after-ipl-2025-mega-auction",
+   "date": "2024-11"
+  },
+  {
+   "fact": "IPL 2025 RCB leaders: runs Kohli 657, Salt 403, Patidar 312, Jitesh 261, Padikkal 247; wickets Hazlewood 22, Krunal 17, Bhuvneshwar 17, Dayal 13, Suyash 8.",
+   "source": "Wikipedia (2025 RCB season)",
+   "url": "https://en.wikipedia.org/wiki/2025_Royal_Challengers_Bengaluru_season",
+   "date": "2025-06"
+  },
+  {
+   "fact": "RCB were the first IPL team to win all their away league games in a season (2025) and finished 2nd with 19 points.",
+   "source": "Wikipedia (2025 RCB season)",
+   "url": "https://en.wikipedia.org/wiki/2025_Royal_Challengers_Bengaluru_season",
+   "date": "2025-06"
+  },
+  {
+   "fact": "Pre-final 2025 numbers: Tim David 187 runs at SR 185.14, Shepherd 53 runs at SR 353.33, Jitesh 85* off 33 in a chase of 228 vs LSG, Suyash 3/17 in Qualifier 1.",
+   "source": "ESPN",
+   "url": "https://www.espn.com/cricket/story/_/id/45436725/ipl-final-different-heroes-rcb-season-kohli-patidar-krunal-pandya-tim-david-josh-hazlewood-phil-salt",
+   "date": "2025-06"
+  },
+  {
+   "fact": "Liam Livingstone (₹8.75 cr) scored 112 runs in 10 matches in 2025 and was released before IPL 2026.",
+   "source": "RCB official site",
+   "url": "https://royalchallengers.com/rcb-cricket-news/news/we-release-livingstone-with-a-very-heavy-heart-mo-bobat",
+   "date": "2025-11"
+  },
+  {
+   "fact": "Glenn Maxwell, released by RCB, scored 48 runs in six innings for PBKS in 2025 before a fractured finger ended his season.",
+   "source": "AAP",
+   "url": "https://aapnews.aap.com.au/news/maxwell-s-wretched-ipl-season-ends-with-broken-finger",
+   "date": "2025-05"
+  },
+  {
+   "fact": "At the 2025 mega auction RCB dropped out at ₹23.5 crore for Venkatesh Iyer (KKR paid ₹23.75 cr); in the Dec 2025 mini auction RCB bought him for ₹7 crore.",
+   "source": "myKhel",
+   "url": "https://www.mykhel.com/cricket/ipl-2026-auction-from-23-75-cr-to-7-cr-venkatesh-iyer-sold-to-rcb-gets-70-per-cent-pay-cut-402115.html",
+   "date": "2025-12"
+  },
+  {
+   "fact": "IPL 2026 mini auction (Abu Dhabi, 16 Dec 2025): RCB had ₹16.4 crore, bought Venkatesh Iyer ₹7 cr, Mangesh Yadav ₹5.2 cr, Jacob Duffy ₹2 cr, Jordan Cox ₹0.75 cr and four uncapped players at ₹0.3 cr each.",
+   "source": "India TV",
+   "url": "https://www.indiatvnews.com/sports/cricket/royal-challengers-bengalurus-full-squad-after-ipl-2026-auction-check-defending-champions-complete-team-2025-12-16-1021999",
+   "date": "2025-12"
+  },
+  {
+   "fact": "Before IPL 2026 RCB retained 17 of the title-winning squad and released 8, including Livingstone, Ngidi and Mayank Agarwal.",
+   "source": "Tribune",
+   "url": "https://www.tribuneindia.com/news/sports/ipl-2026-defending-champions-rcb-release-livingstone-ngidi-before-auction",
+   "date": "2025-11"
+  },
+  {
+   "fact": "IPL 2026 RCB batting: Kohli 675 (SR 165.54), Patidar 501, Padikkal 464 (SR 168.73), Tim David 305 (SR 188.27), Krunal 226.",
+   "source": "RCB official site",
+   "url": "https://royalchallengers.com/rcb-cricket-news/news/from-virat-kohli-to-tim-david-rcbs-top-five-batters-in-ipl-2026",
+   "date": "2026-06"
+  },
+  {
+   "fact": "Bhuvneshwar Kumar took 28 wickets in IPL 2026 at an average of 17.89 and became the first fast bowler to 200 IPL wickets.",
+   "source": "CricTracker",
+   "url": "https://www.crictracker.com/cricket-news/enjoy-responsibility-contributing-well-bhuvneshwar-kumar-28-wickets-ipl-2026-rcb/?amp=1",
+   "date": "2026-06"
+  },
+  {
+   "fact": "ESPNcricinfo (Abhinav Mukund) after 2026: RCB used 16 players across the season, and \"They likely would not have been able to acquire Salt, Bhuvneshwar Kumar and Josh Hazlewood had they secured Iyer.\"",
+   "source": "ESPNcricinfo",
+   "url": "https://africa.espn.com/cricket/story/_/id/48982422/did-csk-lose-year-ipl-auction-table",
+   "date": "2026-06"
+  },
+  {
+   "fact": "For IPL 2027 RCB released Bethell, Mangesh Yadav, Richard Gleeson, Satvik Deswal, Swapnil Singh and Vihaan Malhotra, with ₹14.15 crore and five slots left.",
+   "source": "Business Today",
+   "url": "https://www.businesstoday.in/sports/ipl/story/rcb-ipl-2027-retention-list-virat-kohli-rajat-patidar-retained-jacob-bethell-released-568019-2026-11-17",
+   "date": "2026-11"
+  },
+  {
+   "fact": "The IPL 2027 mini auction is set for 16 December 2026 in Goa, the last mini auction before a 2028 mega auction.",
+   "source": "Outlook India",
+   "url": "https://www.outlookindia.com/sports/cricket/ipl-2027-mini-auction-date-venue-announced-goa-retention-deadline-report",
+   "date": "2026-10"
+  },
+  {
+   "fact": "RCB's costliest auction buy by year includes Yuvraj ₹14 cr (2014), Tymal Mills ₹12 cr (2017), Jamieson ₹15 cr (2021), Hasaranga ₹10.75 cr (2022), Alzarri Joseph ₹11.5 cr (2024).",
+   "source": "CricTracker",
+   "url": "https://www.crictracker.com/cricket-appeal/ipl-auction-rcbs-most-expensive-player-in-each-ipl-season-4761",
+   "date": "2025-10"
+  },
+  {
+   "fact": "Dinesh Karthik was named RCB batting coach and mentor on 1 July 2024, working with Flower, bowling coach Adam Griffith and Bobat.",
+   "source": "Wisden",
+   "url": "https://www.wisden.com/cricket-news/ipl-2025-rcb-announce-dinesh-karthik-batting-coach-and-mentor",
+   "date": "2024-07"
+  },
+  {
+   "fact": "A crush outside Chinnaswamy Stadium during the 4 June 2025 title celebrations killed 11 people.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2025/6/4/several-feared-dead-in-stampede-outside-cricket-stadium-in-india",
+   "date": "2025-06"
+  }
+ ],
+ "numbers": [
+  {
+   "value": "₹83 cr",
+   "label": "RCB purse entering the Nov 2024 mega auction",
+   "context": "Spent on 19 players; ₹0.75 cr left over. Iyer alone would have cost ₹23.5 cr+ of it.",
+   "url": "https://en.wikipedia.org/wiki/2025_Royal_Challengers_Bengaluru_season"
+  },
+  {
+   "value": "₹12.5 cr",
+   "label": "Josh Hazlewood, costliest 2025 buy",
+   "context": "22 wickets in 2025, about 1.8 wickets per crore; won his tenth white-ball final in 2026.",
+   "url": "https://www.mykhel.com/cricket/rcb-ipl-2025-squad-royal-challengers-bengaluru-players-list-auction-buys-with-price-purse-322563.html"
+  },
+  {
+   "value": "₹5.75 cr",
+   "label": "Krunal Pandya price",
+   "context": "Called a \"worst buy\" on auction day; took 17 wickets in 2025 and was Player of the Final.",
+   "url": "https://cricket.one/cricket-analysis/devdutt-padikkal-and-rcbs-worst-buys-in-ipl-2025-mega-auction/67459d22c63a1968aab4c41a"
+  },
+  {
+   "value": "₹2 cr",
+   "label": "Devdutt Padikkal price",
+   "context": "\"Perhaps the worst buy in the IPL auction\" in Nov 2024; scored 464 runs at SR 168.73 in 2026, about 232 runs per crore.",
+   "url": "https://royalchallengers.com/rcb-cricket-news/news/from-virat-kohli-to-tim-david-rcbs-top-five-batters-in-ipl-2026"
+  },
+  {
+   "value": "₹23.5 cr → ₹7 cr",
+   "label": "Venkatesh Iyer: RCB's last 2024 bid vs what they paid in Dec 2025",
+   "context": "Same player, ₹16.5 cr cheaper one year later. 70% pay cut from KKR's ₹23.75 cr.",
+   "url": "https://www.mykhel.com/cricket/ipl-2026-auction-from-23-75-cr-to-7-cr-venkatesh-iyer-sold-to-rcb-gets-70-per-cent-pay-cut-402115.html"
+  },
+  {
+   "value": "₹3 cr + ₹1.5 cr",
+   "label": "Tim David and Romario Shepherd combined",
+   "context": "₹4.5 cr for the finishers, less than Will Jacks went for (₹5.25 cr). David: 305 runs at SR 188 in 2026.",
+   "url": "https://zeebiz.com/trending/news-ipl-2025-auction-will-jacks-joins-mi-for-rs-525-crore-rcb-secure-tim-david-for-rs-3-crore-328459"
+  },
+  {
+   "value": "28",
+   "label": "Bhuvneshwar Kumar wickets in IPL 2026",
+   "context": "₹10.75 cr buy who replaced Siraj; average 17.89, first pacer to 200 IPL wickets.",
+   "url": "https://www.crictracker.com/cricket-news/enjoy-responsibility-contributing-well-bhuvneshwar-kumar-28-wickets-ipl-2026-rcb/?amp=1"
+  },
+  {
+   "value": "112",
+   "label": "Liam Livingstone runs in IPL 2025",
+   "context": "₹8.75 cr: the clear miss, about 13 runs per crore. Released Nov 2025.",
+   "url": "https://royalchallengers.com/rcb-cricket-news/news/we-release-livingstone-with-a-very-heavy-heart-mo-bobat"
+  },
+  {
+   "value": "16",
+   "label": "Players RCB used across IPL 2026",
+   "context": "Fewest in ESPNcricinfo's comparison: settled roles, few changes.",
+   "url": "https://africa.espn.com/cricket/story/_/id/48982422/did-csk-lose-year-ipl-auction-table"
+  },
+  {
+   "value": "18 years",
+   "label": "Wait for RCB's first title",
+   "context": "17 seasons of star-heavy auctions, 3 lost finals; then 2 titles in 2 seasons after the reset.",
+   "url": "https://www.aljazeera.com/sports/2025/6/3/ipl-final-2025-rcb-punjab-kings"
+  },
+  {
+   "value": "6/10 vs 1st",
+   "label": "Same RCB squad graded by CricTracker vs Wisden on 26 Nov 2024",
+   "context": "Expert opinion split right down the middle at the time.",
+   "url": "https://www.wisden.com/series/ipl-2025/cricket-news/rcb-at-the-top-ranking-each-squad-after-ipl-2025-mega-auction"
+  },
+  {
+   "value": "₹15 cr",
+   "label": "Kyle Jamieson, RCB's record auction buy (2021)",
+   "context": "The old model: one huge cheque. The 2024 model capped the top buy at ₹12.5 cr.",
+   "url": "https://www.crictracker.com/cricket-appeal/ipl-auction-rcbs-most-expensive-player-in-each-ipl-season-4761"
+  },
+  {
+   "value": "₹14.15 cr",
+   "label": "RCB purse for the 16 Dec 2026 auction",
+   "context": "Five slots to fill; pundits say they barely need to bid.",
+   "url": "https://www.businesstoday.in/sports/ipl/story/rcb-ipl-2027-retention-list-virat-kohli-rajat-patidar-retained-jacob-bethell-released-568019-2026-11-17"
+  }
+ ],
+ "timeline": [
+  {
+   "date": "2008",
+   "event": "RCB pick 19-year-old Virat Kohli in the U-19 draft; Jacques Kallis is the costliest buy (about ₹3.8 cr)."
+  },
+  {
+   "date": "2014",
+   "event": "RCB pay ₹14 cr for Yuvraj Singh; he is released after one season."
+  },
+  {
+   "date": "2016",
+   "event": "RCB lose a third IPL final (to SRH) despite Kohli's 973-run season."
+  },
+  {
+   "date": "2021",
+   "event": "Record splurge: Kyle Jamieson ₹15 cr, Glenn Maxwell ₹14.25 cr."
+  },
+  {
+   "date": "Dec 2023",
+   "event": "IPL 2024 auction: Alzarri Joseph ₹11.5 cr; Dodda Ganesh says fans would pick \"a much balanced team\"."
+  },
+  {
+   "date": "2024",
+   "event": "Mo Bobat (Director of Cricket) and Andy Flower (head coach) in charge; 1 July 2024 Dinesh Karthik named batting coach and mentor."
+  },
+  {
+   "date": "31 Oct 2024",
+   "event": "Retentions: Kohli ₹21 cr, Patidar ₹11 cr, Yash Dayal ₹5 cr. Siraj, Maxwell, du Plessis, Jacks, Green released."
+  },
+  {
+   "date": "24 Nov 2024",
+   "event": "Jeddah Day 1: RCB lose Venkatesh Iyer at ₹23.5 cr, let Siraj go to GT, buy Salt, Hazlewood, Jitesh, Livingstone. Uthappa: fans \"let down\"."
+  },
+  {
+   "date": "25 Nov 2024",
+   "event": "Day 2: No RTM on Will Jacks (to MI at ₹5.25 cr), Akash Ambani handshake; RCB buy Bhuvi, Krunal, Tim David, Shepherd, Padikkal, Bethell. ₹0.75 cr left."
+  },
+  {
+   "date": "Dec 2024",
+   "event": "RCB release Bold Diaries auction-planning docu series (4 episodes, 10 minutes each)."
+  },
+  {
+   "date": "Feb 2025",
+   "event": "Rajat Patidar named captain."
+  },
+  {
+   "date": "3 Jun 2025",
+   "event": "RCB beat PBKS by 6 runs in the final. First title. Krunal Player of the Final."
+  },
+  {
+   "date": "4 Jun 2025",
+   "event": "11 people die in a crush outside Chinnaswamy during the victory celebration."
+  },
+  {
+   "date": "15 Nov 2025",
+   "event": "RCB retain 17, release Livingstone, Ngidi, Mayank Agarwal and others; ₹16.4 cr purse."
+  },
+  {
+   "date": "16 Dec 2025",
+   "event": "Abu Dhabi mini auction: Venkatesh Iyer ₹7 cr, Mangesh Yadav ₹5.2 cr, Jacob Duffy ₹2 cr."
+  },
+  {
+   "date": "31 May 2026",
+   "event": "RCB beat GT by 5 wickets in Ahmedabad; Kohli 75* off 42. Back-to-back champions."
+  },
+  {
+   "date": "Nov 2026",
+   "event": "IPL 2027 retentions: core kept, Bethell and Mangesh Yadav among 6 released; ₹14.15 cr left."
+  },
+  {
+   "date": "16 Dec 2026",
+   "event": "IPL 2027 mini auction in Goa (upcoming at time of writing)."
+  }
+ ],
+ "people": [
+  {
+   "name": "Mo Bobat",
+   "role": "RCB Director of Cricket, ex-ECB performance director",
+   "why_matters": "Architect of the \"spread the value\" auction plan; faced the Day 1 backlash."
+  },
+  {
+   "name": "Andy Flower",
+   "role": "RCB head coach",
+   "why_matters": "Publicly credited Bobat's philosophy after the 2025 title."
+  },
+  {
+   "name": "Dinesh Karthik",
+   "role": "Batting coach and mentor (from July 2024)",
+   "why_matters": "Fans credit his middle-order analysis in Bold Diaries; Jitesh was bought to replicate his finishing role."
+  },
+  {
+   "name": "Virat Kohli",
+   "role": "Retained at ₹21 cr",
+   "why_matters": "657 runs in 2025, 675 in 2026, 75* in the 2026 final. The team was built \"around him\"."
+  },
+  {
+   "name": "Rajat Patidar",
+   "role": "Retained at ₹11 cr, captain from 2025",
+   "why_matters": "Two titles as captain; 501 runs in 2026."
+  },
+  {
+   "name": "Josh Hazlewood",
+   "role": "₹12.5 cr, costliest buy",
+   "why_matters": "22 wickets in 2025; opened the bowling in the 2026 final."
+  },
+  {
+   "name": "Bhuvneshwar Kumar",
+   "role": "₹10.75 cr, Siraj replacement",
+   "why_matters": "17 wickets in 2025, 28 in 2026."
+  },
+  {
+   "name": "Krunal Pandya",
+   "role": "₹5.75 cr",
+   "why_matters": "Called a worst buy; Player of the 2025 Final."
+  },
+  {
+   "name": "Phil Salt",
+   "role": "₹11.5 cr opener",
+   "why_matters": "Replaced du Plessis; 403 runs at SR 175+ in 2025."
+  },
+  {
+   "name": "Jitesh Sharma",
+   "role": "₹11 cr keeper-finisher",
+   "why_matters": "Most mocked price tag; 85* off 33 vs LSG to seal top two."
+  },
+  {
+   "name": "Mohammed Siraj",
+   "role": "Released, joined GT",
+   "why_matters": "The emotional cost of the plan; later won Most Dot Balls award in IPL 2026."
+  },
+  {
+   "name": "Will Jacks",
+   "role": "Released, no RTM, joined MI at ₹5.25 cr",
+   "why_matters": "Centre of the Ambani handshake meme."
+  },
+  {
+   "name": "Robin Uthappa / Mohammad Kaif",
+   "role": "Pundits",
+   "why_matters": "On-record critics of the auction at the time."
+  },
+  {
+   "name": "Venkatesh Iyer",
+   "role": "Lost at ₹23.5 cr in 2024, bought at ₹7 cr in 2025",
+   "why_matters": "Best single example of RCB's discipline paying off twice."
+  }
+ ],
+ "audience_talk": {
+  "summary": "The loudest audience reaction is the revisit: thousands of fans went back to the Nov 2024 \"RCB weakest team\" videos after June 2025 and again after May 2026 to mock the predictions (\"Who is here after RCB won\", \"2nd trophy a gaya mishra ji sabse kamjor team lekar\"). Under Shubhankar Mishra's NewsBook clip and RJ Raunac's \"RCB ne kya raita failaya\" video, the top comments are now victory laps. A second strong thread is credit to the backroom, especially Dinesh Karthik: on RCB's Bold Diaries episode, the top comments say \"every player is actually picked by DK\". Fans also repeat the core lesson in their own words: stop buying 2-3 stars, buy consistent role players, keep emotions aside. Loyalty is the sore point. In Nov 2024 fans called RCB \"the most disloyal team\" over Siraj and Jacks; some still say they miss Siraj. Running jokes: \"dil gurde fefde\" (everything except a cup), the Akash Ambani handshake, and the replacement chart (Faf to Salt, Siraj to Bhuvi, Alzarri to Hazlewood). Now in Dec 2026 the mood is \"third star loading\" and \"RCB should be auction spectators\".",
+  "themes": [
+   {
+    "theme": "\"Who is here after RCB won?\" revisits of the panned predictions",
+    "share": "dominant",
+    "what_they_say": "Fans return to auction-day takes to roast the pundits who called RCB the weakest team.",
+    "quotes": [
+     {
+      "text": "2nd trophy a gaya mishra ji sabse kamjor team lekar😂😂😂",
+      "platform": "YouTube",
+      "likes": 367,
+      "url": "https://www.youtube.com/watch?v=Ps0FFAx_AMs"
+     },
+     {
+      "text": "Watching this after RCB 's trophy makes me realise this guys clownery  😂",
+      "platform": "YouTube",
+      "likes": 417,
+      "url": "https://www.youtube.com/watch?v=Ps0FFAx_AMs"
+     },
+     {
+      "text": "YouTube recommended me this video after rcb won back to back trophies 😂",
+      "platform": "YouTube",
+      "likes": 92,
+      "url": "https://www.youtube.com/watch?v=Ps0FFAx_AMs"
+     },
+     {
+      "text": "Are bhai 6 mahine baad ye video kon kon dekh raha hai\nSuja do rj bhai ki😂\nRCB on the top raunak ko chahiye lolipop 😂😂😂",
+      "platform": "YouTube",
+      "likes": 576,
+      "url": "https://www.youtube.com/watch?v=x2W3CwmDEcg"
+     },
+     {
+      "text": "Raunac ke L lag gye guru😂\nThe way he is criticising the team shows hi cricketing sense😂\nNow ,Rcb is Royal Champions Bangalore ❤❤❤",
+      "platform": "YouTube",
+      "likes": 275,
+      "url": "https://www.youtube.com/watch?v=x2W3CwmDEcg"
+     },
+     {
+      "text": "Finally, The weak team won IPL trophy 🏆😂",
+      "platform": "YouTube",
+      "likes": 23,
+      "url": "https://www.youtube.com/watch?v=Ps0FFAx_AMs"
+     }
+    ]
+   },
+   {
+    "theme": "Balance over stars: the strategy in fans' own words",
+    "share": "dominant",
+    "what_they_say": "RCB finally bought consistent role players instead of 2-3 match-winners who either win alone or score nil.",
+    "quotes": [
+     {
+      "text": "as a rcb fan i am happy , this is the first time rcb is looking balanced and not dependent on 2-3 star players only , earlier rcb used to buy big names in auction like maxii and will jacks who could sometimes  finish the entire game alone but sometimes there score are completely nill so purchasing consistent players rather than star players might lead rcb to that trophy...",
+      "platform": "YouTube",
+      "likes": 1200,
+      "url": "https://www.youtube.com/watch?v=x2W3CwmDEcg"
+     },
+     {
+      "text": "Only a proper cricket analyst can understand the auction strategy of RCB. Instead of going with big names they have choosen a decent squad mixed with experience & youth. Only a middle order indian batter is missing.",
+      "platform": "YouTube",
+      "likes": 426,
+      "url": "https://www.youtube.com/watch?v=x2W3CwmDEcg"
+     },
+     {
+      "text": "Everyone who thinks RCB has a weak side this time has no proper knowledge of cricket..They have kept the emotions aside for the first time and coverer all the bases perfectly..",
+      "platform": "YouTube",
+      "likes": 82,
+      "url": "https://www.youtube.com/watch?v=Ps0FFAx_AMs"
+     },
+     {
+      "text": "Bade bade player the tab kya kiya, pehli baar management ne dimag laga ke team banaai hai, nuwan tushara , jacob,phil salt,bhuvi ❤ 5:36",
+      "platform": "YouTube",
+      "likes": 12,
+      "url": "https://www.youtube.com/watch?v=Ps0FFAx_AMs"
+     },
+     {
+      "text": "नाम बड़े दर्शन छोटे  से  परेशान होकर तो इस बार कुछ ख़ास किया है RCB का management ने ।❤❤",
+      "platform": "YouTube",
+      "likes": 216,
+      "url": "https://www.youtube.com/watch?v=Ps0FFAx_AMs"
+     }
+    ]
+   },
+   {
+    "theme": "DK and the backroom get the credit",
+    "share": "common",
+    "what_they_say": "Fans watching Bold Diaries credit Karthik, Bobat and Flower, and like seeing the \"science\" of an auction.",
+    "quotes": [
+     {
+      "text": "In the end, it sounds like every player is actually picked by DK !!! And he was sitting quiet at the auction !!!",
+      "platform": "YouTube",
+      "likes": 1000,
+      "url": "https://www.youtube.com/watch?v=3C_TWdZbU-c"
+     },
+     {
+      "text": "Dk what an absolute analysis..😮",
+      "platform": "YouTube",
+      "likes": 1400,
+      "url": "https://www.youtube.com/watch?v=3C_TWdZbU-c"
+     },
+     {
+      "text": "Brilliant! First time somebody showed the science behind an auction. Andy Flower, DK and Mo Bobar just brilliant. Hopefully, the team delivers",
+      "platform": "YouTube",
+      "likes": 134,
+      "url": "https://www.youtube.com/watch?v=3C_TWdZbU-c"
+     },
+     {
+      "text": "This documentory is a wholesome. It is the breaking bad of auction planning.",
+      "platform": "YouTube",
+      "likes": 91,
+      "url": "https://www.youtube.com/watch?v=3C_TWdZbU-c"
+     },
+     {
+      "text": "Mo Bobat has brought massive change to this franchise and the way they plan and think, hats off to him",
+      "platform": "YouTube",
+      "likes": 886,
+      "url": "https://www.youtube.com/watch?v=V-pA8N63nIM"
+     }
+    ]
+   },
+   {
+    "theme": "Loyalty anger over Siraj and Will Jacks",
+    "share": "common",
+    "what_they_say": "At the time, letting Siraj and Jacks go felt like betrayal; some fans later admit \"emotions couldn't win trophies\".",
+    "quotes": [
+     {
+      "text": "Loyalty is a foreign word for RCB 😂😂",
+      "platform": "YouTube",
+      "likes": 114,
+      "url": "https://www.youtube.com/watch?v=sdp2UQIafw8"
+     },
+     {
+      "text": "We let Will Jacks also go man.. We literally let all those RCB boys who were so loved to be in RCB go away like nothing,",
+      "platform": "X",
+      "likes": null,
+      "url": "https://sportskeeda.com/cricket/news-can-t-understand-thinking-process-fans-react-rcb-use-rtm-card-will-jacks-ipl-2025-auction"
+     },
+     {
+      "text": "RCB's management failed to use RTM on Will Jacks in IPL Auction 2025. Poor decision!",
+      "platform": "X",
+      "likes": null,
+      "url": "https://sportskeeda.com/cricket/news-can-t-understand-thinking-process-fans-react-rcb-use-rtm-card-will-jacks-ipl-2025-auction"
+     },
+     {
+      "text": "When RCB didn't reatined Will jacks and siraj ,we got  anger and everyone started scold RCB management, what a pathetic blunder decision it was , later we understand Emotions couldn't win thropies performance only win thropies, a big Thanks to DK boss ❤",
+      "platform": "YouTube",
+      "likes": 12,
+      "url": "https://www.youtube.com/watch?v=3C_TWdZbU-c"
+     },
+     {
+      "text": "Turns out our auction went as planned , such an irony cuz we all were fuming when they let  players go like starc , siraj , jacks , maxi , kl . Our team looks solid on paper , let's hope for a good season ahead !",
+      "platform": "YouTube",
+      "likes": 41,
+      "url": "https://www.youtube.com/watch?v=3C_TWdZbU-c"
+     }
+    ]
+   },
+   {
+    "theme": "Replacement maths and bargain hunting",
+    "share": "common",
+    "what_they_say": "Fans do their own price-vs-output math: three cheap players for the price of one Jacks, every replacement better than the old player.",
+    "quotes": [
+     {
+      "text": "Will Jack price approx 7 cr if you use rtm..But you buy 3 player David 3cr+jacob 2.6cr+ Sufford 1.5cr=7.1cr\nSame Price you use in 3 player isn't bad choice..",
+      "platform": "YouTube",
+      "likes": 175,
+      "url": "https://www.youtube.com/watch?v=x2W3CwmDEcg"
+     },
+     {
+      "text": "Faf 🔁 Philip Salt\nWill Jacks 🔁  Jacob Bethell\nGlenn Maxwell 🔁  Livingstone \nGreen 🔁 Tim David\nKarn Sharma 🔁  Suyash Sharma\nSiraj 🔁 Bhuvneshwar \nAlzzari Joseph 🔁  Josh Hazlewood \nAll the replacement are better than Old Player.   Ee sala cup namde ❤️",
+      "platform": "YouTube",
+      "likes": 127,
+      "url": "https://www.youtube.com/watch?v=x2W3CwmDEcg"
+     },
+     {
+      "text": "David and romario were an absolute steal!",
+      "platform": "YouTube",
+      "likes": 79,
+      "url": "https://www.youtube.com/watch?v=3C_TWdZbU-c"
+     },
+     {
+      "text": "Next session me bahut sari team rcb ke backup ko dekhena chahenge coz every time they went for back up they found gold everytime 😂",
+      "platform": "YouTube",
+      "likes": 2,
+      "url": "https://www.youtube.com/watch?v=dK2xjR4-r28"
+     }
+    ]
+   },
+   {
+    "theme": "Memes and running jokes",
+    "share": "common",
+    "what_they_say": "\"Dil gurde fefde\" (everything but a cup), the Ambani handshake, Krunal's revenge.",
+    "quotes": [
+     {
+      "text": "दिल गुर्दे ओर फेफड़े और 🏆 जीत गए ❤❤❤❤",
+      "platform": "YouTube",
+      "likes": 469,
+      "url": "https://www.youtube.com/watch?v=x2W3CwmDEcg"
+     },
+     {
+      "text": "दिल गुर्दे फेफड़े नहीं कप🏆 है RCB के पास😅",
+      "platform": "YouTube",
+      "likes": 55,
+      "url": "https://www.youtube.com/watch?v=x2W3CwmDEcg"
+     },
+     {
+      "text": "RCB management first day🤡 \nRCB management 2day 💀",
+      "platform": "YouTube",
+      "likes": 127,
+      "url": "https://www.youtube.com/watch?v=sdp2UQIafw8"
+     },
+     {
+      "text": "2:34 wahi krunal surma tumhara korma bana diya final main😂😂",
+      "platform": "YouTube",
+      "likes": 4,
+      "url": "https://www.youtube.com/watch?v=Ps0FFAx_AMs"
+     },
+     {
+      "text": "Vau, ye log (RCB)mazak mazak me achcha team bana liya 😂",
+      "platform": "YouTube",
+      "likes": 8,
+      "url": "https://www.youtube.com/watch?v=sdp2UQIafw8"
+     }
+    ]
+   },
+   {
+    "theme": "Dynasty mood ahead of the Dec 2026 auction",
+    "share": "niche",
+    "what_they_say": "Fans want a hat-trick and think RCB barely need to bid.",
+    "quotes": [
+     {
+      "text": "We Are Coming for 3rd 🏆🏆🏆",
+      "platform": "YouTube",
+      "likes": 2400,
+      "url": "https://www.youtube.com/watch?v=V-pA8N63nIM"
+     },
+     {
+      "text": "Defending champions ❌️\nAttacking champions  ✅️",
+      "platform": "YouTube",
+      "likes": 88,
+      "url": "https://www.youtube.com/watch?v=uid8N6eT_YU"
+     },
+     {
+      "text": "Even If possible to skip the auction RCB is in top place with quality players that is beauty of RCB ❤❤",
+      "platform": "YouTube",
+      "likes": 1,
+      "url": "https://www.youtube.com/watch?v=uid8N6eT_YU"
+     },
+     {
+      "text": "A wounded 2016 kid is healed completely now.\nThank you rcb❤",
+      "platform": "YouTube",
+      "likes": 2100,
+      "url": "https://www.youtube.com/watch?v=V-pA8N63nIM"
+     }
+    ]
+   }
+  ],
+  "questions_people_ask": [
+   "Why did RCB release Siraj and not use RTM on him?",
+   "Why no RTM on Will Jacks at ₹5.25 crore?",
+   "Why did RCB not go for KL Rahul, Pant or Shreyas Iyer with the second-biggest purse?",
+   "Was ₹11 crore for Jitesh Sharma an overpay?",
+   "Who actually picked the players: Bobat, Flower or DK?",
+   "Did the auction win the title, or was it just Kohli?",
+   "Why did they spend ₹23.5 crore chasing Venkatesh Iyer and then buy him for ₹7 crore?",
+   "Should RCB retain Hazlewood given his availability?",
+   "Will RCB even need to bid at the Dec 2026 auction?",
+   "Which team is the \"RCB of old\" now, buying big names and losing?"
+  ],
+  "search_and_trend_notes": "Spikes: 24-26 Nov 2024 (auction backlash, Ambani handshake, \"RCB weakest team\" videos), 3-4 Jun 2025 (title, then stampede), 16 Dec 2025 (Iyer at ₹7 cr: \"What a steal. Khel gye guru\"), 31 May-1 Jun 2026 (back-to-back), and now mid-Nov to 16 Dec 2026 (retentions, Goa auction). Recurring formats: \"Who is here after RCB won\" comment trend on old prediction videos, replacement charts, \"dil gurde fefde\", \"Ee sala cup namde\" flipped to \"third star loading\"."
+ },
+ "perception": {
+  "mainstream_view": "RCB finally won because Kohli kept scoring and the team stopped wasting money on big names; most casual fans credit \"DK and management\" in general terms without knowing the role map or the actual prices.",
+  "camps": [
+   {
+    "name": "Auction genius",
+    "believes": "Bobat's role-based, spread-the-money plan is the template every franchise should copy.",
+    "who": "RCB fans, RCB official content, ESPNcricinfo's 2026 analysis"
+   },
+   {
+    "name": "It was Kohli plus luck",
+    "believes": "Kohli's 657 and 675 runs and a few clutch nights decided it; the auction had obvious misses like Livingstone.",
+    "who": "Rival fans, some analysts"
+   },
+   {
+    "name": "Loyalty purists",
+    "believes": "Dumping Siraj and Jacks was cold; titles do not erase that.",
+    "who": "Siraj fans, some long-time RCB fans"
+   },
+   {
+    "name": "Pundits who changed their tune",
+    "believes": "Experts now say RCB should be \"auction spectators\" after once grading them 6/10.",
+    "who": "Star Sports panels, YouTube analysts"
+   }
+  ],
+  "myths": [
+   {
+    "myth": "Every expert panned RCB's 2024 auction.",
+    "reality": "Opinion was split: CricTracker 6/10 and Uthappa/Kaif critical, but Wisden ranked RCB 1st of 10 and others gave 7-8/10.",
+    "url": "https://www.wisden.com/series/ipl-2025/cricket-news/rcb-at-the-top-ranking-each-squad-after-ipl-2025-mega-auction"
+   },
+   {
+    "myth": "RCB bought only cheap players.",
+    "reality": "They spent ₹10.75 cr+ on four players (Hazlewood, Salt, Jitesh, Bhuvi). What they avoided was one ₹20 cr+ cheque.",
+    "url": "https://www.mykhel.com/cricket/rcb-ipl-2025-squad-royal-challengers-bengaluru-players-list-auction-buys-with-price-purse-322563.html"
+   },
+   {
+    "myth": "Every RCB buy hit.",
+    "reality": "Livingstone made 112 runs in 10 matches for ₹8.75 cr and was released.",
+    "url": "https://royalchallengers.com/rcb-cricket-news/news/we-release-livingstone-with-a-very-heavy-heart-mo-bobat"
+   },
+   {
+    "myth": "RCB did not want Venkatesh Iyer or big Indian names.",
+    "reality": "They bid to ₹23.5 cr for Iyer and stopped; a year later bought him for ₹7 cr.",
+    "url": "https://www.mykhel.com/cricket/ipl-2026-auction-from-23-75-cr-to-7-cr-venkatesh-iyer-sold-to-rcb-gets-70-per-cent-pay-cut-402115.html"
+   },
+   {
+    "myth": "\"Data\" picked the team.",
+    "reality": "Bobat pushed back: \"The precursor to your data is the vision and our vision is how we want to play.\"",
+    "url": "https://global.espn.com/cricket/story/_/id/43051450/winning-ipl-our-target-way-play-our-obsession"
+   }
+  ],
+  "what_nobody_is_saying": [
+   "The walk-away price is the real skill: RCB stopped at ₹23.5 cr for Iyer, then got him for ₹7 cr. Nobody frames auctions around the bids you lose.",
+   "The cheapest buys did the most per crore: Padikkal (₹2 cr) and Krunal (₹5.75 cr) outperformed the ₹11 cr tier on value.",
+   "Role continuity: RCB used just 16 players in 2026, the opposite of the old chopping and changing.",
+   "The emotional cost: Siraj, Jacks and the \"loyalty\" backlash were the price of the plan, and the stampede shadows the 2025 celebration.",
+   "The flip side: if RCB win by not overpaying, which team is now playing the old RCB role at the 16 Dec 2026 Goa auction?"
+  ]
+ },
+ "lenses": [
+  {
+   "name": "They laughed in Jeddah",
+   "angle": "Every expert mocked the auction; 18 months later it was two trophies.",
+   "hook": "November 2024: experts called this RCB's weakest team ever.",
+   "structure": "1. Montage of auction-day takes. 2. The plan they missed. 3. Two trophies. 4. Who is laughing now.",
+   "emotion": "humour",
+   "why_it_could_work": "Revenge narrative, comment section already does it.",
+   "risk": "Mocking named pundits; keep quotes exact and fair.",
+   "fit": "talking head"
+  },
+  {
+   "name": "The ₹23.5 crore bid they lost",
+   "angle": "The best auction move was walking away from Venkatesh Iyer, then buying him at ₹7 cr a year later.",
+   "hook": "RCB lost this player for ₹23.5 crore. Then bought him for 7.",
+   "structure": "1. The 2024 bidding war. 2. Walking away. 3. What ₹23.5 cr bought instead (Salt, Bhuvi, Hazlewood). 4. Dec 2025: ₹7 cr.",
+   "emotion": "curiosity",
+   "why_it_could_work": "Clean twist with real numbers.",
+   "risk": "Must be clear ESPN says RCB \"likely\" could not afford Salt/Bhuvi/Hazlewood with Iyer.",
+   "fit": "data graphic"
+  },
+  {
+   "name": "Price vs output",
+   "angle": "Rank every buy by runs or wickets per crore.",
+   "hook": "Which RCB player gave the most per crore? Not who you think.",
+   "structure": "1. Leaderboard reveal from bottom. 2. Livingstone flop. 3. Krunal and Padikkal top. 4. Takeaway.",
+   "emotion": "curiosity",
+   "why_it_could_work": "Shareable chart format, debates in comments.",
+   "risk": "Runs vs wickets are not comparable; separate tables.",
+   "fit": "data graphic"
+  },
+  {
+   "name": "Moneyball for cricket fans",
+   "angle": "Explain the role-map method like a fantasy-cricket strategy.",
+   "hook": "Stop buying superstars. Here is how RCB actually built a winner.",
+   "structure": "1. Old RCB: 3 stars. 2. New: 11 roles, one buy per role. 3. Example slots. 4. Apply to your fantasy team.",
+   "emotion": "awe",
+   "why_it_could_work": "Useful, evergreen, ties to Dream11 audience.",
+   "risk": "Gambling association; keep fantasy mention light.",
+   "fit": "green screen"
+  },
+  {
+   "name": "The Siraj question",
+   "angle": "The hardest call: releasing RCB's own loyal pacer for Bhuvi.",
+   "hook": "RCB chose Bhuvi over Siraj. Was it worth it?",
+   "structure": "1. Siraj tears in red. 2. Bobat: \"longest deliberating\". 3. Bhuvi 17 then 28 wickets. 4. Siraj's own success at GT. 5. Both can be right.",
+   "emotion": "nostalgia",
+   "why_it_could_work": "Emotional, two-sided, Siraj fanbase huge.",
+   "risk": "Backlash from Siraj fans; give Siraj credit.",
+   "fit": "b-roll VO"
+  },
+  {
+   "name": "Akash Ambani's handshake",
+   "angle": "The meme moment that looked like RCB got played, and what came of it.",
+   "hook": "Akash Ambani walked to RCB's table to say thank you.",
+   "structure": "1. Clip of handshake. 2. Why fans raged. 3. What Jacks money became (David + Shepherd). 4. Final scoreboard.",
+   "emotion": "humour",
+   "why_it_could_work": "Viral clip, instantly recognisable.",
+   "risk": "Broadcast clip rights; use screenshots sparingly or recreate.",
+   "fit": "screen recording"
+  },
+  {
+   "name": "From Galacticos to grinders",
+   "angle": "RCB's 17-year history of star buying vs the 2024 reset.",
+   "hook": "RCB spent ₹15 crore on one bowler in 2021. It did not work.",
+   "structure": "1. Timeline of record buys. 2. Zero titles. 3. 2024: top buy capped at ₹12.5 cr. 4. Two titles.",
+   "emotion": "nostalgia",
+   "why_it_could_work": "Old fans relate; strong visual timeline.",
+   "risk": "Feels like a history lecture if slow; keep fast.",
+   "fit": "data graphic"
+  },
+  {
+   "name": "The DK effect",
+   "angle": "Dinesh Karthik retired as a player and helped pick his own replacement.",
+   "hook": "RCB's finisher retired, then went shopping for his replacement.",
+   "structure": "1. DK's 2024 season. 2. Bold Diaries clips. 3. Jitesh ₹11 cr, Tim David ₹3 cr. 4. Fans: \"every player picked by DK\".",
+   "emotion": "pride",
+   "why_it_could_work": "DK is beloved, fans already credit him.",
+   "risk": "Overstating his role; Bobat ran the auction.",
+   "fit": "talking head"
+  },
+  {
+   "name": "Should RCB even bid on 16 Dec?",
+   "angle": "Forward-looking: champions with ₹14.15 cr and 5 slots at the Goa auction.",
+   "hook": "RCB have won two IPLs. Should they skip this auction?",
+   "structure": "1. Retentions. 2. Purse. 3. Gaps (Hazlewood availability, spinner). 4. Your pick in comments.",
+   "emotion": "curiosity",
+   "why_it_could_work": "Timely for the 16 Dec 2026 auction week.",
+   "risk": "Dates out of date fast; post before 16 Dec.",
+   "fit": "talking head"
+  }
+ ],
+ "hooks": [
+  {
+   "line": "November 2024: experts called this RCB's weakest squad ever.",
+   "type": "story"
+  },
+  {
+   "line": "RCB lost this man at ₹23.5 crore. A year later they bought him for 7.",
+   "type": "stat"
+  },
+  {
+   "line": "RCB won two IPLs by refusing to buy a superstar.",
+   "type": "contrarian"
+  },
+  {
+   "line": "Akash Ambani walked over to thank RCB. Big mistake.",
+   "type": "story"
+  },
+  {
+   "line": "Which RCB player gave the most per crore?",
+   "type": "question"
+  },
+  {
+   "line": "₹2 crore. Called the worst buy of the auction. 464 runs.",
+   "type": "stat"
+  },
+  {
+   "line": "17 years of buying stars. Zero trophies.",
+   "type": "stat"
+  },
+  {
+   "line": "The best bid in an IPL auction is the one you lose.",
+   "type": "contrarian"
+  },
+  {
+   "line": "This is how you build a team, not a fan club.",
+   "type": "contrarian"
+  },
+  {
+   "line": "RCB had dil, gurde, fefde. Then they bought a plan.",
+   "type": "visual"
+  },
+  {
+   "line": "Siraj or Bhuvi? RCB had to choose.",
+   "type": "question"
+  },
+  {
+   "line": "Uthappa said he \"genuinely\" did not understand it.",
+   "type": "story"
+  },
+  {
+   "line": "₹4.5 crore for two finishers. Less than Will Jacks cost.",
+   "type": "stat"
+  },
+  {
+   "line": "Krunal was a \"worst buy\". Then he won the final.",
+   "type": "story"
+  },
+  {
+   "line": "RCB should skip the 16 December auction. Here is why.",
+   "type": "contrarian"
+  },
+  {
+   "line": "Who is here after RCB won? Let us check the predictions.",
+   "type": "visual"
+  }
+ ],
+ "scripts": [
+  {
+   "lens": "They laughed in Jeddah",
+   "length_sec": 60,
+   "beats": [
+    {
+     "t": "0-3s",
+     "vo": "November 2024. Experts called this RCB's weakest team ever.",
+     "visual": "Screenshot montage of auction-day YouTube thumbnails, NewsBook \"सबसे कमजोर Team RCB\"",
+     "text_overlay": "\"WEAKEST TEAM\" (Nov 2024)"
+    },
+    {
+     "t": "3-10s",
+     "vo": "They let Siraj go. Skipped Will Jacks at five crore. Akash Ambani literally walked over to say thanks.",
+     "visual": "Siraj in red, then GT jersey; still of the handshake",
+     "text_overlay": "No Siraj. No Jacks. No KL."
+    },
+    {
+     "t": "10-18s",
+     "vo": "Robin Uthappa said he genuinely did not understand how a team with the second-biggest purse made one pick.",
+     "visual": "Quote card with source",
+     "text_overlay": "\"I genuinely do not understand...\" Uthappa, 25 Nov 2024"
+    },
+    {
+     "t": "18-32s",
+     "vo": "But RCB had a plan. Not three superstars. One player per role. Salt to open. Hazlewood and Bhuvi for both ends. Jitesh to finish like DK. Krunal and Suyash for control. David and Shepherd for the last five overs.",
+     "visual": "Role-map graphic: 11 slots filling with player cutouts and prices",
+     "text_overlay": "Role > Name"
+    },
+    {
+     "t": "32-40s",
+     "vo": "Their biggest cheque was twelve and a half crore. In 2021 they had paid fifteen for Kyle Jamieson.",
+     "visual": "Bar chart: Jamieson ₹15 cr vs Hazlewood ₹12.5 cr",
+     "text_overlay": "Top buy capped at ₹12.5 cr"
+    },
+    {
+     "t": "40-50s",
+     "vo": "June 2025: first title in 18 years. Krunal, the \"worst buy\", is Player of the Final. May 2026: they do it again.",
+     "visual": "Final celebration b-roll, Kohli tears; 2026 winning six",
+     "text_overlay": "2025 🏆  2026 🏆"
+    },
+    {
+     "t": "50-57s",
+     "vo": "Now fans are back under those old videos asking one thing.",
+     "visual": "Scroll of \"Who is here after RCB won\" comments",
+     "text_overlay": "\"Who is here after RCB won?\""
+    },
+    {
+     "t": "57-60s",
+     "vo": "Which prediction aged the worst? Tell me.",
+     "visual": "Creator to camera",
+     "text_overlay": "Comment the worst take"
+    }
+   ]
+  },
+  {
+   "lens": "Price vs output",
+   "length_sec": 55,
+   "beats": [
+    {
+     "t": "0-3s",
+     "vo": "RCB's best buy per crore was not Hazlewood. Not Salt.",
+     "visual": "Blurred leaderboard",
+     "text_overlay": "Best value buy?"
+    },
+    {
+     "t": "3-12s",
+     "vo": "Start at the bottom. Liam Livingstone, eight seventy-five crore, 112 runs. Released.",
+     "visual": "Leaderboard row 1 slides in red",
+     "text_overlay": "₹8.75 cr → 112 runs (2025)"
+    },
+    {
+     "t": "12-22s",
+     "vo": "Jitesh, eleven crore, 261 runs in 2025. Salt, eleven fifty, 403. Good, not cheap.",
+     "visual": "Rows slide in with runs per crore",
+     "text_overlay": "Jitesh 24/cr · Salt 35/cr"
+    },
+    {
+     "t": "22-32s",
+     "vo": "Bowling: Hazlewood 22 wickets for 12.5. Bhuvi 17, then 28 the next year. Krunal 17 for just 5.75.",
+     "visual": "Wickets-per-crore bars",
+     "text_overlay": "Krunal ≈3 wkts/cr"
+    },
+    {
+     "t": "32-44s",
+     "vo": "And the winner: Devdutt Padikkal. Two crore. Called perhaps the worst buy of the auction. 2026: 464 runs at a strike rate of 168.",
+     "visual": "Gold highlight, OneCricket headline screenshot",
+     "text_overlay": "₹2 cr → 464 runs (2026)"
+    },
+    {
+     "t": "44-52s",
+     "vo": "That is the lesson. RCB did not win by spending less. They won by never putting a third of the purse on one name.",
+     "visual": "Pie chart: ₹82 cr across 19 players",
+     "text_overlay": "No ₹20 cr cheque"
+    },
+    {
+     "t": "52-55s",
+     "vo": "Who was your best value buy? Comment.",
+     "visual": "Creator to camera",
+     "text_overlay": "Your pick 👇"
+    }
+   ]
+  }
+ ],
+ "visuals": {
+  "direction": "RCB red and black with gold accents for trophies. Auction-paddle motif: every price appears as a paddle number. Fast cuts (1-1.5s) on montage beats, slower on reveals. Bold condensed sans (Bebas Neue or Anton) for numbers, clean sans for quotes. Reference style: Sports Yaari energy for hooks, The Athletic-style clean charts for data beats. Show prices in ₹ cr always.",
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Virat_Kohli_IPL.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Virat_Kohli_IPL.jpg",
+    "caption": "Virat Kohli IPL",
+    "credit": "NehalDaveND, CC BY-SA 4.0",
+    "use": "Kohli close-up for title cards"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Virat_Kohli_at_the_2015_IPL_opening_ceremony.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Virat_Kohli_at_the_2015_IPL_opening_ceremony.jpg",
+    "caption": "Virat Kohli at the 2015 IPL opening ceremony",
+    "credit": "Bollywood Hungama, CC BY 3.0",
+    "use": "Old-era Kohli for the \"galactico\" timeline"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/5_03_Josh_Hazlewood.jpg/1280px-5_03_Josh_Hazlewood.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:5_03_Josh_Hazlewood.jpg",
+    "caption": "5 03 Josh Hazlewood",
+    "credit": "Dave Morton, Public domain",
+    "use": "Hazlewood: costliest buy card"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/JOSH_HAZLEWOOD_%286310529933%29.jpg/1280px-JOSH_HAZLEWOOD_%286310529933%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:JOSH_HAZLEWOOD_(6310529933).jpg",
+    "caption": "JOSH HAZLEWOOD (6310529933)",
+    "credit": "NAPARAZZI, CC BY-SA 2.0",
+    "use": "Hazlewood alt"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Josh_Hazlewood_2011.jpg/1280px-Josh_Hazlewood_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Josh_Hazlewood_2011.jpg",
+    "caption": "Josh Hazlewood 2011",
+    "credit": "Naparazzi, CC BY-SA 2.0",
+    "use": "Hazlewood archive"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Josh_Hazlewood_bowling.jpg/1280px-Josh_Hazlewood_bowling.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Josh_Hazlewood_bowling.jpg",
+    "caption": "Josh Hazlewood bowling",
+    "credit": "YellowMonkey, CC BY-SA 3.0",
+    "use": "Hazlewood bowling action"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Bhuvneshwar_kumar_With_Rashid_Zirak.jpg/1280px-Bhuvneshwar_kumar_With_Rashid_Zirak.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Bhuvneshwar_kumar_With_Rashid_Zirak.jpg",
+    "caption": "Bhuvneshwar kumar With Rashid Zirak",
+    "credit": "Akshayparmar.gu, CC BY-SA 4.0",
+    "use": "Bhuvi card (Siraj vs Bhuvi lens)"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Bhuvneshwar_kumar_With_Rashid_Zirak_%28Bhuvneshwar_Kumar_cropped%29.jpg/500px-Bhuvneshwar_kumar_With_Rashid_Zirak_%28Bhuvneshwar_Kumar_cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Bhuvneshwar_kumar_With_Rashid_Zirak_(Bhuvneshwar_Kumar_cropped).jpg",
+    "caption": "Bhuvneshwar kumar With Rashid Zirak (Bhuvneshwar Kumar cropped)",
+    "credit": "Akshayparmar.gu, CC BY-SA 4.0",
+    "use": "Bhuvi cutout"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Bhuvneshwar_kumar_With_Rashid_Zirak_1.jpg/1280px-Bhuvneshwar_kumar_With_Rashid_Zirak_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Bhuvneshwar_kumar_With_Rashid_Zirak_1.jpg",
+    "caption": "Bhuvneshwar kumar With Rashid Zirak 1",
+    "credit": "Akshayparmar.gu, CC BY-SA 4.0",
+    "use": "Bhuvi alt"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Krunal_Pandya_and_Hardik_Pandya.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Krunal_Pandya_and_Hardik_Pandya.jpg",
+    "caption": "Krunal Pandya and Hardik Pandya",
+    "credit": "Bollywood Hungama, CC BY 3.0",
+    "use": "Krunal: worst-buy-to-final-hero beat"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Dinesh.Karthik.jpg/1280px-Dinesh.Karthik.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Dinesh.Karthik.jpg",
+    "caption": "Dinesh.Karthik",
+    "credit": "Anand Anil, CC BY-SA 4.0",
+    "use": "DK effect lens"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Dinesh_Karthik_fielding.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Dinesh_Karthik_fielding.jpg",
+    "caption": "Dinesh Karthik fielding",
+    "credit": "Blnguyen, CC BY-SA 3.0",
+    "use": "DK archive"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/2_02_Phil_Salt.jpg/1280px-2_02_Phil_Salt.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:2_02_Phil_Salt.jpg",
+    "caption": "2 02 Phil Salt",
+    "credit": "Dave Morton, Public domain",
+    "use": "Salt opener slot"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Andy_Flower.jpg/1280px-Andy_Flower.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Andy_Flower.jpg",
+    "caption": "Andy Flower",
+    "credit": "NAPARAZZI, CC BY-SA 2.0",
+    "use": "Flower quote card"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Andy_Flower_coaching.jpg/1280px-Andy_Flower_coaching.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Andy_Flower_coaching.jpg",
+    "caption": "Andy Flower coaching",
+    "credit": "Afghanistan Cricket Board, CC BY 3.0",
+    "use": "Flower coaching b-roll"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Aerial_view_of_Narendra_Modi_Stadium.jpg/1280px-Aerial_view_of_Narendra_Modi_Stadium.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Narendra_Modi_Stadium.jpg",
+    "caption": "Aerial view of Narendra Modi Stadium",
+    "credit": "Brihaspati, CC BY-SA 4.0",
+    "use": "Ahmedabad final venue establishing shot"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/4_20_Will_Jacks.jpg/1280px-4_20_Will_Jacks.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:4_20_Will_Jacks.jpg",
+    "caption": "4 20 Will Jacks",
+    "credit": "Dave Morton, Public domain",
+    "use": "Will Jacks in RTM / Ambani beat"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Devdutt_Padikkal.jpg/1280px-Devdutt_Padikkal.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Devdutt_Padikkal.jpg",
+    "caption": "Devdutt Padikkal",
+    "credit": "JaumeBG, CC BY-SA 4.0",
+    "use": "Padikkal value-winner reveal"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Venkatesh_Iyer.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Venkatesh_Iyer.png",
+    "caption": "Venkatesh Iyer",
+    "credit": "Kolkata Knight Riders, CC BY 3.0",
+    "use": "Venkatesh Iyer ₹23.5 cr to ₹7 cr twist"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Yuvraj_against_New_zealand.jpg/1280px-Yuvraj_against_New_zealand.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Yuvraj_against_New_zealand.jpg",
+    "caption": "Yuvraj against New zealand",
+    "credit": "lensbug.chandru, CC BY 2.0",
+    "use": "Yuvraj ₹14 cr 2014 in history timeline"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Mohammed.siraj.jpg/1280px-Mohammed.siraj.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Mohammed.siraj.jpg",
+    "caption": "Mohammed.siraj",
+    "credit": "Anand Anil, CC BY-SA 4.0",
+    "use": "Siraj card"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Mohammed_Siraj.jpg/1280px-Mohammed_Siraj.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Mohammed_Siraj.jpg",
+    "caption": "Mohammed Siraj",
+    "credit": "Anand Anil, CC BY-SA 4.0",
+    "use": "Siraj alt"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/2018.02.03.22.38.28-Glenn_Maxwell-0003_%2825557926667%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:2018.02.03.22.38.28-Glenn_Maxwell-0003_(25557926667)_(cropped).jpg",
+    "caption": "2018.02.03.22.38.28-Glenn Maxwell-0003 (25557926667) (cropped)",
+    "credit": "www.davidmolloyphotography.com from Sydney, Australia, CC BY 2.0",
+    "use": "Maxwell released, 48 runs in 2025"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Glenn_Maxwell_3.jpg/1280px-Glenn_Maxwell_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Glenn_Maxwell_3.jpg",
+    "caption": "Glenn Maxwell 3",
+    "credit": "paddynapper, CC BY-SA 2.0",
+    "use": "Maxwell alt"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Glenn_Maxwell_Looking_dangerous.jpg/1280px-Glenn_Maxwell_Looking_dangerous.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Glenn_Maxwell_Looking_dangerous.jpg",
+    "caption": "Glenn Maxwell Looking dangerous",
+    "credit": "Dave Morton, Public domain",
+    "use": "Maxwell archive"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Cheerleaders_at_M_Chinnaswamy_Stadium_Indian_Premier_League_Match_Bangalore_India.jpg/1280px-Cheerleaders_at_M_Chinnaswamy_Stadium_Indian_Premier_League_Match_Bangalore_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Cheerleaders_at_M_Chinnaswamy_Stadium_Indian_Premier_League_Match_Bangalore_India.jpg",
+    "caption": "Cheerleaders at M Chinnaswamy Stadium Indian Premier League Match Bangalore India",
+    "credit": "Ramesh NG from Bangalore, INDIA, CC BY-SA 2.0",
+    "use": "Chinnaswamy crowd b-roll"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Chinnaswamy_Cricket_Stadium.jpg/1280px-Chinnaswamy_Cricket_Stadium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Chinnaswamy_Cricket_Stadium.jpg",
+    "caption": "Chinnaswamy Cricket Stadium",
+    "credit": "Roving-Aye!, CC BY-SA 2.0",
+    "use": "Chinnaswamy exterior"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/M._Chinnaswamy_Stadium_%288697937415%29.jpg/1280px-M._Chinnaswamy_Stadium_%288697937415%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:M._Chinnaswamy_Stadium_(8697937415).jpg",
+    "caption": "M. Chinnaswamy Stadium (8697937415)",
+    "credit": "Ashwin Kumar from Bangalore, India, CC BY-SA 2.0",
+    "use": "Chinnaswamy wide"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/M._Chinnaswamy_Stadium_%288699061202%29.jpg/1280px-M._Chinnaswamy_Stadium_%288699061202%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:M._Chinnaswamy_Stadium_(8699061202).jpg",
+    "caption": "M. Chinnaswamy Stadium (8699061202)",
+    "credit": "Ashwin Kumar from Bangalore, India, CC BY-SA 2.0",
+    "use": "Chinnaswamy alt"
+   }
+  ],
+  "shot_list": [
+   {
+    "shot": "Auction-day thumbnails montage (\"weakest team\")",
+    "how": "screen record",
+    "note": "Ps0FFAx_AMs, x2W3CwmDEcg thumbnails; blur creator faces if unsure"
+   },
+   {
+    "shot": "Akash Ambani handshake",
+    "how": "archive",
+    "note": "From news clips like a_XOuloW9Tc; short fair-use clip or still"
+   },
+   {
+    "shot": "Bold Diaries whiteboard with role map",
+    "how": "screen record",
+    "note": "RCB docu episodes sp_1FyLQ_TE, 3C_TWdZbU-c"
+   },
+   {
+    "shot": "Role-map graphic filling 11 slots",
+    "how": "AI generate",
+    "note": "Or build in After Effects/Canva"
+   },
+   {
+    "shot": "Auction paddle raised with price",
+    "how": "shoot yourself",
+    "note": "Print a paddle with \"23.5\" and \"7\""
+   },
+   {
+    "shot": "Creator holding a calculator doing per-crore math",
+    "how": "shoot yourself",
+    "note": "Comedic beat"
+   },
+   {
+    "shot": "Kohli in tears, 2025 final",
+    "how": "archive",
+    "note": "Highlights; short clip"
+   },
+   {
+    "shot": "Kohli winning six, 2026 final",
+    "how": "archive",
+    "note": "6p3o9LOVpQk Star Sports clip"
+   },
+   {
+    "shot": "Krunal Player of the Final",
+    "how": "archive",
+    "note": "Highlights"
+   },
+   {
+    "shot": "Siraj tearful vs RCB, Apr 2025",
+    "how": "archive",
+    "note": "GT vs RCB Chinnaswamy"
+   },
+   {
+    "shot": "Mo Bobat dressing-room speech",
+    "how": "screen record",
+    "note": "V-pA8N63nIM"
+   },
+   {
+    "shot": "DK on Bhuvi signing",
+    "how": "screen record",
+    "note": "kAR2Y65Ax9Q"
+   },
+   {
+    "shot": "Old-era montage (Yuvraj, Jamieson, Maxwell)",
+    "how": "archive",
+    "note": "Commons photos + price tags"
+   },
+   {
+    "shot": "Comment-scroll of \"Who is here after RCB won\"",
+    "how": "screen record",
+    "note": "Under Ps0FFAx_AMs"
+   },
+   {
+    "shot": "Leaderboard bar animation",
+    "how": "AI generate",
+    "note": "Use exact numbers from graphics"
+   },
+   {
+    "shot": "Chinnaswamy crowd at night",
+    "how": "stock",
+    "note": "Or Commons b-roll"
+   },
+   {
+    "shot": "Goa auction teaser card, 16 Dec 2026",
+    "how": "AI generate",
+    "note": "Forward-looking end slate"
+   }
+  ],
+  "graphics": [
+   {
+    "idea": "Price vs output table 2025 (batters)",
+    "data": "Kohli ₹21 cr (retained) 657 runs = 31/cr; Salt ₹11.5 cr 403 = 35/cr; Patidar ₹11 cr (retained) 312 = 28/cr; Jitesh ₹11 cr 261 = 24/cr; Padikkal ₹2 cr 247 = 124/cr; Tim David ₹3 cr 187 (pre-final) = 62/cr; Livingstone ₹8.75 cr 112 = 13/cr"
+   },
+   {
+    "idea": "Price vs output table 2025 (bowlers)",
+    "data": "Hazlewood ₹12.5 cr 22 wkts = 1.8/cr; Krunal ₹5.75 cr 17 = 3.0/cr; Bhuvi ₹10.75 cr 17 = 1.6/cr; Dayal ₹5 cr (retained) 13 = 2.6/cr; Suyash ₹2.6 cr 8 = 3.1/cr; Shepherd ₹1.5 cr 5 wkts + 53 runs at SR 353 (pre-final)"
+   },
+   {
+    "idea": "Price vs output 2026",
+    "data": "Kohli 675 runs; Patidar 501; Padikkal ₹2 cr 464 (232/cr); Tim David ₹3 cr 305 at SR 188 (102/cr); Krunal 226 runs; Bhuvi ₹10.75 cr 28 wkts (2.6/cr); Hazlewood 15 wkts after joining midway; Venkatesh Iyer ₹7 cr"
+   },
+   {
+    "idea": "Iyer twist card",
+    "data": "Nov 2024: RCB last bid ₹23.5 cr, KKR win at ₹23.75 cr. Dec 2025: RCB buy at ₹7 cr. Saving ₹16.5 cr vs their own old bid."
+   },
+   {
+    "idea": "Old RCB vs new RCB: top auction cheque by year",
+    "data": "2014 Yuvraj ₹14; 2016 Watson ₹9.5; 2017 Mills ₹12; 2020 Morris ₹10; 2021 Jamieson ₹15; 2022 Hasaranga ₹10.75; 2024 Alzarri Joseph ₹11.5; 2025 Hazlewood ₹12.5 (then titles)"
+   },
+   {
+    "idea": "Replacement chart",
+    "data": "Faf → Salt (₹11.5); Siraj → Bhuvi (₹10.75); Jacks (₹5.25 to MI) → Tim David ₹3 + Shepherd ₹1.5; Maxwell (48 runs for PBKS) → Livingstone (112 runs)"
+   },
+   {
+    "idea": "Pundit grades vs outcome",
+    "data": "CricTracker 6/10, Insidesport 7/10, OneCricket 7/10, Wisden 1st of 10 (Nov 2024) vs 2025 champions, 2026 champions"
+   },
+   {
+    "idea": "Purse split pie",
+    "data": "₹120 cr: retentions ₹37 cr (Kohli 21, Patidar 11, Dayal 5); 19 auction buys ₹82.25 cr; left ₹0.75 cr"
+   }
+  ],
+  "image_searches": [
+   {
+    "label": "Ambani handshake",
+    "query": "Akash Ambani shakes hands RCB auction table Will Jacks"
+   },
+   {
+    "label": "RCB auction table Jeddah",
+    "query": "RCB auction table Jeddah 2024 Mo Bobat Andy Flower"
+   },
+   {
+    "label": "Kohli tears 2025 final",
+    "query": "Virat Kohli tears IPL 2025 final trophy Getty"
+   },
+   {
+    "label": "Kohli winning six 2026",
+    "query": "Virat Kohli winning six IPL 2026 final Gujarat Titans"
+   },
+   {
+    "label": "Krunal Player of Final",
+    "query": "Krunal Pandya player of the match IPL 2025 final"
+   },
+   {
+    "label": "Bobat speech",
+    "query": "Mo Bobat RCB dressing room speech"
+   },
+   {
+    "label": "Bold Diaries whiteboard",
+    "query": "RCB Bold Diaries auction planning whiteboard"
+   },
+   {
+    "label": "DK coach",
+    "query": "Dinesh Karthik RCB batting coach mentor 2025"
+   },
+   {
+    "label": "Siraj emotional",
+    "query": "Mohammed Siraj emotional Chinnaswamy Gujarat Titans 2025"
+   },
+   {
+    "label": "Venkatesh Iyer RCB",
+    "query": "Venkatesh Iyer RCB jersey 2026"
+   },
+   {
+    "label": "Bhuvi 200 wickets",
+    "query": "Bhuvneshwar Kumar 200 IPL wickets RCB"
+   },
+   {
+    "label": "Jitesh 85 vs LSG",
+    "query": "Jitesh Sharma 85 not out Lucknow RCB celebration"
+   },
+   {
+    "label": "Goa auction 2026",
+    "query": "IPL 2027 auction Goa ITC Grand"
+   },
+   {
+    "label": "Padikkal 2026",
+    "query": "Devdutt Padikkal RCB batting 2026"
+   }
+  ],
+  "ai_image_prompts": [
+   "Vertical 9:16, a dark auction hall, a single red auction paddle with \"₹23.5 CR\" crossed out and \"₹7 CR\" glowing gold beneath it, cinematic lighting, shallow depth of field, red and black palette",
+   "Vertical 9:16, tactical whiteboard covered with 11 labelled role slots (opener, death bowler, finisher, spinner) and price tags in rupees, top-down view, red marker, sports documentary style",
+   "Vertical 9:16, a balance scale: one side a single giant gold star labelled \"superstar\", the other side eleven smaller red cricket helmets, scale tipped toward the helmets, clean editorial illustration",
+   "Vertical 9:16, two gold trophies side by side on a black pedestal with \"2025\" and \"2026\" engraved, red smoke, stadium lights bokeh",
+   "Vertical 9:16, a vintage newspaper front page headline \"WEAKEST TEAM?\" crumpled on a table next to a shining trophy, dramatic side light",
+   "Vertical 9:16, minimal infographic poster style, red bar chart rising with cricket ball icons, empty space at top for text"
+  ],
+  "sound": [
+   "Hook: record-scratch or auction gavel hit on the first word",
+   "Ironic \"aged badly\" beats: trending \"wait for it\" or comedic sting SFX",
+   "Build: tense orchestral ticking (auction clock) under the role map",
+   "Payoff: stadium roar + \"RCB RCB\" chant swell",
+   "Data beats: soft clicks and whoosh per bar",
+   "Trending audio option: slow-to-fast drop timed on the trophy reveal"
+  ]
+ },
+ "videos": [
+  {
+   "id": "sp_1FyLQ_TE",
+   "title": "EP 1: The Build Up - Discussing Guiding Principles & Overseas Combinations | IPL 2025 Auction | RCB",
+   "channel": "Royal Challengers Bengaluru",
+   "views": 474339,
+   "duration_s": 601,
+   "kind": "documentary",
+   "why": "Primary source: the guiding principles of the auction",
+   "moment": ""
+  },
+  {
+   "id": "0dxCJ-YklWY",
+   "title": "Episode 2: The Launch - Phil Salt Planning | IPL 2025 Auction | RCB Bold Diaries",
+   "channel": "Royal Challengers Bengaluru",
+   "views": 702927,
+   "duration_s": 600,
+   "kind": "documentary",
+   "why": "Why Salt was the opener target",
+   "moment": ""
+  },
+  {
+   "id": "QKXmEoh9y5s",
+   "title": "RCB’s Auction Planning Docu Series: Episode 3 - The Attack and Defence | IPL 2025 | Bold Diaries",
+   "channel": "Royal Challengers Bengaluru",
+   "views": 513790,
+   "duration_s": 600,
+   "kind": "documentary",
+   "why": "Bowling plan: Hazlewood, Bhuvi",
+   "moment": ""
+  },
+  {
+   "id": "3C_TWdZbU-c",
+   "title": "RCB’s Auction Planning Docu Series: Episode 4 - The Middle Order Conundrum | IPL 2025 | Bold Diaries",
+   "channel": "Royal Challengers Bengaluru",
+   "views": 718987,
+   "duration_s": 600,
+   "kind": "documentary",
+   "why": "DK on finishers; Chahal was first spin preference",
+   "moment": "~2:10 Chahal mention; ~7:10 Tim David/Shepherd; ~8:58 Krunal/Suyash"
+  },
+  {
+   "id": "G8twBsI9-OM",
+   "title": "RCB's Auction Planning Videos: Episode 1 | IPL 2026 | Bold Diaries",
+   "channel": "Royal Challengers Bengaluru",
+   "views": 464032,
+   "duration_s": 607,
+   "kind": "documentary",
+   "why": "2026 mini-auction planning",
+   "moment": ""
+  },
+  {
+   "id": "P8K_QJKF6ps",
+   "title": "Mo Bobat explains RCB’s auction strategy | IPL 2026",
+   "channel": "Royal Challengers Bengaluru",
+   "views": 214357,
+   "duration_s": 169,
+   "kind": "interview",
+   "why": "Bobat in his own words, short enough to clip",
+   "moment": ""
+  },
+  {
+   "id": "36OQ5SfpsEM",
+   "title": "Mo Bobat explains our auction priorities | RCB",
+   "channel": "Royal Challengers Bengaluru",
+   "views": 32334,
+   "duration_s": 113,
+   "kind": "interview",
+   "why": "Priorities soundbite",
+   "moment": ""
+  },
+  {
+   "id": "kAR2Y65Ax9Q",
+   "title": "Dinesh Karthik on signing Bhuvneshwar Kumar back to RCB | IPL 2025 Auction",
+   "channel": "Royal Challengers Bengaluru",
+   "views": 239621,
+   "duration_s": 49,
+   "kind": "short",
+   "why": "DK soundbite for Siraj vs Bhuvi lens",
+   "moment": ""
+  },
+  {
+   "id": "b5mT2xITpjg",
+   "title": "Building a champion IPL side: Director of Cricket Mo Bobat | RCB Podcast",
+   "channel": "Royal Challengers Bengaluru",
+   "views": 46578,
+   "duration_s": 3257,
+   "kind": "podcast clip",
+   "why": "Long-form Bobat philosophy",
+   "moment": ""
+  },
+  {
+   "id": "V-pA8N63nIM",
+   "title": "RCB vs GT, IPL 2026 Final: Mo Bobat has dropped the line of the season | Dressing Room Chat",
+   "channel": "Royal Challengers Bengaluru",
+   "views": 795765,
+   "duration_s": 312,
+   "kind": "source footage",
+   "why": "Emotional payoff, Bobat speech",
+   "moment": "4:34-4:38 \"golden line\" per comments"
+  },
+  {
+   "id": "nSyzh012Oa4",
+   "title": "Mo Bobat & Andy Flower Announce RCB's Retentions for IPL 2027 | Bold Diaries",
+   "channel": "Royal Challengers Bengaluru",
+   "views": 140695,
+   "duration_s": 322,
+   "kind": "interview",
+   "why": "Dec 2026 auction context",
+   "moment": ""
+  },
+  {
+   "id": "iKhdfOuv8e4",
+   "title": "How Andy Flower accepted RCB's offer to become the Head Coach | RCB Podcast",
+   "channel": "Royal Challengers Bengaluru",
+   "views": 55539,
+   "duration_s": 219,
+   "kind": "podcast clip",
+   "why": "Flower origin story",
+   "moment": ""
+  },
+  {
+   "id": "oDpYUeys90s",
+   "title": "RCB Podcast: Bold and Beyond ft. Dinesh Karthik | From Cricketer to Coach",
+   "channel": "Royal Challengers Bengaluru",
+   "views": 183560,
+   "duration_s": 3261,
+   "kind": "podcast clip",
+   "why": "DK lens",
+   "moment": ""
+  },
+  {
+   "id": "WjEmzJaFgEQ",
+   "title": "RCB's Mo Bobat joins the show, Australia's Big Bash 'civil war' & violence engulfs Cricket Canada",
+   "channel": "Wisden Cricket",
+   "views": 21912,
+   "duration_s": 2494,
+   "kind": "podcast clip",
+   "why": "Neutral-outlet Bobat interview",
+   "moment": ""
+  },
+  {
+   "id": "Z1sNmORw3kc",
+   "title": "A chat with Mo Bobat: Inside the mind of an IPL winner | Jacob Bethell, Ashes, The Hundred & more",
+   "channel": "Wisden Cricket",
+   "views": 7131,
+   "duration_s": 3430,
+   "kind": "podcast clip",
+   "why": "Bobat on winning methods",
+   "moment": ""
+  },
+  {
+   "id": "Ps0FFAx_AMs",
+   "title": "IPL Auction के बाद सबसे कमजोर Team RCB! Auction  के बाद Virat Kohli की Team को मिली सबसे कम Rating",
+   "channel": "NewsBook",
+   "views": 846436,
+   "duration_s": 365,
+   "kind": "news",
+   "why": "The \"weakest team\" take; comment section is the revenge goldmine",
+   "moment": "uploaded 26 Nov 2024"
+  },
+  {
+   "id": "x2W3CwmDEcg",
+   "title": "IPL Auction मे RCB ने क्या रायता फैलाया? Mumbai Indians | Rj Raunak",
+   "channel": "RJ Raunac No-Po",
+   "views": 1308886,
+   "duration_s": 324,
+   "kind": "style reference",
+   "why": "Comedy take that aged badly; \"dil gurde fefde\" origin in comments",
+   "moment": ""
+  },
+  {
+   "id": "-8Y4LFi-OFA",
+   "title": "🔴RCB FULL TEAM ANALYSIS: VIRAT BACK AS CAPTAIN? KYA AUCTION MEIN JEET GAI RCB? IPL Auction",
+   "channel": "Sports Tak",
+   "views": 495707,
+   "duration_s": 952,
+   "kind": "news",
+   "why": "Hindi auction-day analysis",
+   "moment": "uploaded 26 Nov 2024"
+  },
+  {
+   "id": "HFQ9XbL7z4A",
+   "title": "🔴IPL 2025: RCB KA CURIOUS CASE, AUCTION REPORT CARD! Q&A WITH YAARI",
+   "channel": "Sports Yaari",
+   "views": 189051,
+   "duration_s": 9517,
+   "kind": "news",
+   "why": "Auction report card stream",
+   "moment": ""
+  },
+  {
+   "id": "sdp2UQIafw8",
+   "title": "AKASH AMBANI SHAKES HANDS WITH RCB 😂😂 IPL AUCTION 2025 FIXING? MI RCB AUCTION CONTROVERSY",
+   "channel": "Tanay",
+   "views": 662644,
+   "duration_s": 437,
+   "kind": "style reference",
+   "why": "Handshake meme reaction",
+   "moment": ""
+  },
+  {
+   "id": "a_XOuloW9Tc",
+   "title": "IPL Auction: Akash Ambani hugged RCB Management when RCB denied RTM for Will Jacks !",
+   "channel": "NewsBook",
+   "views": 482060,
+   "duration_s": 300,
+   "kind": "news",
+   "why": "Handshake footage",
+   "moment": ""
+  },
+  {
+   "id": "XJsTLzFosF8",
+   "title": "Watch : Akash Ambani Went to RCB Auction Table to Thank Them When They Didn't Use RTM On Will Jacks",
+   "channel": "Cricket Nation",
+   "views": 8393,
+   "duration_s": 59,
+   "kind": "short",
+   "why": "Short handshake clip",
+   "moment": ""
+  },
+  {
+   "id": "9vQu54vcdhY",
+   "title": "How’s RCB Looking Now? | RCB & RR Auction Review | #AakashVani",
+   "channel": "Aakash Chopra",
+   "views": 816826,
+   "duration_s": 601,
+   "kind": "explainer",
+   "why": "Old-era (Dec 2022) RCB auction review for contrast",
+   "moment": "uploaded 28 Dec 2022"
+  },
+  {
+   "id": "pTZjn2tgnno",
+   "title": "RCB - a heavy bet on England players? | CREX #AakashVani",
+   "channel": "Aakash Chopra",
+   "views": 627342,
+   "duration_s": 786,
+   "kind": "explainer",
+   "why": "Salt/Livingstone/Bethell England bet framing",
+   "moment": ""
+  },
+  {
+   "id": "TKWi5uOgGHU",
+   "title": "Patidar—RCB’s New Sardaar | #IPL2025 #RCB #AakashVani",
+   "channel": "Aakash Chopra",
+   "views": 608844,
+   "duration_s": 747,
+   "kind": "explainer",
+   "why": "Captaincy context",
+   "moment": ""
+  },
+  {
+   "id": "uid8N6eT_YU",
+   "title": "RCB should be auction spectators | Hazlewood: Retain or release? | #TATAIPL 2027 Retention",
+   "channel": "Star Sports",
+   "views": 437489,
+   "duration_s": 206,
+   "kind": "news",
+   "why": "Dec 2026 angle: pundits flipped",
+   "moment": "uploaded 11 Nov 2026"
+  },
+  {
+   "id": "jO-O_2Mg5P0",
+   "title": "RCB की TEAM सेट है? #aakashvani #ipl2027",
+   "channel": "Aakashvani CLIPS ",
+   "views": 800348,
+   "duration_s": 330,
+   "kind": "short",
+   "why": "Hindi short on settled squad",
+   "moment": ""
+  },
+  {
+   "id": "6p3o9LOVpQk",
+   "title": "Virat Kohli's chase special 75*(42) helps #RCB defend their #TATAIPL title in Final vs #GT! 👑🏆",
+   "channel": "Star Sports",
+   "views": 14805,
+   "duration_s": 211,
+   "kind": "source footage",
+   "why": "2026 final payoff",
+   "moment": ""
+  },
+  {
+   "id": "FyGCSFp0EJM",
+   "title": "KOHLI Finishes off in Style! 🔥RCB CHAMPIONS AGAIN 💀 Shubman 💔 | IPL FINAL 2026",
+   "channel": "Pahul Walia",
+   "views": 772114,
+   "duration_s": 1938,
+   "kind": "style reference",
+   "why": "Fan reaction energy",
+   "moment": ""
+  },
+  {
+   "id": "WNRzxaQHv0E",
+   "title": "RCB ARE CHAMPIONS!😭 VIRAT KOHLI Wins IPL After 18 Years🏆 | RCB vs PBKS Final 2025",
+   "channel": "Pahul Walia",
+   "views": 956624,
+   "duration_s": 1132,
+   "kind": "style reference",
+   "why": "2025 title reaction",
+   "moment": ""
+  },
+  {
+   "id": "ARvvS-Us2xo",
+   "title": "RCB की VIRAAAAT GLORY 🏆 VIRAT का रोना सबको रुला गया 😭 KRUNAL OP BOWLING 🔥 PBKS vs RCB IPL FINAL 2025",
+   "channel": "AB Cricinfo",
+   "views": 1673543,
+   "duration_s": 14952,
+   "kind": "news",
+   "why": "Hindi final stream, Krunal angle",
+   "moment": ""
+  },
+  {
+   "id": "MnL1zXNzKsg",
+   "title": "RCB vs PBKS 👿 last OverThriller | Final RCB vs PBKS 😱 | IPL Final 2025",
+   "channel": "Official Rohit 203™",
+   "views": 1397210,
+   "duration_s": 85,
+   "kind": "short",
+   "why": "Short-form last-over reference",
+   "moment": ""
+  },
+  {
+   "id": "-JGagFFGZrU",
+   "title": "RCB VS PBKS : THE NIGHT RCB MADE HISTORY - VLOG 118",
+   "channel": "Snax Gaming",
+   "views": 1434935,
+   "duration_s": 1840,
+   "kind": "source footage",
+   "why": "Fan-side atmosphere",
+   "moment": ""
+  },
+  {
+   "id": "pRVYKdpfDl8",
+   "title": "Mr. Nags Gatecrashes RCB’s IPL 2025 Trophy Celebrations",
+   "channel": "Royal Challengers Bengaluru",
+   "views": 4904308,
+   "duration_s": 499,
+   "kind": "source footage",
+   "why": "Dressing room joy, most-viewed RCB clip",
+   "moment": ""
+  },
+  {
+   "id": "dK2xjR4-r28",
+   "title": "What Went RIGHT with RCB In 2026?",
+   "channel": "Rameshth Neekhra Cricket",
+   "views": 63197,
+   "duration_s": 1205,
+   "kind": "explainer",
+   "why": "Hindi breakdown of 2026 season",
+   "moment": ""
+  },
+  {
+   "id": "zg_RCLAq9SM",
+   "title": "🚨How That One Match Changed RCB! | 2024-2026 RCB Journey🔥 | KRIC VOCALS",
+   "channel": "KRIC VOCALS",
+   "views": 43290,
+   "duration_s": 702,
+   "kind": "explainer",
+   "why": "Journey narrative reference",
+   "moment": ""
+  },
+  {
+   "id": "5rCzbzaBIJ8",
+   "title": "VENKATESH IYER TO RCB - 7CR 😱🔥 || RCB OUTSMARTED EVERYONE! #rcb #iplauction #viratkohli",
+   "channel": "Sports Yaari",
+   "views": 97174,
+   "duration_s": 674,
+   "kind": "news",
+   "why": "Iyer twist reaction",
+   "moment": ""
+  },
+  {
+   "id": "81vq5vVZTSo",
+   "title": "RCB’s Mega Auction Masterclass Explained 🤯 | RCB Bowling Lineups 🔥| IPL Auction 2025 | 🚨 #cricket",
+   "channel": "Cricket Prem ",
+   "views": 799,
+   "duration_s": 77,
+   "kind": "short",
+   "why": "Short-format competitor, low views = open lane",
+   "moment": ""
+  },
+  {
+   "id": "fnHEDbFsZEE",
+   "title": "IPL 2020: Data Science of Winning | Dhruv Rathee",
+   "channel": "Dhruv Rathee",
+   "views": 1720348,
+   "duration_s": 937,
+   "kind": "style reference",
+   "why": "Data-explainer pacing for the moneyball lens",
+   "moment": ""
+  },
+  {
+   "id": "JyRqbB7dpek",
+   "title": "Devdutt Padikkal on First IPL Auction, RCB, Virat-ABD's Discussions & The 2025 Final | Jatin Sapru",
+   "channel": "Humans of Bombay",
+   "views": 672843,
+   "duration_s": 3286,
+   "kind": "interview",
+   "why": "Padikkal value-buy lens",
+   "moment": ""
+  },
+  {
+   "id": "oXqy2dUzBUg",
+   "title": "RCB Podcast: Krunal Pandya and his hunger to keep winning | IPL 2026",
+   "channel": "Royal Challengers Bengaluru",
+   "views": 47990,
+   "duration_s": 798,
+   "kind": "podcast clip",
+   "why": "Krunal lens",
+   "moment": ""
+  },
+  {
+   "id": "vK45kcdcTDE",
+   "title": "First Ever IPL Auction (IPL 2008) First Time Ever",
+   "channel": "InsideSports",
+   "views": 350892,
+   "duration_s": 151,
+   "kind": "source footage",
+   "why": "History lens opener",
+   "moment": ""
+  },
+  {
+   "id": "3zZaBirLBLM",
+   "title": "IPL Auction | The curious case of Steve Smith bid | Bold Diaries",
+   "channel": "Royal Challengers Bengaluru",
+   "views": 380372,
+   "duration_s": 164,
+   "kind": "short",
+   "why": "Behind-the-paddle short",
+   "moment": ""
+  }
+ ],
+ "creator_refs": [
+  {
+   "name": "Aakash Chopra (Aakash Vani)",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=9vQu54vcdhY",
+   "steal": "Squad-by-squad breakdown with one-liners (\"itne me to inki parchai na mile\") fans quote back"
+  },
+  {
+   "name": "RJ Raunac No-Po",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=x2W3CwmDEcg",
+   "steal": "Hinglish comic roast format; invert it into a \"roast of the roasters\""
+  },
+  {
+   "name": "Royal Challengers Bengaluru (Bold Diaries)",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=3C_TWdZbU-c",
+   "steal": "Whiteboard + war-room b-roll that makes an auction feel like a heist"
+  },
+  {
+   "name": "Dhruv Rathee",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=fnHEDbFsZEE",
+   "steal": "Data explainer pacing: one number, one visual, one line"
+  },
+  {
+   "name": "Sports Yaari",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=5rCzbzaBIJ8",
+   "steal": "Big-number caps thumbnails (\"7CR 😱\") and instant reaction"
+  },
+  {
+   "name": "Pahul Walia",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=WNRzxaQHv0E",
+   "steal": "Raw fan emotion for the payoff beat"
+  },
+  {
+   "name": "Star Sports (Aakash Chopra + Abhinav Mukund)",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=uid8N6eT_YU",
+   "steal": "Short 3-minute debate clip with a provocative headline"
+  }
+ ],
+ "format_ideas": [
+  {
+   "format": "Carousel companion",
+   "how": "10 slides: one per key buy with price, 2025 and 2026 output, runs or wickets per crore"
+  },
+  {
+   "format": "Part 2: Dec 16 Goa auction live reaction",
+   "how": "Post within hours of the auction grading RCB's 5 buys with the same per-crore lens"
+  },
+  {
+   "format": "Series: \"Auction table\" for every franchise",
+   "how": "Apply the same price-vs-output framework to CSK, MI, KKR; ESPN already argues CSK lost at the auction table"
+  },
+  {
+   "format": "Duet/stitch with old prediction videos",
+   "how": "Stitch a 2024 \"weakest team\" clip, freeze, then cut to the trophy"
+  },
+  {
+   "format": "Comment-driven poll",
+   "how": "Ask \"best value buy\" then make a follow-up reel crowning the fan pick"
+  },
+  {
+   "format": "Long-form YouTube cut",
+   "how": "8-10 min version using the Bold Diaries clips and full tables"
+  }
+ ],
+ "captions_and_cta": {
+  "captions": [
+   "Nov 2024: \"weakest team\". Jun 2025: champions. May 2026: champions again. The auction nobody rated. 🔴🏆🏆",
+   "RCB lost Venkatesh Iyer at ₹23.5 cr, then bought him for ₹7 cr. That is the whole strategy in one bid.",
+   "17 years of buying stars = 0 trophies. 1 auction of buying roles = 2. Ee sala cup namdu, twice."
+  ],
+  "comment_bait": [
+   "Which RCB buy gave the most value per crore? Wrong answers only.",
+   "Siraj or Bhuvi: did RCB make the right call?",
+   "Which pundit take aged the worst?"
+  ],
+  "hashtags": [
+   "#RCB",
+   "#IPL2027",
+   "#IPLAuction",
+   "#ViratKohli",
+   "#EeSalaCupNamdu",
+   "#RoyalChallengersBengaluru",
+   "#IPL2026",
+   "#MoBobat",
+   "#DineshKarthik",
+   "#CricketReels",
+   "#IPLAuction2027",
+   "#Bhuvi",
+   "#KrunalPandya",
+   "#CricketExplained"
+  ]
+ },
+ "risks": [
+  {
+   "risk": "factual: overstating \"everyone panned it\"",
+   "mitigation": "Show the split (Wisden 1st vs CricTracker 6/10). Use exact quotes with dates."
+  },
+  {
+   "risk": "factual: per-crore math mixes retained and bought players, and pre-final vs final numbers",
+   "mitigation": "Label retained players, use Wikipedia final 2025 totals; mark Tim David and Shepherd as pre-final ESPN figures."
+  },
+  {
+   "risk": "factual: Venkatesh Iyer bid amount differs (₹23.5 cr last RCB bid; one outlet typo says ₹25.75 cr final)",
+   "mitigation": "Use KKR ₹23.75 cr winning bid and RCB ₹23.5 cr last bid."
+  },
+  {
+   "risk": "sensitive: 4 June 2025 Chinnaswamy crush killed 11",
+   "mitigation": "Do not use celebration-parade footage from 4 June as joyful b-roll; if mentioned, state it plainly and respectfully."
+  },
+  {
+   "risk": "backlash: Siraj fans and pundits named",
+   "mitigation": "Credit Siraj's later success (Most Dot Balls award 2026); critique takes, not people; keep pundit quotes verbatim."
+  },
+  {
+   "risk": "copyright: Star Sports/JioHotstar match and auction footage",
+   "mitigation": "Use short clips under fair-dealing commentary, prefer RCB's own YouTube uploads, stills, Commons images and own graphics."
+  },
+  {
+   "risk": "sensitive: the Tanay handshake video comment section contains \"RIP Tanay\" posts",
+   "mitigation": "Unverified; do not reference or mock that creator."
+  },
+  {
+   "risk": "timing: 16 Dec 2026 auction will change squad facts",
+   "mitigation": "Post before 16 Dec or add a Part 2."
+  }
+ ],
+ "sources": [
+  {
+   "title": "IPL final 2025: Kohli wins first IPL title",
+   "url": "https://www.aljazeera.com/sports/2025/6/3/ipl-final-2025-rcb-punjab-kings",
+   "publisher": "Al Jazeera"
+  },
+  {
+   "title": "2025 Royal Challengers Bengaluru season",
+   "url": "https://en.wikipedia.org/wiki/2025_Royal_Challengers_Bengaluru_season",
+   "publisher": "Wikipedia"
+  },
+  {
+   "title": "RCB IPL 2025 squad: auction buys with price, purse",
+   "url": "https://www.mykhel.com/cricket/rcb-ipl-2025-squad-royal-challengers-bengaluru-players-list-auction-buys-with-price-purse-322563.html",
+   "publisher": "myKhel"
+  },
+  {
+   "title": "Straying away from spending big on small number of players: Mo Bobat",
+   "url": "https://www.mykhel.com/cricket/ipl-mega-auction-2025-straying-away-from-spending-big-on-small-number-of-players-mo-bobat-on-rcb-322527.html",
+   "publisher": "myKhel"
+  },
+  {
+   "title": "Got to stay calm when a few of the egos are flying around",
+   "url": "https://www.crictracker.com/cricket-news/got-to-stay-calm-when-a-few-of-the-egos-are-flying-around-mo-bobat-sums-up-rcbs-auction-5893",
+   "publisher": "CricTracker"
+  },
+  {
+   "title": "Winning the IPL is our target, the way we play is our obsession",
+   "url": "https://global.espn.com/cricket/story/_/id/43051450/winning-ipl-our-target-way-play-our-obsession",
+   "publisher": "ESPNcricinfo"
+  },
+  {
+   "title": "How Mo Bobat’s auction philosophy guided RCB to maiden IPL title",
+   "url": "https://inshorts.com/en/news/how-mo-bobat-s-auction-philosophy-guided-rcb-to-maiden-ipl-title-1749033636042",
+   "publisher": "Inshorts"
+  },
+  {
+   "title": "How Bobat, Flower, Karthik changed RCB’s auction dynamics",
+   "url": "https://www.tribuneindia.com/news/ipl-2025/how-bobat-flower-karthik-changed-rcbs-auction-dynamics-to-lead-team-to-ipl-final",
+   "publisher": "Tribune / PTI"
+  },
+  {
+   "title": "We were keen to try and get Bhuvneshwar Kumar",
+   "url": "https://www.crictracker.com/cricket-news/we-were-keen-to-try-and-get-bhuvneshwar-kumar-rcb-director-explains-reason-behind-not-retaining-mohammed-siraj/?amp=1",
+   "publisher": "CricTracker"
+  },
+  {
+   "title": "RCB let their fans down: Robin Uthappa",
+   "url": "https://cricxtasy.com/indian-premier-league-ipl/rcb-let-their-fans-down-robin-uthappa-after-day-1-of-ipl-2025-auction",
+   "publisher": "Cricxtasy"
+  },
+  {
+   "title": "Kaif says RCB not using RTM on Will Jacks a massive miss",
+   "url": "https://sportskeeda.com/cricket/news-they-went-bad-worse-mohammad-kaif-says-rcb-using-rtm-will-jacks-ipl-2025-auction-massive-miss",
+   "publisher": "Sportskeeda"
+  },
+  {
+   "title": "Devdutt Padikkal and RCB’s worst buys",
+   "url": "https://cricket.one/cricket-analysis/devdutt-padikkal-and-rcbs-worst-buys-in-ipl-2025-mega-auction/67459d22c63a1968aab4c41a",
+   "publisher": "OneCricket"
+  },
+  {
+   "title": "RCB at the top: ranking each squad after IPL 2025 mega auction",
+   "url": "https://www.wisden.com/series/ipl-2025/cricket-news/rcb-at-the-top-ranking-each-squad-after-ipl-2025-mega-auction",
+   "publisher": "Wisden"
+  },
+  {
+   "title": "IPL 2025: Rating teams based on final squads",
+   "url": "https://www.crictracker.com/cricket-analysis/ipl-2025-ranking-teams-based-on-final-squads/2",
+   "publisher": "CricTracker"
+  },
+  {
+   "title": "Nine players, nine plays: heroes of RCB’s run to the IPL 2025 final",
+   "url": "https://www.espn.com/cricket/story/_/id/45436725/ipl-final-different-heroes-rcb-season-kohli-patidar-krunal-pandya-tim-david-josh-hazlewood-phil-salt",
+   "publisher": "ESPN"
+  },
+  {
+   "title": "Why CSK lost and RCB won this year’s IPL at the auction table",
+   "url": "https://africa.espn.com/cricket/story/_/id/48982422/did-csk-lose-year-ipl-auction-table",
+   "publisher": "ESPNcricinfo"
+  },
+  {
+   "title": "Emotional Siraj reminds RCB what they let go of",
+   "url": "https://global.espn.com/cricket/story/_/id/44511780/ipl-2025-emotional-siraj-reminds-rcb-let-go-of",
+   "publisher": "ESPNcricinfo"
+  },
+  {
+   "title": "Akash Ambani shakes hands with RCB management",
+   "url": "https://www.crictracker.com/social-tracker-cricket/watch-akash-ambani-shakes-hands-with-rcb-management-after-they-refuse-to-use-rtm-card-for-will-jacks",
+   "publisher": "CricTracker"
+  },
+  {
+   "title": "Fans react as RCB don’t use RTM card for Will Jacks",
+   "url": "https://sportskeeda.com/cricket/news-can-t-understand-thinking-process-fans-react-rcb-use-rtm-card-will-jacks-ipl-2025-auction",
+   "publisher": "Sportskeeda"
+  },
+  {
+   "title": "Will Jacks joins MI for Rs 5.25 crore, RCB secure Tim David for Rs 3 crore",
+   "url": "https://zeebiz.com/trending/news-ipl-2025-auction-will-jacks-joins-mi-for-rs-525-crore-rcb-secure-tim-david-for-rs-3-crore-328459",
+   "publisher": "Zee Business"
+  },
+  {
+   "title": "Maxwell’s wretched IPL season ends with broken finger",
+   "url": "https://aapnews.aap.com.au/news/maxwell-s-wretched-ipl-season-ends-with-broken-finger",
+   "publisher": "AAP"
+  },
+  {
+   "title": "We release Livingstone with a very heavy heart: Mo Bobat",
+   "url": "https://royalchallengers.com/rcb-cricket-news/news/we-release-livingstone-with-a-very-heavy-heart-mo-bobat",
+   "publisher": "RCB"
+  },
+  {
+   "title": "IPL 2026: defending champions RCB release Livingstone, Ngidi",
+   "url": "https://www.tribuneindia.com/news/sports/ipl-2026-defending-champions-rcb-release-livingstone-ngidi-before-auction",
+   "publisher": "Tribune"
+  },
+  {
+   "title": "RCB full squad after IPL 2026 auction",
+   "url": "https://www.indiatvnews.com/sports/cricket/royal-challengers-bengalurus-full-squad-after-ipl-2026-auction-check-defending-champions-complete-team-2025-12-16-1021999",
+   "publisher": "India TV"
+  },
+  {
+   "title": "From 23.75 cr to 7 cr: Venkatesh Iyer sold to RCB",
+   "url": "https://www.mykhel.com/cricket/ipl-2026-auction-from-23-75-cr-to-7-cr-venkatesh-iyer-sold-to-rcb-gets-70-per-cent-pay-cut-402115.html",
+   "publisher": "myKhel"
+  },
+  {
+   "title": "RCB beat GT in IPL 2026 final",
+   "url": "https://www.cricket.com.au/news/4512147/royal-challengers-bengaluru-beat-gujarat-titans-ipl-2026-final-virat-kohli-75-runs-josh-hazlewood-tim-david-sooryavanshi-mvp",
+   "publisher": "cricket.com.au"
+  },
+  {
+   "title": "IPL 2026 list of award winners and prize money",
+   "url": "https://www.crictracker.com/cricket-news/ipl-2026-list-of-award-winners-and-prize-money-details-2719/",
+   "publisher": "CricTracker"
+  },
+  {
+   "title": "From Virat Kohli to Tim David: RCB’s top five batters in IPL 2026",
+   "url": "https://royalchallengers.com/rcb-cricket-news/news/from-virat-kohli-to-tim-david-rcbs-top-five-batters-in-ipl-2026",
+   "publisher": "RCB"
+  },
+  {
+   "title": "Bhuvneshwar Kumar 28 wickets IPL 2026",
+   "url": "https://www.crictracker.com/cricket-news/enjoy-responsibility-contributing-well-bhuvneshwar-kumar-28-wickets-ipl-2026-rcb/?amp=1",
+   "publisher": "CricTracker"
+  },
+  {
+   "title": "RCB IPL 2027 retention list",
+   "url": "https://www.businesstoday.in/sports/ipl/story/rcb-ipl-2027-retention-list-virat-kohli-rajat-patidar-retained-jacob-bethell-released-568019-2026-11-17",
+   "publisher": "Business Today"
+  },
+  {
+   "title": "IPL 2027 mini-auction set for Goa on December 16",
+   "url": "https://www.outlookindia.com/sports/cricket/ipl-2027-mini-auction-date-venue-announced-goa-retention-deadline-report",
+   "publisher": "Outlook India"
+  },
+  {
+   "title": "RCB’s most expensive player in each IPL season",
+   "url": "https://www.crictracker.com/cricket-appeal/ipl-auction-rcbs-most-expensive-player-in-each-ipl-season-4761",
+   "publisher": "CricTracker"
+  },
+  {
+   "title": "Dodda Ganesh criticizes RCB’s IPL auction strategies",
+   "url": "https://crictracker.com/social-tracker-cricket/fans-will-select-a-much-balanced-team-dodda-ganesh-criticizes-rcbs-ipl-auction-strategies",
+   "publisher": "CricTracker"
+  },
+  {
+   "title": "RCB announce Dinesh Karthik batting coach and mentor",
+   "url": "https://www.wisden.com/cricket-news/ipl-2025-rcb-announce-dinesh-karthik-batting-coach-and-mentor",
+   "publisher": "Wisden"
+  },
+  {
+   "title": "At least 11 dead in stampede outside cricket stadium",
+   "url": "https://www.aljazeera.com/news/2025/6/4/several-feared-dead-in-stampede-outside-cricket-stadium-in-india",
+   "publisher": "Al Jazeera"
+  },
+  {
+   "title": "We wanted to build an Indian core: Mo Bobat",
+   "url": "https://royalchallengers.com/rcb-cricket-news/news/we-wanted-to-build-an-indian-core-mo-bobat-reflects-on-rcbs-squad-post-ipl",
+   "publisher": "RCB"
+  }
+ ],
+ "gaps": "Reddit was blocked (JSON endpoint returned nothing, WebSearch found no threads), so audience voice is YouTube plus X posts quoted via Sportskeeda. Could not open the Deccan Herald and ESPNcricinfo stats pages (403), so 2025 per-player final totals come from Wikipedia top-5 lists and ESPN pre-final numbers; Tim David and Shepherd final 2025 totals and full 2026 bowling figures for Hazlewood, Krunal and Suyash are incomplete. Siraj's, Jacks' and du Plessis' final 2025 numbers were not found. No source confirms a specific \"data model\" or DK's exact auction-table role beyond Bold Diaries footage and fan comments. Aakash Chopra's direct take on the Jitesh price was not found. IPL 2027 retained list counts differ by outlet (13 named by Business Today vs 20-21 elsewhere). No verified Commons photos of Patidar, Jitesh, Tim David, Shepherd or Mo Bobat; several Commons URLs hit rate limits during checking and were left out."
+}

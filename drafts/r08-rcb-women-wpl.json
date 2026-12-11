@@ -1,0 +1,170 @@
+{
+ "id": "r08-rcb-women-wpl",
+ "working_title": "Two WPL titles, two different RCB teams",
+ "lens": "Two titles, two different teams (built from what_nobody_is_saying: the squads barely overlap)",
+ "why_this_lens": "The bible's scripts already cover 'Ladies first' and Mandhana's comeback, and r07 owns the men's story. The rebuild angle is fresh, rests on hard scorecard numbers, and corrects the common myth that Perry won both titles.",
+ "length_sec": 56,
+ "word_count": 144,
+ "hooks": [
+  {
+   "type": "contrarian",
+   "vo": "RCB's women won two titles with two very different teams.",
+   "visual": "Creator to camera holding two RCB women's team photos (stills), one in each hand",
+   "text_overlay": "2 titles. 2 different teams.",
+   "bridge": "",
+   "why": "Fans assume the same core won both; the claim invites a 'no way' and a rewatch."
+  },
+  {
+   "type": "stat",
+   "vo": "204 to win. Nobody had chased more in a WPL final.",
+   "visual": "Scoreboard graphic 'DC 203/4' in Delhi blue, target '204' pulses in RCB red",
+   "text_overlay": "Target: 204",
+   "bridge": "RCB chased it in 2026 with a rebuilt side. Their first trophy came 15 months before Kohli's: March 2024, Delhi, the WPL final.",
+   "why": "A record number in a final makes viewers want the ending."
+  },
+  {
+   "type": "question",
+   "vo": "Can a team lose its biggest star and still win again?",
+   "visual": "Creator talking head; Perry Commons still (Australia colours) fades out behind",
+   "text_overlay": "Lose the star. Win again?",
+   "bridge": "",
+   "why": "An open sporting puzzle; the answer arrives with names and numbers."
+  },
+  {
+   "type": "story",
+   "vo": "March 2024. Delhi are 64 for none in a final.",
+   "visual": "Arun Jaitley Stadium Commons still, scoreboard overlay '64/0 (7.x)'",
+   "text_overlay": "DC 64/0. WPL final.",
+   "bridge": "Then RCB's women take ten wickets for 49 and win the franchise's first trophy, 15 months before Kohli's.",
+   "why": "Cold-opens on a team cruising, so the viewer waits for the collapse."
+  },
+  {
+   "type": "visual",
+   "vo": "2024 champions on the left. 2026 champions on the right.",
+   "visual": "Creator lays two printed team sheets on a table and highlights the few names on both",
+   "text_overlay": "Spot the overlap",
+   "bridge": "",
+   "why": "A physical spot-the-difference game makes people pause to compare."
+  },
+  {
+   "type": "callout",
+   "vo": "If you think Perry won RCB both WPL titles, watch this.",
+   "visual": "Creator points at camera; Perry car-window clip still (5viblO1YLP4 thumbnail) beside him",
+   "text_overlay": "Perry won both? No.",
+   "bridge": "",
+   "why": "Corrects a myth the bible flags; Perry fans and RCB fans both stay to argue."
+  }
+ ],
+ "recommended_hook": 0,
+ "body": [
+  {
+   "t": "3-10s",
+   "vo": "RCB's first trophy came from the women, 15 months before Kohli's. March 2024, WPL final, Delhi.",
+   "visual": "Arun Jaitley Stadium Commons still; date card 17.03.2024",
+   "text_overlay": "First RCB trophy: 17 Mar 2024"
+  },
+  {
+   "t": "10-19s",
+   "vo": "That team had Ellyse Perry, the Orange Cap with 347 runs. Sophie Molineux took three wickets in one over. Shreyanka Patil took four with a fractured hand.",
+   "visual": "Perry Commons still with '347 runs' card; graphic of Molineux's over (W W W); Shreyanka '4/12' card",
+   "text_overlay": "Perry 347 | Molineux 3 in 1 over | Shreyanka 4/12"
+  },
+  {
+   "t": "19-25s",
+   "vo": "Two years later, Molineux was out of the side. Perry withdrew for personal reasons.",
+   "visual": "Same team sheet, Perry and Molineux names greyed out",
+   "text_overlay": "2026: no Perry, no Molineux"
+  },
+  {
+   "t": "25-32s",
+   "vo": "RCB rebuilt at the auction and reached the 2026 final. Delhi again. Delhi make 203.",
+   "visual": "Auction-paddle graphic with new names: Bell, Voll, de Klerk, Radha Yadav; then 'DC 203/4'",
+   "text_overlay": "DC 203/4"
+  },
+  {
+   "t": "32-42s",
+   "vo": "Smriti Mandhana hits 87 off 41. New signing Georgia Voll makes 79. Their 165 stand is a WPL record. Lauren Bell bowls four overs for 19.",
+   "visual": "Stat cards stacking: 87 (41), 79 (54), 165 RECORD, Bell 4-0-19-0",
+   "text_overlay": "165: WPL record stand"
+  },
+  {
+   "t": "42-49s",
+   "vo": "Ten needed off the last over. Radha Yadav hits two fours, and RCB win with two balls left.",
+   "visual": "Over graphic, six ball slots filling; '204/4 (19.4)'",
+   "text_overlay": "Won with 2 balls left"
+  },
+  {
+   "t": "49-56s",
+   "vo": "Different bowlers, different finishers, same captain. Mandhana led both teams. Which RCB side was better, 2024 or 2026?",
+   "visual": "Split screen: 2024 team sheet left, 2026 right, Mandhana's name lit gold on both; creator back on camera",
+   "text_overlay": "2024 or 2026? 👇"
+  }
+ ],
+ "full_vo": "RCB's women won two titles with two very different teams. RCB's first trophy came from the women, 15 months before Kohli's. March 2024, WPL final, Delhi. That team had Ellyse Perry, the Orange Cap with 347 runs. Sophie Molineux took three wickets in one over. Shreyanka Patil took four with a fractured hand. Two years later, Molineux was out of the side. Perry withdrew for personal reasons. RCB rebuilt at the auction and reached the 2026 final. Delhi again. Delhi make 203. Smriti Mandhana hits 87 off 41. New signing Georgia Voll makes 79. Their 165 stand is a WPL record. Lauren Bell bowls four overs for 19. Ten needed off the last over. Radha Yadav hits two fours, and RCB win with two balls left. Different bowlers, different finishers, same captain. Mandhana led both teams. Which RCB side was better, 2024 or 2026?",
+ "cta": "Which RCB side was better, 2024 or 2026?",
+ "caption": "March 2024: Perry, Molineux and Shreyanka win RCB its first trophy. February 2026: no Perry, no Molineux, and RCB still chase 204 in the final with Mandhana, Voll, Bell and Radha Yadav. Two titles, one captain. Which side was better? #RCB #WPL #WPL2026 #SmritiMandhana #RCBWomen #WomensCricket #EeSalaCupNamdu",
+ "fact_check": [
+  {
+   "claim": "WPL 2024 final, 17 Mar 2024, Delhi: RCB beat DC by 8 wickets; franchise's first trophy",
+   "source_url": "https://www.cricket.com.au/news/3935927/royal-challengers-bangalore-rcb-beat-delhi-capitals-win-wpl-2024-title-molineux-three-wickets-perry-wareham-lanning",
+   "confidence": "solid"
+  },
+  {
+   "claim": "15 months between the women's first title and the men's (3 Jun 2025)",
+   "source_url": "https://www.espncricinfo.com/ci/content/story/1488935.html",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Perry 2024 Orange Cap, 347 runs",
+   "source_url": "https://www.thequint.com/sports/cricket/rcb-men-16-attempts-women-achieve-ee-sala-cup-namde-2nd-attempt-wpl-2024-royal-challengers-bangalore",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Molineux three wickets in one over in the 2024 final; DC from 64/0 to 113 all out (10 for 49)",
+   "source_url": "https://www.cricket.com.au/news/3935927/royal-challengers-bangalore-rcb-beat-delhi-capitals-win-wpl-2024-title-molineux-three-wickets-perry-wareham-lanning",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Shreyanka Patil 4/12 in the 2024 final with a hairline fracture in her left hand",
+   "source_url": "https://www.indiatvnews.com/sports/cricket/shreyanka-patil-produces-record-breaking-figures-with-hairline-fracture-in-wpl-2024-final-dc-vs-rcb-royal-challengers-bangalore-orange-cap-2024-03-17-921960",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Perry withdrew from WPL 2026 for personal reasons; Molineux not in the 2026 RCB side (premise_check)",
+   "source_url": "https://www.deccanherald.com/sports/cricket/wpl-2026-rcbs-ellyse-perry-to-miss-season-for-personal-reasons-dc-sign-alana-king-3846666",
+   "confidence": "solid"
+  },
+  {
+   "claim": "RCB bought Bell, Voll, de Klerk, Harris, Radha Yadav at the 27 Nov 2025 auction",
+   "source_url": "https://www.mykhel.com/cricket/rcb-wpl-2026-squad-full-list-of-players-bought-by-royal-challengers-bengaluru-in-mega-auction-398953.html",
+   "confidence": "solid"
+  },
+  {
+   "claim": "2026 final: DC 203/4; Mandhana 87 (41), Voll 79 (54), 165 stand a WPL record; RCB 204/4 in 19.4 overs",
+   "source_url": "https://www.outlookindia.com/sports/cricket/royal-challengers-bengaluru-vs-delhi-capitals-wpl-2026-final-toss-update-playing-xis-rcb-vs-dc-match-report",
+   "confidence": "solid"
+  },
+  {
+   "claim": "204 is the highest target chased in a WPL final",
+   "source_url": "https://www.outlookindia.com/sports/cricket/royal-challengers-bengaluru-vs-delhi-capitals-wpl-2026-final-toss-update-playing-xis-rcb-vs-dc-match-report",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Lauren Bell 4-0-19-0 in the final",
+   "source_url": "https://wisden.com/series/wpl-2026/cricket-news/i-gained-1-million-followers-in-a-week-lauren-bell-on-winning-the-wpl-and-her-soaring-social-media-following",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Radha Yadav needed 10 off the last over, hit two fours; third umpire ruled not out on the bails appeal",
+   "source_url": "https://www.latestly.com/sports/cricket/hitwicket-or-stumped-was-radha-yadav-out-in-last-over-during-rcb-w-vs-dc-w-wpl-2026-final-7303424.html",
+   "confidence": "reported"
+  }
+ ],
+ "shoot_notes": [
+  "Keep Mandhana's late-2025 personal life out entirely; do not use any fan comment that mentions the wedding or Palash Muchhal.",
+  "Perry's withdrawal: say 'personal reasons' only, as reported. Do not speculate.",
+  "No broadcast highlights: use Commons stills (Arun Jaitley Stadium, Perry in Australia colours), RCB's own clips briefly with credit (hON4gpakWWM winning moments), and stat-card graphics. Recreate Molineux's over as a W W W graphic.",
+  "If any comment overlays appear, keep the joke on the men's drought, never on women's cricket. Skip the hit-wicket conspiracy thread.",
+  "On posting day recheck: Molineux's 2026 status (bible could not verify where she went), Bell's 4-0-19-0, and that 204 is still the highest WPL-final chase. Do not use the 'held both titles at once' claim (single source)."
+ ]
+}

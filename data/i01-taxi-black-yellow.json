@@ -1,0 +1,2133 @@
+{
+ "id": "i01-taxi-black-yellow",
+ "tab": "Infotainment",
+ "title": "A freedom fighter picked the colour of your taxi: why India's taxis are black and yellow",
+ "one_liner": "Mumbai's kaali-peeli colours are credited to Congressman V.B. Gandhi, who reportedly told Nehru to paint cabs yellow on top so you could spot them and black below to hide the dirt, but no government record of it has surfaced, and most of India never followed the rule.",
+ "premise_check": {
+  "verdict": "partly holds",
+  "note": "True: Vithal Balkrishna 'V.B.' Gandhi (1896-1969) was a real Bombay Congress leader, three-term BMC corporator from 1939, chair of the Regional Transport Authority, and Lok Sabha MP for Bombay City North (1952) and again in the third Lok Sabha. The specific story (yellow top for visibility, black bottom to hide stains, pitched to Nehru) is repeated by PTI in 2023 via city chronicler Bharat Gothoskar of KHAKI Heritage Foundation, and earlier by Meher Marfatia's Mid-Day column 'The other Gandhis' (2 Oct 2016). The likely root is a family biography, 'Beyond Pipes & Dreams' (2012), written by his granddaughter Leena Gandhi Tewari and published by USV Ltd, the family's pharma company. Not found: any gazette, RTA resolution, Nehru letter or dated order. Wikipedia carries the claim without a citation. Calling him a 'freedom fighter' is fair in the broad Congress sense, but no source we found lists arrests or jail terms. Also wrong in the framing: 'India's taxis' were never uniformly black and yellow. Kolkata's are all-yellow (and its 2013 rule made new taxis blue-and-white until yellow was allowed again in January 2025), Chennai's taxis have no livery, and Delhi's black body plus yellow roof is written into the Delhi Motor Vehicles Rules, 1993. Recent change: the last Premier Padmini kaali-peeli left Mumbai roads on 30 October 2023, but black-and-yellow taxis (now Hyundai, Maruti and other hatchbacks) still run in Mumbai with a ₹33 minimum fare from 1 September 2026. Say 'the story goes' or 'according to his family and Mumbai historians' on camera."
+ },
+ "backstory": "Ask any Mumbaikar why the taxis are black and yellow and you get a shrug. Ask a Mumbai heritage walker and you get a name: Vithal Balkrishna Gandhi, no relation to the Mahatma. Born in 1896 to a family of vegetable vendors from Ratnagiri, he studied at Wilson College, earned an economics master's at Columbia University in 1921 and came back to Bombay with the nickname 'American Gandhi'. He organised mill workers, won a seat on the Bombay Municipal Corporation in 1939, helped take BEST over from the British in 1948, chaired the Regional Transport Authority and pushed for a state bus network. In 1952 he won the Bombay City North seat in the first Lok Sabha. A road in Mumbai, Dr V.B. Gandhi Marg near Kala Ghoda, still carries his name.\n\nThe taxi story, as told by his family and by Mumbai chroniclers, goes like this. Gandhi suggested to Prime Minister Jawaharlal Nehru that cabs be painted yellow on the upper half so people could spot them from a distance, and black on the lower half so the mud, dust and stains of Bombay roads would not show. Nehru liked the idea and it stuck. Bharat Gothoskar of the KHAKI Heritage Foundation repeated this to PTI in October 2023, and Meher Marfatia's Mid-Day column 'The other Gandhis' told it in 2016. The likely root is a 2012 biography by his granddaughter. No order, gazette notification or Nehru letter has surfaced in public. Treat it as a well-sourced family story rather than a documented decree.\n\nThe car that made the colours famous came later. Taxis arrived in Bombay in 1911. In the 1940s and 50s the fleet was big American cars like Dodges, Plymouths and Chevrolets. Dev Anand drove a 1947 Chevrolet Fleetmaster in the 1954 hit 'Taxi Driver', and on its release evening almost every Bombay cabbie parked outside the cinema to watch it. In 1964 Premier Automobiles began building the Fiat 1100 Delight under a Fiat licence, and it went straight into taxi service. It became the Premier President in 1973 and the Premier Padmini in 1974, named after a Rajput queen. The Mumbai taxi union reportedly traded its Ambassador quota with Calcutta, so Bombay got Fiats and Calcutta got Ambassadors. That swap is why one city's icon is the small Padmini with a column gear shift and the other's is the bulbous Ambassador.\n\nPremier stopped making the Padmini in 2001. Dealers registered 100 to 125 leftover units in 2003, and the last of them was registered at the Tardeo RTO on 29 October 2003 as MH-01-JA-2556, owned by Prabhadevi driver Abdul Kareem Karsekar. Maharashtra had a 25-year age cap on cabs from 2008, cut to 20 years in 2013. Exactly 20 years after that registration, on 30 October 2023, the Padmini kaali-peeli became illegal to run as a taxi. Anand Mahindra posted 'Goodbye and alvida, kaali-peeli taxis' and the internet wept. The union's request to preserve one in a museum went nowhere.\n\nThe colours outlived the car. Mumbai's black-and-yellow fleet, about 63,000 in the late 1990s, has shrunk to somewhere between 18,000 and 44,000 depending on whose count you trust, squeezed by Ola, Uber and the drivers' own reputation for refusing fares. Kolkata's yellow Ambassadors face the same end: about 2,500 were left at the start of 2025, down from 7,000 a year earlier, with a 15-year age rule pulling the rest off the road by 2027.\n\nThe logic is global. In 1915 John Hertz painted his Chicago cabs yellow after a university study found yellow the easiest colour to spot at a distance, and New York made yellow mandatory for medallion cabs in 1968. London's cabs were never legally required to be black; buyers just refused to pay extra for colour. India's version adds one very Indian detail: black, so the dirt does not show.",
+ "key_facts": [
+  {
+   "fact": "V.B. Gandhi is credited with recommending to Nehru that taxis be yellow on top so they can be spotted from a distance and black below to hide stains. The attribution comes from Bharat Gothoskar, founder of KHAKI Heritage Foundation, quoted by PTI.",
+   "source": "Free Press Journal (PTI)",
+   "url": "https://www.freepressjournal.in/amp/mumbai/end-of-an-era-after-6-decades-mumbais-kaali-peeli-premier-padmini-taxi-to-go-off-roads",
+   "date": "2023-10"
+  },
+  {
+   "fact": "Meher Marfatia's column 'The other Gandhis' says of V.B. Gandhi: 'A charming contribution he made to the life of the common man was the idea that our taxis be painted black topped with yellow' and 'His suggestion caught Nehru's fancy immediately.' It cites no document.",
+   "source": "Mid-Day column, reposted on Old Photos of Bombay blog",
+   "url": "https://oldphotosbombay.blogspot.com/2016/10/image-for-news-result.html",
+   "date": "2016-10"
+  },
+  {
+   "fact": "Wikipedia's V.B. Gandhi article repeats the taxi-colour claim without a citation. Its main reference is the 2012/2013 biography 'Beyond Pipes & Dreams' by Leena Gandhi Tewari, published by USV Ltd.",
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Vithal_Balkrishna_Gandhi",
+   "date": "2026"
+  },
+  {
+   "fact": "The biography 'Beyond Pipes & Dreams: The Life of Vithal Balkrishna Gandhi 1896-1969' (262 pages, ISBN 978-81-923436-0-0) was published in Mumbai by USV Limited, the Gandhi family's pharmaceutical company.",
+   "source": "UDRI library listing",
+   "url": "https://udri.org/library/beyond-pipes-dreams-the-life-of-vithal-balkrishna-gandhi-1896-1969/",
+   "date": "2012"
+  },
+  {
+   "fact": "V.B. Gandhi won the BMC election in 1939 and served three terms, helped take BEST over from the British in 1948, chaired the Regional Transport Authority and won Bombay City North in the first Lok Sabha in 1952.",
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Vithal_Balkrishna_Gandhi",
+   "date": "2026"
+  },
+  {
+   "fact": "The Lok Sabha 'Who's Who' of 1952 lists V.B. Gandhi as member for Bombay City North.",
+   "source": "Parliament Digital Library (eparlib)",
+   "url": "https://eparlib.sansad.in/bitstream/123456789/782490/1/publications_whoswho_english_01_1952.pdf",
+   "date": "1952"
+  },
+  {
+   "fact": "The Padmini's taxi journey began in 1964 with the Fiat 1100 'Delight', a 1200 cc car with a steering-mounted gear shifter. It was renamed Premier President and then Premier Padmini in the 1970s.",
+   "source": "Free Press Journal (PTI)",
+   "url": "https://www.freepressjournal.in/amp/mumbai/end-of-an-era-after-6-decades-mumbais-kaali-peeli-premier-padmini-taxi-to-go-off-roads",
+   "date": "2023-10"
+  },
+  {
+   "fact": "Premier Automobiles built the car under Fiat licence from 1964 to 2001. It was the Premier President for model year 1973 and the Premier Padmini from 1974, named after a 14th-century Rajput queen.",
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Premier_Padmini",
+   "date": "2026"
+  },
+  {
+   "fact": "Mumbai's taxi union swapped its Ambassador quota with Calcutta, so Mumbai received only Fiat taxis, according to Mumbai Taximens Union general secretary A.L. Quadros.",
+   "source": "Free Press Journal (PTI)",
+   "url": "https://www.freepressjournal.in/amp/mumbai/end-of-an-era-after-6-decades-mumbais-kaali-peeli-premier-padmini-taxi-to-go-off-roads",
+   "date": "2023-10"
+  },
+  {
+   "fact": "The last Premier Padmini taxi was registered at Tardeo RTO on 29 October 2003 as MH-01-JA-2556, owned by Prabhadevi resident Abdul Kareem Karsekar. With a 20-year age cap, Padmini taxis went off Mumbai roads from 30 October 2023.",
+   "source": "Free Press Journal (PTI)",
+   "url": "https://www.freepressjournal.in/amp/mumbai/end-of-an-era-after-6-decades-mumbais-kaali-peeli-premier-padmini-taxi-to-go-off-roads",
+   "date": "2023-10"
+  },
+  {
+   "fact": "Maharashtra set a 25-year age limit for cabs in 2008 and cut it to 20 years in 2013.",
+   "source": "Free Press Journal (PTI)",
+   "url": "https://www.freepressjournal.in/amp/mumbai/end-of-an-era-after-6-decades-mumbais-kaali-peeli-premier-padmini-taxi-to-go-off-roads",
+   "date": "2023-10"
+  },
+  {
+   "fact": "The Mumbai Taximen's Union petitioned the government to preserve at least one Padmini. It was unsuccessful.",
+   "source": "Free Press Journal (PTI)",
+   "url": "https://www.freepressjournal.in/amp/mumbai/end-of-an-era-after-6-decades-mumbais-kaali-peeli-premier-padmini-taxi-to-go-off-roads",
+   "date": "2023-10"
+  },
+  {
+   "fact": "Anand Mahindra on X, 30 October 2023: 'They were clunkers, uncomfortable, unreliable, noisy... But for people of my vintage, they carried tons of memories... Goodbye and alvida, kaali-peeli taxis.'",
+   "source": "Business Today",
+   "url": "https://www.businesstoday.in/latest/trends/story/they-carried-tons-of-memories-anand-mahindra-on-mumbais-premier-padmini-going-off-road-403733-2023-10-30",
+   "date": "2023-10"
+  },
+  {
+   "fact": "Taxicabs first appeared in Bombay in 1911, supplementing horse-drawn carriages.",
+   "source": "BESTpedia",
+   "url": "https://bestpedia.in/2015/08/the-changing-face-of-mumbais-taxis",
+   "date": "2015-08"
+  },
+  {
+   "fact": "On the release evening of Dev Anand's 'Taxi Driver' (1954), almost all of Bombay's taxis were parked outside the cinema while their drivers watched the film. Dev Anand's on-screen cab was a 1947 Chevrolet Fleetmaster.",
+   "source": "Outlook India",
+   "url": "https://www.outlookindia.com/art-entertainment/evening-when-taxis-went-off-bombay-roads-thanks-to-taxi-driver--news-320317",
+   "date": "2023-09"
+  },
+  {
+   "fact": "Kolkata: about 2,500 Ambassador taxis were working at the start of 2025, down from 7,000 a year earlier (Bengal Taxi Association). The state transport minister said the rest would be gone by end-2027. Ambassador production ended in 2014.",
+   "source": "Khaleej Times (AFP)",
+   "url": "https://www.khaleejtimes.com/world/asia/india-end-of-the-road-for-kolkatas-beloved-yellow-taxis",
+   "date": "2025-02"
+  },
+  {
+   "fact": "West Bengal's August 2013 directive made new metered taxis navy blue and white. A January 2025 notification allowed new metered taxis to be yellow again.",
+   "source": "Millennium Post",
+   "url": "https://www.millenniumpost.in/bengal/metered-taxis-can-be-coloured-yellow-now-says-transport-dept-595982",
+   "date": "2025-01"
+  },
+  {
+   "fact": "In early Kolkata, black-and-white Ambassadors ran inside the city and yellow ones took longer trips. Yellow was reportedly chosen for night visibility. The Kolkata Taxi Association adopted the Ambassador as standard in 1962.",
+   "source": "ETV Bharat",
+   "url": "https://www.etvbharat.com/en/!bharat/yellow-taxis-vestige-of-calcutta-lose-pace-with-app-cabs-enn24121903692",
+   "date": "2024-12"
+  },
+  {
+   "fact": "Delhi Motor Vehicles Rules, 1993, rule 71(5) prescribes a cream-yellow roof and black body for motor cabs, and bars other vehicles from using those colours.",
+   "source": "Delhi Transport Department (rules PDF)",
+   "url": "https://transport.delhi.gov.in/sites/default/files/Transport/generic_multiple_files/delhi-motor-vehicles-rules-1993-as-amended-secretariat-6344833.pdf",
+   "date": "1993"
+  },
+  {
+   "fact": "Chennai's taxis mostly look like private cars and are identified only by yellow plates with black text. Kolkata's are mostly yellow with a blue strip.",
+   "source": "Wikipedia, Taxis of India",
+   "url": "https://en.wikipedia.org/wiki/Taxis_of_India",
+   "date": "2017"
+  },
+  {
+   "fact": "John Hertz's Chicago Yellow Cab Company picked yellow after a local university study reportedly found yellow with a touch of red was the most visible colour at a distance. It started with 40 cabs in 1915 and had 2,700 by 1925.",
+   "source": "TIME",
+   "url": "https://time.com/4640097/yellow-taxi-cabs-history/",
+   "date": "2017-05"
+  },
+  {
+   "fact": "New York passed a law in 1968 requiring medallion taxis to be yellow so riders could tell licensed cabs from livery cars.",
+   "source": "TIME",
+   "url": "https://time.com/4640097/yellow-taxi-cabs-history/",
+   "date": "2017-05"
+  },
+  {
+   "fact": "London's Public Carriage Office never specified a colour. Other colours cost extra, few buyers paid, so black became standard. TfL says black taxis can be any colour.",
+   "source": "London Museum / TfL",
+   "url": "https://www.londonmuseum.org.uk/collections/london-stories/hailing-history-london-black-cabs/",
+   "date": "2024"
+  },
+  {
+   "fact": "Hong Kong colour-codes taxis by zone: red for urban areas, green for the New Territories, blue for Lantau.",
+   "source": "South China Morning Post",
+   "url": "https://www.scmp.com/magazines/post-magazine/article/2005184/how-hong-kong-taxis-became-red-green-and-blue",
+   "date": "2016"
+  },
+  {
+   "fact": "Kala Ghoda Arts Festival 2026 installed a black-and-yellow Padmini by artist Hetal Shukla with a 'Kaali Peeli Forever' sign.",
+   "source": "Boldsky",
+   "url": "https://www.boldsky.com/insync/kala-ghoda-festival-2026-pays-tribute-to-mumbai-s-beloved-kaali-peeli-taxis-167381.html",
+   "date": "2026-02"
+  },
+  {
+   "fact": "Taxi Fabric, started by designer Sanket Avlani around 2015, reupholstered Mumbai kaali-peeli interiors with designer fabrics via Kickstarter.",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/article/beyond-business/dressing-up-the-taxis-115061901249_1.html",
+   "date": "2015-06"
+  },
+  {
+   "fact": "Dr V.B. Gandhi Marg runs through the Kala Ghoda precinct in Fort, Mumbai (addresses such as Kala Ghoda Building, 59, Dr VB Gandhi Marg).",
+   "source": "LBB listing",
+   "url": "https://lbb.in/places/Bombay-Street-Treat-fort-cd035f",
+   "date": "2026"
+  },
+  {
+   "fact": "Mumbai's kaali-peeli minimum fare rose from ₹31 to ₹33 from 1 September 2026, approved by MMRTA on 20 August 2026.",
+   "source": "Patrika",
+   "url": "https://www.patrika.com/en/mumbai-news/mumbai-auto-kaali-peeli-taxi-fare-new-rates-september-20849042",
+   "date": "2026-08"
+  }
+ ],
+ "numbers": [
+  {
+   "value": "20 years",
+   "label": "Maharashtra age cap on taxis (since 2013; 25 years from 2008)",
+   "context": "The last Padmini was registered 29 Oct 2003; it became illegal as a taxi on 30 Oct 2023, almost to the day.",
+   "url": "https://www.freepressjournal.in/amp/mumbai/end-of-an-era-after-6-decades-mumbais-kaali-peeli-premier-padmini-taxi-to-go-off-roads"
+  },
+  {
+   "value": "1964 to 2023",
+   "label": "Run of the Fiat/Padmini as a Mumbai taxi",
+   "context": "59 years on the same basic design; production had already stopped 22 years before the last one retired.",
+   "url": "https://www.freepressjournal.in/amp/mumbai/end-of-an-era-after-6-decades-mumbais-kaali-peeli-premier-padmini-taxi-to-go-off-roads"
+  },
+  {
+   "value": "MH-01-JA-2556",
+   "label": "Registration of the last Premier Padmini taxi",
+   "context": "Registered at Tardeo RTO, 29 Oct 2003; owner Abdul Kareem Karsekar, driving since 1988, once owned seven Padminis.",
+   "url": "https://www.freepressjournal.in/amp/mumbai/end-of-an-era-after-6-decades-mumbais-kaali-peeli-premier-padmini-taxi-to-go-off-roads"
+  },
+  {
+   "value": "100-125",
+   "label": "Leftover unregistered Padminis that dealers got registered in 2003",
+   "context": "Production had stopped in 2001; these were the last fresh kaali-peelis ever.",
+   "url": "https://www.freepressjournal.in/amp/mumbai/end-of-an-era-after-6-decades-mumbais-kaali-peeli-premier-padmini-taxi-to-go-off-roads"
+  },
+  {
+   "value": "63,000 vs 40,000+",
+   "label": "Mumbai black-and-yellow cabs, late 1990s vs 2023",
+   "context": "A third of the fleet gone before the Padmini even retired. CONFLICT: RTO data via FPJ shows 57,810 (2016-17) to 44,566 (2018-19); an uncited 2025 Voronoi graphic says 18,000. Use 'tens of thousands fewer' unless you pick one source and name it.",
+   "url": "https://www.freepressjournal.in/amp/mumbai/end-of-an-era-after-6-decades-mumbais-kaali-peeli-premier-padmini-taxi-to-go-off-roads"
+  },
+  {
+   "value": "57,810 to 44,566",
+   "label": "Black-and-yellow taxis in RTO records, 2016-17 to 2018-19",
+   "context": "Over the same two years tourist taxis (app cabs) grew from 60,752 to 74,911.",
+   "url": "https://www.freepressjournal.in/mumbai/black-and-yellow-taxis-see-sharp-drop-in-numbers-as-compared-to-app-based-cabs-in-south-mumbai-report"
+  },
+  {
+   "value": "21%",
+   "label": "Kaali-peeli market share in Mumbai, 2024",
+   "context": "Uncited infographic; treat as indicative only.",
+   "url": "https://www.voronoiapp.com/automotive/Bombay-Ki-Taxi-5285"
+  },
+  {
+   "value": "₹10 to ₹33",
+   "label": "Kaali-peeli minimum fare, 2000 to Sept 2026",
+   "context": "₹10 (2000) and ₹31 (2025) per Voronoi; ₹33 from 1 Sept 2026 per Patrika.",
+   "url": "https://www.patrika.com/en/mumbai-news/mumbai-auto-kaali-peeli-taxi-fare-new-rates-september-20849042"
+  },
+  {
+   "value": "7,000 to 2,500",
+   "label": "Kolkata Ambassador yellow taxis, start of 2024 to start of 2025",
+   "context": "A 64% drop in one year, driven by the 15-year age rule.",
+   "url": "https://www.khaleejtimes.com/world/asia/india-end-of-the-road-for-kolkatas-beloved-yellow-taxis"
+  },
+  {
+   "value": "18,000 to 6,000",
+   "label": "Kolkata yellow taxis, 2020 to late 2024",
+   "context": "ETV Bharat figure; conflicts with AFP's 2,500 Ambassadors, likely because ETV counts all yellow taxis.",
+   "url": "https://www.etvbharat.com/en/!bharat/yellow-taxis-vestige-of-calcutta-lose-pace-with-app-cabs-enn24121903692"
+  },
+  {
+   "value": "15 years",
+   "label": "West Bengal age limit for commercial vehicles (2008 Calcutta HC ruling)",
+   "context": "Kolkata's rule is 5 years stricter than Mumbai's, so its icon dies faster.",
+   "url": "https://www.millenniumpost.in/bengal/metered-taxis-can-be-coloured-yellow-now-says-transport-dept-595982"
+  },
+  {
+   "value": "40 to 2,700",
+   "label": "Hertz Yellow Cab fleet, 1915 to 1925",
+   "context": "The visibility logic scaled fast: yellow became the default taxi colour across the US.",
+   "url": "https://time.com/4640097/yellow-taxi-cabs-history/"
+  },
+  {
+   "value": "1968",
+   "label": "Year New York made yellow mandatory for medallion cabs",
+   "context": "Mumbai's yellow-top tradition, if the Nehru story holds, predates New York's legal mandate.",
+   "url": "https://time.com/4640097/yellow-taxi-cabs-history/"
+  },
+  {
+   "value": "47 bhp, 1,089 cc",
+   "label": "Original Fiat 1100D / Padmini engine",
+   "context": "Small, simple and cheap to fix, which is why drivers kept running them for two decades after production ended.",
+   "url": "https://en.wikipedia.org/wiki/Premier_Padmini"
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1896-11-11",
+   "event": "Vithal Balkrishna Gandhi born to a Ratnagiri vegetable-vendor family."
+  },
+  {
+   "date": "1907",
+   "event": "Harry Allen imports red and green metered cabs from France to New York."
+  },
+  {
+   "date": "1911",
+   "event": "Taxicabs first appear in Bombay alongside horse carriages."
+  },
+  {
+   "date": "1912",
+   "event": "Albert Rockwell incorporates the Yellow Taxicab Company in the US."
+  },
+  {
+   "date": "1915",
+   "event": "John Hertz's Yellow Cab Company of Chicago incorporates with 40 yellow cabs, chosen for visibility."
+  },
+  {
+   "date": "1921",
+   "event": "V.B. Gandhi completes an economics master's at Columbia University; returns as 'American Gandhi'."
+  },
+  {
+   "date": "1939",
+   "event": "V.B. Gandhi elected to the Bombay Municipal Corporation; serves three terms."
+  },
+  {
+   "date": "1948",
+   "event": "V.B. Gandhi helps take BEST over from the British; he also chairs the Regional Transport Authority."
+  },
+  {
+   "date": "1952",
+   "event": "V.B. Gandhi wins Bombay City North in the first Lok Sabha elections."
+  },
+  {
+   "date": "1954",
+   "event": "Dev Anand's 'Taxi Driver' releases; Bombay's cabbies park outside the cinema to watch it."
+  },
+  {
+   "date": "1947-1964 (undated)",
+   "event": "Window for the reported Gandhi-to-Nehru taxi colour suggestion (Nehru was PM 1947-64). No dated record found."
+  },
+  {
+   "date": "1957",
+   "event": "Hindustan Motors launches the Ambassador near Kolkata."
+  },
+  {
+   "date": "1962",
+   "event": "Kolkata Taxi Association adopts the Ambassador as its standard taxi."
+  },
+  {
+   "date": "1964",
+   "event": "Fiat 1100 'Delight' begins its run as a Bombay taxi."
+  },
+  {
+   "date": "1968",
+   "event": "New York law makes yellow mandatory for medallion taxis."
+  },
+  {
+   "date": "1969-11-03",
+   "event": "V.B. Gandhi dies."
+  },
+  {
+   "date": "1973-1974",
+   "event": "Fiat renamed Premier President (1973), then Premier Padmini (1974)."
+  },
+  {
+   "date": "2001",
+   "event": "Premier Automobiles stops Padmini production."
+  },
+  {
+   "date": "2003-10-29",
+   "event": "Last Premier Padmini taxi registered at Tardeo RTO (MH-01-JA-2556)."
+  },
+  {
+   "date": "2008",
+   "event": "Maharashtra caps taxi age at 25 years; Calcutta HC bars commercial vehicles over 15 years."
+  },
+  {
+   "date": "2013",
+   "event": "Maharashtra cuts taxi age cap to 20 years; West Bengal orders new metered taxis in navy blue and white."
+  },
+  {
+   "date": "2014",
+   "event": "Hindustan Motors ends Ambassador production."
+  },
+  {
+   "date": "2016-10-02",
+   "event": "Mid-Day column 'The other Gandhis' credits V.B. Gandhi with the taxi colours."
+  },
+  {
+   "date": "2023-10-30",
+   "event": "Premier Padmini kaali-peelis go off Mumbai roads; Anand Mahindra posts 'Goodbye and alvida'."
+  },
+  {
+   "date": "2025-01",
+   "event": "West Bengal allows new metered taxis to be yellow again."
+  },
+  {
+   "date": "2025-02",
+   "event": "AFP reports only about 2,500 Kolkata Ambassador taxis left."
+  },
+  {
+   "date": "2026-02",
+   "event": "Kala Ghoda Arts Festival installs a 'Kaali Peeli Forever' Padmini tribute."
+  },
+  {
+   "date": "2026-09-01",
+   "event": "Mumbai kaali-peeli minimum fare rises to ₹33."
+  }
+ ],
+ "people": [
+  {
+   "name": "Vithal Balkrishna (V.B.) Gandhi",
+   "role": "Bombay Congress leader, BMC corporator, RTA chair, MP (1896-1969)",
+   "why_matters": "Credited by family and Mumbai historians with the black-and-yellow scheme. The hook of the reel."
+  },
+  {
+   "name": "Jawaharlal Nehru",
+   "role": "Prime Minister 1947-64",
+   "why_matters": "The story says he liked Gandhi's idea and it was implemented. No document confirms his role."
+  },
+  {
+   "name": "Leena Gandhi Tewari",
+   "role": "V.B. Gandhi's granddaughter, author of 'Beyond Pipes & Dreams' (2012)",
+   "why_matters": "Probable root source of the taxi claim. Best person to ask for primary evidence."
+  },
+  {
+   "name": "Bharat Gothoskar",
+   "role": "Founder, KHAKI Heritage Foundation",
+   "why_matters": "Gave PTI the V.B. Gandhi attribution in 2023; the source most outlets copy."
+  },
+  {
+   "name": "Meher Marfatia",
+   "role": "Mid-Day columnist",
+   "why_matters": "Wrote 'The other Gandhis' (2016), the earliest press version we found."
+  },
+  {
+   "name": "Kailash Sahani",
+   "role": "Kolkata Ambassador cab driver for four decades, quoted by AFP",
+   "why_matters": "'I love my car like my son.' Human face of the Kolkata story."
+  },
+  {
+   "name": "Abdul Kareem Karsekar",
+   "role": "Owner of MH-01-JA-2556, the last registered Padmini taxi",
+   "why_matters": "Human face of the 2023 retirement; wanted to keep the car but could not get parts."
+  },
+  {
+   "name": "A.L. Quadros",
+   "role": "General secretary, Mumbai Taximens Union",
+   "why_matters": "Source for the Ambassador-for-Fiat quota swap with Calcutta and early fleet history."
+  },
+  {
+   "name": "Anand Mahindra",
+   "role": "Chairman, Mahindra Group",
+   "why_matters": "His farewell post set the nostalgic tone of coverage."
+  },
+  {
+   "name": "John D. Hertz",
+   "role": "Founder, Yellow Cab Company of Chicago",
+   "why_matters": "Popularised yellow taxis on visibility grounds; the global parallel to the Indian story."
+  },
+  {
+   "name": "Sanket Avlani",
+   "role": "Designer, founder of Taxi Fabric",
+   "why_matters": "Turned kaali-peeli interiors into design canvases; pop-culture angle."
+  },
+  {
+   "name": "Dev Anand",
+   "role": "Actor, 'Taxi Driver' (1954)",
+   "why_matters": "Bombay's original taxi hero; his film halted the city's cabs for an evening."
+  },
+  {
+   "name": "Hetal Shukla",
+   "role": "Artist",
+   "why_matters": "Made the 'Kaali Peeli Forever' tribute at Kala Ghoda 2026."
+  }
+ ],
+ "audience_talk": {
+  "summary": "Comment sections on the 2023 Padmini farewell and the 2024-25 Kolkata Ambassador stories split into two loud camps. The biggest one is pure nostalgia, often from people who never lived in Mumbai, plus anger that the city scraps icons (trams, double-deckers, now taxis) without keeping even one for a museum; the top Brut comment with 443 likes says exactly that. The second camp says good riddance: drivers refused short trips, demanded 1.5x to 2x the app fare, and rigged meters, so Ola and Uber won on merit. Kolkata viewers are harsher than Mumbai ones. A third, constructive thread wants to keep the colour and swap the car: mandate yellow for new cabs, EV conversions, a modern Ambassador body. City rivalry shows up in every video ('Kolkata vibe: allow us to introduce ourselves'). Nobody in the comments mentions V.B. Gandhi or Nehru; the origin of the colours is a near-empty space, which is the opening for this reel. Running jokes: cabbies who 'won't go', doors that fall open, Padmini 'sofa seats', and one Reddit Mumbaikar insisting no local actually says 'kaali peeli'.",
+  "themes": [
+   {
+    "theme": "Put one in a museum",
+    "share": "dominant",
+    "what_they_say": "The top-liked reaction everywhere is anger that the city scraps icons (trams, double-deckers, Padminis) without keeping a single one.",
+    "quotes": [
+     {
+      "text": "They should keep few such taxis and old BEST buses in museum don't scrap all of them like trams we mumbaikar have lot of golden memories with such buses and taxies",
+      "platform": "YouTube",
+      "likes": 443,
+      "url": "https://www.youtube.com/watch?v=tNFUrHNaN9g"
+     },
+     {
+      "text": "put few premier padmini in museum in mumbai so that future generation can know how taxi were in 1980 and till 2014 in mumbai",
+      "platform": "YouTube",
+      "likes": 4,
+      "url": "https://www.youtube.com/watch?v=RoIqk6x-lOs"
+     },
+     {
+      "text": "At 08:04, those men chopping the Padmini Taxi in slices, make me almost cry 😭😭😭",
+      "platform": "YouTube",
+      "likes": 17,
+      "url": "https://www.youtube.com/watch?v=RoIqk6x-lOs"
+     },
+     {
+      "text": "Few cars which are in relatively  good condition should be preserved with govt cost. Its a heritage after all",
+      "platform": "YouTube",
+      "likes": 3,
+      "url": "https://www.youtube.com/watch?v=jxW8-Cbkerg"
+     }
+    ]
+   },
+   {
+    "theme": "Nostalgia even from people who never rode one",
+    "share": "dominant",
+    "what_they_say": "Viewers outside Mumbai feel the loss too. Grandparents who worked at Premier, first rides as kids, 'Bombay to Mumbai'.",
+    "quotes": [
+     {
+      "text": "Never been to Mumbai Never rode a kaali peeli taxi Still i feel nostalgic & depressed after watching this 😭😂",
+      "platform": "YouTube",
+      "likes": 226,
+      "url": "https://www.youtube.com/watch?v=tNFUrHNaN9g"
+     },
+     {
+      "text": "At least we all must have sat in this taxi once in our life time",
+      "platform": "YouTube",
+      "likes": 150,
+      "url": "https://www.youtube.com/watch?v=tNFUrHNaN9g"
+     },
+     {
+      "text": "My grandpa expired in Feb 2020.. He was the supervisor in 1984 in fiat padmini..! Just remembered him n felt proud..he used to share all his memories of his lifetime..n this is one of them🥰",
+      "platform": "YouTube",
+      "likes": 0,
+      "url": "https://www.youtube.com/watch?v=tNFUrHNaN9g"
+     },
+     {
+      "text": "It may sound very silly to cry upon, but as a taxi driver's son and being a 90's born townie, it feels very bad...",
+      "platform": "YouTube",
+      "likes": 0,
+      "url": "https://www.youtube.com/watch?v=tNFUrHNaN9g"
+     },
+     {
+      "text": "Journey from Bombay to Mumbai. End of an era.",
+      "platform": "X",
+      "likes": null,
+      "url": "https://www.businesstoday.in/latest/trends/story/they-carried-tons-of-memories-anand-mahindra-on-mumbais-premier-padmini-going-off-road-403733-2023-10-30"
+     }
+    ]
+   },
+   {
+    "theme": "Good riddance: refusals, rudeness, meter tricks",
+    "share": "common",
+    "what_they_say": "A loud counter-camp, strongest in Kolkata comments: drivers refused short trips, demanded double fares, and that is why app cabs won.",
+    "quotes": [
+     {
+      "text": "Kolkata ka yellow taxi band hone ka Karan hai kharab  customer services rude behaviour. not all .but most of them. Isliye log prefer app cab",
+      "platform": "YouTube",
+      "likes": 83,
+      "url": "https://www.youtube.com/watch?v=lt1f-pWJulw"
+     },
+     {
+      "text": "Howrah se newtown morning me jane ka 300 lagta h cab se, but yellow taxi wale 600 mangte hain. ab sidha double to koi dene se raha, jab bhi randomly pucho to bolega nhi jayenge. 4 km ka 400 mangenge to band nhi hoga to kya hi hoga",
+      "platform": "YouTube",
+      "likes": 19,
+      "url": "https://www.youtube.com/watch?v=lt1f-pWJulw"
+     },
+     {
+      "text": "Try to remember those days when we, passengers had to fold hands and request taxi drivers to take us to so and so places. Refusal was normal. Don't complain about Ola/Uber now.",
+      "platform": "YouTube",
+      "likes": 5,
+      "url": "https://www.youtube.com/watch?v=lt1f-pWJulw"
+     },
+     {
+      "text": "Yellow taxi charges more than Uber and ola",
+      "platform": "YouTube",
+      "likes": 48,
+      "url": "https://www.youtube.com/watch?v=lt1f-pWJulw"
+     },
+     {
+      "text": "They used to decide if they want to take passengers or not and at what exorbitant price. Good riddance.",
+      "platform": "YouTube",
+      "likes": 208,
+      "url": "https://www.youtube.com/watch?v=i_jthpGgJpQ"
+     },
+     {
+      "text": "As a car enthusiast sad, as a Bengali happy",
+      "platform": "YouTube",
+      "likes": 116,
+      "url": "https://www.youtube.com/watch?v=i_jthpGgJpQ"
+     },
+     {
+      "text": "You got scammed .... There is this new trick that they use to increase the meter pace , they drive in low gear and race the engine and the meter runs triple fast .... I have caught this and warned the drivers ... Being a car enthusiast I know when a car engine is being overrevved ...and when they tr",
+      "platform": "Reddit",
+      "likes": 11,
+      "url": "https://www.reddit.com/r/mumbai/comments/1uiudhm/my_mumbai_taxi_experience/oukcclz/"
+     }
+    ]
+   },
+   {
+    "theme": "Keep the colour, change the car",
+    "share": "common",
+    "what_they_say": "People propose saving the livery or the body with a new engine: EV kits, a modern Ambassador, mandatory yellow for new cabs, like London's electric black cab.",
+    "quotes": [
+     {
+      "text": "if they want to replace it, the govt should mandate some newer taxies to be yellow. That will preserve some part of it. That's how some cultures are preserved.",
+      "platform": "YouTube",
+      "likes": 135,
+      "url": "https://www.youtube.com/watch?v=jxW8-Cbkerg"
+     },
+     {
+      "text": "They can make a comeback in electric form as more conversation kits will be available at a cheaper price",
+      "platform": "YouTube",
+      "likes": 10,
+      "url": "https://www.youtube.com/watch?v=tNFUrHNaN9g"
+     },
+     {
+      "text": "Change the engine only. Pollution is related to engine 🙄",
+      "platform": "YouTube",
+      "likes": 4,
+      "url": "https://www.youtube.com/watch?v=RoIqk6x-lOs"
+     },
+     {
+      "text": "Whatever new car you bring besides Ola and Uber, please don't change the yellow colour",
+      "platform": "YouTube",
+      "likes": 30,
+      "url": "https://www.youtube.com/watch?v=i_jthpGgJpQ"
+     },
+     {
+      "text": "Hindustan Motors should come up with a electric car to maintain its legacy",
+      "platform": "YouTube",
+      "likes": 83,
+      "url": "https://www.youtube.com/watch?v=i_jthpGgJpQ"
+     },
+     {
+      "text": "If somewhere someone who can revive these iconic cars kali peeli , just like London Black cabs, and recently they turned next generation model with electric, thet would be great and future proof.",
+      "platform": "YouTube",
+      "likes": 0,
+      "url": "https://www.youtube.com/watch?v=tNFUrHNaN9g"
+     }
+    ]
+   },
+   {
+    "theme": "Mumbai Padmini vs Kolkata Ambassador rivalry",
+    "share": "common",
+    "what_they_say": "Kolkata viewers jump into every Mumbai video, and vice versa. Some argue which city's taxi was more iconic.",
+    "quotes": [
+     {
+      "text": "Kolkata vibe: allow us to introduce ourselves",
+      "platform": "YouTube",
+      "likes": 51,
+      "url": "https://www.youtube.com/watch?v=tNFUrHNaN9g"
+     },
+     {
+      "text": "Apne bahooti galat kaha. Padmini ambassador ko takaar nahi de payi. Abhi aap agar kolkata me aayenge to ambassador pila taxi poora kolkata ke raste ko rule karta hai. Prenier padmini sirf mumbai as a taxi purpose chalta hain. But still around 5000 cars are ceased. Ambassador ka popularity zyada hain",
+      "platform": "YouTube",
+      "likes": 1,
+      "url": "https://www.youtube.com/watch?v=RoIqk6x-lOs"
+     },
+     {
+      "text": "Mumbai ki iconic taxi ke sath bhi yahi hua tha😢😢",
+      "platform": "YouTube",
+      "likes": 10,
+      "url": "https://www.youtube.com/watch?v=jxW8-Cbkerg"
+     },
+     {
+      "text": "Kolkata Ki Jaan Hai Yeh 4 Cheezein❤ 1. Howrah Bridge  2. Yellow Taxi 3. Victoria Memorial 4. Tram 🚃",
+      "platform": "YouTube",
+      "likes": 115,
+      "url": "https://www.youtube.com/watch?v=lt1f-pWJulw"
+     }
+    ]
+   },
+   {
+    "theme": "The ride itself: sofa seats, column shift, doors that fell open",
+    "share": "niche",
+    "what_they_say": "Car people remember the physical details: bench seats, gear on the steering, the Fiat exhaust note, flimsy doors.",
+    "quotes": [
+     {
+      "text": "It was fun driving Fiat , In 90's I drove Fiat for around month, It was like sitting on sofa n driving , the best thing is gear under steering ,so comfortable to drive. Hey do make video on Ambassador Car n Standard Car.....",
+      "platform": "YouTube",
+      "likes": 4,
+      "url": "https://www.youtube.com/watch?v=BEpe7SzJcMQ"
+     },
+     {
+      "text": "I almost fell out of one when the front door didn't lock properly... memories.",
+      "platform": "YouTube",
+      "likes": 2,
+      "url": "https://www.youtube.com/watch?v=tNFUrHNaN9g"
+     },
+     {
+      "text": "The fiat taxi still has really good pleasant sporty sound compared to present taxi's",
+      "platform": "YouTube",
+      "likes": 4,
+      "url": "https://www.youtube.com/watch?v=tNFUrHNaN9g"
+     },
+     {
+      "text": "They were nippy n fast for Mumbai traffic. End of an era 🥂",
+      "platform": "X",
+      "likes": null,
+      "url": "https://www.businesstoday.in/latest/trends/story/they-carried-tons-of-memories-anand-mahindra-on-mumbais-premier-padmini-going-off-road-403733-2023-10-30"
+     }
+    ]
+   },
+   {
+    "theme": "Does anyone in Mumbai even say 'kaali peeli'?",
+    "share": "niche",
+    "what_they_say": "Some Mumbaikars say the word is a recent media and Bollywood label; locals just said 'taxi' or 'Fiat'.",
+    "quotes": [
+     {
+      "text": "Do us mumbaikars really call it kaali peeli ? I have always called it just taxi and never since childhood heard it being called kaali peeli by anyone untill like 6 years ago. \n\nMay be its Kolkata concept to call taxi kaali peeli.",
+      "platform": "Reddit",
+      "likes": 2,
+      "url": "https://www.reddit.com/r/mumbai/comments/1uawbei/for_those_who_drive_what_is_your_perception_of/osxzmdl/"
+     },
+     {
+      "text": "Core mumbai energy kaali peeli gives",
+      "platform": "Reddit",
+      "likes": 2,
+      "url": "https://www.reddit.com/r/indianfashioncheck/comments/1ulb135/showing_dressed_up_to_a_club_in_a_kaali_peeli/ov2u2xa/"
+     }
+    ]
+   },
+   {
+    "theme": "Drivers' livelihoods",
+    "share": "common",
+    "what_they_say": "Sympathy for older drivers who lose their car and income to age rules, sometimes alongside complaints about the same drivers.",
+    "quotes": [
+     {
+      "text": "Driver sahi kah raha h Isaki roj roti h 😢",
+      "platform": "YouTube",
+      "likes": 13,
+      "url": "https://www.youtube.com/watch?v=lt1f-pWJulw"
+     },
+     {
+      "text": "My father is driving taxi since 2003 from the age of 16 years.",
+      "platform": "YouTube",
+      "likes": 15,
+      "url": "https://www.youtube.com/watch?v=lt1f-pWJulw"
+     },
+     {
+      "text": "Sarkar ya gadi band karka ham jaisa garibka pat pay lath mardiya.",
+      "platform": "YouTube",
+      "likes": 1,
+      "url": "https://www.youtube.com/watch?v=RoIqk6x-lOs"
+     }
+    ]
+   }
+  ],
+  "questions_people_ask": [
+   "Why are Mumbai taxis black and yellow?",
+   "Who decided the taxi colour in India?",
+   "Why is the bottom half black?",
+   "Why are Kolkata taxis only yellow and not black and yellow?",
+   "Why were Premier Padmini taxis banned in Mumbai?",
+   "Where can I still ride a Padmini taxi?",
+   "Why not keep one in a museum?",
+   "Why can't they put a new or electric engine in the old body?",
+   "Why do taxis have yellow number plates?",
+   "Why are taxis yellow in New York too?",
+   "Was V.B. Gandhi related to Mahatma Gandhi?"
+  ],
+  "search_and_trend_notes": "Interest spikes around retirement news: June 2020 (first wave of Padmini age-outs), 29-30 October 2023 (last Padmini; Anand Mahindra post), Dec 2024 to Feb 2025 (Kolkata Ambassador phase-out; BBC Hindi video at 294K views), and Feb 2026 (Kala Ghoda tribute). Fare hikes (Feb 2025, Sept 2026) and app-aggregator fare-parity orders bring kaali-peelis back into Mumbai news. Existing 'why are taxis yellow' Shorts in Hindi explain only visibility; almost none name V.B. Gandhi. Meme formats: 'Bhaiya, chalenge?' refusal, 'taxi driver says 3 rs 15 paisa', Kolkata vs Mumbai icon wars."
+ },
+ "perception": {
+  "mainstream_view": "Most people assume taxis are yellow so you can see them, and never think about the black half. People who have heard the story assume it is settled history that a freedom fighter and Nehru decided it.",
+  "camps": [
+   {
+    "name": "Heritage romantics",
+    "believes": "Kaali-peelis and Ambassadors are city identity; at least some should be preserved or revived.",
+    "who": "Older Mumbaikars, Bengalis, vintage car fans, heritage walk organisers"
+   },
+   {
+    "name": "Good-riddance commuters",
+    "believes": "Refusals, overcharging and old polluting engines killed these taxis; app cabs are better.",
+    "who": "Younger app users, Kolkata daily commuters"
+   },
+   {
+    "name": "Keep the livery, upgrade the car",
+    "believes": "Mandate the colours on new EV or CNG cabs so the identity survives.",
+    "who": "Urbanists, designers, some taxi unions"
+   },
+   {
+    "name": "Drivers and unions",
+    "believes": "Age rules and app competition took their livelihood; government ignored them.",
+    "who": "Mumbai Taximens Union, Bengal Taxi Association, AITUC taxi committee"
+   }
+  ],
+  "myths": [
+   {
+    "myth": "The government officially ordered all Indian taxis to be black and yellow on Nehru's instruction.",
+    "reality": "No gazette or order has surfaced. The claim traces to a family biography and later press columns. Delhi's colours are in its 1993 state rules; Kolkata, Chennai and others differ.",
+    "url": "https://en.wikipedia.org/wiki/Vithal_Balkrishna_Gandhi"
+   },
+   {
+    "myth": "Yellow was chosen only for visibility.",
+    "reality": "Visibility explains the yellow, but the Indian story's twist is the black: chosen to hide stains and road dirt.",
+    "url": "https://www.freepressjournal.in/amp/mumbai/end-of-an-era-after-6-decades-mumbais-kaali-peeli-premier-padmini-taxi-to-go-off-roads"
+   },
+   {
+    "myth": "Kaali-peeli taxis are gone from Mumbai.",
+    "reality": "Only the Premier Padmini model retired in Oct 2023. Black-and-yellow taxis in other models still run, with a ₹33 minimum fare from Sept 2026.",
+    "url": "https://www.patrika.com/en/mumbai-news/mumbai-auto-kaali-peeli-taxi-fare-new-rates-september-20849042"
+   },
+   {
+    "myth": "London cabs must be black by law.",
+    "reality": "No colour was ever specified; TfL says they can be any colour.",
+    "url": "https://www.londonmuseum.org.uk/collections/london-stories/hailing-history-london-black-cabs/"
+   },
+   {
+    "myth": "Kolkata taxis were always yellow.",
+    "reality": "Early city Ambassadors were black-and-white or black-and-yellow; new taxis had to be blue-and-white from 2013 until yellow was allowed again in January 2025.",
+    "url": "https://www.millenniumpost.in/bengal/metered-taxis-can-be-coloured-yellow-now-says-transport-dept-595982"
+   },
+   {
+    "myth": "V.B. Gandhi was related to Mahatma Gandhi.",
+    "reality": "No relation; he was nicknamed 'American Gandhi' after his Columbia degree.",
+    "url": "https://en.wikipedia.org/wiki/Vithal_Balkrishna_Gandhi"
+   }
+  ],
+  "what_nobody_is_saying": [
+   "The 'freedom fighter' story has no public paper trail. A reel that shows the receipts (or the lack of them) is more interesting than one that repeats it.",
+   "The black half is the real story: India designed its taxi around dirt, not just visibility.",
+   "Mumbai got Fiats and Kolkata got Ambassadors because the unions swapped quotas. That one trade shaped two cities' icons.",
+   "Kolkata dropped its own iconic colour for new taxis in 2013 and quietly brought it back in 2025.",
+   "The same visibility logic was 'discovered' in Chicago in 1915; India's twist is practical, not original.",
+   "The colours outlived the car: today's kaali-peelis are Hyundai and Maruti hatchbacks, and nobody films those."
+  ]
+ },
+ "lenses": [
+  {
+   "name": "The forgotten Gandhi",
+   "angle": "A Bombay MP nobody remembers designed something every Indian has seen.",
+   "hook": "The other Gandhi gave you your taxi colour.",
+   "structure": "1) Name tease: not that Gandhi 2) Who V.B. Gandhi was (Columbia, BMC, BEST, MP) 3) The yellow-top, black-bottom pitch to Nehru 4) The street named after him 5) CTA: what else do you not know about your city",
+   "emotion": "curiosity",
+   "why_it_could_work": "Name-twist hook plus a hidden-hero payoff is a proven infotainment format.",
+   "risk": "Overclaiming. Must say 'according to his family and Mumbai historians'.",
+   "fit": "talking head"
+  },
+  {
+   "name": "Fact-check the WhatsApp fact",
+   "angle": "The viral story is probably true-ish but has no paper trail; show the hunt.",
+   "hook": "Everyone shares this taxi fact. I tried to find proof.",
+   "structure": "1) The viral claim on screen 2) Trace it: PTI 2023, Mid-Day 2016, 2012 family biography 3) What is missing: no gazette, no Nehru letter 4) Verdict: plausible, unproven 5) Ask viewers with archive access to help",
+   "emotion": "curiosity",
+   "why_it_could_work": "Fact-check reels build trust and comments; the gap invites people to dig.",
+   "risk": "Can feel like a let-down if the verdict is 'unclear'. Land it as a mystery.",
+   "fit": "screen recording"
+  },
+  {
+   "name": "Designed for dirt",
+   "angle": "The black half is the genius: India built its taxi around monsoon mud.",
+   "hook": "Why is only the bottom of the taxi black?",
+   "structure": "1) Close-up of black lower body 2) Yellow = seen from far (Hertz study parallel) 3) Black = hides Bombay mud and stains 4) Compare NYC/London 5) 'Jugaad-level design'",
+   "emotion": "curiosity",
+   "why_it_could_work": "A tiny visual detail everyone has seen but never questioned. Strong replay value.",
+   "risk": "Thin if it skips the person behind it.",
+   "fit": "b-roll VO"
+  },
+  {
+   "name": "Death of the Padmini",
+   "angle": "The car died, the colours lived: a 59-year obituary.",
+   "hook": "On 30 October 2023, a Mumbai icon became illegal.",
+   "structure": "1) MH-01-JA-2556 and its owner 2) 1964 Fiat Delight to 1974 Padmini 3) 20-year rule, no spare parts 4) Anand Mahindra's goodbye 5) The colours live on in Hyundais",
+   "emotion": "nostalgia",
+   "why_it_could_work": "Nostalgia is the dominant comment emotion; specific registration number gives realness.",
+   "risk": "Old news (2023); needs the colour-origin twist to feel fresh.",
+   "fit": "b-roll VO"
+  },
+  {
+   "name": "The great quota swap",
+   "angle": "Mumbai got Fiats, Kolkata got Ambassadors, because unions traded.",
+   "hook": "Mumbai and Kolkata once swapped taxis.",
+   "structure": "1) Two cities, two icons 2) 1960s quota: 25-30 cars every two months 3) Mumbai union trades its Ambassadors for Fiats 4) Result: kaali-peeli Padmini vs peeli Ambassador 5) Both now dying",
+   "emotion": "awe",
+   "why_it_could_work": "Taps the Mumbai vs Kolkata rivalry already alive in comments.",
+   "risk": "Single-source claim (union secretary via PTI). Attribute it.",
+   "fit": "data graphic"
+  },
+  {
+   "name": "Taxi colours of the world",
+   "angle": "Every city picked its taxi colour for a reason; India's is the most practical.",
+   "hook": "Why are taxis yellow in New York but black in London?",
+   "structure": "1) Map: NYC yellow, London black, HK red/green/blue 2) Hertz visibility study 3) London: nobody paid for colour 4) India: yellow top, black bottom 5) Which is best? vote",
+   "emotion": "curiosity",
+   "why_it_could_work": "Global comparison widens reach beyond Mumbai; voting CTA.",
+   "risk": "Too many facts for 45s; keep each city to one line.",
+   "fit": "green screen"
+  },
+  {
+   "name": "Kolkata dropped yellow",
+   "angle": "Kolkata's own government stopped new yellow taxis for 12 years, then reversed.",
+   "hook": "Kolkata stopped new yellow taxis for 12 years. Then changed its mind.",
+   "structure": "1) Yellow Ambassador icon 2) 2013: new taxis must be blue and white 3) 15-year rule kills old ones: 7,000 to 2,500 4) Jan 2025: yellow allowed again 5) Too late?",
+   "emotion": "outrage",
+   "why_it_could_work": "Contrarian and little-known; Bengali audience engagement.",
+   "risk": "Political (Mamata-era decision). Stay factual, no blame.",
+   "fit": "talking head"
+  },
+  {
+   "name": "Good riddance?",
+   "angle": "Nostalgia hides why people abandoned these taxis.",
+   "hook": "Everyone cried for the kaali-peeli. Nobody missed the refusals.",
+   "structure": "1) Tearful headlines 2) Real comments: 'bhaiya nahi jayenge', double fares 3) App cabs won on service 4) But the colours still mean 'licensed, metered' 5) Ask: miss it or not?",
+   "emotion": "humour",
+   "why_it_could_work": "Taps the second-biggest comment camp; strong debate bait.",
+   "risk": "Can read as punching at drivers. Include their side.",
+   "fit": "skit"
+  },
+  {
+   "name": "Bollywood's taxi",
+   "angle": "From Dev Anand to Khaali Peeli, Bombay cinema made the taxi a character.",
+   "hook": "In 1954, Bombay's taxis stopped for one film.",
+   "structure": "1) Taxi Driver premiere: every cab parked outside 2) Gaman, Anjaam, Taxi No. 9211 scenes 3) Khaali Peeli (2020) 4) The colours as shorthand for 'Bombay' 5) Origin twist: V.B. Gandhi",
+   "emotion": "nostalgia",
+   "why_it_could_work": "Film clips are instantly recognisable and shareable.",
+   "risk": "Copyright on film clips; use stills, short fair-use excerpts or recreations.",
+   "fit": "b-roll VO"
+  }
+ ],
+ "hooks": [
+  {
+   "line": "The other Gandhi chose your taxi's colour.",
+   "type": "contrarian"
+  },
+  {
+   "line": "Why is only the bottom of a Mumbai taxi black?",
+   "type": "question"
+  },
+  {
+   "line": "A Congress MP told Nehru how to paint a taxi.",
+   "type": "story"
+  },
+  {
+   "line": "Yellow so you can see it. Black so you can't see the dirt.",
+   "type": "visual"
+  },
+  {
+   "line": "On 30 October 2023, a Mumbai icon became illegal.",
+   "type": "story"
+  },
+  {
+   "line": "MH-01-JA-2556 was the last of its kind.",
+   "type": "stat"
+  },
+  {
+   "line": "Everyone shares this taxi fact. I tried to find the proof.",
+   "type": "contrarian"
+  },
+  {
+   "line": "Mumbai and Kolkata once swapped taxis.",
+   "type": "story"
+  },
+  {
+   "line": "From 2013, every new Kolkata taxi had to be blue and white.",
+   "type": "contrarian"
+  },
+  {
+   "line": "63,000 kaali-peelis then. Barely a fraction now.",
+   "type": "stat"
+  },
+  {
+   "line": "In 1954, Bombay's taxis stopped for one film.",
+   "type": "story"
+  },
+  {
+   "line": "Why are taxis yellow in New York but black in London?",
+   "type": "question"
+  },
+  {
+   "line": "Nobody in Mumbai ever ordered a taxi to be black and yellow. Or did they?",
+   "type": "question"
+  },
+  {
+   "line": "This car carried Bombay for 59 years on 47 horsepower.",
+   "type": "stat"
+  },
+  {
+   "line": "Your taxi's paint job was a monsoon hack.",
+   "type": "visual"
+  },
+  {
+   "line": "Not Mahatma. Not Indira. V.B. Gandhi.",
+   "type": "contrarian"
+  }
+ ],
+ "scripts": [
+  {
+   "lens": "The forgotten Gandhi",
+   "length_sec": 60,
+   "beats": [
+    {
+     "t": "0-3s",
+     "vo": "The other Gandhi chose your taxi's colour.",
+     "visual": "Tight shot of a kaali-peeli door, pull back to the full taxi",
+     "text_overlay": "Not that Gandhi"
+    },
+    {
+     "t": "3-10s",
+     "vo": "Vithal Balkrishna Gandhi. Son of a vegetable vendor from Ratnagiri. Columbia University, 1921. Bombay called him 'American Gandhi'.",
+     "visual": "Archive-style photo frame (placeholder silhouette if no licensed portrait), Columbia text card",
+     "text_overlay": "V.B. Gandhi (1896-1969)"
+    },
+    {
+     "t": "10-20s",
+     "vo": "He sat on the BMC from 1939, helped take BEST from the British, ran the Regional Transport Authority, and in 1952 became MP for Bombay City North.",
+     "visual": "Quick cuts: BEST bus, BMC building, 1952 Lok Sabha text card",
+     "text_overlay": "BMC 1939 / BEST 1948 / MP 1952"
+    },
+    {
+     "t": "20-35s",
+     "vo": "His family and Mumbai historians say he pitched Nehru a simple idea. Paint the top yellow, so you can spot a cab from far away. Paint the bottom black, so Bombay's mud and stains don't show.",
+     "visual": "Animated split: yellow fills the roof, black fills the lower body, mud splashes and disappears",
+     "text_overlay": "Yellow = visible. Black = hides dirt."
+    },
+    {
+     "t": "35-45s",
+     "vo": "Nehru liked it. Bombay's taxis went black and yellow, and the Fiat Padmini carried those colours from 1964 till it was retired in October 2023.",
+     "visual": "Commons photos of Padminis, then 2023 news headline",
+     "text_overlay": "1964 to 2023"
+    },
+    {
+     "t": "45-53s",
+     "vo": "Honest footnote: I could not find a government order. The story comes from his family's biography and city historians.",
+     "visual": "Screen recording: Mid-Day column, PTI story, 'no gazette found' stamp",
+     "text_overlay": "Source: family biography, PTI 2023"
+    },
+    {
+     "t": "53-60s",
+     "vo": "There's still a road named after him near Kala Ghoda. Next time you hail a kaali-peeli, you know whose idea it was.",
+     "visual": "Shot of a Dr V.B. Gandhi Marg street sign (shoot yourself), taxi passes",
+     "text_overlay": "Did you know? Comment 'taxi' for part 2"
+    }
+   ]
+  },
+  {
+   "lens": "Taxi colours of the world",
+   "length_sec": 45,
+   "beats": [
+    {
+     "t": "0-3s",
+     "vo": "Why are taxis yellow in New York, black in London, and both in Mumbai?",
+     "visual": "Three-way split screen: NYC yellow cab, London black cab, Mumbai kaali-peeli",
+     "text_overlay": "Same job. Different colours."
+    },
+    {
+     "t": "3-12s",
+     "vo": "Chicago, 1915. John Hertz has a university study which colour you can see from farthest away. Answer: yellow. New York made it law in 1968.",
+     "visual": "Green screen over TIME article; NYC cab photo",
+     "text_overlay": "Yellow = most visible"
+    },
+    {
+     "t": "12-20s",
+     "vo": "London never had a colour rule. Other colours cost extra, nobody paid, so everything stayed black.",
+     "visual": "London cab photo, price tag animation",
+     "text_overlay": "Black = cheapest option"
+    },
+    {
+     "t": "20-26s",
+     "vo": "Hong Kong colour-codes by zone. Red for the city, green for the New Territories, blue for Lantau.",
+     "visual": "HK red taxi photo, simple map",
+     "text_overlay": "Colour = where it can go"
+    },
+    {
+     "t": "26-38s",
+     "vo": "Mumbai did both. A Bombay MP, V.B. Gandhi, reportedly told Nehru: yellow on top to be seen, black below to hide the monsoon dirt.",
+     "visual": "Kaali-peeli photo, yellow and black halves highlighted",
+     "text_overlay": "Yellow to be seen. Black to hide dirt."
+    },
+    {
+     "t": "38-45s",
+     "vo": "Which city got it right? Vote in the comments.",
+     "visual": "All four taxis in a grid with emoji vote labels",
+     "text_overlay": "🟡 NYC  ⚫ London  🔴 HK  🚕 Mumbai"
+    }
+   ]
+  }
+ ],
+ "visuals": {
+  "direction": "Warm archival look: kaali-peeli black (#111) and taxi yellow (#F7C600) as the only accent colours on an off-white paper background. Bold condensed sans for overlays (like a taxi meter or roof board), typewriter font for 'sources' cards. Pace: cut every 1.5-2s in the hook, slow to 3s holds for the Nehru story beat. Reference style: Mumbai heritage explainer meets Vox-style annotated screenshots. Use mud-splash and roof-light animations as transitions.",
+  "images": [
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Mumbai_Taxi_-_The_Fiat_Padmini_%2814809688168%29.jpg/1280px-Mumbai_Taxi_-_The_Fiat_Padmini_%2814809688168%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Mumbai_Taxi_-_The_Fiat_Padmini_(14809688168).jpg",
+    "caption": "Fiat Padmini taxi on a Mumbai street",
+    "credit": "Rajarshi MITRA from Mumbai, India, CC BY 2.0",
+    "use": "hook / opening wide"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Padminis_and_Best%2C_2009.JPG/1280px-Padminis_and_Best%2C_2009.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Padminis_and_Best,_2009.JPG",
+    "caption": "Premier Padmini taxis and a BEST bus at a south Mumbai junction, 2009",
+    "credit": "Bahnfrend, CC BY-SA 3.0",
+    "use": "BEST/V.B. Gandhi beat"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/PremierPadminiInterior_gobeirne.jpg/1280px-PremierPadminiInterior_gobeirne.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:PremierPadminiInterior_gobeirne.jpg",
+    "caption": "Decorated interior of a Premier Padmini taxi",
+    "credit": "Greg O'Beirne, CC BY-SA 3.0",
+    "use": "pop culture / taxi art beat"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/PremierPadminiTaxis_gobeirne.jpg/1280px-PremierPadminiTaxis_gobeirne.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:PremierPadminiTaxis_gobeirne.jpg",
+    "caption": "Row of Premier Padmini taxis in Mumbai",
+    "credit": "Greg O'Beirne, CC BY-SA 3.0",
+    "use": "fleet numbers beat"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Premier_Padmini_-_Taxi_Mumbai_2015.JPG/1280px-Premier_Padmini_-_Taxi_Mumbai_2015.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Premier_Padmini_-_Taxi_Mumbai_2015.JPG",
+    "caption": "Premier Padmini taxi in Mumbai, 2015, when few remained",
+    "credit": "SnapMeUp, CC BY-SA 4.0",
+    "use": "decline beat"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Premier_Padmini_driver_doing_maintenance_on_his_Kaali-Peeli_taxi_Mumbai_India_21Aug2006.jpg/1280px-Premier_Padmini_driver_doing_maintenance_on_his_Kaali-Peeli_taxi_Mumbai_India_21Aug2006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Premier_Padmini_driver_doing_maintenance_on_his_Kaali-Peeli_taxi_Mumbai_India_21Aug2006.jpg",
+    "caption": "Driver maintaining his kaali-peeli Padmini, Mumbai, 2006",
+    "credit": "Everhard van Eimeren, CC BY-SA 4.0",
+    "use": "drivers' livelihood beat"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Taxi_in_Mumbai.jpg/1280px-Taxi_in_Mumbai.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Taxi_in_Mumbai.jpg",
+    "caption": "Mumbai black-and-yellow taxi side view",
+    "credit": "Bernard Gagnon, CC BY-SA 3.0",
+    "use": "colour split animation base"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Mumbai%2C_India%2C_Mumbai_taxi_%28taxicab%29.jpg/1280px-Mumbai%2C_India%2C_Mumbai_taxi_%28taxicab%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Mumbai,_India,_Mumbai_taxi_(taxicab).jpg",
+    "caption": "Taxi driver in his car during Mumbai rush hour",
+    "credit": "Vyacheslav Argenberg, CC BY 4.0",
+    "use": "driver close-up"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Mumbai%2C_India%2C_Mumbai_taxi_%28taxicab%29_on_the_road.jpg/1280px-Mumbai%2C_India%2C_Mumbai_taxi_%28taxicab%29_on_the_road.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Mumbai,_India,_Mumbai_taxi_(taxicab)_on_the_road.jpg",
+    "caption": "Black-and-yellow Fiat taxis in a Mumbai traffic jam",
+    "credit": "Vyacheslav Argenberg, CC BY 4.0",
+    "use": "b-roll"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Mumbai%27s_Iconic_%22_Kaali-_Peeli%22_Taxi.jpg/1280px-Mumbai%27s_Iconic_%22_Kaali-_Peeli%22_Taxi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Mumbai%27s_Iconic_%22_Kaali-_Peeli%22_Taxi.jpg",
+    "caption": "Kaali-peeli art tribute at Kala Ghoda Arts Festival",
+    "credit": "Rudolph.A.Furtado, CC BY 4.0",
+    "use": "2026 tribute beat"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Kaali_peeli_mumbai.jpg/1280px-Kaali_peeli_mumbai.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Kaali_peeli_mumbai.jpg",
+    "caption": "Kaali-peeli near Horniman Circle, south Bombay",
+    "credit": "Yash parmar123, CC BY-SA 4.0",
+    "use": "near V.B. Gandhi Marg / Kala Ghoda area"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Taxi_in_front_of_artwork_on_Mumbai_Docks_wall.jpg/1280px-Taxi_in_front_of_artwork_on_Mumbai_Docks_wall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Taxi_in_front_of_artwork_on_Mumbai_Docks_wall.jpg",
+    "caption": "Taxi in front of a mural on the Mumbai docks wall",
+    "credit": "AroundTheGlobe, CC0",
+    "use": "outro"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Fiat_Premier_Padmini.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Fiat_Premier_Padmini.jpg",
+    "caption": "1988 Premier Padmini Deluxe BE (private car)",
+    "credit": "Vinz, CC BY-SA 3.0",
+    "use": "car history beat"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Hindustan_Ambassador_%28Morris_Oxford%29_%26_Premier_Padmini_%28Fiat_1100_-_103%29_%2816463607441%29.jpg/1280px-Hindustan_Ambassador_%28Morris_Oxford%29_%26_Premier_Padmini_%28Fiat_1100_-_103%29_%2816463607441%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Hindustan_Ambassador_(Morris_Oxford)_%26_Premier_Padmini_(Fiat_1100_-_103)_(16463607441).jpg",
+    "caption": "Ambassador and Premier Padmini side by side, Goa 1994",
+    "credit": "Andrew Bone from Weymouth, England, CC BY 2.0",
+    "use": "quota swap beat"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Taxi_driver_in_Kolkata%2C_Yellow_taxi%2C_India.jpg/1280px-Taxi_driver_in_Kolkata%2C_Yellow_taxi%2C_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Taxi_driver_in_Kolkata,_Yellow_taxi,_India.jpg",
+    "caption": "Kolkata yellow Ambassador taxi with driver",
+    "credit": "Vyacheslav Argenberg, CC BY 4.0",
+    "use": "Kolkata beat"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Yellow_taxi_at_Esplanade_in_Kolkata.jpg/1280px-Yellow_taxi_at_Esplanade_in_Kolkata.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Yellow_taxi_at_Esplanade_in_Kolkata.jpg",
+    "caption": "Yellow taxi at Esplanade, Kolkata",
+    "credit": "Mettle30, CC BY-SA 4.0",
+    "use": "Kolkata beat"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Delhi_Taxi.JPG/1280px-Delhi_Taxi.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Delhi_Taxi.JPG",
+    "caption": "Official Delhi taxi, black with yellow roof",
+    "credit": "J. Miers - User: (WT-shared) Jtesla16 at  wts wikivoyage, CC BY-SA 4.0",
+    "use": "Delhi rules beat"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/JH2880%28Hong_Kong_New_Territories_Taxi%29_11-08-2020_%28cropped%29.jpg/1280px-JH2880%28Hong_Kong_New_Territories_Taxi%29_11-08-2020_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:JH2880(Hong_Kong_New_Territories_Taxi)_11-08-2020_(cropped).jpg",
+    "caption": "Green New Territories taxi, Hong Kong",
+    "credit": "LN9267, CC BY-SA 4.0",
+    "use": "world colours beat"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Kowloon_Waterfront%2C_Hong_Kong%2C_2013-08-09%2C_DD_05.jpg/1280px-Kowloon_Waterfront%2C_Hong_Kong%2C_2013-08-09%2C_DD_05.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Kowloon_Waterfront,_Hong_Kong,_2013-08-09,_DD_05.jpg",
+    "caption": "Row of red urban taxis, Kowloon",
+    "credit": "Diego Delso, CC BY-SA 3.0",
+    "use": "world colours beat"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/NYC_Taxi_Ford_Crown_Victoria.jpg/1280px-NYC_Taxi_Ford_Crown_Victoria.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:NYC_Taxi_Ford_Crown_Victoria.jpg",
+    "caption": "New York Ford Crown Victoria yellow cab",
+    "credit": "Mic from Reading - Berkshire, United Kingdom, CC BY 2.0",
+    "use": "world colours beat"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Tanga_to_Taxi_-_Kolkata.jpg/1280px-Tanga_to_Taxi_-_Kolkata.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Tanga_to_Taxi_-_Kolkata.jpg",
+    "caption": "Kolkata yellow taxi street scene",
+    "credit": "Omshivaprakash H L from Bangalore, India, CC BY-SA 2.0",
+    "use": "Kolkata b-roll"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Ambassador_taxi_%287169354693%29.jpg/1280px-Ambassador_taxi_%287169354693%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Ambassador_taxi_(7169354693).jpg",
+    "caption": "A sea of yellow Ambassador taxis in Calcutta",
+    "credit": "shankar s., CC BY 2.0",
+    "use": "Kolkata scale shot"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Hindustan_Ambassador_taxi_%28Ambassador_Taxis_in_Kolkata%29.JPG/1280px-Hindustan_Ambassador_taxi_%28Ambassador_Taxis_in_Kolkata%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Hindustan_Ambassador_taxi_(Ambassador_Taxis_in_Kolkata).JPG",
+    "caption": "Ambassador taxis waiting on Park Street, Kolkata",
+    "credit": "Ryan Hartman, CC BY-SA 3.0",
+    "use": "Kolkata beat"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/London_taxi_%2828805921018%29.jpg/1280px-London_taxi_%2828805921018%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:London_taxi_(28805921018).jpg",
+    "caption": "London black cab in the City of London",
+    "credit": "It's No Game, CC BY 2.0",
+    "use": "world colours beat"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Yellow_cab_on_Times_Square_Manhattan_-_New_York_City.jpg/1280px-Yellow_cab_on_Times_Square_Manhattan_-_New_York_City.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Yellow_cab_on_Times_Square_Manhattan_-_New_York_City.jpg",
+    "caption": "Yellow cab on Times Square, New York",
+    "credit": "Marc-Lautenbacher, CC BY-SA 4.0",
+    "use": "Hertz / NYC beat"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/2014_Nissan_NV200_Hong_Kong_red_taxi.jpg/1280px-2014_Nissan_NV200_Hong_Kong_red_taxi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:2014_Nissan_NV200_Hong_Kong_red_taxi.jpg",
+    "caption": "Hong Kong red urban taxi",
+    "credit": "User3204, CC BY-SA 4.0",
+    "use": "world colours beat"
+   }
+  ],
+  "shot_list": [
+   {
+    "shot": "Macro of a kaali-peeli door seam where black meets yellow",
+    "how": "shoot yourself",
+    "note": "Opening frame; any current Mumbai taxi works."
+   },
+   {
+    "shot": "Dr V.B. Gandhi Marg street sign near Kala Ghoda",
+    "how": "shoot yourself",
+    "note": "Verifies the person is real; strong reveal shot."
+   },
+   {
+    "shot": "Hand hailing a taxi from a crowded pavement, low angle",
+    "how": "shoot yourself",
+    "note": "Visibility beat."
+   },
+   {
+    "shot": "Monsoon puddle splash on a taxi's lower body",
+    "how": "shoot yourself",
+    "note": "The 'black hides dirt' payoff; shoot in rain or use a spray bottle."
+   },
+   {
+    "shot": "Padmini column gear shift and bench seat",
+    "how": "archive",
+    "note": "Pull from Mashable History on Wheels or Faisal Khan reviews with credit, or film a vintage owner."
+   },
+   {
+    "shot": "Scrapping of a Padmini (ABP News special, 08:04)",
+    "how": "archive",
+    "note": "Commenters say this moment made them cry; license or reference only."
+   },
+   {
+    "shot": "Anand Mahindra's X post",
+    "how": "screen record",
+    "note": "Public post, 30 Oct 2023."
+   },
+   {
+    "shot": "Mid-Day/PTI articles with the V.B. Gandhi line highlighted",
+    "how": "screen record",
+    "note": "For the fact-check lens."
+   },
+   {
+    "shot": "1964 Bombay street footage (British Pathé)",
+    "how": "archive",
+    "note": "Pathé clips are licensable; shows period traffic."
+   },
+   {
+    "shot": "Dev Anand 'Taxi Driver' still",
+    "how": "archive",
+    "note": "Use poster or short excerpt; rights with Shemaroo."
+   },
+   {
+    "shot": "Kolkata yellow Ambassador queue on Park Street",
+    "how": "stock",
+    "note": "Commons photos above or Getty."
+   },
+   {
+    "shot": "Split-screen world taxis: NYC, London, HK, Mumbai",
+    "how": "stock",
+    "note": "Commons images listed."
+   },
+   {
+    "shot": "Animated taxi silhouette filling yellow top, black bottom",
+    "how": "AI generate",
+    "note": "Or simple After Effects shape animation."
+   },
+   {
+    "shot": "Map of India with taxi colours by city",
+    "how": "AI generate",
+    "note": "Mumbai/Delhi black-yellow, Kolkata yellow (and blue-white 2013-25), Chennai no livery."
+   },
+   {
+    "shot": "Kala Ghoda 2026 'Kaali Peeli Forever' installation",
+    "how": "archive",
+    "note": "Commons photo by Rudolph.A.Furtado or FPJ video Y6cVGIOEO00."
+   },
+   {
+    "shot": "Talking head in a taxi back seat",
+    "how": "shoot yourself",
+    "note": "Creator in a moving kaali-peeli for credibility."
+   },
+   {
+    "shot": "Taxi Fabric interiors",
+    "how": "archive",
+    "note": "Taxi Fabric YouTube channel videos; credit the designers."
+   }
+  ],
+  "graphics": [
+   {
+    "idea": "Taxi split diagram",
+    "data": "Top: yellow = visible from a distance. Bottom: black = hides stains and dirt. Source: PTI/Gothoskar 2023."
+   },
+   {
+    "idea": "Mumbai fleet decline chart (flag sources)",
+    "data": "~63,000 (late 1990s, FPJ/PTI); 57,810 (2016-17) and 44,566 (2018-19), RTO via FPJ; 40,000+ (2023, PTI); 18,000 (2025, Voronoi, uncited)."
+   },
+   {
+    "idea": "Kolkata Ambassador countdown",
+    "data": "7,000 (start 2024) to 2,500 (start 2025); minister target: zero by end-2027. Source: AFP."
+   },
+   {
+    "idea": "Padmini lifeline",
+    "data": "1964 Fiat 1100 Delight / 1973 President / 1974 Padmini / 2001 production ends / 29 Oct 2003 last registration / 30 Oct 2023 retired."
+   },
+   {
+    "idea": "World taxi colour map",
+    "data": "NYC yellow (law 1968); Chicago yellow (Hertz 1915); London black (no rule); Hong Kong red/green/blue by zone; Mumbai & Delhi black+yellow; Kolkata yellow; Chennai no livery."
+   },
+   {
+    "idea": "Fare meter card",
+    "data": "Kaali-peeli minimum fare: ₹10 (2000), ₹31 (2025), ₹33 (from 1 Sept 2026)."
+   },
+   {
+    "idea": "Source trail card for the V.B. Gandhi claim",
+    "data": "2012 family biography (USV Ltd) > 2016 Mid-Day column > 2023 PTI/Gothoskar > Wikipedia (uncited). Government order: not found."
+   }
+  ],
+  "image_searches": [
+   {
+    "label": "V.B. Gandhi portrait",
+    "query": "\"Vithal Balkrishna Gandhi\" OR \"Dr V B Gandhi\" Bombay MP photo"
+   },
+   {
+    "label": "V.B. Gandhi Marg sign",
+    "query": "\"V B Gandhi Marg\" Kala Ghoda street sign"
+   },
+   {
+    "label": "Fiat 1100 Delight ad",
+    "query": "Fiat 1100 Delight 1964 Premier Automobiles advertisement"
+   },
+   {
+    "label": "Premier Padmini vintage ad",
+    "query": "Premier Padmini 1970s print advertisement India"
+   },
+   {
+    "label": "Last Padmini taxi",
+    "query": "MH-01-JA-2556 Premier Padmini last taxi Karsekar"
+   },
+   {
+    "label": "Bombay taxis 1950s",
+    "query": "Bombay taxi 1950s Dodge Plymouth Chevrolet black and white photo"
+   },
+   {
+    "label": "Taxi Driver 1954 still",
+    "query": "Taxi Driver 1954 Dev Anand Chevrolet still"
+   },
+   {
+    "label": "Kolkata yellow Ambassador aerial",
+    "query": "Kolkata yellow Ambassador taxi aerial Howrah Bridge"
+   },
+   {
+    "label": "Kolkata blue white taxi",
+    "query": "Kolkata blue and white no refusal taxi"
+   },
+   {
+    "label": "Kaali peeli rain",
+    "query": "Mumbai kaali peeli taxi monsoon rain splash"
+   },
+   {
+    "label": "Taxi Fabric interiors",
+    "query": "Taxi Fabric Mumbai taxi interior designer seat"
+   },
+   {
+    "label": "Kala Ghoda 2026 taxi",
+    "query": "Kala Ghoda Arts Festival 2026 Kaali Peeli Forever installation"
+   },
+   {
+    "label": "Hertz Yellow Cab 1915",
+    "query": "Yellow Cab Company Chicago 1915 John Hertz photo"
+   },
+   {
+    "label": "Hong Kong taxi colours",
+    "query": "Hong Kong red green blue taxis together"
+   },
+   {
+    "label": "Anand Mahindra post",
+    "query": "Anand Mahindra Premier Padmini goodbye alvida tweet screenshot"
+   }
+  ],
+  "ai_image_prompts": [
+   "Vertical 9:16 illustration, 1950s Bombay street in monsoon, a black-bodied taxi with a bright yellow roof splashing through a puddle, mud on the black lower half barely visible, Art Deco buildings, warm film grain, muted palette with only yellow and black saturated",
+   "Vertical 9:16 flat vector diagram of a 1960s Fiat sedan taxi in side profile, upper half glowing yellow with label lines 'visible from afar', lower half matte black with label lines 'hides dirt', off-white paper background, editorial infographic style",
+   "Vertical 9:16 vintage photo-style scene, 1950s Indian parliament corridor, two men in white khadi and Gandhi caps examining a small painted toy taxi, soft sepia light, no recognisable faces, documentary feel",
+   "Vertical 9:16 overhead shot of a Mumbai junction at dusk filled with black-and-yellow taxis forming a striped pattern, cinematic, shallow haze, sodium street lights",
+   "Vertical 9:16 four-panel grid: New York yellow cab, London black cab, Hong Kong red taxi, Mumbai black-and-yellow Fiat taxi, each on a matching solid colour background, clean product-shot style",
+   "Vertical 9:16 lonely Premier Padmini taxi parked under a streetlight in an empty south Mumbai lane at night, roof sign off, nostalgic melancholy mood, rain-wet road reflections"
+  ],
+  "sound": [
+   "Hook: taxi meter flag-down 'clack' plus horn honk SFX.",
+   "Story beats: soft 1950s-style Hindi film orchestral loop or a lo-fi remix of 'Jaayen Toh Jaayen Kahan' feel (avoid using the actual track without rights).",
+   "Nostalgia lens: trending slowed/reverb Bollywood retro audio; Kolkata version can use a Bengali acoustic guitar bed like Sarthak's doc.",
+   "Fact-check lens: ticking clock + typewriter SFX under source cards.",
+   "Payoff: monsoon rain ambience and a splash SFX when the black half 'hides' the mud."
+  ]
+ },
+ "videos": [
+  {
+   "id": "tNFUrHNaN9g",
+   "title": "Mumbai's Kaali Peeli Taxi Days Come To An End",
+   "channel": "Brut India",
+   "views": 137865,
+   "duration_s": 202,
+   "kind": "news",
+   "why": "Highest-viewed farewell piece; its comments are the core audience voice (museum demand, 443 likes).",
+   "moment": ""
+  },
+  {
+   "id": "RoIqk6x-lOs",
+   "title": "ABP News special: Bye-bye Premier Padmini taxi",
+   "channel": "ABP NEWS",
+   "views": 51933,
+   "duration_s": 599,
+   "kind": "news",
+   "why": "Hindi special with scrapping footage.",
+   "moment": "08:04 Padmini being cut apart"
+  },
+  {
+   "id": "uV8MJXy-iF4",
+   "title": "Unkahi: Mumbai की मशहूर काली-पीली टैक्सी बनाने वाली Premier Automobiles कंगाल क्यों हो गई? | EP-303",
+   "channel": "KADAK and News18 India",
+   "views": 114151,
+   "duration_s": 863,
+   "kind": "explainer",
+   "why": "Business history of Premier Automobiles' collapse; Hindi framing.",
+   "moment": ""
+  },
+  {
+   "id": "BEpe7SzJcMQ",
+   "title": "The Fiat Premier Padmini Story | Kaali Peeli Taxi | Every Model Covered | History On Wheels EP36",
+   "channel": "Mashable India",
+   "views": 18611,
+   "duration_s": 864,
+   "kind": "documentary",
+   "why": "Every model from Fiat 1100 to Padmini; source footage of column shift and interiors.",
+   "moment": ""
+  },
+  {
+   "id": "F9A0I4PrncA",
+   "title": "Mumbai Kaali Peeli Taxi News | Iconic Premier Padmini Cabs Go Off The Roads | English News | N18V",
+   "channel": "CNN-News18",
+   "views": 5751,
+   "duration_s": 306,
+   "kind": "news",
+   "why": "English news package from 30 Oct 2023.",
+   "moment": ""
+  },
+  {
+   "id": "vjygsCCNrT0",
+   "title": "Mumbai's Iconic Premier Padmini 'Kali Peeli' Goes Off Road | Kaali Peeli Taxi | Premier Padmini Taxi",
+   "channel": "ET Now",
+   "views": 6079,
+   "duration_s": 154,
+   "kind": "news",
+   "why": "Short business-news framing.",
+   "moment": ""
+  },
+  {
+   "id": "ob2bnvp1j8U",
+   "title": "Riding in one of the last remaining kaali-peeli Premier Padmini taxis in Mumbai",
+   "channel": "Abhiyu's View",
+   "views": 922,
+   "duration_s": 639,
+   "kind": "source footage",
+   "why": "POV ride footage inside a late Padmini.",
+   "moment": ""
+  },
+  {
+   "id": "ofHNR3cXZWI",
+   "title": "Mumbai Padmini Taxi | 6 दशकांपासून मुंबईकरांची सेवा, काळी-पिवळी पद्मिनी टॅक्सी इतिहासजमा होणार",
+   "channel": "TV9 Marathi",
+   "views": 3553,
+   "duration_s": 141,
+   "kind": "news",
+   "why": "Marathi coverage for local language angle.",
+   "moment": ""
+  },
+  {
+   "id": "86mV93KMzi0",
+   "title": "मुंबईच्या 'पद्मिनी' टॅक्सीचा शेवटचा दिवस, आठवणींना उजाळा | Mumbai's Premier Padmini taxis retire",
+   "channel": "Lokmat Mumbai",
+   "views": 1235,
+   "duration_s": 239,
+   "kind": "news",
+   "why": "Last-day vox pops in Marathi.",
+   "moment": ""
+  },
+  {
+   "id": "kZPc2f8FhUA",
+   "title": "Meter down for Mumbai's Premier Padmini Taxi- Part 1",
+   "channel": "News Nation",
+   "views": 3814,
+   "duration_s": 898,
+   "kind": "news",
+   "why": "Long Hindi segment; driver interviews.",
+   "moment": ""
+  },
+  {
+   "id": "T816XngTJEg",
+   "title": "Saying Goodbye To Mumbai's Iconic Kaali-Peeli Cabs After 20 Years – The Premier Padmini Legacy N18V",
+   "channel": "CNBC-TV18",
+   "views": 4676,
+   "duration_s": 105,
+   "kind": "news",
+   "why": "Tight 105s package, good pacing reference.",
+   "moment": ""
+  },
+  {
+   "id": "3XXQ4frGxXE",
+   "title": "The era of Kaali-Peeli Premier Padmini taxis comes to an end | Mumbai | THE WEEK",
+   "channel": "The Week",
+   "views": 4412,
+   "duration_s": 221,
+   "kind": "news",
+   "why": "Magazine-style visuals.",
+   "moment": ""
+  },
+  {
+   "id": "B65tD35eqF0",
+   "title": "Padmini Taxi: Black and yellow taxis will disappear from Mumbai roads, people express their pain ...",
+   "channel": "ABP NEWS",
+   "views": 8916,
+   "duration_s": 296,
+   "kind": "news",
+   "why": "Public reactions in Hindi.",
+   "moment": ""
+  },
+  {
+   "id": "Zo8afL_1TnY",
+   "title": "Good Bye Padmini: Mumbai's Iconic Kaali Peeli Taxi To Stop Plying On Roads from June 2020",
+   "channel": "Loksatta Jansatta",
+   "views": 1623,
+   "duration_s": 218,
+   "kind": "news",
+   "why": "Shows the 2020 first wave of age-outs.",
+   "moment": ""
+  },
+  {
+   "id": "ssXAZgUKI54",
+   "title": "Mumbai's Last Iconic Fiat Taxi (Kaali Peeli or Black Yellow Cab)",
+   "channel": "Fabian Pinto's Bombay",
+   "views": 2288,
+   "duration_s": 53,
+   "kind": "short",
+   "why": "Short-form reference from a Bombay heritage creator.",
+   "moment": ""
+  },
+  {
+   "id": "FmpJgpqRXR0",
+   "title": "क्या अपने सोचा है Mumbai taxi  पीले रंग क्यों है | Why mumbai taxi yellow color | Mumbai local train",
+   "channel": "SPU Update",
+   "views": 3028,
+   "duration_s": 96,
+   "kind": "short",
+   "why": "Existing Hindi 'why yellow' explainer: check if it names V.B. Gandhi (gap to beat).",
+   "moment": ""
+  },
+  {
+   "id": "TzrGyOnGIb4",
+   "title": "Why Taxi Is Yellow And Black In Colour In India ? | भारत में टैक्सी काले और पीले रंग में ही क्यों ?",
+   "channel": null,
+   "views": null,
+   "duration_s": 141,
+   "kind": "short",
+   "why": "Direct competitor on the same question.",
+   "moment": ""
+  },
+  {
+   "id": "ZnaetFayyZ4",
+   "title": "QuintHindi: सड़कों पर अब क्यों नहीं दिखती काली-पीली टैक्सी?",
+   "channel": "Kisan India",
+   "views": 16291,
+   "duration_s": 129,
+   "kind": "explainer",
+   "why": "Short Hindi explainer on the decline.",
+   "moment": ""
+  },
+  {
+   "id": "2E1-DgRejpI",
+   "title": "How the Premier Padmini Died | The Rise and Fall of Mumbai’s Kaali Peeli Taxi",
+   "channel": "Doc By Rohit",
+   "views": 945,
+   "duration_s": 621,
+   "kind": "documentary",
+   "why": "Rise-and-fall structure reference.",
+   "moment": ""
+  },
+  {
+   "id": "rr0CB7GwUF0",
+   "title": "Kali Peeli - A documentary on Mumbai's Taxi Drivers",
+   "channel": "Wefilm",
+   "views": 1229,
+   "duration_s": 337,
+   "kind": "documentary",
+   "why": "Driver-centred footage for the livelihood angle.",
+   "moment": ""
+  },
+  {
+   "id": "lkdRI6HYPws",
+   "title": "Kaali-Peeli Taxi: मुंबई की सड़कों पर अब नहीं दिखेगी काली-पीली टैक्सी, सफर हुआ खत्म",
+   "channel": "Metro Mumbai",
+   "views": 5910,
+   "duration_s": 89,
+   "kind": "short",
+   "why": "Hindi short-form news reference.",
+   "moment": ""
+  },
+  {
+   "id": "4wUa70YR7JU",
+   "title": "End Of An Era! Mumbai’s Kaali Peeli Taxis To Go Off-Road",
+   "channel": "The Logical Indian",
+   "views": 605,
+   "duration_s": 91,
+   "kind": "short",
+   "why": "Captioned vertical style reference.",
+   "moment": ""
+  },
+  {
+   "id": "Y6cVGIOEO00",
+   "title": "मुंबई की काली-पीली टैक्सियों #कालाघोडा को श्रद्धांजलि",
+   "channel": "The Free Press Journal",
+   "views": 165,
+   "duration_s": 182,
+   "kind": "news",
+   "why": "Kala Ghoda 2026 tribute footage.",
+   "moment": ""
+  },
+  {
+   "id": "jxW8-Cbkerg",
+   "title": "The END of Kolkata's iconic Taxis",
+   "channel": "Sarthak Documentaries and Sarthak Goswami",
+   "views": 60133,
+   "duration_s": 832,
+   "kind": "documentary",
+   "why": "Best-made Kolkata piece; comments carry the 'mandate yellow' idea (135 likes).",
+   "moment": "4:45 driver's emotional moment"
+  },
+  {
+   "id": "lt1f-pWJulw",
+   "title": "Kolkata yellow taxi: कोलकाता की सड़कों से धीरे-धीरे गायब हो रही हैं पीली टैक्सियां (BBC Hindi)",
+   "channel": "BBC News Hindi",
+   "views": 294201,
+   "duration_s": 365,
+   "kind": "news",
+   "why": "Most-viewed video in this set; comments split nostalgia vs refusals.",
+   "moment": ""
+  },
+  {
+   "id": "i_jthpGgJpQ",
+   "title": "End of the road for Kolkata's beloved yellow taxis | AFP",
+   "channel": "AFP News Agency",
+   "views": 27444,
+   "duration_s": 128,
+   "kind": "news",
+   "why": "Matches the AFP numbers (7,000 to 2,500).",
+   "moment": ""
+  },
+  {
+   "id": "ZVbMc-nm-p8",
+   "title": "Letter from Kolkata: Saving the yellow Hindustan Ambassador taxi",
+   "channel": "The Straits Times",
+   "views": 6353,
+   "duration_s": 213,
+   "kind": "news",
+   "why": "International angle on preservation.",
+   "moment": ""
+  },
+  {
+   "id": "rbR6ZD20cV8",
+   "title": "Yellow Hindustan Ambassador Taxi cabs of Kolkata",
+   "channel": "WildFilmsIndia",
+   "views": 111256,
+   "duration_s": 113,
+   "kind": "source footage",
+   "why": "Clean stock-style b-roll of Ambassadors.",
+   "moment": ""
+  },
+  {
+   "id": "MzsxT0mfML4",
+   "title": "Calcutta transport of yore: yellow Ambassador taxis, Contessa and scooters",
+   "channel": "WildFilmsIndia",
+   "views": 21378,
+   "duration_s": 393,
+   "kind": "source footage",
+   "why": "Period b-roll.",
+   "moment": ""
+  },
+  {
+   "id": "oMhDnjz6Wcw",
+   "title": "Yellow taxi-themed Durga Pooja pandal draws attention",
+   "channel": "Hindustan Times",
+   "views": 7668,
+   "duration_s": 33,
+   "kind": "short",
+   "why": "Pop culture: taxi as pandal theme.",
+   "moment": ""
+  },
+  {
+   "id": "qUujkS-AI_s",
+   "title": "Mumbai Taxis: an urban art form",
+   "channel": "CreativeReviewTV",
+   "views": 7746,
+   "duration_s": 390,
+   "kind": "documentary",
+   "why": "Taxi interior and sticker art; ties to Creative Review's 2009 cover.",
+   "moment": ""
+  },
+  {
+   "id": "ixJ8D4rQXUU",
+   "title": "Taxi Fabric. A unique platform for designers in Mumbai.",
+   "channel": "Taxi Fabric",
+   "views": 7699,
+   "duration_s": 234,
+   "kind": "source footage",
+   "why": "Official Taxi Fabric film.",
+   "moment": ""
+  },
+  {
+   "id": "MRWDCx_z-Ns",
+   "title": "Taxi Driver - Dev Anand - Kalpana Kartik - Hindi Full Movie",
+   "channel": "Shemaroo",
+   "views": 2944004,
+   "duration_s": 7656,
+   "kind": "source footage",
+   "why": "1954 Bombay taxi film; pre-kaali-peeli cabs.",
+   "moment": ""
+  },
+  {
+   "id": "_6ZlWLtN0Gk",
+   "title": "Jaayen Toh Jaayen Kahan - Dev Anand - Taxi Driver Old Hindi Songs - S.D.Burman - Talat Mehmood",
+   "channel": "Shemaroo Filmi Gaane",
+   "views": 2955750,
+   "duration_s": 204,
+   "kind": "source footage",
+   "why": "Iconic song from Taxi Driver; mood reference.",
+   "moment": ""
+  },
+  {
+   "id": "tpf_0NmVbrg",
+   "title": "Taxi No. 9211 - Time is money in Mumbai! - Awesome scene from Nana Patekar & John Abraham! (4K)",
+   "channel": "Wah Kya Scene Hai",
+   "views": 26080,
+   "duration_s": 738,
+   "kind": "source footage",
+   "why": "Padmini kaali-peeli on screen in 2006.",
+   "moment": ""
+  },
+  {
+   "id": "lB_nEHhqq3U",
+   "title": "Khaali Peeli | Official Trailer | Ishaan Khatter | Ananya Panday | Maqbool Khan | Zee Plex  | 2 Oct",
+   "channel": "Zee Studios",
+   "views": 8141373,
+   "duration_s": 113,
+   "kind": "source footage",
+   "why": "2020 film named after the taxi; 8M views.",
+   "moment": ""
+  },
+  {
+   "id": "CMo1_Fmoeus",
+   "title": "1964 Mumbai (Bombay) in HD 60fps / India in the 1960's - British Pathé",
+   "channel": "Ch.60",
+   "views": 582598,
+   "duration_s": 95,
+   "kind": "source footage",
+   "why": "1964 Bombay streets, the year the Fiat Delight taxi started.",
+   "moment": ""
+  },
+  {
+   "id": "EwYsWUbFX8g",
+   "title": "Around Bombay In Colour - India (1964)",
+   "channel": "British Pathé",
+   "views": 46895,
+   "duration_s": 191,
+   "kind": "source footage",
+   "why": "Original Pathé source; licensable.",
+   "moment": ""
+  },
+  {
+   "id": "s5z7Mp6fcy0",
+   "title": "The ACTUAL Reason Why London Taxis are Black!",
+   "channel": "Tom the Taxi Driver",
+   "views": 329896,
+   "duration_s": 1822,
+   "kind": "explainer",
+   "why": "London comparison; confirms 'no colour rule'.",
+   "moment": ""
+  },
+  {
+   "id": "Iz08mrRU_Q4",
+   "title": "The History of New York's Yellow Taxi Cab - and the threats it Faces Today | NYC Revealed",
+   "channel": "Documentary Central",
+   "views": 17371,
+   "duration_s": 1565,
+   "kind": "documentary",
+   "why": "NYC yellow history parallel.",
+   "moment": ""
+  },
+  {
+   "id": "eFOW_XIFl14",
+   "title": "Taxi Colors From Different Countries",
+   "channel": null,
+   "views": null,
+   "duration_s": 181,
+   "kind": "short",
+   "why": "World colour comparison format reference.",
+   "moment": ""
+  },
+  {
+   "id": "ptDHhfkewjg",
+   "title": "Modified Premier Padmini - Old School Charm, Amazing To Drive | Faisal Khan",
+   "channel": "Faisal Khan",
+   "views": 435117,
+   "duration_s": 839,
+   "kind": "style reference",
+   "why": "Car-review angle; 435K views shows appetite for Padmini content.",
+   "moment": ""
+  }
+ ],
+ "creator_refs": [
+  {
+   "name": "Fabian Pinto's Bombay",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=ssXAZgUKI54",
+   "steal": "Under-60s Bombay heritage clips anchored on one specific object."
+  },
+  {
+   "name": "Brut India",
+   "platform": "YouTube / Instagram",
+   "url": "https://www.youtube.com/watch?v=tNFUrHNaN9g",
+   "steal": "Big burned-in captions and emotional pacing that drove 137K views on a farewell story."
+  },
+  {
+   "name": "Sarthak Goswami (Sarthak Documentaries)",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=jxW8-Cbkerg",
+   "steal": "Cinematic driver interviews with a regional-language music bed; commenters praised the score."
+  },
+  {
+   "name": "KADAK / News18 'Unkahi'",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=uV8MJXy-iF4",
+   "steal": "Hindi business-mystery framing ('kangaal kyun ho gayi?') for brand history."
+  },
+  {
+   "name": "Mashable India, History on Wheels",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=BEpe7SzJcMQ",
+   "steal": "Model-by-model car lineage with owners' collections as live props."
+  },
+  {
+   "name": "Faisal Khan",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=ptDHhfkewjg",
+   "steal": "Hands-on driving of a vintage car; tactile details (column shift, bench seat) that comments love."
+  },
+  {
+   "name": "Rachel Lopez (@thegreaterbombay)",
+   "platform": "Instagram",
+   "url": "https://www.outlooktraveller.com/experiences/heritage/mumbai-bids-adieu-to-the-iconic-kaali-peeli-taxis",
+   "steal": "Documenting taxi interiors and upholstery as Bombay design history."
+  },
+  {
+   "name": "Taxi Fabric",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=ixJ8D4rQXUU",
+   "steal": "Treat the taxi as a design canvas; before/after reveals."
+  }
+ ],
+ "format_ideas": [
+  {
+   "format": "Series: 'Who designed that?'",
+   "how": "Episode 1 taxi colours (V.B. Gandhi). Next: yellow number plates, BEST bus red, auto-rickshaw green-yellow, Indian road sign fonts."
+  },
+  {
+   "format": "Carousel companion",
+   "how": "10 slides: hook, V.B. Gandhi bio, yellow/black split, source trail, Padmini timeline, Kolkata twist, world map, fleet chart, quote from Mahindra, CTA."
+  },
+  {
+   "format": "Part 2: Kolkata's yellow",
+   "how": "Follow-up for Bengali audience: 1962 Ambassador standard, 2013 blue-white rule, 2025 yellow comeback, 2027 end date."
+  },
+  {
+   "format": "Street quiz",
+   "how": "Ask Mumbaikars at Kala Ghoda 'Why is the bottom of the taxi black?' then reveal V.B. Gandhi Marg is 200 m away."
+  },
+  {
+   "format": "Duet/stitch bait",
+   "how": "Post the claim with 'Prove me wrong: find the government order' to pull archivists and historians into the comments."
+  },
+  {
+   "format": "Ride-along talking head",
+   "how": "Film the whole reel from the back seat of a current kaali-peeli, driver chiming in on colours and fares."
+  }
+ ],
+ "captions_and_cta": {
+  "captions": [
+   "Not Mahatma. V.B. Gandhi. The Bombay MP who reportedly told Nehru: yellow on top so you can see the cab, black below so you can't see the dirt. 🚕",
+   "Your taxi's paint job was a monsoon hack. Here's the story Mumbai forgot (and the receipts I couldn't find).",
+   "The Padmini retired in 2023. The colours didn't. Who chose kaali-peeli, and why black?"
+  ],
+  "comment_bait": [
+   "Bombay ka kaali-peeli ya Calcutta ka peeli Ambassador: which one was the real icon?",
+   "Did you ever call it 'kaali peeli' or just 'taxi'? Be honest, Mumbaikars.",
+   "If you have proof of the Nehru order, drop it below. I'll pin it."
+  ],
+  "hashtags": [
+   "#kaalipeeli",
+   "#mumbaitaxi",
+   "#premierpadmini",
+   "#mumbaihistory",
+   "#bombay",
+   "#kolkatataxi",
+   "#ambassadorcar",
+   "#indianhistory",
+   "#didyouknow",
+   "#infotainment",
+   "#mumbaikar",
+   "#vintagecars",
+   "#nehru",
+   "#taxi",
+   "#hinglish"
+  ]
+ },
+ "risks": [
+  {
+   "risk": "factual: V.B. Gandhi attribution has no primary document",
+   "mitigation": "Say 'according to his family biography and Mumbai historians'; show the source trail; avoid 'Nehru ordered'."
+  },
+  {
+   "risk": "factual: 'freedom fighter' label",
+   "mitigation": "Use 'Congress leader and MP who was active in the freedom movement'; no arrests or prison terms are documented in sources found."
+  },
+  {
+   "risk": "factual: 'India's taxis' generalisation",
+   "mitigation": "Specify Mumbai (and Delhi by rule). Note Kolkata is yellow and Chennai has no livery."
+  },
+  {
+   "risk": "factual: conflicting fleet numbers",
+   "mitigation": "Quote one source by name, or say 'from about 63,000 in the late 1990s to a fraction today'."
+  },
+  {
+   "risk": "backlash: name confusion with Mahatma or Nehru-Gandhi family; political comment wars",
+   "mitigation": "Open with 'no relation'; keep Nehru as a neutral detail; pin a clarifying comment."
+  },
+  {
+   "risk": "backlash: drivers portrayed as villains in 'good riddance' lens",
+   "mitigation": "Include a driver's view (age rules, spare parts, livelihood)."
+  },
+  {
+   "risk": "copyright: film clips (Taxi Driver, Taxi No. 9211, Khaali Peeli), news footage, Pathé",
+   "mitigation": "Use Commons images with credit, short transformative excerpts, or license Pathé; recreate scenes with your own footage."
+  },
+  {
+   "risk": "copyright: Commons CC BY-SA images",
+   "mitigation": "Credit author and license on screen or in caption as listed."
+  }
+ ],
+ "sources": [
+  {
+   "title": "Mumbai's Premier Padmini taxis go off the roads after six decades (PTI)",
+   "url": "https://www.freepressjournal.in/amp/mumbai/end-of-an-era-after-6-decades-mumbais-kaali-peeli-premier-padmini-taxi-to-go-off-roads",
+   "publisher": "Free Press Journal"
+  },
+  {
+   "title": "Six decades on, the trip ends for Mumbai's iconic Premier Padmini taxis",
+   "url": "https://english.udayavani.com/article/six-decades-on-the-trip-ends-for-mumbais-iconic-premier-padmini-taxis/1553819",
+   "publisher": "Udayavani"
+  },
+  {
+   "title": "Vithal Balkrishna Gandhi",
+   "url": "https://en.wikipedia.org/wiki/Vithal_Balkrishna_Gandhi",
+   "publisher": "Wikipedia"
+  },
+  {
+   "title": "The other Gandhis (Meher Marfatia, Mid-Day, repost)",
+   "url": "https://oldphotosbombay.blogspot.com/2016/10/image-for-news-result.html",
+   "publisher": "Old Photos of Bombay blog"
+  },
+  {
+   "title": "Beyond Pipes & Dreams: The Life of Vithal Balkrishna Gandhi",
+   "url": "https://udri.org/library/beyond-pipes-dreams-the-life-of-vithal-balkrishna-gandhi-1896-1969/",
+   "publisher": "UDRI library"
+  },
+  {
+   "title": "Lok Sabha Who's Who 1952",
+   "url": "https://eparlib.sansad.in/bitstream/123456789/782490/1/publications_whoswho_english_01_1952.pdf",
+   "publisher": "Parliament Digital Library"
+  },
+  {
+   "title": "Premier Padmini",
+   "url": "https://en.wikipedia.org/wiki/Premier_Padmini",
+   "publisher": "Wikipedia"
+  },
+  {
+   "title": "Mumbai bids adieu to the iconic kaali peeli taxis",
+   "url": "https://www.outlooktraveller.com/experiences/heritage/mumbai-bids-adieu-to-the-iconic-kaali-peeli-taxis",
+   "publisher": "Outlook Traveller"
+  },
+  {
+   "title": "'They carried tons of memories': Anand Mahindra on Premier Padmini",
+   "url": "https://www.businesstoday.in/latest/trends/story/they-carried-tons-of-memories-anand-mahindra-on-mumbais-premier-padmini-going-off-road-403733-2023-10-30",
+   "publisher": "Business Today"
+  },
+  {
+   "title": "Evening when taxis went off Bombay roads, thanks to 'Taxi Driver'",
+   "url": "https://www.outlookindia.com/art-entertainment/evening-when-taxis-went-off-bombay-roads-thanks-to-taxi-driver--news-320317",
+   "publisher": "Outlook India"
+  },
+  {
+   "title": "Taxi Driver (1954 film)",
+   "url": "https://en.wikipedia.org/wiki/Taxi_Driver_(1954_film)",
+   "publisher": "Wikipedia"
+  },
+  {
+   "title": "India: End of the road for Kolkata's beloved yellow taxis (AFP)",
+   "url": "https://www.khaleejtimes.com/world/asia/india-end-of-the-road-for-kolkatas-beloved-yellow-taxis",
+   "publisher": "Khaleej Times"
+  },
+  {
+   "title": "Metered taxis can be coloured yellow now, says Transport dept",
+   "url": "https://www.millenniumpost.in/bengal/metered-taxis-can-be-coloured-yellow-now-says-transport-dept-595982",
+   "publisher": "Millennium Post"
+  },
+  {
+   "title": "Yellow taxis, vestige of Calcutta, lose pace with app cabs",
+   "url": "https://www.etvbharat.com/en/!bharat/yellow-taxis-vestige-of-calcutta-lose-pace-with-app-cabs-enn24121903692",
+   "publisher": "ETV Bharat"
+  },
+  {
+   "title": "Around 1,500 yellow taxis in WB to be phased out by end of next year",
+   "url": "https://business-standard.com/india-news/around-1500-yellow-taxis-in-wb-to-be-phased-out-by-end-of-next-year-125010400263_1.html",
+   "publisher": "Business Standard"
+  },
+  {
+   "title": "Now You Know: Why Are Taxi Cabs Yellow?",
+   "url": "https://time.com/4640097/yellow-taxi-cabs-history/",
+   "publisher": "TIME"
+  },
+  {
+   "title": "Hailing the history of London's black cabs",
+   "url": "https://www.londonmuseum.org.uk/collections/london-stories/hailing-history-london-black-cabs/",
+   "publisher": "London Museum"
+  },
+  {
+   "title": "What to expect from your journey (taxis)",
+   "url": "https://tfl.gov.uk/modes/taxis-and-minicabs/what-to-expect-from-your-journey",
+   "publisher": "Transport for London"
+  },
+  {
+   "title": "How Hong Kong taxis became red, green and blue",
+   "url": "https://www.scmp.com/magazines/post-magazine/article/2005184/how-hong-kong-taxis-became-red-green-and-blue",
+   "publisher": "South China Morning Post"
+  },
+  {
+   "title": "Delhi Motor Vehicles Rules, 1993 (as amended)",
+   "url": "https://transport.delhi.gov.in/sites/default/files/Transport/generic_multiple_files/delhi-motor-vehicles-rules-1993-as-amended-secretariat-6344833.pdf",
+   "publisher": "Delhi Transport Department"
+  },
+  {
+   "title": "Taxis of India",
+   "url": "https://en.wikipedia.org/wiki/Taxis_of_India",
+   "publisher": "Wikipedia"
+  },
+  {
+   "title": "Black-and-yellow taxis see sharp drop in numbers compared to app-based cabs",
+   "url": "https://www.freepressjournal.in/mumbai/black-and-yellow-taxis-see-sharp-drop-in-numbers-as-compared-to-app-based-cabs-in-south-mumbai-report",
+   "publisher": "Free Press Journal"
+  },
+  {
+   "title": "Bombay Ki Taxi",
+   "url": "https://www.voronoiapp.com/automotive/Bombay-Ki-Taxi-5285",
+   "publisher": "Voronoi"
+  },
+  {
+   "title": "Mumbai auto, kaali-peeli taxi fare new rates from September",
+   "url": "https://www.patrika.com/en/mumbai-news/mumbai-auto-kaali-peeli-taxi-fare-new-rates-september-20849042",
+   "publisher": "Patrika"
+  },
+  {
+   "title": "Kala Ghoda Festival 2026 pays tribute to Mumbai's beloved kaali peeli taxis",
+   "url": "https://www.boldsky.com/insync/kala-ghoda-festival-2026-pays-tribute-to-mumbai-s-beloved-kaali-peeli-taxis-167381.html",
+   "publisher": "Boldsky"
+  },
+  {
+   "title": "Bombay Street Treat, Kala Ghoda (address listing)",
+   "url": "https://lbb.in/places/Bombay-Street-Treat-fort-cd035f",
+   "publisher": "LBB"
+  },
+  {
+   "title": "Dressing up the taxis (Taxi Fabric)",
+   "url": "https://www.business-standard.com/article/beyond-business/dressing-up-the-taxis-115061901249_1.html",
+   "publisher": "Business Standard"
+  },
+  {
+   "title": "The changing face of Mumbai's taxis",
+   "url": "https://bestpedia.in/2015/08/the-changing-face-of-mumbais-taxis",
+   "publisher": "BESTpedia"
+  }
+ ],
+ "gaps": "1) No primary document for the V.B. Gandhi to Nehru taxi-colour suggestion: no gazette, RTA resolution, Nehru letter or date. The 2012 biography (likely root source) was not accessible online; the original Mid-Day URL was not located, only a blog repost. 2) No year for when Bombay taxis first adopted black-and-yellow; sources only imply 1947-1964. 3) No Maharashtra rule text found that mandates the livery (Delhi's 1993 rule exists). 4) No photo of V.B. Gandhi with a verifiable license. 5) Mumbai fleet size in 2025-26 conflicts across sources (18,000 to 44,825) and none is official. 6) Kolkata status after mid-2025 not confirmed. 7) Reddit live API blocked; Reddit quotes came via the pullpush archive, and r/mumbai threads on the topic are thin. Some YouTube Shorts lacked view counts in yt.py output (left null). 8) YouTube rate limits cut comment pulls on some videos."
+}

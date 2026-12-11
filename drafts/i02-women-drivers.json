@@ -1,0 +1,150 @@
+{
+ "id": "i02-women-drivers",
+ "working_title": "Are women worse drivers? India never counted",
+ "lens": "The missing dataset (with the denominator inside it)",
+ "why_this_lens": "India records drivers killed by gender but not who caused the crash, so the honest answer is 'no evidence women are worse, and the deciding number does not exist'. That keeps the reel sober and fair to both camps, uses the denominator as evidence instead of a gotcha, and lands on a fix anyone can back.",
+ "length_sec": 57,
+ "word_count": 145,
+ "hooks": [
+  {
+   "type": "question",
+   "vo": "Are women worse drivers? I checked India's own crash data.",
+   "visual": "Creator at a desk scrolling the MoRTH 'Road Accidents in India 2022' PDF on a laptop, camera over the shoulder",
+   "text_overlay": "Women drivers: what data says",
+   "bridge": "",
+   "why": "Asks the question the viewer already has an opinion on, and promises evidence instead of a take."
+  },
+  {
+   "type": "stat",
+   "vo": "79,827 drivers died on Indian roads in 2022. 2,920 were women.",
+   "visual": "Big number animation: 79,827 counter, then 2,920 highlighted in a different colour",
+   "text_overlay": "2,920 of 79,827",
+   "bridge": "That's from the government's 2022 road accident report, which lists drivers killed by gender.",
+   "why": "Two hard numbers with a visible gap; viewers stop to work out what it means."
+  },
+  {
+   "type": "contrarian",
+   "vo": "Nobody can prove women are bad drivers. Not even the government.",
+   "visual": "Creator to camera, holding a printed page of the MoRTH report",
+   "text_overlay": "Nobody can prove it",
+   "bridge": "",
+   "why": "Challenges the meme and the defenders at once; both camps want to know why."
+  },
+  {
+   "type": "story",
+   "vo": "I went looking for proof that women are bad drivers.",
+   "visual": "Walk-and-talk past a row of parked scooters, then cut to laptop with the report open",
+   "text_overlay": "I went looking for proof",
+   "bridge": "",
+   "why": "A search story with an unknown ending; the viewer stays to see what turned up."
+  },
+  {
+   "type": "visual",
+   "vo": "Every 'papa ki pari' clip is missing one number.",
+   "visual": "Illustrated (not ripped) phone screen with a blurred scooter clip and a big red '?' stamped over it",
+   "text_overlay": "The missing number",
+   "bridge": "",
+   "why": "Uses the meme's own language and a prop that looks like the viewer's feed."
+  },
+  {
+   "type": "callout",
+   "vo": "If you've ever forwarded a papa ki pari video, watch this.",
+   "visual": "Creator holds up a phone showing a WhatsApp forward bubble labelled 'papa ki pari 😂' (mock-up, no real clip)",
+   "text_overlay": "Forwarded one? Watch this.",
+   "bridge": "",
+   "why": "Names a habit most viewers share without accusing them."
+  }
+ ],
+ "recommended_hook": 0,
+ "body": [
+  {
+   "t": "3-9s",
+   "vo": "The government's 2022 road accident report lists 79,827 drivers killed, split by gender.",
+   "visual": "Screen-record MoRTH 'Road Accidents in India 2022', scroll to para 4.10 / Annexure 31",
+   "text_overlay": "MoRTH 2022: drivers killed"
+  },
+  {
+   "t": "9-16s",
+   "vo": "It skips one column: who caused the crash. No national table answers this question, for either side.",
+   "visual": "Mock table on screen: 'Drivers killed: yes', 'At fault, by gender: blank' with an empty highlighted column",
+   "text_overlay": "At fault by gender: not recorded"
+  },
+  {
+   "t": "16-25s",
+   "vo": "So use what exists. Women hold about 6 to 8 percent of licences. They were 3.7 percent of drivers killed.",
+   "visual": "Two bars side by side: licence share 6-8% vs drivers-killed share 3.7% (label both with year)",
+   "text_overlay": "Licences 6-8%. Driver deaths 3.7%."
+  },
+  {
+   "t": "25-34s",
+   "vo": "Fair objection: women drive fewer kilometres, less at night, and almost never trucks. India doesn't track kilometres by gender either.",
+   "visual": "Night highway b-roll with trucks (Commons 'Heavy traffic jam in Delhi'), then text card 'km by gender: not tracked'",
+   "text_overlay": "Exposure matters. Not tracked."
+  },
+  {
+   "t": "34-45s",
+   "vo": "US data does count miles. Men had 2.8 fatal crashes per 100 million miles. Women had 1.9. One older US study found women had more minor crashes per mile.",
+   "visual": "Green screen over IIHS 'Males and females' fatality page; small inset of the University of Michigan study title",
+   "text_overlay": "Fatal: men 2.8, women 1.9"
+  },
+  {
+   "t": "45-52s",
+   "vo": "Insurer Zuno scored 55 million kilometres of Indian app trips. Women 92.86. Men 92.43. A tie.",
+   "visual": "Number tiles 92.86 vs 92.43 with label 'company-reported, Zuno 2026'",
+   "text_overlay": "92.86 vs 92.43 (Zuno)"
+  },
+  {
+   "t": "52-57s",
+   "vo": "So no proof women are worse. And India never counted the one number that would settle it. Should it start?",
+   "visual": "Creator to camera, closes the laptop",
+   "text_overlay": "Should India record fault?"
+  }
+ ],
+ "full_vo": "Are women worse drivers? I checked India's own crash data. The government's 2022 road accident report lists 79,827 drivers killed, split by gender. It skips one column: who caused the crash. No national table answers this question, for either side. So use what exists. Women hold about 6 to 8 percent of licences. They were 3.7 percent of drivers killed. Fair objection: women drive fewer kilometres, less at night, and almost never trucks. India doesn't track kilometres by gender either. US data does count miles. Men had 2.8 fatal crashes per 100 million miles. Women had 1.9. One older US study found women had more minor crashes per mile. Insurer Zuno scored 55 million kilometres of Indian app trips. Women 92.86. Men 92.43. A tie. So no proof women are worse. And India never counted the one number that would settle it. Should it start?",
+ "cta": "Should India start recording who caused each crash, by gender?",
+ "caption": "MoRTH counts every driver killed by gender: 2,920 women of 79,827 in 2022. It never records who caused the crash. Women hold about 6-8% of licences and were 3.7% of drivers killed, but they also drive less, so that's not the full answer. What the data shows: no evidence women are worse. What India hasn't measured: fault by gender, or kilometres driven.\n\n#roadsafety #womendrivers #papakipari #india #datastory #morth",
+ "fact_check": [
+  {
+   "claim": "79,827 drivers killed in India in 2022; 2,920 (3.7%) were women",
+   "source_url": "https://www.acma.in/uploads/otherdocmanager/RA_2022_30_Oct.pdf",
+   "confidence": "solid"
+  },
+  {
+   "claim": "MoRTH publishes drivers killed by sex but no national table of at-fault driver by gender",
+   "source_url": "https://www.acma.in/uploads/otherdocmanager/RA_2022_30_Oct.pdf",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Women hold about 6 to 8% of licences (7.7% of valid licences Mar 2017; 6.3% Mar 2020)",
+   "source_url": "https://transport-links.com/hvt-publications/we2-path-forward-to-increase-womens-use-and-uptake-of-electric-two-wheelers/",
+   "confidence": "reported"
+  },
+  {
+   "claim": "India publishes no kilometres-driven-by-gender data; women drive less, less at night, rarely commercially",
+   "source_url": "https://transport-links.com/hvt-publications/we2-path-forward-to-increase-womens-use-and-uptake-of-electric-two-wheelers/",
+   "confidence": "reported"
+  },
+  {
+   "claim": "US 2022: 2.8 fatal crash involvements per 100 million miles for male drivers vs 1.9 for female",
+   "source_url": "https://www.iihs.org/research-areas/fatality-statistics/detail/males-and-females",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Older US per-mile data (UMich, 1990): women had higher injury-crash and police-reported crash rates per mile, mostly minor",
+   "source_url": "https://deepblue.lib.umich.edu/bitstream/handle/2027.42/1007/83596.0001.001.pdf;sequence=2",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Zuno 2026 report: 55 million km, women 92.86 vs men 92.43 (company-reported)",
+   "source_url": "https://www.autocarpro.in/news/zuno-report-flags-9%e2%80%9310-pm-as-indias-riskiest-driving-hour-133230",
+   "confidence": "reported"
+  }
+ ],
+ "shoot_notes": [
+  "Do not use any real 'papa ki pari' clip or identifiable woman from a viral video; use illustrations, mock-ups or staged shots with consenting people.",
+  "Screen-record the MoRTH 2022 PDF (para 4.10, Annexure 31), the IIHS 'Males and females' page and the Zuno coverage on Autocar Professional.",
+  "Keep the licence share as '6 to 8 percent' with years on screen (2017: 7.7%, 2020: 6.3%); do not mix in new-licence figures (12% / 14.9%).",
+  "Label Zuno as company-reported on screen. Leave out the Cyrus Mistry crash entirely.",
+  "On posting day, check whether MoRTH's 2023 or 2024 report gender tables are readable; if so, update the 2022 numbers and the year in VO."
+ ]
+}

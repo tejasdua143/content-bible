@@ -1,0 +1,170 @@
+{
+ "id": "r12-baroda-smat-rcb-core",
+ "working_title": "Three RCB players, three jobs, one Baroda trophy",
+ "lens": "Three jobs (a tighter take on 'RCB B-team' that credits Baroda's own Player of the Match)",
+ "why_this_lens": "Splitting the title into Jitesh's run, Krunal's call and Rasikh's finish tells the whole tournament in 55 seconds without overclaiming it as an RCB trophy. Both bible scripts cover the transfer plan or the No. 4 call alone; this one gives each player one job and names Safvan, as the risks section asks.",
+ "length_sec": 55,
+ "word_count": 149,
+ "hooks": [
+  {
+   "type": "stat",
+   "vo": "Two Indians ever: fifty plus two wickets in a T20 final.",
+   "visual": "Split card: Yusuf Pathan still (Commons 'Yusuf Pathan in KKR kit') on the left, Rasikh Salam still (Commons 'RasikhSalam.jpg') on the right, a '?' over Rasikh",
+   "text_overlay": "Only 2 Indians ever",
+   "bridge": "",
+   "why": "A record nobody has heard of, tied to a name RCB fans love; the payoff lands in beat 5."
+  },
+  {
+   "type": "question",
+   "vo": "How did three RCB players win Baroda a trophy?",
+   "visual": "Creator to camera holding phone with the SMAT final scorecard, RCB logo sticker on the phone case",
+   "text_overlay": "RCB players, Baroda trophy?",
+   "bridge": "",
+   "why": "RCB fans claim this title in every comment section; the question promises the how."
+  },
+  {
+   "type": "contrarian",
+   "vo": "The RCB star everyone credits never batted in this final.",
+   "visual": "Jitesh Sharma name on a batting order card, stamped 'DID NOT BAT'",
+   "text_overlay": "Jitesh: did not bat",
+   "bridge": "",
+   "why": "Breaks the common belief that Jitesh won the final; pays off in beats 2 and 3."
+  },
+  {
+   "type": "story",
+   "vo": "Final, Nagpur. The captain sends his fast bowler in at four.",
+   "visual": "Batting order card animates: 'Rasikh Salam (bowler)' slides up to No. 4 above Krunal and Jitesh",
+   "text_overlay": "Bowler at No. 4?",
+   "bridge": "That call won Baroda the trophy. Three RCB players, three jobs.",
+   "why": "A strange captaincy call in a final is instant curiosity."
+  },
+  {
+   "type": "visual",
+   "vo": "Three RCB players. Three jobs. One Baroda trophy.",
+   "visual": "Creator slaps three player cards on a table in RCB red (Krunal, Jitesh, Rasikh), flips each to Baroda maroon on 'Baroda trophy'",
+   "text_overlay": "3 RCB players. 1 Baroda trophy.",
+   "bridge": "",
+   "why": "Prop flip is a clean thumb-stopper and sets the three-part structure the body follows."
+  },
+  {
+   "type": "callout",
+   "vo": "If you think RCB only wins IPL trophies, watch this.",
+   "visual": "Creator points at an IPL trophy graphic, it slides off screen and the SMAT trophy slides in",
+   "text_overlay": "RCB fans, watch this",
+   "bridge": "",
+   "why": "Calls out RCB fans by name; they are the dominant voice under every Baroda clip."
+  }
+ ],
+ "recommended_hook": 4,
+ "body": [
+  {
+   "t": "3-10s",
+   "vo": "6 December, Nagpur. Baroda beat Andhra in the Syed Mushtaq Ali final. First title in 12 years.",
+   "visual": "Commons 'Panoramic view of VCA Stadium, Nagpur', then final scorecard: Andhra 150, Baroda 154/3",
+   "text_overlay": "Baroda win by 7 wkts | 1st title in 12 yrs"
+  },
+  {
+   "t": "10-19s",
+   "vo": "Job one: get there. Jitesh Sharma: three Super League games, three unbeaten fifties. The last, 51 off 17, knocked out Vidarbha, the team he left.",
+   "visual": "Three score cards stack: 55*, 57*, 51* (17). Then 3s of the three straight sixes from YouTube NPPI7n_TzLI",
+   "text_overlay": "55* | 57* | 51* (17 balls)"
+  },
+  {
+   "t": "19-30s",
+   "vo": "Job two: make the call. Krunal Pandya had lost two finals as Baroda captain. This time he held back himself and Jitesh, and sent Rasikh Salam, a fast bowler, in at four.",
+   "visual": "Commons Krunal Pandya cropped still with two red 'LOST FINAL' tags (2020-21, 2023-24), then batting order card: Rasikh slides to No. 4 above Krunal and Jitesh",
+   "text_overlay": "Lost 2 finals. Bowler at No. 4."
+  },
+  {
+   "t": "30-39s",
+   "vo": "Job three: finish it. Rasikh got dropped twice and made 67 not out off 36. Plus two wickets.",
+   "visual": "Two red 'DROPPED' stamps, then 67* counter; 3s of the winning shot from YouTube pP6B8gMUUQ4",
+   "text_overlay": "67* (36) + 2/43"
+  },
+  {
+   "t": "39-44s",
+   "vo": "Only one other Indian has done that in a T20 final. Yusuf Pathan, 2008.",
+   "visual": "Split screen: Commons Yusuf Pathan still and Rasikh still",
+   "text_overlay": "Yusuf 2008. Rasikh 2026."
+  },
+  {
+   "t": "44-50s",
+   "vo": "Safvan Patel took Player of the Match with 3 for 22. No IPL team retained him.",
+   "visual": "Safvan Patel 3/22 stat card on Baroda maroon",
+   "text_overlay": "POTM: Safvan Patel 3/22"
+  },
+  {
+   "t": "50-55s",
+   "vo": "A year earlier, this same trio missed the Super League. Who deserved Player of the Match: Rasikh or Safvan?",
+   "visual": "2025-26 points table with Baroda greyed out at 16 pts, cut to creator to camera",
+   "text_overlay": "Rasikh or Safvan? Comment"
+  }
+ ],
+ "full_vo": "Three RCB players. Three jobs. One Baroda trophy. 6 December, Nagpur. Baroda beat Andhra in the Syed Mushtaq Ali final. First title in 12 years. Job one: get there. Jitesh Sharma: three Super League games, three unbeaten fifties. The last, 51 off 17, knocked out Vidarbha, the team he left. Job two: make the call. Krunal Pandya had lost two finals as Baroda captain. This time he held back himself and Jitesh, and sent Rasikh Salam, a fast bowler, in at four. Job three: finish it. Rasikh got dropped twice and made 67 not out off 36. Plus two wickets. Only one other Indian has done that in a T20 final. Yusuf Pathan, 2008. Safvan Patel took Player of the Match with 3 for 22. No IPL team retained him. A year earlier, this same trio missed the Super League. Who deserved Player of the Match: Rasikh or Safvan?",
+ "cta": "Who deserved Player of the Match: Rasikh or Safvan?",
+ "caption": "Three RCB players, three jobs. Jitesh got Baroda to the final, Krunal made the call, Rasikh finished it with 67* off 36 batting at No. 4. Safvan Patel's 3/22 took Player of the Match. Baroda's first SMAT title in 12 years. Rasikh or Safvan? #SMAT2026 #SyedMushtaqAliTrophy #Baroda #RCB #KrunalPandya #JiteshSharma #RasikhSalam #DomesticCricket",
+ "fact_check": [
+  {
+   "claim": "Baroda beat Andhra by seven wickets in the SMAT 2026-27 final on 6 Dec 2026 in Nagpur",
+   "source_url": "https://crictracker.com/cricket-news/rasikh-salams-all-round-heroics-help-baroda-lift-third-smat-title-andhras-dream-run-ends-in-final",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Baroda's first SMAT title in 12 years (third overall)",
+   "source_url": "https://currentaffairs.adda247.com/baroda-wins-syed-mushtaq-ali-trophy-2026-27-all-you-need-to-know/",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Jitesh: three unbeaten Super League fifties, 55*, 57*, 51* off 17",
+   "source_url": "https://khelnow.com/cricket/how-rcb-players-perform-final-smat-202612",
+   "confidence": "solid"
+  },
+  {
+   "claim": "51* off 17 came against Vidarbha, his former team, and sent Baroda to the final",
+   "source_url": "https://telanganatoday.com/jitesh-sharma-smashes-51-off-17-balls-as-baroda-storm-into-smat-final",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Krunal lost two SMAT finals as Baroda captain (2020-21, 2023-24)",
+   "source_url": "https://www.crictracker.com/social-tracker-cricket/baroda-keep-the-legacy-going-irfan-pathan-lauds-krunal-pandyas-men-after-smat-2026-triumph/?amp=1",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Rasikh promoted to No. 4 ahead of Krunal and Jitesh; 67* off 36 and 2/43; Jitesh did not bat",
+   "source_url": "https://crictracker.com/cricket-news/rasikh-salams-all-round-heroics-help-baroda-lift-third-smat-title-andhras-dream-run-ends-in-final",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Rasikh dropped on 32 and 44",
+   "source_url": "https://www.outlookindia.com/sports/cricket/baroda-beat-andhra-syed-mushtaq-ali-trophy-2026-final-rasikh-salam-dar-krunal-pandya",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Only Yusuf Pathan (2008 IPL final) had 50+ and 2+ wickets in a T20 final among Indians before Rasikh",
+   "source_url": "https://www.crictracker.com/cricket-news/rasikh-salam-dar-joins-yusuf-pathan-in-elite-list-after-historic-smat-final-performance-7072/",
+   "confidence": "reported"
+  },
+  {
+   "claim": "Safvan Patel 3/22, Player of the Match",
+   "source_url": "https://crictracker.com/cricket-news/rasikh-salams-all-round-heroics-help-baroda-lift-third-smat-title-andhras-dream-run-ends-in-final",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Safvan is on no IPL 2027 retention list (only the RCB trio are)",
+   "source_url": "https://www.wisden.com/series/ipl-2027/cricket-news/ipl-2027-retention-list-full-list-retained-released",
+   "confidence": "solid"
+  },
+  {
+   "claim": "In 2025-26 the same trio's Baroda missed the Super League (16 points)",
+   "source_url": "https://www.espncricinfo.com/ci/content/story/1514931.html",
+   "confidence": "solid"
+  }
+ ],
+ "shoot_notes": [
+  "Record the three-card prop hook: print red RCB-style cards for Krunal, Jitesh, Rasikh with maroon backs; flip on 'Baroda trophy'.",
+  "Match clips (NPPI7n_TzLI, pP6B8gMUUQ4) are BCCI domestic footage: keep each under 3-5s with commentary over it, or replace with stills and stat cards.",
+  "Screen-record the final scorecard on Outlook or CricTracker; highlight 67* (36), 3/22 and 'did not bat' next to Jitesh.",
+  "Say '154/3, won by seven wickets'. Do not give an overs figure: sources disagree (17, 17.3, 18).",
+  "Post before the 16 Dec IPL auction. If Safvan Patel gets bought, change beat 7 to 'and he went unsold at retention'. Moderate communal replies under Rasikh; do not mention religion."
+ ]
+}

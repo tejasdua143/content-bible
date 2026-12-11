@@ -1,0 +1,170 @@
+{
+ "id": "r01-trolled-to-champions",
+ "working_title": "Namde to Namdu: one letter, 17 trophyless seasons, two titles",
+ "lens": "The spelling fix",
+ "why_this_lens": "One vowel carries the whole arc from punchline to back-to-back, and a whiteboard makes it visual and cheap to shoot. It avoids both bible scripts (meme archaeology, same-date extremes) and ends on the strongest fact: RCB joined the two teams that trolled them most.",
+ "length_sec": 57,
+ "word_count": 144,
+ "hooks": [
+  {
+   "type": "visual",
+   "vo": "Watch one letter flip the IPL's favourite punchline.",
+   "visual": "Creator writes 'EE SALA CUP NAMDE' on a whiteboard in red marker, taps the final E",
+   "text_overlay": "One letter",
+   "bridge": "",
+   "why": "A prop and a promise: viewers wait for the letter to change."
+  },
+  {
+   "type": "stat",
+   "vo": "17 trophyless seasons. Then two IPL titles in two years.",
+   "visual": "Counter rolls 2008 to 2024 with a 0 trophy tally, then two trophy icons drop in for 2025 and 2026",
+   "text_overlay": "0 in 17. Then 2.",
+   "bridge": "",
+   "why": "The size of the reversal in one line."
+  },
+  {
+   "type": "question",
+   "vo": "Who's laughing at 'Ee Sala Cup Namde' now?",
+   "visual": "Grid of old troll comments ('till 2050', 'gone to 3019'), usernames blurred, fading out",
+   "text_overlay": "Who's laughing now?",
+   "bridge": "",
+   "why": "Every cricket fan has seen the meme; the question promises the comeback."
+  },
+  {
+   "type": "contrarian",
+   "vo": "RCB's first trophy didn't come from Virat Kohli.",
+   "visual": "Kohli portrait (Commons) slides aside to reveal a WPL 2024 trophy graphic",
+   "text_overlay": "Not Kohli first",
+   "bridge": "It came with a chant. 'Ee Sala Cup Namde.' Kannada for 'this year, the cup will be ours.'",
+   "why": "Corrects what most fans assume; the women's 2024 win pays it off in beat 3."
+  },
+  {
+   "type": "story",
+   "vo": "Around 2016, RCB fans started a chant. Rival fans stole it.",
+   "visual": "Packed red stands at Chinnaswamy (Commons, MI vs RCB), crowd noise",
+   "text_overlay": "2016: a chant is born",
+   "bridge": "'Ee Sala Cup Namde.' Kannada for 'this year, the cup will be ours.'",
+   "why": "Cold open on a fan story everyone half-knows."
+  },
+  {
+   "type": "callout",
+   "vo": "If you typed 'Ee Sala Cup Lollipop', this one's for you.",
+   "visual": "Creator holds up a lollipop to camera",
+   "text_overlay": "Lollipop gang, listen up",
+   "bridge": "",
+   "why": "Calls out rival fans directly; they comment, RCB fans share."
+  }
+ ],
+ "recommended_hook": 0,
+ "body": [
+  {
+   "t": "3-9s",
+   "vo": "'Ee Sala Cup Namde.' Kannada for 'this year, the cup will be ours.' RCB fans made it their chant around 2016.",
+   "visual": "Whiteboard: 'NAMDE' with the translation written under it",
+   "text_overlay": "Namde = will be ours"
+  },
+  {
+   "t": "9-18s",
+   "vo": "Rivals turned it into 'Ee Sala Cup Lollipop'. RCB lost three finals and once got bowled out for 49.",
+   "visual": "Three scorecard graphics (2009, 2011, 2016) stamped LOST; then a 49 all-out card over Eden Gardens (Commons)",
+   "text_overlay": "3 finals lost. 49 all out."
+  },
+  {
+   "t": "18-26s",
+   "vo": "March 2024. RCB Women win the WPL, and Smriti Mandhana changes one letter. Namde becomes Namdu. The cup is ours.",
+   "visual": "Creator wipes the E off the whiteboard and writes U; WPL 2024 trophy graphic",
+   "text_overlay": "NAMDE → NAMDU"
+  },
+  {
+   "t": "26-35s",
+   "vo": "June 2025. The men beat Punjab and win the IPL in their 18th season. Top comment on RCB's video: Namde, cross. Namdu, tick.",
+   "visual": "Narendra Modi Stadium aerial (Commons); screenshot of the top comment on WZPY3xVedQc, 4,300 likes. Small on-screen note: 'In memory of the 11 people who died outside Chinnaswamy on 4 June 2025'",
+   "text_overlay": "Namde ❌ Namdu ✅"
+  },
+  {
+   "t": "35-43s",
+   "vo": "People called it a fluke. In the 2026 final, RCB beat Gujarat by 5 wickets. Kohli: 75 not out off 42.",
+   "visual": "Final scorecard graphic: GT 155/8, RCB 161/5 (18 ov); Kohli portrait",
+   "text_overlay": "Kohli 75* (42)"
+  },
+  {
+   "t": "43-53s",
+   "vo": "That makes RCB the third back-to-back champion, after CSK and MI, the two fanbases that trolled them loudest. Patidar signed off: 'Ee Salanu Cup Namdu.'",
+   "visual": "Three logos in a row: CSK 2010-11, MI 2019-20, RCB 2025-26; whiteboard now reads 'EE SALANU CUP NAMDU'",
+   "text_overlay": "Back-to-back club: 3 teams"
+  },
+  {
+   "t": "53-57s",
+   "vo": "Which troll line do you remember most?",
+   "visual": "Creator to camera, holds out the lollipop",
+   "text_overlay": "Your favourite troll line?"
+  }
+ ],
+ "full_vo": "Watch one letter flip the IPL's favourite punchline. 'Ee Sala Cup Namde.' Kannada for 'this year, the cup will be ours.' RCB fans made it their chant around 2016. Rivals turned it into 'Ee Sala Cup Lollipop'. RCB lost three finals and once got bowled out for 49. March 2024. RCB Women win the WPL, and Smriti Mandhana changes one letter. Namde becomes Namdu. The cup is ours. June 2025. The men beat Punjab and win the IPL in their 18th season. Top comment on RCB's video: Namde, cross. Namdu, tick. People called it a fluke. In the 2026 final, RCB beat Gujarat by 5 wickets. Kohli: 75 not out off 42. That makes RCB the third back-to-back champion, after CSK and MI, the two fanbases that trolled them loudest. Patidar signed off: 'Ee Salanu Cup Namdu.' Which troll line do you remember most?",
+ "cta": "Which troll line do you remember most?",
+ "caption": "Ee Sala Cup Namde → Ee Sala Cup Namdu. Three lost finals, a 49 all out, then IPL 2025 and IPL 2026. RCB joined CSK and MI as the only back-to-back champions. Drop the troll line you remember most. #RCB #EeSalaCupNamdu #IPL2026 #ViratKohli #RajatPatidar #PlayBold #IPL",
+ "fact_check": [
+  {
+   "claim": "'Ee Sala Cup Namde' means 'this year, the cup will be ours' in Kannada; took off around 2016-17",
+   "source_url": "https://en.wikipedia.org/wiki/Ee_sala_cup_namde",
+   "confidence": "solid"
+  },
+  {
+   "claim": "CSK fans twisted it into 'Ee Sala Cup Lollipop'",
+   "source_url": "https://www.oneindia.com/sports/cricket/ee-sala-cup-namdu-rcb-shuts-down-lollipop-trolls-with-ipl-2025-trophy-win-4171743.html",
+   "confidence": "reported"
+  },
+  {
+   "claim": "Lost finals in 2009 (6 runs), 2011 (58 runs), 2016 (8 runs)",
+   "source_url": "https://www.outlookindia.com/sports/cricket/rcb-vs-rr-ipl-2024-eliminator-royal-challengers-bengaluru-five-most-heartbreaking-playoff-losses-so-near-yet-so-far-in-knockouts",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Bowled out for 49 by KKR on 23 April 2017, lowest IPL total",
+   "source_url": "https://www.espncricinfo.com/print/story/1094150",
+   "confidence": "solid"
+  },
+  {
+   "claim": "RCB Women won WPL in March 2024; Mandhana changed the chant to 'Ee Sala Cup Namdu'",
+   "source_url": "https://www.crictracker.com/cricket-news/wpl-2026-ee-sala-cup-namdu-2-smriti-mandhana-brings-double-delight-to-rcb-franchise/",
+   "confidence": "reported"
+  },
+  {
+   "claim": "3 June 2025: RCB beat PBKS by 6 runs in the final (190/9 vs 184/7), first title, 18th season",
+   "source_url": "https://www.sportskeeda.com/cricket/rcb-vs-pbks-ipl-2025-final-full-list-award-winners-player-match-scorecard-records",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Top comment 'Ee Sala Cup Namde ❌️ Ee Sala Cup Namdu ✅️' with 4,300 likes on RCB's Kohli video",
+   "source_url": "https://www.youtube.com/watch?v=WZPY3xVedQc",
+   "confidence": "solid"
+  },
+  {
+   "claim": "31 May 2026: RCB beat GT by 5 wickets (GT 155/8, RCB 161/5); Kohli 75* off 42, Player of the Match",
+   "source_url": "https://www.cricket.com.au/news/4512147/royal-challengers-bengaluru-beat-gujarat-titans-ipl-2026-final-virat-kohli-75-runs-josh-hazlewood-tim-david-sooryavanshi-mvp",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Third team to win back-to-back IPL titles after CSK (2010-11) and MI (2019-20)",
+   "source_url": "https://zeenews.india.com/cricket/rcb-create-history-become-3rd-team-after-csk-mi-to-win-back-to-back-ipl-titles-3051861.html",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Patidar's closing words after the 2026 final: 'Ee Salanu Cup Namdu'",
+   "source_url": "https://www.outlookindia.com/sports/cricket/indian-premier-league-2026-dispatch-may-31-rcb-champion-rajat-patidar-captaincy-virat-kohli-player-of-the-match-vaibhav-sooryavanshi-orange-cap",
+   "confidence": "reported"
+  },
+  {
+   "claim": "11 people died in a crush outside Chinnaswamy on 4 June 2025",
+   "source_url": "https://www.aljazeera.com/sports/2025/6/5/kohli-absolutely-gutted-after-11-dead-in-bengaluru-stadium-stampede",
+   "confidence": "solid"
+  }
+ ],
+ "shoot_notes": [
+  "Have a Kannada speaker check the pronunciation of 'Namde', 'Namdu' and 'Ee Salanu Cup Namdu' before recording.",
+  "Keep the 4 June 2025 memorial note on screen in beat 4. Use no parade or Chinnaswamy crowd footage from 4-5 June 2025, and no jokes near that beat.",
+  "Say 'trolled them loudest' as a teasing line only; no fan slurs from the comments, and keep it cricket-only (no Kannada vs Tamil framing).",
+  "Do not use the viral lollipop image commenters flag as AI-made; a real lollipop prop avoids the issue.",
+  "Recreate scorecards as graphics; skip IPL broadcast clips. Blur usernames on comment screenshots."
+ ]
+}

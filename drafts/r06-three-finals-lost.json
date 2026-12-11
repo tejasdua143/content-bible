@@ -1,0 +1,169 @@
+{
+ "id": "r06-three-finals-lost",
+ "working_title": "RCB's three lost finals: a heist, a hammering and a collapse",
+ "lens": "Scorecard autopsy: three finals, three different ways to lose",
+ "why_this_lens": "Each final failed in a different department, which answers the 'chokers' label and gives the reel a clean three-act shape. The bible scripts used 'three overs' and the Bhuvi twist; this one uses the scorecards and pays off with 2025 defending a total and 2026 chasing one.",
+ "length_sec": 56,
+ "word_count": 148,
+ "hooks": [
+  {
+   "type": "stat",
+   "vo": "6 runs. 58 runs. 8 runs. Three finals, three different losses.",
+   "visual": "Three scorecard cards slide in one by one in RCB red: 137/9, 147/8, 200/7, each margin in gold.",
+   "text_overlay": "Lost by 6, 58, 8",
+   "bridge": "",
+   "why": "Three hard numbers in three seconds, and a promise that each one has its own story."
+  },
+  {
+   "type": "question",
+   "vo": "Did RCB choke in three IPL finals?",
+   "visual": "Creator to camera, 'CHOKERS?' typed on screen with a blinking cursor.",
+   "text_overlay": "Chokers?",
+   "bridge": "",
+   "why": "Every rival fan has said it. RCB fans want the rebuttal; rivals want the confirmation."
+  },
+  {
+   "type": "contrarian",
+   "vo": "'Chokers' is the lazy read of RCB's three lost finals.",
+   "visual": "A 'CHOKERS' sticker peeled off a stack of three scorecards.",
+   "text_overlay": "Lazy label",
+   "bridge": "",
+   "why": "Pushes back on the label rival fans used for 17 years (bible: choker camp)."
+  },
+  {
+   "type": "story",
+   "vo": "Johannesburg, 2009. RCB need 15 off the last over.",
+   "visual": "2009 final highlights (YouTube PeosKL1yLOI), last-over clip, over-total counter at 0/15.",
+   "text_overlay": "2009 · 15 off 6",
+   "bridge": "Kumble has already taken 4 for 16, and Deccan made 143. RCB get 8 and lose by 6. Kumble still tells Robin Uthappa, \"Robs, that six.\"",
+   "why": "Drops the viewer into a live last over with a target small enough to feel winnable."
+  },
+  {
+   "type": "visual",
+   "vo": "Three scorecards. Read them like a crime scene.",
+   "visual": "Creator lays three printed scorecards on a desk under a desk lamp, picks up a magnifying glass.",
+   "text_overlay": "Three finals. Three causes.",
+   "bridge": "",
+   "why": "A detective prop gives the eye something to follow before the first word lands."
+  },
+  {
+   "type": "callout",
+   "vo": "If you still call RCB chokers, look at these scorecards.",
+   "visual": "Creator holds the three scorecards fanned out toward the lens.",
+   "text_overlay": "Still calling them chokers?",
+   "bridge": "",
+   "why": "Calls out a specific group of rival fans and hands them evidence."
+  }
+ ],
+ "recommended_hook": 0,
+ "body": [
+  {
+   "t": "3-14s",
+   "vo": "Final one, 2009. The batting fails. Kumble takes 4 for 16 and Deccan make 143. RCB need 15 off the last over, get 8, lose by 6. Kumble still tells Robin Uthappa, \"Robs, that six.\"",
+   "visual": "Anil Kumble Commons portrait (Anil_Kumble.jpg), bowler card 4-0-16-4. 2009 highlights (YouTube PeosKL1yLOI) for the last over, over-total only (no ball-by-ball). Quote card for 'Robs, that six.'",
+   "text_overlay": "2009: chase of 144 fails"
+  },
+  {
+   "t": "14-24s",
+   "vo": "Final two, 2011, Chepauk. The bowling fails. Vijay and Hussey open with 159, CSK make 205. Gayle, man of the tournament, goes for 0 off 3. Lost by 58.",
+   "visual": "Murali Vijay Commons photo (Murali_Vijay_1_(cropped).jpg), opening-stand bar 159 towering over RCB's total 147. 2011 highlights (YouTube mlOS57nw8nk) Ashwin to Gayle, Dhoni catch.",
+   "text_overlay": "2011: 205 conceded"
+  },
+  {
+   "t": "24-37s",
+   "vo": "Final three, 2016, at home. Chasing 209, Gayle and Kohli put on 114 in 10.3 overs. Then four wickets go for 24. RCB need 18 off the last over, get 9, lose by 8.",
+   "visual": "2016 worm chart: 114/0 at 10.3 overs, then the line flattens. Chinnaswamy Commons photo (Chinnaswamy_Cricket_Stadium.jpg). 2016 highlights (YouTube _5VhFsAD3xs) for the collapse.",
+   "text_overlay": "2016: 114/0 → lost"
+  },
+  {
+   "t": "37-43s",
+   "vo": "A failed chase, a leaky attack, a collapse.",
+   "visual": "Three scorecards side by side, each stamped with its cause: BATTING · BOWLING · COLLAPSE.",
+   "text_overlay": "3 finals, 3 causes"
+  },
+  {
+   "t": "43-52s",
+   "vo": "RCB fixed both halves. 2025: they defend 190, win by 6. 2026: they chase 156 with 12 balls to spare.",
+   "visual": "Then-vs-now card: 2009-2016 finals 0/3, 2025-2026 finals 2/2. Match-day stills only, no 4 June celebration footage. Narendra Modi Stadium Commons photo (Narendra_Modi_Stadium_Ahmedabad.jpg).",
+   "text_overlay": "Defended 190 · Chased 156"
+  },
+  {
+   "t": "52-56s",
+   "vo": "Which loss hurt more: the heist, the hammering or the collapse?",
+   "visual": "Three year cards 2009 / 2011 / 2016 pulse; creator to camera.",
+   "text_overlay": "Heist, hammering or collapse? 👇"
+  }
+ ],
+ "full_vo": "6 runs. 58 runs. 8 runs. Three finals, three different losses. Final one, 2009. The batting fails. Kumble takes 4 for 16 and Deccan make 143. RCB need 15 off the last over, get 8, lose by 6. Kumble still tells Robin Uthappa, \"Robs, that six.\" Final two, 2011, Chepauk. The bowling fails. Vijay and Hussey open with 159, CSK make 205. Gayle, man of the tournament, goes for 0 off 3. Lost by 58. Final three, 2016, at home. Chasing 209, Gayle and Kohli put on 114 in 10.3 overs. Then four wickets go for 24. RCB need 18 off the last over, get 9, lose by 8. A failed chase, a leaky attack, a collapse. RCB fixed both halves. 2025: they defend 190, win by 6. 2026: they chase 156 with 12 balls to spare. Which loss hurt more: the heist, the hammering or the collapse?",
+ "cta": "Which loss hurt more: the heist, the hammering or the collapse?",
+ "caption": "2009: Kumble 4/16, Deccan make 143, RCB lose by 6. 2011: CSK make 205, Gayle 0 off 3, lost by 58. 2016: 114/0 chasing 209, lost by 8. Three different failures, then two titles. Which one hurt most? #RCB #IPL #IPLFinal #RoyalChallengersBengaluru #Kumble #ChrisGayle #CricketReels",
+ "fact_check": [
+  {
+   "claim": "2009 final: Deccan Chargers 143/6 beat RCB 137/9 by 6 runs, Johannesburg",
+   "source_url": "https://en.wikipedia.org/wiki/2009_Indian_Premier_League_final",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Kumble 4/16 in the 2009 final",
+   "source_url": "https://en.wikipedia.org/wiki/2009_Indian_Premier_League_final",
+   "confidence": "solid"
+  },
+  {
+   "claim": "RCB needed 15 off RP Singh's final over in 2009 and scored 8",
+   "source_url": "https://en.wikipedia.org/wiki/2009_Indian_Premier_League_final",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Kumble: 'Whenever I see Robin Uthappa even now, I say Robs, that six.'",
+   "source_url": "https://cricadium.com/anil-kumble-recalls-painful-memory-from-ipl-2009-final-reflects-on-missed-opportunity",
+   "confidence": "solid"
+  },
+  {
+   "claim": "2011 final at Chepauk: CSK 205/5 beat RCB 147/8 by 58 runs; Vijay and Hussey added 159 for the first wicket",
+   "source_url": "https://en.wikipedia.org/wiki/2011_Indian_Premier_League_final",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Gayle c Dhoni b Ashwin 0 off 3 balls in 2011 final",
+   "source_url": "https://en.wikipedia.org/wiki/2011_Indian_Premier_League_final",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Gayle was 2011 Man of the Tournament (608 runs)",
+   "source_url": "https://en.wikipedia.org/wiki/2011_Royal_Challengers_Bangalore_season",
+   "confidence": "solid"
+  },
+  {
+   "claim": "2016 final at Chinnaswamy: SRH 208/7 beat RCB 200/7 by 8 runs",
+   "source_url": "https://en.wikipedia.org/wiki/2016_Indian_Premier_League_final",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Gayle and Kohli added 114 in 10.3 overs",
+   "source_url": "https://www.iplt20.com/news/article/match-report-final-rcb-vs-srh",
+   "confidence": "solid"
+  },
+  {
+   "claim": "RCB lost 4 wickets for 24 after Kohli fell; needed 18 off the last over, scored 9",
+   "source_url": "https://skysports.com/cricket/news/10298833/ipl-2016-sunrisers-hyderabad-win-first-title-after-beating-rcb",
+   "confidence": "solid"
+  },
+  {
+   "claim": "2025 final: RCB 190/9 beat PBKS 184/7 by 6 runs",
+   "source_url": "https://africa.espn.com/cricket/series/8048/report/1473511/punjab-kings-vs-royal-challengers-bengaluru-final-ipl",
+   "confidence": "solid"
+  },
+  {
+   "claim": "2026 final: RCB 161/5 chased GT's 155/8, won by 5 wickets with 12 balls left",
+   "source_url": "https://www.iplt20.com/news/4377/tata-ipl-2026-final-rcb-v-gt-match-report",
+   "confidence": "solid"
+  }
+ ],
+ "shoot_notes": [
+  "Show over totals only for the 2009 and 2016 last overs. The bible could not verify ball-by-ball, so no ball tracker with specific runs per ball.",
+  "Avoid the common errors: 2016 was lost by 8 (not 6), Gayle's 2011 duck came off 3 balls (not first ball), RCB were 7th in 2008 (not last).",
+  "No crowd or parade footage from 4 June 2025 in the payoff beat (11 people died in the Chinnaswamy crush). Use match-day stills or graphics.",
+  "Broadcast highlights (PeosKL1yLOI, mlOS57nw8nk, _5VhFsAD3xs) are BCCI/Star footage: keep each clip to 1-2 seconds under commentary, and lean on your own scorecard graphics.",
+  "Keep the tone affectionate. No Watson or 'choker' mockery; the reel argues against the label."
+ ]
+}

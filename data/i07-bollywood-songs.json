@@ -1,0 +1,2261 @@
+{
+ "id": "i07-bollywood-songs",
+ "tab": "Infotainment",
+ "title": "Hollywood had songs too. Here's why Bollywood never let them go.",
+ "one_liner": "Hollywood dropped songs when its studio factory broke and audiences wanted realism; Indian cinema kept them because songs came from its theatre, lived on its radio, paid its bills before release, and became the soundtrack of Indian weddings.",
+ "premise_check": {
+  "verdict": "partly holds",
+  "note": "True: Hollywood's musical boom (100+ musicals in 1930, MGM's Freed era) collapsed twice, first in 1931 and then for good after the 1960s Fox flops, while Indian talkies were musical from Alam Ara (1931, 7 songs) and Indrasabha (1932, 69 to 72 songs depending on the count). Two corrections. (1) Hollywood never fully let go: Wicked (2024) grossed about $759M worldwide, but studios now hide songs in trailers, which echoes 1930 theatres putting up signs saying a film was 'not a musical'. (2) Bollywood is letting go in one specific way: the lip-synced song has been fading since roughly 2009 to 2013, replaced by background and montage songs, and film music's share of Indian music consumption fell from 65% (2023) to 57% (2025) per FICCI-EY. What has NOT gone is the money: music rights deals hit a reported record of ₹75 crore for Ramayana in July 2026. So the reel should say Bollywood kept the song as a product and a marketing engine, even as it drops the on-screen singing hero."
+ },
+ "backstory": "Hollywood invented the movie musical as soon as film could talk. After sound arrived in the late 1920s, studios rushed out song films. Hollywood released more than 100 musicals in 1930 and only 14 in 1931, and theatre managers began putting up signs promising their latest feature was not a musical (musicals101). The genre came back in the 1930s to 1950s because the studio system could support it: contract singers, dancers, composers and choreographers on payroll, with MGM's Arthur Freed unit producing films like Singin' in the Rain (1952).\n\nThen the factory broke. The 1948 Supreme Court ruling in United States v. Paramount forced studios to separate production from cinema chains, and by 1954 those links were cut. Television arrived, weekly US attendance fell, and studios let go of the full-time staff that original musicals needed. After 1955 MGM made about four musicals a year for three years, then barely one a year (AV Club). The Sound of Music (1965) made $285 million on an $8.2 million budget, so Fox tried to repeat it. Doctor Dolittle cost $17 million and earned back $9 million, Star! cost $14 million, and Hello, Dolly! cost $25 million (SlashFilm). Combined losses on the three ran to about $100 million. New Hollywood's gritty realism took over, and audiences started asking why people burst into song.\n\nIndian cinema took a different road because its songs were older than its cinema. Parsi theatre, from the 1850s on, staged Shakespeare and Persian romances packed with songs. By 1860 Bombay had 20 or more Parsi theatre companies, and many of their producers later moved into film. Javed Akhtar has pointed to Parsi theatre's ghazal, thumri and kajri traditions as the base for Bollywood's filmi versions. Behind that sits a longer performance tradition going back to the Natyashastra, which treats drama, music and dance as one art. Scholars treat the direct line from Sanskrit drama to the film song as contested.\n\nThe first Indian talkie, Alam Ara (14 March 1931), had seven songs. Its first song, De De Khuda Ke Naam Pe, sung by Wazir Mohammed Khan, is counted as Hindi cinema's first song. A year later Madan Theatres' Indrasabha, adapted from Agha Hasan Amanat's 1853 Urdu play, packed in about 71 songs (Guinness), a record still unbroken. In 1935 Dhoop Chhaon brought in playback singing, so the person on screen no longer had to be the person singing. That split the job: stars acted, and a small group of singers (Lata Mangeshkar, Mohammed Rafi, Kishore Kumar) became the voice of the nation.\n\nRadio turned film songs into a national habit. In 1952 Information and Broadcasting Minister B.V. Keskar pushed film songs off All India Radio as vulgar. Listeners tuned to Radio Ceylon, where Binaca Geetmala with 20-year-old Ameen Sayani first aired on 3 December 1952. AIR gave in and launched Vividh Bharati in 1957. Geetmala ran until 1994.\n\nThen songs became the business. In the 1980s Gulshan Kumar's T-Series sold cassettes at about ₹25 against rivals' ₹36 to 45, and Aashiqui (1990) made it a top label. Today music rights are one of the first pre-release recoveries: Rocky Aur Rani Kii Prem Kahaani sold music rights to Saregama for ₹30 crore against a ₹178 crore cost, about 17%. T-Series reportedly paid ₹75 crore (a refundable advance) for both parts of Ramayana in July 2026. Songs go out weeks early as marketing, then live on at sangeets, in antakshari and on reels.\n\nThe shift now: the multiplex generation found lip-sync unrealistic, directors moved songs into the background, and some hits have no songs at all. Yet Saiyaara (2025), a song-led love story, earned about ₹570 crore worldwide and its title track topped Spotify's global chart. Songs have not left Bollywood. What is fading is the on-screen singing.",
+ "key_facts": [
+  {
+   "fact": "Hollywood released more than 100 musicals in 1930 and only 14 in 1931; theatre managers put up signs assuring buyers their film was not a musical.",
+   "source": "Musicals101",
+   "url": "https://musicals101.com/1930film.htm",
+   "date": "1930-1931"
+  },
+  {
+   "fact": "The 1948 United States v. Paramount ruling forced studios to split production from theatre chains; it is widely seen as the end of the studio system.",
+   "source": "National Constitution Center",
+   "url": "https://constitutioncenter.org/blog/the-day-the-supreme-court-killed-hollywoods-studio-system/",
+   "date": "1948"
+  },
+  {
+   "fact": "After 1955 MGM's musical output fell to four titles each in 1956, 1957 and 1958, then barely one a year for the next decade.",
+   "source": "AV Club",
+   "url": "https://www.avclub.com/mgm-musicals-1798224529",
+   "date": "1956-1968"
+  },
+  {
+   "fact": "The Sound of Music grossed $285M on an $8.2M budget; Fox's follow-ups flopped: Doctor Dolittle cost $17M and earned back $9M, Star! cost $14M, Hello, Dolly! cost $25M. Fox head Richard Zanuck compared Star! to the Ford Edsel.",
+   "source": "SlashFilm",
+   "url": "https://www.slashfilm.com/1590737/the-sound-of-music-fox-success-studio-copycat-flops",
+   "date": "1965-1969"
+  },
+  {
+   "fact": "Combined losses on Doctor Dolittle, Star! and Hello, Dolly! are put at about $100 million for Fox.",
+   "source": "Moving Image Source",
+   "url": "https://movingimagesource.us/articles/one-through-the-heart-20110620",
+   "date": "1967-1969"
+  },
+  {
+   "fact": "Alam Ara, India's first talkie, released 14 March 1931 at Majestic Cinema, Bombay. It had 7 songs, cost ₹40,000, and police used batons to control crowds. No print survives.",
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Alam_Ara",
+   "date": "1931-03"
+  },
+  {
+   "fact": "Alam Ara's 'De De Khuda Ke Naam Pe', sung by Wazir Mohammed Khan, is recognised as the first song of Hindi cinema.",
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Alam_Ara",
+   "date": "1931"
+  },
+  {
+   "fact": "Indrasabha (Madan Theatres, 1932) holds the Guinness record for most songs in a film musical with 71; other sources count 69 or 72.",
+   "source": "Guinness World Records",
+   "url": "https://www.guinnessworldrecords.com/world-records/76131-most-songs-in-a-film-musical",
+   "date": "1932"
+  },
+  {
+   "fact": "Indrasabha adapts Agha Hasan Amanat's Urdu play Inder Sabha, first staged in 1853.",
+   "source": "Wikipedia",
+   "url": "https://www.Wikipedia.org/wiki/Indrasabha",
+   "date": "1853"
+  },
+  {
+   "fact": "The first Parsi theatre company staged its first play in 1853; by 1860 Bombay had over 20 Parsi theatre groups, and in the early 1900s many producers moved to film.",
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Parsi_theatre",
+   "date": "1853-1900s"
+  },
+  {
+   "fact": "Javed Akhtar credits Urdu Parsi theatre's ghazal, thumri and kajri traditions as the basis for Bollywood's filmi ghazal, thumri and kajri.",
+   "source": "Wikipedia (Parsi theatre)",
+   "url": "https://en.wikipedia.org/wiki/Parsi_theatre",
+   "date": "n.d."
+  },
+  {
+   "fact": "Playback singing entered Hindi film with Nitin Bose's Dhoop Chhaon (1935), music by RC Boral and Pankaj Mullick; Parul Ghosh sang 'Main Khush Hona Chahoon'. One DNA piece says 1936, and the Bengali version Bhagya Chakra may have used it first.",
+   "source": "Wikipedia / Hindustan Times",
+   "url": "https://en.wikipedia.org/wiki/Dhoop_Chhaon_(1935_film)",
+   "date": "1935"
+  },
+  {
+   "fact": "In winter 1952 I&B minister B.V. Keskar barred film songs from national radio, calling them vulgar and Westernised.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/features/2024/2/22/ameen-sayani-indias-king-of-radio-signs-off",
+   "date": "1952"
+  },
+  {
+   "fact": "Binaca Geetmala first aired on Radio Ceylon on 3 December 1952, hosted by 20-year-old Ameen Sayani; at its peak it had about 400 radio clubs writing in.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/features/2024/2/22/ameen-sayani-indias-king-of-radio-signs-off",
+   "date": "1952-12"
+  },
+  {
+   "fact": "AIR launched Vividh Bharati in 1957 to win listeners back from Radio Ceylon. Geetmala moved to Vividh Bharati in 1989 and ran until 1994.",
+   "source": "Wikipedia (Binaca Geetmala)",
+   "url": "https://en.wikipedia.org/wiki/Binaca_Geetmala",
+   "date": "1957 / 1989-1994"
+  },
+  {
+   "fact": "In the 1980s T-Series cassettes sold for about ₹25 versus ₹36-45 for HMV-type rivals, helped by small-scale-industry excise exemption; T-Series was also linked to the piracy trade of the time.",
+   "source": "ICMR case study",
+   "url": "https://icmrindia.org/free%20resources/casestudies/t-series-Business%20Ethics%20Case.htm",
+   "date": "1980s"
+  },
+  {
+   "fact": "Aashiqui (1990) made T-Series one of India's top music labels.",
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/T-Series_(company)",
+   "date": "1990"
+  },
+  {
+   "fact": "Rocky Aur Rani Kii Prem Kahaani (₹178 cr total cost) sold music rights to Saregama for ₹30 cr, satellite to Colors for ₹50 cr, digital to Prime Video for ₹80 cr before release.",
+   "source": "Bollywood Hungama",
+   "url": "https://www.bollywoodhungama.com/news/box-office-special-features/budgeted-rs-178-cr-rocky-aur-rani-kii-prem-kahaani-recovers-90-investment-sale-satellite-digital-music-rights",
+   "date": "2023-07"
+  },
+  {
+   "fact": "T-Series reportedly paid a ₹75 crore refundable advance for music of Ramayana Parts 1 and 2; Sony reportedly bid up to ₹70 crore. Called a record for a Hindi film.",
+   "source": "Hollywood Reporter India / Pinkvilla",
+   "url": "https://www.hollywoodreporterindia.com/features/insight/t-series-locks-ramayana-music-rights-for-75-crore-advance-trailer-to-release-tomorrow",
+   "date": "2026-07"
+  },
+  {
+   "fact": "Dhurandhar 2 music rights: Bollywood Hungama says ₹27 cr, Variety India said ₹50-60 cr, Pinkvilla cites ₹54 cr. The first Dhurandhar went to Saregama for a reported ₹15 cr.",
+   "source": "Sacnilk / Pinkvilla",
+   "url": "https://sacnilk.com/news/How_Much_TSeries_Paid_To_Secure_Dhurandhar_2s_Music_Rights_Find_Out",
+   "date": "2026-02"
+  },
+  {
+   "fact": "Film music was 57% of music consumed in India in 2025, down from 65% in 2023; the music segment earned ₹5,900 crore, up 10%.",
+   "source": "FICCI-EY via Mint / bestmediainfo",
+   "url": "https://bestmediainfo.com/insights/indias-me-sector-rises-to-rs-278-trillion-set-to-touch-rs-33-trillion-by-2028-11257949",
+   "date": "2026-03"
+  },
+  {
+   "fact": "Hanuman Chalisa got 1.5x the streams of 2025's biggest film song, the Saiyaara title track.",
+   "source": "NewsKarnataka (FICCI-EY)",
+   "url": "https://newskarnataka.com/entertainment/hanuman-chalisa-dominates-streaming-over-saiyaara-track/12042026/",
+   "date": "2026-04"
+  },
+  {
+   "fact": "Saiyaara's title track became the first Indian song to top Spotify's Global Top 50.",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/entertainment/saiyaara-title-track-becomes-first-indian-song-to-top-spotify-global-chart-nc-125072800770_1.html",
+   "date": "2025-07"
+  },
+  {
+   "fact": "Songs receded into the background of Hindi films between 2009 and 2013; the montage song and end-credit song took over. Dev D (2009) still had 18 songs.",
+   "source": "Film Companion",
+   "url": "https://www.filmcompanion.in/features/indepth-stories/does-bollywood-have-a-song-shaped-problem",
+   "date": "2022-10"
+  },
+  {
+   "fact": "Studios cut singing from trailers for Wonka, Mean Girls and The Color Purple; a former trailer editor said studios 'believe people won't go see a musical'.",
+   "source": "The Ringer",
+   "url": "https://www.theringer.com/2023/12/15/movies/hollywood-hiding-musicals-wonka-the-color-purple-mean-girls-trailers",
+   "date": "2023-12"
+  },
+  {
+   "fact": "Wicked (2024) grossed about $758.7M worldwide, the biggest Broadway adaptation ever, passing Mamma Mia! ($611M).",
+   "source": "The Numbers / Billboard",
+   "url": "https://www.billboard.com/lists/broadway-musical-films-biggest-box-office-wicked/",
+   "date": "2024-2025"
+  },
+  {
+   "fact": "J.B.H. Wadia's Naujawan (1937) is cited as India's first songless talkie; Ittefaq (1969) was a songless hit grossing nearly ₹2 crore.",
+   "source": "Wikipedia list of Indian films without songs",
+   "url": "https://en.wikipedia.org/wiki/List_of_Indian_films_without_songs",
+   "date": "1937 / 1969"
+  },
+  {
+   "fact": "Zee TV's Antakshari ran 1993 to 2007, turning a family word-chain game played with film songs into prime-time TV; Annu Kapoor hosted from 1994.",
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Antakshari_(TV_series)",
+   "date": "1993-2007"
+  }
+ ],
+ "numbers": [
+  {
+   "value": "71 songs",
+   "label": "Songs in Indrasabha (1932), Guinness record",
+   "context": "A modern Hindi film has 4 to 8; Alam Ara a year earlier had 7",
+   "url": "https://www.guinnessworldrecords.com/world-records/76131-most-songs-in-a-film-musical"
+  },
+  {
+   "value": "100+ to 14",
+   "label": "Hollywood musicals released in 1930 vs 1931",
+   "context": "Hollywood's first musical crash came the same year India's first talkie was all songs",
+   "url": "https://musicals101.com/1930film.htm"
+  },
+  {
+   "value": "$100 million",
+   "label": "Fox's combined losses on Doctor Dolittle, Star! and Hello, Dolly! (1967-69)",
+   "context": "Right after The Sound of Music made $285M on $8.2M",
+   "url": "https://movingimagesource.us/articles/one-through-the-heart-20110620"
+  },
+  {
+   "value": "₹40,000",
+   "label": "Budget of Alam Ara (1931)",
+   "context": "Ramayana's music deal alone is ₹75 crore, about 18,750 times that",
+   "url": "https://en.wikipedia.org/wiki/Alam_Ara"
+  },
+  {
+   "value": "₹25 vs ₹36-45",
+   "label": "T-Series cassette price vs rivals in the 1980s",
+   "context": "Cheap cassettes put film songs into every bus, dhaba and shaadi",
+   "url": "https://icmrindia.org/free%20resources/casestudies/t-series-Business%20Ethics%20Case.htm"
+  },
+  {
+   "value": "₹30 cr of ₹178 cr",
+   "label": "Rocky Aur Rani music rights vs total cost (about 17%)",
+   "context": "Music paid back roughly one rupee in six before a single ticket sold",
+   "url": "https://www.bollywoodhungama.com/news/box-office-special-features/budgeted-rs-178-cr-rocky-aur-rani-kii-prem-kahaani-recovers-90-investment-sale-satellite-digital-music-rights"
+  },
+  {
+   "value": "₹75 cr",
+   "label": "Reported T-Series advance for Ramayana Parts 1 and 2 music (July 2026)",
+   "context": "Refundable advance; reported record for a Hindi film. Pushpa 2 music sold for a reported ₹65 cr",
+   "url": "https://www.hollywoodreporterindia.com/features/insight/t-series-locks-ramayana-music-rights-for-75-crore-advance-trailer-to-release-tomorrow"
+  },
+  {
+   "value": "₹27 cr / ₹54 cr / ₹50-60 cr",
+   "label": "Conflicting reports of Dhurandhar 2 music rights",
+   "context": "Flag on screen as 'reported'. The first film's rights went for about ₹15 cr",
+   "url": "https://sacnilk.com/news/How_Much_TSeries_Paid_To_Secure_Dhurandhar_2s_Music_Rights_Find_Out"
+  },
+  {
+   "value": "65% to 57%",
+   "label": "Film music share of India's music consumption, 2023 vs 2025",
+   "context": "Still the majority, but falling as indie and devotional grow",
+   "url": "https://bestmediainfo.com/insights/indias-me-sector-rises-to-rs-278-trillion-set-to-touch-rs-33-trillion-by-2028-11257949"
+  },
+  {
+   "value": "₹5,900 cr",
+   "label": "India music segment revenue 2025 (FICCI-EY), up 10%",
+   "context": "EY-IPRS gives a narrower ₹5,433 cr for labels and publishers; flag the difference",
+   "url": "https://bestmediainfo.com/insights/indias-me-sector-rises-to-rs-278-trillion-set-to-touch-rs-33-trillion-by-2028-11257949"
+  },
+  {
+   "value": "1.5x",
+   "label": "Hanuman Chalisa streams vs Saiyaara title track in 2025",
+   "context": "The biggest film song of the year lost to a devotional track",
+   "url": "https://newskarnataka.com/entertainment/hanuman-chalisa-dominates-streaming-over-saiyaara-track/12042026/"
+  },
+  {
+   "value": "~800 million",
+   "label": "YouTube views on YRF's Saiyaara title song video (Dec 2026)",
+   "context": "One song video out-viewed most films' entire trailers",
+   "url": "https://www.youtube.com/watch?v=BSJa1UytM8w"
+  },
+  {
+   "value": "₹570 cr",
+   "label": "Saiyaara worldwide gross (THR India estimate)",
+   "context": "Made on about ₹60 cr; other trade reports give ₹404 cr, so flag",
+   "url": "https://www.hollywoodreporterindia.com/features/insight/viral-heartbreak-how-saiyaara-tere-ishk-mein-and-ek-deewane-ki-deewaniyat-used-music-reels-and-anguish-to-rule-2025-box-office"
+  },
+  {
+   "value": "$758.7M",
+   "label": "Wicked (2024) worldwide gross",
+   "context": "Proof Hollywood still makes money on musicals, even while hiding songs in trailers",
+   "url": "https://www.billboard.com/lists/broadway-musical-films-biggest-box-office-wicked/"
+  },
+  {
+   "value": "42 years",
+   "label": "Binaca/Cibaca Geetmala run, 1952 to 1994",
+   "context": "Longer than most Bollywood careers; Lata had 19 songs on its year-end lists",
+   "url": "https://en.wikipedia.org/wiki/Binaca_Geetmala"
+  },
+  {
+   "value": "~97%",
+   "label": "Share of India's music streams that are free or ad-supported",
+   "context": "Why streams do not turn into big money for film producers",
+   "url": "https://www.businesstoday.in/trending/entertainment/story/one-song-multiple-owners-who-actually-makes-money-when-you-play-a-bollywood-hit-571453-2026-12-06"
+  }
+ ],
+ "timeline": [
+  {
+   "date": "c. 200 BCE-200 CE",
+   "event": "Natyashastra treats drama, music and dance as one performance art (dating contested)"
+  },
+  {
+   "date": "1853",
+   "event": "Amanat's Inder Sabha staged; first Parsi theatre company performs in Bombay"
+  },
+  {
+   "date": "1927-1930",
+   "event": "Sound arrives in Hollywood; 100+ musicals released in 1930"
+  },
+  {
+   "date": "1931",
+   "event": "Hollywood musicals crash to 14; India's Alam Ara (14 March) opens with 7 songs"
+  },
+  {
+   "date": "1932",
+   "event": "Indrasabha released with about 71 songs"
+  },
+  {
+   "date": "1935",
+   "event": "Dhoop Chhaon introduces playback singing in Hindi film"
+  },
+  {
+   "date": "1937",
+   "event": "Naujawan, first songless Indian talkie"
+  },
+  {
+   "date": "1948",
+   "event": "US v. Paramount ruling begins break-up of Hollywood's studio system"
+  },
+  {
+   "date": "1952",
+   "event": "Keskar pushes film songs off AIR; Binaca Geetmala debuts on Radio Ceylon (3 Dec); Singin' in the Rain released"
+  },
+  {
+   "date": "1957",
+   "event": "AIR launches Vividh Bharati to win back film-song listeners"
+  },
+  {
+   "date": "1965",
+   "event": "The Sound of Music becomes a giant hit"
+  },
+  {
+   "date": "1967-1969",
+   "event": "Doctor Dolittle, Star!, Hello, Dolly! flop; about $100M in losses"
+  },
+  {
+   "date": "1969",
+   "event": "Ittefaq, a songless Hindi hit"
+  },
+  {
+   "date": "1980s",
+   "event": "T-Series' cheap cassettes spread film music nationwide"
+  },
+  {
+   "date": "1990",
+   "event": "Aashiqui makes T-Series a top label"
+  },
+  {
+   "date": "1993",
+   "event": "Zee Antakshari begins on TV"
+  },
+  {
+   "date": "1994",
+   "event": "Geetmala ends; Hum Aapke Hain Koun cements the film-song wedding"
+  },
+  {
+   "date": "2009-2013",
+   "event": "Songs move to background and montage in Hindi films"
+  },
+  {
+   "date": "2023",
+   "event": "Hollywood trailers hide songs (Wonka, Mean Girls); RRKPK music sells for ₹30 cr"
+  },
+  {
+   "date": "2024",
+   "event": "Wicked becomes biggest Broadway adaptation ever"
+  },
+  {
+   "date": "2025",
+   "event": "Saiyaara title track tops Spotify Global; film music share falls to 57%; Dhurandhar uses retro songs as score"
+  },
+  {
+   "date": "July 2026",
+   "event": "Ramayana music rights reportedly go to T-Series for ₹75 cr"
+  }
+ ],
+ "people": [
+  {
+   "name": "Ardeshir Irani",
+   "role": "Director-producer of Alam Ara (1931)",
+   "why_matters": "Made the first Indian talkie a song film from day one"
+  },
+  {
+   "name": "Wazir Mohammed Khan",
+   "role": "Actor-singer in Alam Ara",
+   "why_matters": "Sang 'De De Khuda Ke Naam Pe', counted as Hindi cinema's first song"
+  },
+  {
+   "name": "Agha Hasan Amanat",
+   "role": "Urdu playwright of Inder Sabha (1853)",
+   "why_matters": "His play became Indrasabha, the 71-song film; a direct theatre-to-cinema bridge"
+  },
+  {
+   "name": "Nitin Bose and R.C. Boral",
+   "role": "Director and composer, New Theatres",
+   "why_matters": "Introduced playback singing with Dhoop Chhaon (1935)"
+  },
+  {
+   "name": "Parul Ghosh",
+   "role": "Singer",
+   "why_matters": "Sang 'Main Khush Hona Chahoon', often called India's first playback singer"
+  },
+  {
+   "name": "B.V. Keskar",
+   "role": "I&B minister 1950-1962",
+   "why_matters": "His ban on film songs on AIR backfired and created Binaca Geetmala"
+  },
+  {
+   "name": "Ameen Sayani (1932-2024)",
+   "role": "Host of Binaca Geetmala",
+   "why_matters": "Made the weekly film-song countdown a national ritual for 42 years"
+  },
+  {
+   "name": "Gulshan Kumar",
+   "role": "T-Series founder",
+   "why_matters": "Cheap cassettes and Aashiqui turned film music into a mass business; later murdered in 1997 (sensitive)"
+  },
+  {
+   "name": "Bhushan Kumar",
+   "role": "T-Series head",
+   "why_matters": "Behind today's record music-rights deals (Ramayana, Dhurandhar 2)"
+  },
+  {
+   "name": "Javed Akhtar",
+   "role": "Screenwriter, lyricist",
+   "why_matters": "Links film songs to Parsi theatre and criticises directors who push songs into the background"
+  },
+  {
+   "name": "Karan Johar",
+   "role": "Director-producer",
+   "why_matters": "Said Indian cinema 'would be soulless without music'"
+  },
+  {
+   "name": "Mohit Suri",
+   "role": "Director of Saiyaara",
+   "why_matters": "Uses songs 'as a screenplay'; Saiyaara proved song-led films still pay"
+  },
+  {
+   "name": "Irshad Kamil",
+   "role": "Lyricist (Saiyaara, Rockstar)",
+   "why_matters": "Says lip-synced songs 'connect more' and music now drives first-day numbers"
+  },
+  {
+   "name": "Anurag Kashyap",
+   "role": "Director",
+   "why_matters": "Part of the generation that moved songs into the background, yet Dev D had 18 songs"
+  },
+  {
+   "name": "Arthur Freed",
+   "role": "MGM producer",
+   "why_matters": "His unit made the Golden Age musicals Hollywood could not sustain after the studio system broke"
+  },
+  {
+   "name": "Richard Zanuck",
+   "role": "20th Century Fox head",
+   "why_matters": "Green-lit the late-60s musical gamble and compared Star! to the Edsel"
+  },
+  {
+   "name": "Rachel Dwyer",
+   "role": "Film scholar, SOAS",
+   "why_matters": "Argues songs are 'where the genius of this form lies' and that they 'live on outside the cinema'"
+  },
+  {
+   "name": "Anna Morcom",
+   "role": "Ethnomusicologist, author of Hindi Film Songs and the Cinema",
+   "why_matters": "Argues film songs are situational, dramatic sequences, not detachable extras"
+  },
+  {
+   "name": "Annu Kapoor",
+   "role": "Host of Zee Antakshari",
+   "why_matters": "Put the family film-song game on national TV"
+  }
+ ],
+ "audience_talk": {
+  "summary": "Indian viewers split hard on this. One camp, loud in Hindi and Hinglish comments, says Hollywood is 'professional' and songs are a speed breaker that should be replaced with BGM. A bigger, warmer camp treats songs as the best part of Indian cinema, and their mood in 2025-26 is relief: the Saiyaara title song's top comments read 'Old Bollywood is coming back'. Older viewers carry deep radio nostalgia: Wednesday 8 pm Binaca Geetmala, whole villages going silent, fathers noting down the 20 songs every week. In English-language comment sections under Hollywood musical video essays, Indian viewers show up to say 'Death of musicals? Bollywood has you covered', and Western viewers mock the 'people don't burst into song' complaint while accepting flying aliens. The angry thread is about quality, not existence: T-Series remixes, autotune, 'punjabification' of every soundtrack, and singers like Sonu Nigam losing work. Students find Alam Ara because it is in the Class 8 Hindi NCERT book and are surprised the 1931 film is lost. Nobody in comments knows how much money music rights bring, and Dhruv Rathee's audience explicitly asked for a video on the music business model.",
+  "themes": [
+   {
+    "theme": "Bollywood as the place musicals never died",
+    "share": "common",
+    "what_they_say": "Under Western video essays on the death of the musical, Indian and Western viewers point to Bollywood as the answer and mock the realism complaint.",
+    "quotes": [
+     {
+      "text": "Death of musicals? Bollywood has you covered.",
+      "platform": "YouTube",
+      "likes": 1500,
+      "url": "https://www.youtube.com/watch?v=b8o7LzGqc3E"
+     },
+     {
+      "text": "Having grown up watching Bollywood movies, there are very few Hollywood musicals that can impress me. The Indian cinema dance numbers have undoubtedly set my standards very very high.",
+      "platform": "YouTube",
+      "likes": 2700,
+      "url": "https://www.youtube.com/watch?v=cjZBJ4ilvCg"
+     },
+     {
+      "text": "To everyone who loved the \"Just Ken\" song in Barbie: You will love Bollywood, trust me.",
+      "platform": "YouTube",
+      "likes": 1900,
+      "url": "https://www.youtube.com/watch?v=cjZBJ4ilvCg"
+     },
+     {
+      "text": "People can suspend disbelief on people flying, monsters, aliens, spaceships, magic, whatever...but not people bursting out into songs????",
+      "platform": "YouTube",
+      "likes": 2900,
+      "url": "https://www.youtube.com/watch?v=cjZBJ4ilvCg"
+     },
+     {
+      "text": "I think realism has gone a little TOO far in movies these days. To the point where people try and mumble in a realistic way and the acting suffers because of it",
+      "platform": "YouTube",
+      "likes": 4000,
+      "url": "https://www.youtube.com/watch?v=cjZBJ4ilvCg"
+     }
+    ]
+   },
+   {
+    "theme": "Songs are a speed breaker, Hollywood is 'professional'",
+    "share": "common",
+    "what_they_say": "A section of young Indian viewers see songs as filler and want BGM instead; others push back that songs should fit the scene, citing 3 Idiots.",
+    "quotes": [
+     {
+      "text": "Hollywood wale professional way mein movies banate hai",
+      "platform": "YouTube",
+      "likes": 79,
+      "url": "https://www.youtube.com/watch?v=7xX0Qob6qFY"
+     },
+     {
+      "text": "Hollywood faltu ki cheeze nhi daalta.😄😄😄😄",
+      "platform": "YouTube",
+      "likes": 33,
+      "url": "https://www.youtube.com/watch?v=7xX0Qob6qFY"
+     },
+     {
+      "text": "Songs ki jagah BGM add karein to bahut achha lagega",
+      "platform": "YouTube",
+      "likes": 26,
+      "url": "https://www.youtube.com/watch?v=7xX0Qob6qFY"
+     },
+     {
+      "text": "Music and Film Industry are separate in America  But Music and Film industry are connected in India,Pakistan and Bangladesh",
+      "platform": "YouTube",
+      "likes": 25,
+      "url": "https://www.youtube.com/watch?v=7xX0Qob6qFY"
+     },
+     {
+      "text": "Jab Hollywood songs karega to cool lagela. Nothing just our mindset",
+      "platform": "YouTube",
+      "likes": 23,
+      "url": "https://www.youtube.com/watch?v=7xX0Qob6qFY"
+     },
+     {
+      "text": "Item Songs nahi hone chahiye ,baki type k songs hone chahiye movie mein",
+      "platform": "YouTube",
+      "likes": 8,
+      "url": "https://www.youtube.com/watch?v=7xX0Qob6qFY"
+     }
+    ]
+   },
+   {
+    "theme": "Radio nostalgia: Binaca Geetmala Wednesdays",
+    "share": "dominant",
+    "what_they_say": "Older listeners describe Geetmala as a weekly ritual that stopped homework, dinner and whole villages.",
+    "quotes": [
+     {
+      "text": "मुझे याद है बुधवार की शाम ८ से ९ बजें तक पुरे गाव में सन्नाटा छा जाता था, सिर्फ अमिन सयानी की कांमेट्री पर बेहतरिन गीत गुंजते थे.",
+      "platform": "YouTube",
+      "likes": 603,
+      "url": "https://www.youtube.com/watch?v=JWxR_5z_H38"
+     },
+     {
+      "text": "In 1958 this month when I got married,my wife missed listening to Binaca Gwwt Mala as I did not have a Radio. So, I bought a Radio on instalments and thus began my love for this unique programme",
+      "platform": "YouTube",
+      "likes": 191,
+      "url": "https://www.youtube.com/watch?v=JWxR_5z_H38"
+     },
+     {
+      "text": "Those days, we kids were expected to complete our homework and studies before 8 p.m, in order to listen to this wonderful program.",
+      "platform": "YouTube",
+      "likes": 147,
+      "url": "https://www.youtube.com/watch?v=JWxR_5z_H38"
+     },
+     {
+      "text": "My Dad use to note down 20 songs in every week & keep his record correct & listening year's best 20 songs at the end of the year use to be a real feast. My father was not even eating food drinking water during that 1 hour. Golden Memories",
+      "platform": "YouTube",
+      "likes": 96,
+      "url": "https://www.youtube.com/watch?v=JWxR_5z_H38"
+     },
+     {
+      "text": "My sister used to keep a note book ready to write down the lyrics of the hit songs - what a crazy scramble it used to be - we had to keep silent while she wrote furiously, in Hindi! And it was amazing because we were English speaking, convenent schooled, and often speaking Malayalam at home :-)",
+      "platform": "YouTube",
+      "likes": 33,
+      "url": "https://www.youtube.com/watch?v=JWxR_5z_H38"
+     },
+     {
+      "text": "Aashiqui ki casset ke chakkar mein tape recorder ka kam Chala tha",
+      "platform": "YouTube",
+      "likes": 2,
+      "url": "https://www.youtube.com/watch?v=G6GCweiUcg0"
+     }
+    ]
+   },
+   {
+    "theme": "'Old Bollywood is back' after Saiyaara",
+    "share": "dominant",
+    "what_they_say": "The Saiyaara title song's top comments celebrate the return of the song-led romance and credit lyricist and singer by name.",
+    "quotes": [
+     {
+      "text": "Feels like we're back in year 2013/2014 😍😭",
+      "platform": "YouTube",
+      "likes": 32000,
+      "url": "https://www.youtube.com/watch?v=BSJa1UytM8w"
+     },
+     {
+      "text": "It gives Ashiqui 2 , Malang vibes... So good... Old Bollywood is coming back 😍",
+      "platform": "YouTube",
+      "likes": 23000,
+      "url": "https://www.youtube.com/watch?v=BSJa1UytM8w"
+     },
+     {
+      "text": "Old Bollywood musical Era Is Coming back Thanks Yrf 😢😢 ❤❤.",
+      "platform": "YouTube",
+      "likes": 18000,
+      "url": "https://www.youtube.com/watch?v=BSJa1UytM8w"
+     },
+     {
+      "text": "People need to praise the lyricist Irshad Kamil also for giving such blockbusters.",
+      "platform": "YouTube",
+      "likes": 3400,
+      "url": "https://www.youtube.com/watch?v=BSJa1UytM8w"
+     }
+    ]
+   },
+   {
+    "theme": "Anger at today's film music quality and the label system",
+    "share": "common",
+    "what_they_say": "Viewers blame T-Series remixes, autotune and Punjabi-heavy soundtracks, and say labels push out singers; some now prefer indie artists or stick to 90s songs.",
+    "quotes": [
+     {
+      "text": "TSeries x Tanishk bagchi x Nora Fatehi x Neha Kakkar - one of the biggest reasons for all this shit",
+      "platform": "YouTube",
+      "likes": 2200,
+      "url": "https://www.youtube.com/watch?v=FJkKXx6UvQ0"
+     },
+     {
+      "text": "Actors= Botox, surgery  Music= Autotune, Remix  Every actors looks similar and every song looks similar.",
+      "platform": "YouTube",
+      "likes": 1300,
+      "url": "https://www.youtube.com/watch?v=FJkKXx6UvQ0"
+     },
+     {
+      "text": "I think the downfall of bollywood music is exactly the reason why so many independent artists and platforms are getting recognition....and honestly somewhere I am happy this is happening... enough of the t series monopoly ...in India there is no culture of independent artists.. it's always playback and bollywood",
+      "platform": "YouTube",
+      "likes": 357,
+      "url": "https://www.youtube.com/watch?v=FJkKXx6UvQ0"
+     },
+     {
+      "text": "We still listen only 90's songs.. Kumar Sanu, udit Narayan, Alka Yagnik etc.",
+      "platform": "YouTube",
+      "likes": 276,
+      "url": "https://www.youtube.com/watch?v=FJkKXx6UvQ0"
+     },
+     {
+      "text": "When singers like Sonu Nigam, Shankar Mahadevan, Hariharan go out of market in mainstream cinema.. You know Indian music is in trouble.",
+      "platform": "YouTube",
+      "likes": 597,
+      "url": "https://www.youtube.com/watch?v=HKzuwDxubBY"
+     },
+     {
+      "text": "That's why honey singh understood the game & appeared in every video of his songs 🔥",
+      "platform": "YouTube",
+      "likes": 93,
+      "url": "https://www.youtube.com/watch?v=HKzuwDxubBY"
+     }
+    ]
+   },
+   {
+    "theme": "Curiosity about early talkies and record song counts",
+    "share": "niche",
+    "what_they_say": "Students arrive via the Class 8 NCERT chapter on Alam Ara; others ask why Indrasabha needed so many songs and point to marathon Marathi sangeet natak.",
+    "quotes": [
+     {
+      "text": "Anyone from Class 8, reading hindi NCERT??",
+      "platform": "YouTube",
+      "likes": 5700,
+      "url": "https://www.youtube.com/watch?v=znyOOSUafBY"
+     },
+     {
+      "text": "This is 1973 Alam Ara Not the original 1931 movie which is lost forever.",
+      "platform": "YouTube",
+      "likes": 103,
+      "url": "https://www.youtube.com/watch?v=znyOOSUafBY"
+     },
+     {
+      "text": "मराठी संगीत नाटक एक जमाने में १२-१४ घंटे तक चलता था।",
+      "platform": "YouTube",
+      "likes": 4,
+      "url": "https://www.youtube.com/watch?v=k-tfzMcSjfI"
+     },
+     {
+      "text": "Indra shabha me itne gane que rakhe gaye",
+      "platform": "YouTube",
+      "likes": 1,
+      "url": "https://www.youtube.com/watch?v=k-tfzMcSjfI"
+     }
+    ]
+   },
+   {
+    "theme": "People want the money story",
+    "share": "niche",
+    "what_they_say": "Viewers of business explainers ask how music rights and labels actually earn.",
+    "quotes": [
+     {
+      "text": "We also wants to know about how Music industry in India works and it's business model. Dear Dhruv please make a video on this topic",
+      "platform": "YouTube",
+      "likes": 1500,
+      "url": "https://www.youtube.com/watch?v=w6l4Gsqgi9U"
+     },
+     {
+      "text": "Maza aagaya wat a podcast  ...I still remember buying cassettes from TIPS..it was all sold out..",
+      "platform": "YouTube",
+      "likes": 4,
+      "url": "https://www.youtube.com/watch?v=8zIyylFN270"
+     }
+    ]
+   }
+  ],
+  "questions_people_ask": [
+   "Why do Indian movies have songs when Hollywood movies don't?",
+   "Did Hollywood ever make films full of songs?",
+   "Which film has the most songs ever? Was it really 71 or 72?",
+   "Is the original Alam Ara (1931) available anywhere?",
+   "Who actually sings the songs, and why don't actors sing themselves?",
+   "How much money does a film make from its songs?",
+   "Why are songs now played in the background instead of being sung by the hero?",
+   "Why are so many Bollywood songs Punjabi or remixes now?",
+   "Why do Hollywood trailers hide that a film is a musical?",
+   "Are there Bollywood hits with no songs at all?"
+  ],
+  "search_and_trend_notes": "Interest spikes around song-led hits (Saiyaara, July 2025: '20 july wale attendance lagao' and date-stamp comments are a running joke under the title track), big music-rights deal news (Ramayana ₹75 cr, July 2026; Dhurandhar 2, Feb 2026), Ameen Sayani's death (Feb 2024), and Oscar season (Naatu Naatu 2023). Running jokes: 'people don't just burst into song', 'Hollywood hides its musicals', 'punjabification of Bollywood', and NCERT Class 8 students flocking to Alam Ara. Hollywood side: Wicked (Nov 2024) and Wicked: For Good (Nov 2025) revived 'are musicals back' discourse."
+ },
+ "perception": {
+  "mainstream_view": "Most people think songs are just an Indian habit, or a way to dodge censorship and show romance, and that Hollywood never had them. Many younger urban viewers think songs are dated and Hollywood is more 'realistic'.",
+  "camps": [
+   {
+    "name": "Songs are our soul",
+    "believes": "Songs are what make Indian cinema Indian and should be lip-synced and celebrated",
+    "who": "Karan Johar, Farah Khan, Javed Akhtar, older audiences, Saiyaara fans"
+   },
+   {
+    "name": "Realism camp",
+    "believes": "Songs break the story; use BGM or no songs",
+    "who": "Multiplex-era directors, some young viewers who compare with Hollywood"
+   },
+   {
+    "name": "Songs as business",
+    "believes": "Songs exist because they pay for and market the film",
+    "who": "Labels, trade analysts, producers"
+   },
+   {
+    "name": "Quality, not quantity",
+    "believes": "Songs are fine, but remixes, autotune and label monopolies ruined them",
+    "who": "YouTube music commentators and their audiences"
+   }
+  ],
+  "myths": [
+   {
+    "myth": "Hollywood never had song-and-dance films.",
+    "reality": "Hollywood made 100+ musicals in 1930 and ran a Golden Age through the 1950s; it still makes hits like Wicked ($758.7M).",
+    "url": "https://musicals101.com/1930film.htm"
+   },
+   {
+    "myth": "Bollywood songs exist only because of censorship of kissing.",
+    "reality": "Songs were there from the first talkie (1931) and come from Parsi theatre, which was full of songs from the 1850s.",
+    "url": "https://en.wikipedia.org/wiki/Parsi_theatre"
+   },
+   {
+    "myth": "You can watch Alam Ara on YouTube.",
+    "reality": "The 1931 film is lost; the popular upload is the 1973 remake, as top commenters point out.",
+    "url": "https://en.wikipedia.org/wiki/Alam_Ara"
+   },
+   {
+    "myth": "Actors used to sing their own songs on screen in Bollywood's golden age.",
+    "reality": "Playback arrived in 1935, so the Golden Age voices were singers like Lata, Rafi and Kishore, not the stars.",
+    "url": "https://en.wikipedia.org/wiki/Dhoop_Chhaon_(1935_film)"
+   },
+   {
+    "myth": "Streaming made film songs a gold mine.",
+    "reality": "About 97% of Indian streams are free or ad-supported, and film music's share of consumption fell to 57% in 2025.",
+    "url": "https://www.businesstoday.in/trending/entertainment/story/one-song-multiple-owners-who-actually-makes-money-when-you-play-a-bollywood-hit-571453-2026-12-06"
+   }
+  ],
+  "what_nobody_is_saying": [
+   "Hollywood's 1930 'not a musical' posters and 2023's song-free Wonka trailers are the same move 93 years apart.",
+   "A government ban made film songs bigger: Keskar's 1952 AIR ban created Binaca Geetmala and then forced Vividh Bharati.",
+   "Playback is the real reason India could keep songs: it separated star from singer, so non-singing stars and realistic acting never had to fight the song.",
+   "Music rights are a pre-release insurance policy: roughly one rupee in six of RRKPK's cost came back from music before release.",
+   "Bollywood is not losing songs, it is losing lip-sync. Dhurandhar used retro songs as score and still charted the whole album."
+  ]
+ },
+ "lenses": [
+  {
+   "name": "Two industries, one fork in the road",
+   "angle": "Hollywood and Bollywood both started musical; Hollywood's studio factory collapsed, India's song economy did not",
+   "hook": "1930 mein Hollywood ne 100 musicals banaye. Phir kya hua?",
+   "structure": "1. Hollywood's 1930 boom and 1931 crash 2. Golden Age and studio collapse 3. 1960s flops 4. India's parallel path 5. Today",
+   "emotion": "curiosity",
+   "why_it_could_work": "Kills the myth that Hollywood never had songs; clean split-screen visual",
+   "risk": "Too much history for 60s; must move fast",
+   "fit": "b-roll VO"
+  },
+  {
+   "name": "Follow the money",
+   "angle": "Songs survive because they pay: cassettes, rights deals, pre-release recovery",
+   "hook": "Ramayana ne ek bhi ticket se pehle ₹75 crore kama liye.",
+   "structure": "1. ₹75 cr hook 2. What music rights are 3. RRKPK 17% math 4. T-Series cassette history 5. Streaming catch",
+   "emotion": "awe",
+   "why_it_could_work": "Hard numbers, business-curious audience asked for this",
+   "risk": "Deal figures are reported, not confirmed; must label",
+   "fit": "data graphic"
+  },
+  {
+   "name": "The ban that backfired",
+   "angle": "A minister banned film songs on radio in 1952 and accidentally made them a national obsession",
+   "hook": "1952 mein sarkar ne film songs ban kar diye the.",
+   "structure": "1. Keskar ban 2. Radio Ceylon and Ameen Sayani 3. Villages go silent on Wednesdays 4. Vividh Bharati surrender 5. Lesson",
+   "emotion": "nostalgia",
+   "why_it_could_work": "Story with villain, hero and twist; great archival audio",
+   "risk": "Political framing could invite unrelated comments",
+   "fit": "b-roll VO"
+  },
+  {
+   "name": "71 songs in one film",
+   "angle": "Indian cinema was born inside a song tradition: Parsi theatre to Indrasabha",
+   "hook": "Ek film mein 71 gaane. Guinness record. 1932.",
+   "structure": "1. Record 2. Where the play came from (1853) 3. Parsi theatre 4. Alam Ara 5. Why it stuck",
+   "emotion": "curiosity",
+   "why_it_could_work": "Shareable trivia, record-claim hook",
+   "risk": "Count conflict (69/71/72) must be acknowledged",
+   "fit": "talking head"
+  },
+  {
+   "name": "Hollywood is still hiding its musicals",
+   "angle": "Hollywood didn't stop loving songs, it got embarrassed by them",
+   "hook": "Wonka ek musical tha. Trailer ne aapse chhupaya.",
+   "structure": "1. Wonka/Mean Girls trailers 2. 1930 'not a musical' posters 3. Wicked's $759M 4. Bollywood never hid 5. Twist: now Bollywood hides lip-sync",
+   "emotion": "humour",
+   "why_it_could_work": "Fresh, contrarian, ties both sides",
+   "risk": "Needs trailer clips; copyright",
+   "fit": "screen recording"
+  },
+  {
+   "name": "Lip-sync is dying, songs aren't",
+   "angle": "The current shift is from singing hero to background track; songs still drive hits",
+   "hook": "Last time aapke hero ne screen pe gaana kab gaaya?",
+   "structure": "1. Hook 2. Multiplex realism 2009-13 3. Javed Akhtar's complaint 4. Saiyaara and Dhurandhar counter 5. Verdict",
+   "emotion": "nostalgia",
+   "why_it_could_work": "Every viewer has an opinion; strong comment bait",
+   "risk": "Could sound like 'old was better' rant",
+   "fit": "talking head"
+  },
+  {
+   "name": "Your wedding is a Bollywood film",
+   "angle": "Songs never left because Indians use them in life: sangeet, baraat, antakshari",
+   "hook": "Aapki shaadi ka playlist 90% filmi kyun hai?",
+   "structure": "1. Sangeet montage 2. HAHK 1994 3. Antakshari 1993 4. Folk roots of wedding songs 5. Why films need songs to enter life",
+   "emotion": "nostalgia",
+   "why_it_could_work": "Relatable, high share potential in wedding season",
+   "risk": "Thin hard data on weddings",
+   "fit": "skit"
+  },
+  {
+   "name": "Playback: the invention that saved songs",
+   "angle": "Hollywood needed stars who could sing; India split the job in 1935",
+   "hook": "Hollywood ko gaane wale stars chahiye the. India ne cheat code dhoondh liya.",
+   "structure": "1. Hollywood's singer-star problem 2. Dhoop Chhaon 1935 3. Lata, Rafi, Kishore 4. Stars free to just act 5. Today",
+   "emotion": "pride",
+   "why_it_could_work": "Original causal argument few have made",
+   "risk": "Simplifies Hollywood (it also dubbed voices, e.g. Marni Nixon)",
+   "fit": "b-roll VO"
+  },
+  {
+   "name": "Songs are the trailer",
+   "angle": "In India the song is released weeks early as the main ad; reels now do that job",
+   "hook": "Saiyaara ka trailer kisi ko yaad nahi. Gaana sabko.",
+   "structure": "1. Hook 2. Songs released before film 3. Reels and Spotify 4. ₹570 cr result 5. Hollywood can't do this",
+   "emotion": "curiosity",
+   "why_it_could_work": "Ties to creator's own reel world",
+   "risk": "Box office figures differ across trade sources",
+   "fit": "green screen"
+  }
+ ],
+ "hooks": [
+  {
+   "line": "Hollywood ne 1930 mein 100 se zyada musicals banaye the.",
+   "type": "stat"
+  },
+  {
+   "line": "Ek film, 71 gaane. Aur ye 1932 ki baat hai.",
+   "type": "stat"
+  },
+  {
+   "line": "1952 mein sarkar ne film songs radio se ban kar diye.",
+   "type": "story"
+  },
+  {
+   "line": "Ramayana ne release se pehle sirf gaano se ₹75 crore uthaye.",
+   "type": "stat"
+  },
+  {
+   "line": "Hollywood ko gaane pasand hain. Bas wo maanta nahi.",
+   "type": "contrarian"
+  },
+  {
+   "line": "Wonka musical tha. Trailer ne aapse chhupaya.",
+   "type": "contrarian"
+  },
+  {
+   "line": "Hindustan ki pehli talkie ka pehla shabd gaana tha.",
+   "type": "story"
+  },
+  {
+   "line": "Last time hero ne khud screen pe gaana kab gaaya?",
+   "type": "question"
+  },
+  {
+   "line": "Bollywood gaane nahi chhod raha. Lip-sync chhod raha hai.",
+   "type": "contrarian"
+  },
+  {
+   "line": "Ek minister ki galti ne Ameen Sayani ko star bana diya.",
+   "type": "story"
+  },
+  {
+   "line": "T-Series ka cassette ₹25 ka tha. Baaki ₹45 ke.",
+   "type": "stat"
+  },
+  {
+   "line": "Aapki shaadi ka playlist kisne likha? Bollywood ne.",
+   "type": "question"
+  },
+  {
+   "line": "Hollywood ka sabse bada musical flop: ek jiraffe, $17 million.",
+   "type": "visual"
+  },
+  {
+   "line": "Hanuman Chalisa ne Saiyaara ko streams mein haraya.",
+   "type": "stat"
+  },
+  {
+   "line": "1930 mein posters pe likha hota tha: ye musical nahi hai.",
+   "type": "visual"
+  },
+  {
+   "line": "Gaane film ka trailer bhi hain aur insurance bhi.",
+   "type": "contrarian"
+  }
+ ],
+ "scripts": [
+  {
+   "lens": "Two industries, one fork in the road",
+   "length_sec": 60,
+   "beats": [
+    {
+     "t": "0-3s",
+     "vo": "1930 mein Hollywood ne sau se zyada musicals banaye the.",
+     "visual": "Singin' in the Rain splash shot, quick cut to Hello Dolly trailer frame",
+     "text_overlay": "Hollywood 1930: 100+ musicals"
+    },
+    {
+     "t": "3-10s",
+     "vo": "Agle hi saal sirf 14. Theatres ne posters lagaye: ye musical nahi hai.",
+     "visual": "Counter drops 100 to 14; AI-generated 1930s marquee 'NOT A MUSICAL'",
+     "text_overlay": "1931: 14"
+    },
+    {
+     "t": "10-20s",
+     "vo": "Phir MGM ne Golden Age banaya. Contract pe singers, dancers, composers. Ek factory.",
+     "visual": "Gene Kelly clip, studio lot archive photo",
+     "text_overlay": "The studio factory"
+    },
+    {
+     "t": "20-30s",
+     "vo": "1948 mein court ne wo factory tod di. TV aaya. Aur 60s mein Fox ne teen mehenge musicals pe lagbhag 100 million dollar dooba diye.",
+     "visual": "Doctor Dolittle, Star!, Hello Dolly stills with red loss stamps",
+     "text_overlay": "~$100M lost"
+    },
+    {
+     "t": "30-42s",
+     "vo": "Usi time India mein Alam Ara aayi, saat gaano ke saath. Ek saal baad Indrasabha: 71 gaane. Ye Parsi theatre se aaye the, jahan har natak mein gaane hote the.",
+     "visual": "Alam Ara 1931 poster, Indrasabha text card, Parsi theatre photo",
+     "text_overlay": "1932: 71 songs"
+    },
+    {
+     "t": "42-52s",
+     "vo": "India ne 1935 mein playback banaya, radio pe Geetmala chali, aur gaane apni kamai karne lage. Aaj Ramayana ke gaane 75 crore mein bike hain.",
+     "visual": "Ameen Sayani photo, cassette, ₹75 cr number slam",
+     "text_overlay": "₹75 cr (reported)"
+    },
+    {
+     "t": "52-60s",
+     "vo": "Hollywood ne gaane chhode kyunki factory tooti. Hamari factory gaano pe hi chalti hai. Aapka favourite filmi gaana comment karo.",
+     "visual": "Split screen: Hollywood dark, Bollywood colour; Saiyaara song frame",
+     "text_overlay": "Factory tooti vs factory chali"
+    }
+   ]
+  },
+  {
+   "lens": "Follow the money",
+   "length_sec": 45,
+   "beats": [
+    {
+     "t": "0-3s",
+     "vo": "Ramayana ne ek bhi ticket bikne se pehle 75 crore utha liye. Sirf gaano se.",
+     "visual": "Big ₹75 cr number over song-recording studio b-roll",
+     "text_overlay": "₹75 cr, before release"
+    },
+    {
+     "t": "3-10s",
+     "vo": "Isko music rights kehte hain. Label film ke gaane khareedta hai, release se pehle.",
+     "visual": "Simple flow: Producer to Label to YouTube/Spotify/Reels",
+     "text_overlay": "Music rights = pre-sale"
+    },
+    {
+     "t": "10-20s",
+     "vo": "Rocky Aur Rani ki total cost 178 crore. Music rights 30 crore. Matlab har chhe rupaye mein se ek gaano ne wapas laaya.",
+     "visual": "Pie chart 17% music slice, satellite 50, digital 80",
+     "text_overlay": "₹30 cr / ₹178 cr = 17%"
+    },
+    {
+     "t": "20-30s",
+     "vo": "Ye game 80s mein shuru hua. T-Series ka cassette 25 rupaye, baaki ke 36 se 45. Aashiqui ke baad gaane ghar ghar.",
+     "visual": "Cassette close-up, Gulshan Kumar archive, price tags",
+     "text_overlay": "₹25 vs ₹45"
+    },
+    {
+     "t": "30-40s",
+     "vo": "Catch ye hai: India mein 97 percent streams free hain. Aur film music ka share 65 se 57 percent pe aa gaya.",
+     "visual": "Bar chart 65% 2023 to 57% 2025",
+     "text_overlay": "65% to 57%"
+    },
+    {
+     "t": "40-45s",
+     "vo": "Hollywood mein gaana film ka hissa hai. India mein gaana film ka bank hai.",
+     "visual": "Two icons: film reel vs bank vault",
+     "text_overlay": "Song = bank"
+    }
+   ]
+  }
+ ],
+ "visuals": {
+  "direction": "Two-tone split: Hollywood side in desaturated black-and-white and Technicolor reds; Bollywood side in warm saffron, magenta and film-poster yellow. Serif display font for dates (1930, 1931, 1952), bold condensed sans for numbers. Fast cuts on beats (every 1.5 to 2s), with a hard stop on each big number. Reference style: Mina Le and Lindsay Ellis essays compressed to reel pace, plus Dhruv Rathee-style number slams.",
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Alam_Ara_poster%2C_1931.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Alam_Ara_poster,_1931.jpg",
+    "caption": "Original 1931 Alam Ara poster",
+    "credit": "Unknown author, Public domain",
+    "use": "Alam Ara beat, 1931 date card"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Ardeshir_Irani_recording_Alam_Ara%2C_1931.jpg/960px-Ardeshir_Irani_recording_Alam_Ara%2C_1931.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Ardeshir_Irani_recording_Alam_Ara,_1931.jpg",
+    "caption": "Ardeshir Irani recording Alam Ara, 1931",
+    "credit": "Unknown author, Public domain",
+    "use": "Birth of the Indian talkie"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Alam_Ara_advertisement.jpg/1280px-Alam_Ara_advertisement.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Alam_Ara_advertisement.jpg",
+    "caption": "Newspaper advertisement for Alam Ara ('All living, breathing, 100 per cent talking')",
+    "credit": "Imperial Film Company, Public domain",
+    "use": "Alam Ara beat, ad close-up"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Hello%2C_Dolly%2112.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Hello,_Dolly!12.jpg",
+    "caption": "Hello, Dolly! (1969) trailer frame",
+    "credit": "Trailer screenshot, Public domain",
+    "use": "Fox flops beat"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Hello%2C_Dolly%214.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Hello,_Dolly!4.jpg",
+    "caption": "Hello, Dolly! (1969) trailer frame",
+    "credit": "Trailer screenshot, Public domain",
+    "use": "$25M cost card"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Hello%2C_Dolly%215.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Hello,_Dolly!5.jpg",
+    "caption": "Hello, Dolly! (1969) trailer frame",
+    "credit": "Trailer screenshot, Public domain",
+    "use": "Flop scoreboard background"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Sound_of_music.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Sound_of_music.jpg",
+    "caption": "The Sound of Music (1965) poster art",
+    "credit": "20th Century Fox, Public domain",
+    "use": "The hit Fox tried to copy"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/The_Sound_of_Music_Christopher_Plummer_and_Julie_Andrews.jpg/1280px-The_Sound_of_Music_Christopher_Plummer_and_Julie_Andrews.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Sound_of_Music_Christopher_Plummer_and_Julie_Andrews.jpg",
+    "caption": "Christopher Plummer and Julie Andrews in The Sound of Music",
+    "credit": "20th Century Fox, Public domain",
+    "use": "$285M on $8.2M card"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Singin%27_in_the_Rain_trailer.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Singin%27_in_the_Rain_trailer.jpg",
+    "caption": "Gene Kelly, Debbie Reynolds, Donald O'Connor in Singin' in the Rain trailer",
+    "credit": "Trailer screenshot, Public domain",
+    "use": "Golden Age / studio factory beat"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Singin%27_in_the_Rain_trailer_3.jpg/960px-Singin%27_in_the_Rain_trailer_3.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Singin%27_in_the_Rain_trailer_3.jpg",
+    "caption": "Gene Kelly and chorus girls, Singin' in the Rain trailer",
+    "credit": "Trailer screenshot, Public domain",
+    "use": "Contract dancers = factory"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Singin%27_In_The_Rain_Lobby_Card_2.jpg/1280px-Singin%27_In_The_Rain_Lobby_Card_2.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Singin%27_In_The_Rain_Lobby_Card_2.jpg",
+    "caption": "Singin' in the Rain lobby card",
+    "credit": "Metro-Goldwyn-Mayer, Public domain",
+    "use": "1952 date card"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Arthur_Freed_receiving_the_Screen_Producers_Guild%27s_Milestone_Award_%28cropped%29.jpg/1280px-Arthur_Freed_receiving_the_Screen_Producers_Guild%27s_Milestone_Award_%28cropped%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Arthur_Freed_receiving_the_Screen_Producers_Guild%27s_Milestone_Award_(cropped).jpg",
+    "caption": "MGM producer Arthur Freed",
+    "credit": "Los Angeles Times, CC BY 4.0",
+    "use": "Freed unit mention"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/KL_Saigal_publicity_photo.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:KL_Saigal_publicity_photo.jpg",
+    "caption": "K.L. Saigal publicity photo",
+    "credit": "Public domain",
+    "use": "Singing-star era before and around playback"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Saigal_advert.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Saigal_advert.jpg",
+    "caption": "1937 Tribune advert for a Saigal programme",
+    "credit": "Public domain",
+    "use": "Early music marketing"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Lata_Mangeshkar_%28Pahili_Mangalagaur%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Lata_Mangeshkar_(Pahili_Mangalagaur).jpg",
+    "caption": "Young Lata Mangeshkar in Pahili Mangalagaur (1942)",
+    "credit": "Public domain",
+    "use": "Playback era beat"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Lata_Mangeshkar_black-and-white.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Lata_Mangeshkar_black-and-white.jpg",
+    "caption": "Lata Mangeshkar portrait",
+    "credit": "Ilovemuppets / Hekerui, CC BY-SA 4.0",
+    "use": "Voice of the nation"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Golden_voices_2003_stampsheet_of_India.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Golden_voices_2003_stampsheet_of_India.jpg",
+    "caption": "India Post 2003 'Golden Voices' stamp sheet (Rafi, Kishore, Mukesh and others)",
+    "credit": "India Post, GODL-India",
+    "use": "Playback singers montage"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Mohd_Rafi_2003_stamp_of_India.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Mohd_Rafi_2003_stamp_of_India.jpg",
+    "caption": "Mohammed Rafi 2003 stamp",
+    "credit": "India Post, GODL-India",
+    "use": "Playback singers"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Kishore_Kumar_2003_stamp_of_India.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Kishore_Kumar_2003_stamp_of_India.jpg",
+    "caption": "Kishore Kumar 2003 stamp",
+    "credit": "India Post, GODL-India",
+    "use": "Playback singers"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Legendary_Announcers_of_Radio_Ceylon%2C_1953.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Legendary_Announcers_of_Radio_Ceylon,_1953.jpg",
+    "caption": "Announcers of Radio Ceylon, 1953",
+    "credit": "Kamini Ganjwar Tikku, Public domain",
+    "use": "Keskar ban / Radio Ceylon beat"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Radioceylon.jpg/960px-Radioceylon.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Radioceylon.jpg",
+    "caption": "Radio Ceylon",
+    "credit": "Asiaradio22, Public domain",
+    "use": "Radio Ceylon beat"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Ameen_Sayani_Broadcasting_Legend.jpg/960px-Ameen_Sayani_Broadcasting_Legend.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Ameen_Sayani_Broadcasting_Legend.jpg",
+    "caption": "Ameen Sayani",
+    "credit": "CreativoCamaal, CC BY 4.0",
+    "use": "Geetmala host"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Ameen-Sayani.jpg/960px-Ameen-Sayani.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Ameen-Sayani.jpg",
+    "caption": "Ameen Sayani at a book launch",
+    "credit": "Bollywood Hungama, CC BY 3.0",
+    "use": "Geetmala host, alt"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/The_Bombay_Chronicle%2C_4_October_1924_p12_HMV_ad.jpg/960px-The_Bombay_Chronicle%2C_4_October_1924_p12_HMV_ad.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Bombay_Chronicle,_4_October_1924_p12_HMV_ad.jpg",
+    "caption": "HMV gramophone record ad, Bombay Chronicle, 1924",
+    "credit": "HMV, Public domain",
+    "use": "Pre-cinema record business"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Antique_HMV_gramophone-_phonograph-_record_player.jpg/1280px-Antique_HMV_gramophone-_phonograph-_record_player.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Antique_HMV_gramophone-_phonograph-_record_player.jpg",
+    "caption": "Antique HMV gramophone",
+    "credit": "Amitbalani, CC0",
+    "use": "Records era transition"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Wooden_Audio_Cassette_Rack.jpg/1280px-Wooden_Audio_Cassette_Rack.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Wooden_Audio_Cassette_Rack.jpg",
+    "caption": "Wooden rack of audio cassettes",
+    "credit": "Amitbalani, CC0",
+    "use": "T-Series cassette boom beat"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/MAXELL_UR_60_Audio_Cassette_%E2%80%94_Front_Side.jpg/1280px-MAXELL_UR_60_Audio_Cassette_%E2%80%94_Front_Side.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:MAXELL_UR_60_Audio_Cassette_%E2%80%94_Front_Side.jpg",
+    "caption": "Audio cassette front",
+    "credit": "Wesha, CC BY-SA 4.0",
+    "use": "Price card background (₹25 vs ₹45)"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Natya_Shastra_%281898%29.jpg/960px-Natya_Shastra_%281898%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Natya_Shastra_(1898).jpg",
+    "caption": "Title page of an 1898 Natyashastra edition",
+    "credit": "Public domain",
+    "use": "Roots beat"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/13th_century_collage_of_Natya_Sastra_dance_mudra_on_Chidambaram_Nataraja_temple_eastern_gopura.jpg/1280px-13th_century_collage_of_Natya_Sastra_dance_mudra_on_Chidambaram_Nataraja_temple_eastern_gopura.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:13th_century_collage_of_Natya_Sastra_dance_mudra_on_Chidambaram_Nataraja_temple_eastern_gopura.jpg",
+    "caption": "13th-century Natyashastra dance mudras, Chidambaram temple",
+    "credit": "Ms Sarah Welch, CC BY-SA 4.0",
+    "use": "Ancient roots of song-dance"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Shiva_as_the_Lord_of_Dance_LACMA_edit.jpg/1280px-Shiva_as_the_Lord_of_Dance_LACMA_edit.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Shiva_as_the_Lord_of_Dance_LACMA_edit.jpg",
+    "caption": "Chola Nataraja bronze (LACMA)",
+    "credit": "Public domain",
+    "use": "Roots beat visual"
+   }
+  ],
+  "shot_list": [
+   {
+    "shot": "Creator holding a cassette and a phone side by side",
+    "how": "shoot yourself",
+    "note": "Opener for money lens"
+   },
+   {
+    "shot": "Singin' in the Rain lamppost spin",
+    "how": "archive",
+    "note": "Short fair-use clip from TCM upload swloMVFALXw"
+   },
+   {
+    "shot": "Hello, Dolly! trailer frames",
+    "how": "archive",
+    "note": "Commons has public-domain trailer screenshots"
+   },
+   {
+    "shot": "1930s cinema marquee reading 'NOT A MUSICAL'",
+    "how": "AI generate",
+    "note": "Label as illustration"
+   },
+   {
+    "shot": "Alam Ara 1931 poster and Ardeshir Irani recording photo",
+    "how": "archive",
+    "note": "Public domain on Commons"
+   },
+   {
+    "shot": "Parsi theatre stage photo",
+    "how": "archive",
+    "note": "Commons"
+   },
+   {
+    "shot": "Old valve radio glowing at night, family around it",
+    "how": "stock",
+    "note": "For Geetmala beat"
+   },
+   {
+    "shot": "Ameen Sayani speaking at Geetmala live event",
+    "how": "archive",
+    "note": "From 8N0hTciauMY, credit channel"
+   },
+   {
+    "shot": "Cassettes tumbling, T-Series logo era footage",
+    "how": "stock",
+    "note": "Avoid showing Gulshan Kumar murder footage"
+   },
+   {
+    "shot": "Recording studio, singer at mic with pop filter",
+    "how": "stock",
+    "note": "Playback beat"
+   },
+   {
+    "shot": "Sangeet dance at a wedding, phones up",
+    "how": "shoot yourself",
+    "note": "Wedding lens"
+   },
+   {
+    "shot": "Family antakshari in a car",
+    "how": "shoot yourself",
+    "note": "Skit opener"
+   },
+   {
+    "shot": "Screen recording: Spotify Global Top 50 with Saiyaara",
+    "how": "screen record",
+    "note": "Use Kworb or archive screenshot"
+   },
+   {
+    "shot": "Screen recording: Wonka and Mean Girls trailers with no singing",
+    "how": "screen record",
+    "note": "Short excerpts, commentary"
+   },
+   {
+    "shot": "Instagram reels feed full of the same song",
+    "how": "screen record",
+    "note": "Songs-as-marketing beat"
+   },
+   {
+    "shot": "Theatre seat, lights dim, song starts, audience lip-syncs",
+    "how": "shoot yourself",
+    "note": "Lip-sync lens"
+   },
+   {
+    "shot": "Headline montage of music rights deals",
+    "how": "screen record",
+    "note": "Pinkvilla, THR India, Bollywood Hungama"
+   }
+  ],
+  "graphics": [
+   {
+    "idea": "Bar chart: Hollywood musicals per year",
+    "data": "1930: 100+, 1931: 14 (musicals101)"
+   },
+   {
+    "idea": "Flop scoreboard",
+    "data": "Doctor Dolittle cost $17M earned $9M; Star! cost $14M; Hello, Dolly! cost $25M; combined losses ~$100M; vs Sound of Music $285M on $8.2M"
+   },
+   {
+    "idea": "Song count comparison",
+    "data": "Alam Ara 1931: 7; Indrasabha 1932: 71 (Guinness, 69-72 in other sources); Dev D 2009: 18"
+   },
+   {
+    "idea": "Pie chart of pre-release recovery, Rocky Aur Rani",
+    "data": "Total cost ₹178 cr; music ₹30 cr; satellite ₹50 cr; digital ₹80 cr"
+   },
+   {
+    "idea": "Music rights deal ladder",
+    "data": "RRR ₹25 cr; Rocky Aur Rani ₹30 cr; Jawan ₹25-30 cr; Pushpa 2 ₹65 cr; Ramayana ₹75 cr (all reported)"
+   },
+   {
+    "idea": "Film music share line",
+    "data": "2023: 65%; 2025: 57% of India music consumption (FICCI-EY)"
+   },
+   {
+    "idea": "Timeline ribbon",
+    "data": "1853 Inder Sabha, 1931 Alam Ara, 1935 playback, 1952 Keskar ban + Geetmala, 1957 Vividh Bharati, 1990 Aashiqui, 2025 Saiyaara"
+   },
+   {
+    "idea": "Cassette price tag card",
+    "data": "T-Series ₹25 vs rivals ₹36-45 (1980s)"
+   }
+  ],
+  "image_searches": [
+   {
+    "label": "Alam Ara 1931 poster",
+    "query": "Alam Ara 1931 poster Imperial Film Company"
+   },
+   {
+    "label": "Indrasabha 1932 still",
+    "query": "Indrasabha 1932 Madan Theatres film still"
+   },
+   {
+    "label": "Parsi theatre stage",
+    "query": "Parsi theatre Bombay 19th century stage photograph"
+   },
+   {
+    "label": "Ameen Sayani at mic",
+    "query": "Ameen Sayani Binaca Geetmala microphone Radio Ceylon"
+   },
+   {
+    "label": "Radio Ceylon building",
+    "query": "Radio Ceylon Colombo 1950s studio"
+   },
+   {
+    "label": "Vividh Bharati",
+    "query": "Vividh Bharati 1957 launch All India Radio"
+   },
+   {
+    "label": "T-Series cassette",
+    "query": "T-Series audio cassette 1990 Aashiqui"
+   },
+   {
+    "label": "Doctor Dolittle 1967",
+    "query": "Doctor Dolittle 1967 Rex Harrison giraffe set"
+   },
+   {
+    "label": "Hello Dolly 1969 parade",
+    "query": "Hello Dolly 1969 Barbra Streisand parade 14th Street set"
+   },
+   {
+    "label": "MGM Freed unit",
+    "query": "Arthur Freed MGM musical unit 1950s rehearsal"
+   },
+   {
+    "label": "Playback recording 1950s",
+    "query": "Lata Mangeshkar recording studio 1950s microphone"
+   },
+   {
+    "label": "Wedding sangeet",
+    "query": "Indian wedding sangeet dance Bollywood choreography"
+   },
+   {
+    "label": "Antakshari Zee",
+    "query": "Close Up Antakshari Zee TV Annu Kapoor 1990s"
+   },
+   {
+    "label": "Saiyaara Spotify chart",
+    "query": "Saiyaara Spotify Global Top 50 number one screenshot"
+   },
+   {
+    "label": "Wonka trailer musical",
+    "query": "Wonka trailer hiding musical Timothee Chalamet singing"
+   }
+  ],
+  "ai_image_prompts": [
+   "Vertical 9:16, 1930 American movie theatre at night, neon marquee reading 'NOT A MUSICAL', crowd in fedoras, grainy black-and-white film look",
+   "Vertical 9:16, 1950s Indian village courtyard at 8 pm, families gathered around a glowing valve radio, warm lamp light, children doing homework, nostalgic film grain",
+   "Vertical 9:16, 1850s Bombay Parsi theatre stage, actors in ornate Persian costumes singing, gas footlights, painted backdrop, rich colours",
+   "Vertical 9:16, split image: left half a desaturated Hollywood studio lot with 'CLOSED' sign, right half a colourful Indian film set with dancers mid-song",
+   "Vertical 9:16, pile of 1980s audio cassettes with hand-written Hindi film titles, price sticker 'Rs 25', top-down flat lay, soft shadows",
+   "Vertical 9:16, modern Indian wedding sangeet, dancers lit by fairy lights, phones raised recording, motion blur, cinematic"
+  ],
+  "sound": [
+   "Open on a scratchy 1930s gramophone crackle, then hard cut to a modern Bollywood drop",
+   "Use an instrumental of a classic Geetmala-era tune or Saregama Carvaan style for the radio beat (license check)",
+   "SFX: cassette click and tape whir on the T-Series beat; cash register 'ka-ching' on rights numbers",
+   "Trending audio type: nostalgic 90s Kumar Sanu/Udit Narayan snippet for the wedding lens",
+   "Silence for half a second before the ₹75 crore reveal"
+  ]
+ },
+ "videos": [
+  {
+   "id": "b8o7LzGqc3E",
+   "title": "The Death of the Hollywood Movie Musical",
+   "channel": "Lindsay Ellis",
+   "views": 1693299,
+   "duration_s": 1497,
+   "kind": "explainer",
+   "why": "Best English source on 1960s roadshow flops; comments full of 'Bollywood has you covered'",
+   "moment": "Doctor Dolittle and Fox flops section"
+  },
+  {
+   "id": "cjZBJ4ilvCg",
+   "title": "hollywood has a \"musical\" problem",
+   "channel": "Mina Le",
+   "views": 845725,
+   "duration_s": 2108,
+   "kind": "explainer",
+   "why": "Covers hidden-musical trailers and realism; comments compare to Bollywood",
+   "moment": ""
+  },
+  {
+   "id": "7Hdbx1yD4ns",
+   "title": "The History of The Hollywood Musical",
+   "channel": "Filmmaker IQ",
+   "views": 75062,
+   "duration_s": 1701,
+   "kind": "documentary",
+   "why": "Clean timeline of Hollywood musical eras for fact-checking",
+   "moment": ""
+  },
+  {
+   "id": "0Qj57YAsZWU",
+   "title": "Why Does Hollywood Keep HIDING Musicals?",
+   "channel": "Tris Talks Movies",
+   "views": 1050,
+   "duration_s": 779,
+   "kind": "explainer",
+   "why": "Wonka/Mean Girls trailer case studies",
+   "moment": ""
+  },
+  {
+   "id": "ysqM_U4uo6Q",
+   "title": "Why Hollywood Hides That Its Movies Are Musicals",
+   "channel": "Couch Autopsy",
+   "views": 51,
+   "duration_s": 335,
+   "kind": "explainer",
+   "why": "Recent (Nov 2026) take on the same trend",
+   "moment": ""
+  },
+  {
+   "id": "J2E4fSMXns8",
+   "title": "From Gigi to Dolittle: How Hollywood Killed the Musical",
+   "channel": "You're Missing Out: A National Film Registry Show",
+   "views": 99,
+   "duration_s": 60,
+   "kind": "short",
+   "why": "Vertical format reference on the same topic",
+   "moment": "Whole clip"
+  },
+  {
+   "id": "nd2Bu4xwbrE",
+   "title": "Why do Indian films have songs? | Indicfilm",
+   "channel": "Indicfilm",
+   "views": 4063,
+   "duration_s": 385,
+   "kind": "explainer",
+   "why": "Existing take on the question; check what it misses",
+   "moment": ""
+  },
+  {
+   "id": "7xX0Qob6qFY",
+   "title": "Why Hollywood Movies Don't have Songs & Why Bollywood Movies have Songs | Filmy Factor",
+   "channel": "RaviScope",
+   "views": 16073,
+   "duration_s": 301,
+   "kind": "explainer",
+   "why": "Hindi competitor video; comments show the 'BGM is better' camp",
+   "moment": ""
+  },
+  {
+   "id": "CAQUsSbtLQY",
+   "title": "WHY INDIAN MOVIES HAVE SONGS?? REALITY OF SONGS!",
+   "channel": "Verinteresting",
+   "views": 1363,
+   "duration_s": 706,
+   "kind": "explainer",
+   "why": "Another competitor angle",
+   "moment": ""
+  },
+  {
+   "id": "szT4xAtjMLE",
+   "title": "Why Do All Indian Movies Have Songs In Them?",
+   "channel": "Blockbuster Diaries",
+   "views": 369,
+   "duration_s": 240,
+   "kind": "explainer",
+   "why": "Short competitor take",
+   "moment": ""
+  },
+  {
+   "id": "k-tfzMcSjfI",
+   "title": "INDIAN CINEMA की एक ऐसी FILM जिसमें हैं 72 गानें|A Unique Film Which have highest number of Songs|",
+   "channel": "CINE FUNDA",
+   "views": 447604,
+   "duration_s": 265,
+   "kind": "explainer",
+   "why": "Shows the Indrasabha trivia already draws 4.4 lakh views in Hindi",
+   "moment": ""
+  },
+  {
+   "id": "xImV1Y_YL_k",
+   "title": "Know which was the movie with 71 songs || Sabse Jyada Songs Wali Movie || TVR MOVIES ||",
+   "channel": "RASIK BHAKTI DARSHAN",
+   "views": 24868,
+   "duration_s": 181,
+   "kind": "short",
+   "why": "Short-form version of the 71-song trivia",
+   "moment": ""
+  },
+  {
+   "id": "znyOOSUafBY",
+   "title": "Alam Ara | The First Indian Sound Film | Master Vithal | Zubeida | Full Movie",
+   "channel": "Saregama Movies",
+   "views": 6031620,
+   "duration_s": 8043,
+   "kind": "source footage",
+   "why": "Commenters say this is the 1973 remake, not the lost 1931 film; do not present as original",
+   "moment": ""
+  },
+  {
+   "id": "S1CBv3mSr3k",
+   "title": "Main Khush Hona Chahoon | Dhoop Chhaon 1935 | Parul Ghosh | Suprabha Sarkar.",
+   "channel": null,
+   "views": null,
+   "duration_s": 266,
+   "kind": "source footage",
+   "why": "Audio of the first Hindi playback song",
+   "moment": "First 10s"
+  },
+  {
+   "id": "j4dOVIBZo3Y",
+   "title": "Bollywood's Musical Revolution | The Rise of Playback Singing | @TheSuchitraKrishnamoorthi",
+   "channel": "The Suchitra Krishnamoorthi Show",
+   "views": 18103,
+   "duration_s": 849,
+   "kind": "explainer",
+   "why": "Playback history from a singer's view",
+   "moment": ""
+  },
+  {
+   "id": "JWxR_5z_H38",
+   "title": "100 songs with commentary from Ameen Sayani's Geetmala | Vol-1 | One Stop Jukebox",
+   "channel": "Saregama Music",
+   "views": 8241490,
+   "duration_s": 32407,
+   "kind": "source footage",
+   "why": "Ameen Sayani's voice for the radio beat; comments are gold for nostalgia",
+   "moment": "Opening 'Behno aur bhaiyo'"
+  },
+  {
+   "id": "8N0hTciauMY",
+   "title": "AMEEN SAYANI -LIVE TALK AS CHIEF GUEST | BINACA GEETMALA | LIVE CONCERT",
+   "channel": "Siddharth Entertainers",
+   "views": 3913570,
+   "duration_s": 451,
+   "kind": "source footage",
+   "why": "Video of Ameen Sayani speaking, 39 lakh views",
+   "moment": ""
+  },
+  {
+   "id": "Iwm5CX_Ps-o",
+   "title": "Vividh Bhatari's journey | vividh bhatari story | Sthapna diwas | 3 octobe 1957",
+   "channel": "Prabhakar more",
+   "views": 47137,
+   "duration_s": 764,
+   "kind": "documentary",
+   "why": "Vividh Bharati origin, gives 3 Oct 1957 date",
+   "moment": ""
+  },
+  {
+   "id": "G6GCweiUcg0",
+   "title": "How did the radio and cassette craze of the 90s begin? T-Series, Aashiqui, and memories of",
+   "channel": "Past Unlocked",
+   "views": 90295,
+   "duration_s": 1335,
+   "kind": "documentary",
+   "why": "Cassette era context; commenters flag AI visuals",
+   "moment": ""
+  },
+  {
+   "id": "eiWfI-kVPYc",
+   "title": "The Music Mogul: Gulshan Kumar | The Rise, The Empire & The Killing | Full Documentary",
+   "channel": "Attlas News",
+   "views": 27278,
+   "duration_s": 1640,
+   "kind": "documentary",
+   "why": "T-Series rise; skip the murder segment",
+   "moment": ""
+  },
+  {
+   "id": "cUri2ePBLAI",
+   "title": "Gulshan Kumar at T-Series office: Rare footage of music doyen",
+   "channel": "WildFilmsIndia",
+   "views": 86870,
+   "duration_s": 215,
+   "kind": "source footage",
+   "why": "Rare archival footage of Gulshan Kumar at work",
+   "moment": ""
+  },
+  {
+   "id": "w6l4Gsqgi9U",
+   "title": "Business Model of Bollywood | How Film Industry Earns Money? | Dhruv Rathee",
+   "channel": "Dhruv Rathee",
+   "views": 9104299,
+   "duration_s": 1066,
+   "kind": "explainer",
+   "why": "Shows audience demand for a music-business follow-up",
+   "moment": ""
+  },
+  {
+   "id": "vKcHKPB-Tlo",
+   "title": "How Bollywood Movies Earn Money?",
+   "channel": "Nitish Rajput",
+   "views": 8522623,
+   "duration_s": 1255,
+   "kind": "explainer",
+   "why": "Revenue streams context",
+   "moment": ""
+  },
+  {
+   "id": "HKzuwDxubBY",
+   "title": "Inside India's BROKEN Music Industry",
+   "channel": "Vedant Rusty",
+   "views": 1162172,
+   "duration_s": 1740,
+   "kind": "explainer",
+   "why": "Label power and singer exploitation angle",
+   "moment": ""
+  },
+  {
+   "id": "8zIyylFN270",
+   "title": "The Business Of Bollywood Music Explained | Taurani Brothers | Tips Music | Game Changers",
+   "channel": "Game Changers of India",
+   "views": 499459,
+   "duration_s": 4556,
+   "kind": "podcast clip",
+   "why": "Tips founders on how music labels buy film rights",
+   "moment": ""
+  },
+  {
+   "id": "FJkKXx6UvQ0",
+   "title": "How Bollywood KILLED Bollywood Music",
+   "channel": "Shan Prasher",
+   "views": 636184,
+   "duration_s": 1195,
+   "kind": "explainer",
+   "why": "Quality-decline camp; strong comments",
+   "moment": ""
+  },
+  {
+   "id": "nM8AopYZIh8",
+   "title": "Punjabi-fication is Ruining Bollywood..?!",
+   "channel": "Nerdy Noor",
+   "views": 94614,
+   "duration_s": 486,
+   "kind": "explainer",
+   "why": "Shows the punjabification debate",
+   "moment": ""
+  },
+  {
+   "id": "F_pd4PR8iPQ",
+   "title": "Rafi ने गाया तो Lip-Sync नहीं करूंगा. Mukesh से गवाने पर अड़े थे Manoj Kumar, रफी ने किस्मत बदल दी",
+   "channel": "EcoPol Filmy",
+   "views": 43354,
+   "duration_s": 564,
+   "kind": "explainer",
+   "why": "Playback politics anecdote",
+   "moment": ""
+  },
+  {
+   "id": "BSJa1UytM8w",
+   "title": "Saiyaara Title Song | Ahaan Panday, Aneet Padda | Tanishk Bagchi, Faheem A, Arslan N | Irshad Kamil",
+   "channel": "YRF",
+   "views": 799899467,
+   "duration_s": 248,
+   "kind": "source footage",
+   "why": "Proof songs still drive hits; comment section is the 'old Bollywood is back' camp",
+   "moment": ""
+  },
+  {
+   "id": "7kJ6kQznl20",
+   "title": "Dhurandhar - Extended Album | Ranveer Singh, Shashwat Sachdev, Akshaye, Sanjay, R. Madhavan",
+   "channel": "Saregama Music",
+   "views": 16157862,
+   "duration_s": 2309,
+   "kind": "source footage",
+   "why": "Retro songs used as score; new model of film music",
+   "moment": ""
+  },
+  {
+   "id": "jo3p7O8n6is",
+   "title": "Dhurandhar the Revenge (Full Album): Ranveer Singh | Shashwat Sachdev | Aditya Dhar",
+   "channel": "T-Series",
+   "views": 14590091,
+   "duration_s": 3389,
+   "kind": "source footage",
+   "why": "The disputed-price T-Series deal in action",
+   "moment": ""
+  },
+  {
+   "id": "eN5dP3BZALQ",
+   "title": "Shikayatein Lootera Full Video Song | Sonakshi Sinha, Ranveer Singh",
+   "channel": "T-Series",
+   "views": 5317089,
+   "duration_s": 284,
+   "kind": "source footage",
+   "why": "Film Companion's example of the montage/background song",
+   "moment": ""
+  },
+  {
+   "id": "fF9Mp9N8hBQ",
+   "title": "Emosanal Attyachaar - Video Song | Dev D | Amit Trivedi | Abhay Deol, Kalki Koechlin",
+   "channel": null,
+   "views": null,
+   "duration_s": 227,
+   "kind": "source footage",
+   "why": "Dev D had 18 songs; counters 'indie directors killed songs'",
+   "moment": ""
+  },
+  {
+   "id": "bhVH0C-6f8Q",
+   "title": "Kabir Singh: Bekhayali | Shahid Kapoor,Kiara Advani |Sandeep Reddy Vanga | Sachet-Parampara | Irshad",
+   "channel": "T-Series",
+   "views": 112245848,
+   "duration_s": 174,
+   "kind": "source footage",
+   "why": "Background-style song that still became a mega hit",
+   "moment": ""
+  },
+  {
+   "id": "uDrC2zjjvIY",
+   "title": "बाबूल - हम आपके हैं कौन - मोहनिश बहल, रेणुका शहाने, माधुरी दीक्षित - बॉलीवुड विवाह गीत",
+   "channel": "Rajshri",
+   "views": 62602045,
+   "duration_s": 211,
+   "kind": "source footage",
+   "why": "Wedding-song canon for the shaadi lens",
+   "moment": ""
+  },
+  {
+   "id": "vr4ZGhKAXy4",
+   "title": "Ztv Close Up Antakshari -1993 - Part 1 By Anup Ramesh Shankar - Zeetv",
+   "channel": "Anup Ramesh Shankar",
+   "views": 101733,
+   "duration_s": 1196,
+   "kind": "source footage",
+   "why": "Original 1993 Antakshari episode",
+   "moment": ""
+  },
+  {
+   "id": "TIGgp2syYdE",
+   "title": "Play it different | ft. Annu Kapoor & Renuka Shahane | CRED",
+   "channel": "CRED",
+   "views": 4124354,
+   "duration_s": 60,
+   "kind": "style reference",
+   "why": "Brand using Antakshari nostalgia in 60s; tone reference",
+   "moment": ""
+  },
+  {
+   "id": "FYt_srWx_V8",
+   "title": "\"Naatu Naatu\" from 'RRR' Wins Best Song | 95th Oscars (2023)",
+   "channel": "Oscars",
+   "views": 662258,
+   "duration_s": 148,
+   "kind": "news",
+   "why": "Indian film song wins at Hollywood's own awards",
+   "moment": ""
+  },
+  {
+   "id": "OYxJKrl3uHQ",
+   "title": "Hello, Dolly! (1969) ORIGINAL TRAILER [HD 1080p]",
+   "channel": "HD Retro Trailers",
+   "views": 168411,
+   "duration_s": 255,
+   "kind": "source footage",
+   "why": "Visual of the $25M flop",
+   "moment": ""
+  },
+  {
+   "id": "swloMVFALXw",
+   "title": "Singin' in the Rain (Full Song/Dance - '52) - Gene Kelly - Musical Romantic Comedies - 1952",
+   "channel": "Turner Classic Movies",
+   "views": 26726822,
+   "duration_s": 257,
+   "kind": "source footage",
+   "why": "Golden Age icon shot",
+   "moment": "Lamppost swing"
+  },
+  {
+   "id": "5fH2FOn1V5g",
+   "title": "Opening Scene - The Sound of Music (1965)",
+   "channel": "Rodgers & Hammerstein",
+   "views": 10606369,
+   "duration_s": 108,
+   "kind": "source footage",
+   "why": "The hit Fox tried to copy",
+   "moment": "Hilltop spin"
+  },
+  {
+   "id": "vt98AlBDI9Y",
+   "title": "Wicked: For Good | Official Trailer",
+   "channel": "Universal Pictures",
+   "views": 14466218,
+   "duration_s": 167,
+   "kind": "source footage",
+   "why": "Hollywood's modern musical; check how much singing the trailer shows",
+   "moment": ""
+  },
+  {
+   "id": "Jr9iKPa_26k",
+   "title": "Behind The Beats of Sholay's Iconic Album | Javed Akhtar, Sonu Nigam | Spotify India",
+   "channel": "Spotify India",
+   "views": 6470853,
+   "duration_s": 442,
+   "kind": "interview",
+   "why": "Javed Akhtar on film songs; possible quote clip",
+   "moment": ""
+  }
+ ],
+ "creator_refs": [
+  {
+   "name": "Lindsay Ellis",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=b8o7LzGqc3E",
+   "steal": "Dry, witty narration over archive clips with running-gag captions"
+  },
+  {
+   "name": "Mina Le",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=cjZBJ4ilvCg",
+   "steal": "Personal take plus trend evidence (trailers, box office) in one argument"
+  },
+  {
+   "name": "Dhruv Rathee",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=w6l4Gsqgi9U",
+   "steal": "Number slams and simple flow diagrams for money explainers"
+  },
+  {
+   "name": "Vedant Rusty",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=HKzuwDxubBY",
+   "steal": "Insider-industry framing ('broken system') with conversational Hinglish"
+  },
+  {
+   "name": "Shan Prasher",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=FJkKXx6UvQ0",
+   "steal": "Era-by-era song examples with instant audio clips"
+  },
+  {
+   "name": "CRED (Annu Kapoor ad)",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=TIGgp2syYdE",
+   "steal": "60-second nostalgia payoff using a familiar host and game format"
+  },
+  {
+   "name": "Filmmaker IQ",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=7Hdbx1yD4ns",
+   "steal": "Clean historical timeline graphics"
+  }
+ ],
+ "format_ideas": [
+  {
+   "format": "Two-part series",
+   "how": "Part 1: Hollywood's musical rise and fall. Part 2: why Bollywood kept songs. End Part 1 on '1931 mein India ne ulta kiya'."
+  },
+  {
+   "format": "Carousel companion",
+   "how": "10 slides: 1930 vs 1931 musicals, Alam Ara, Indrasabha 71, playback 1935, Keskar ban, Geetmala, cassette ₹25, RRKPK 17%, Ramayana ₹75 cr, 57% share"
+  },
+  {
+   "format": "Comment-reply reel",
+   "how": "Reply to 'Hollywood faltu cheeze nahi daalta' with the 1930 'not a musical' poster fact"
+  },
+  {
+   "format": "Duet/stitch",
+   "how": "Stitch a Wonka trailer clip: 'Notice anything missing? Gaana.'"
+  },
+  {
+   "format": "Antakshari skit",
+   "how": "Family antakshari where each song triggers a 3-second fact about film-song history"
+  },
+  {
+   "format": "Spin-off: Ameen Sayani short",
+   "how": "45s story of the 1952 ban and Radio Ceylon, using archival Geetmala audio"
+  }
+ ],
+ "captions_and_cta": {
+  "captions": [
+   "Hollywood ne gaane chhode kyunki factory tooti. Hamari factory gaano pe chalti hai.",
+   "1930: 100+ Hollywood musicals. 1932: one Indian film with 71 songs. Kahani yahin se badli.",
+   "Ramayana ke gaane release se pehle ₹75 crore (reported). Ab samjhe gaane kyun hain?"
+  ],
+  "comment_bait": [
+   "Kaunsa filmi gaana aapki shaadi mein zaroor bajega?",
+   "Lip-sync waapas aana chahiye ya background songs better hain?",
+   "Ek Bollywood film batao jo bina gaano ke aur achhi hoti."
+  ],
+  "hashtags": [
+   "#Bollywood",
+   "#BollywoodSongs",
+   "#HindiFilmSongs",
+   "#Hollywood",
+   "#Musicals",
+   "#IndianCinema",
+   "#FilmHistory",
+   "#AlamAra",
+   "#BinacaGeetmala",
+   "#AmeenSayani",
+   "#TSeries",
+   "#Saiyaara",
+   "#Infotainment",
+   "#FilmyFacts"
+  ]
+ },
+ "risks": [
+  {
+   "risk": "copyright: film clips and songs",
+   "mitigation": "Use under 5s excerpts with commentary, public-domain Commons stills, or licensed library music; never use a full song as background audio"
+  },
+  {
+   "risk": "factual: music-rights figures are trade reports, not confirmed contracts",
+   "mitigation": "Say 'reported' on screen; show the Dhurandhar 2 conflict (₹27 cr vs ₹54 cr) if used"
+  },
+  {
+   "risk": "factual: Indrasabha song count",
+   "mitigation": "Say '71 per Guinness, some count 72'"
+  },
+  {
+   "risk": "factual: Alam Ara footage",
+   "mitigation": "The 1931 film is lost; label any clip as the 1973 remake or use the poster only"
+  },
+  {
+   "risk": "backlash: Gulshan Kumar murder and piracy past",
+   "mitigation": "Mention business facts only; do not sensationalise the 1997 killing; note piracy claims come from a case study"
+  },
+  {
+   "risk": "backlash: 'Punjabification' and regional language debates",
+   "mitigation": "Avoid taking sides on languages; keep focus on lip-sync vs background"
+  },
+  {
+   "risk": "factual: Saiyaara box office",
+   "mitigation": "Trade figures range ₹404 cr to ₹570 cr worldwide; cite source or say 'over ₹400 crore'"
+  },
+  {
+   "risk": "factual: Natyashastra link",
+   "mitigation": "Present as roots and influence, not a proven direct line"
+  }
+ ],
+ "sources": [
+  {
+   "title": "History of Musical Film 1930",
+   "url": "https://musicals101.com/1930film.htm",
+   "publisher": "Musicals101"
+  },
+  {
+   "title": "These Sound Of Music Copycats Were Some Of The Biggest Flops In Movie History",
+   "url": "https://www.slashfilm.com/1590737/the-sound-of-music-fox-success-studio-copycat-flops",
+   "publisher": "SlashFilm"
+  },
+  {
+   "title": "One Through the Heart",
+   "url": "https://movingimagesource.us/articles/one-through-the-heart-20110620",
+   "publisher": "Moving Image Source"
+  },
+  {
+   "title": "The day the Supreme Court killed Hollywood's studio system",
+   "url": "https://constitutioncenter.org/blog/the-day-the-supreme-court-killed-hollywoods-studio-system/",
+   "publisher": "National Constitution Center"
+  },
+  {
+   "title": "MGM Musicals",
+   "url": "https://www.avclub.com/mgm-musicals-1798224529",
+   "publisher": "AV Club"
+  },
+  {
+   "title": "Hollywood Is Hiding Its Musicals",
+   "url": "https://www.theringer.com/2023/12/15/movies/hollywood-hiding-musicals-wonka-the-color-purple-mean-girls-trailers",
+   "publisher": "The Ringer"
+  },
+  {
+   "title": "Broadway musical films biggest box office",
+   "url": "https://www.billboard.com/lists/broadway-musical-films-biggest-box-office-wicked/",
+   "publisher": "Billboard"
+  },
+  {
+   "title": "Alam Ara",
+   "url": "https://en.wikipedia.org/wiki/Alam_Ara",
+   "publisher": "Wikipedia"
+  },
+  {
+   "title": "Most songs in a film musical",
+   "url": "https://www.guinnessworldrecords.com/world-records/76131-most-songs-in-a-film-musical",
+   "publisher": "Guinness World Records"
+  },
+  {
+   "title": "Parsi theatre",
+   "url": "https://en.wikipedia.org/wiki/Parsi_theatre",
+   "publisher": "Wikipedia"
+  },
+  {
+   "title": "Dhoop Chhaon (1935 film)",
+   "url": "https://en.wikipedia.org/wiki/Dhoop_Chhaon_(1935_film)",
+   "publisher": "Wikipedia"
+  },
+  {
+   "title": "'Sisters and brothers': Ameen Sayani, India's subversive 'king of radio'",
+   "url": "https://www.aljazeera.com/features/2024/2/22/ameen-sayani-indias-king-of-radio-signs-off",
+   "publisher": "Al Jazeera"
+  },
+  {
+   "title": "Binaca Geetmala",
+   "url": "https://en.wikipedia.org/wiki/Binaca_Geetmala",
+   "publisher": "Wikipedia"
+  },
+  {
+   "title": "The T-Series Story",
+   "url": "https://icmrindia.org/free%20resources/casestudies/t-series-Business%20Ethics%20Case.htm",
+   "publisher": "ICMR"
+  },
+  {
+   "title": "Budgeted Rs 178 cr Rocky Aur Rani Kii Prem Kahaani recovers 90% investment",
+   "url": "https://www.bollywoodhungama.com/news/box-office-special-features/budgeted-rs-178-cr-rocky-aur-rani-kii-prem-kahaani-recovers-90-investment-sale-satellite-digital-music-rights",
+   "publisher": "Bollywood Hungama"
+  },
+  {
+   "title": "T-Series Locks 'Ramayana' Music Rights for ₹75 Crore Advance",
+   "url": "https://www.hollywoodreporterindia.com/features/insight/t-series-locks-ramayana-music-rights-for-75-crore-advance-trailer-to-release-tomorrow",
+   "publisher": "The Hollywood Reporter India"
+  },
+  {
+   "title": "EXCLUSIVE: T-Series bags music rights of Ramayana for RECORD Rs 75 crore",
+   "url": "https://www.pinkvilla.com/entertainment/exclusives/exclusive-t-series-bags-music-rights-of-ranbir-kapoor-and-yashs-ramayana-for-record-rs-75-crore-1404601",
+   "publisher": "Pinkvilla"
+  },
+  {
+   "title": "How Much T-Series Paid To Secure Dhurandhar 2's Music Rights",
+   "url": "https://sacnilk.com/news/How_Much_TSeries_Paid_To_Secure_Dhurandhar_2s_Music_Rights_Find_Out",
+   "publisher": "Sacnilk"
+  },
+  {
+   "title": "India's M&E sector rises to Rs 2.78 trillion in 2025",
+   "url": "https://bestmediainfo.com/insights/indias-me-sector-rises-to-rs-278-trillion-set-to-touch-rs-33-trillion-by-2028-11257949",
+   "publisher": "BestMediaInfo"
+  },
+  {
+   "title": "Sing For Me: The Lost Art of Lip-Synced Songs",
+   "url": "https://www.hollywoodreporterindia.com/features/interviews/saiyaara-chamlika-and-the-lost-art-of-lip-synced-songs-in-bollywood",
+   "publisher": "The Hollywood Reporter India"
+  },
+  {
+   "title": "Mohit Suri On Why His Films Are Always Tied To Music",
+   "url": "https://www.hollywoodreporterindia.com/features/interviews/saiyaara-director-mohit-suri-on-why-his-films-are-always-tied-to-music",
+   "publisher": "The Hollywood Reporter India"
+  },
+  {
+   "title": "Heartbreak High: How Saiyaara, Tere Ishk Mein and Ek Deewane Ki Deewaniyat used music, reels and anguish",
+   "url": "https://www.hollywoodreporterindia.com/features/insight/viral-heartbreak-how-saiyaara-tere-ishk-mein-and-ek-deewane-ki-deewaniyat-used-music-reels-and-anguish-to-rule-2025-box-office",
+   "publisher": "The Hollywood Reporter India"
+  },
+  {
+   "title": "Does Bollywood Have a Song-shaped Problem?",
+   "url": "https://www.filmcompanion.in/features/indepth-stories/does-bollywood-have-a-song-shaped-problem",
+   "publisher": "Film Companion"
+  },
+  {
+   "title": "Hum Se Cinema (Karan Johar, Farah Khan on songs)",
+   "url": "https://www.outlookindia.com/art-entertainment/hum-se-cinema-news-231670",
+   "publisher": "Outlook India"
+  },
+  {
+   "title": "Sad that songs are fading away from Hindi films: Javed Akhtar",
+   "url": "https://www.indiatvnews.com/entertainment/celebrities/sad-that-songs-are-fading-away-from-hindi-films-javed-akhtar-726383",
+   "publisher": "India TV"
+  },
+  {
+   "title": "'Aa jaa re pardesi': why I am haunted by Hindi film songs",
+   "url": "https://www.india-seminar.com/2021/741/741_rachel_dwyer.htm",
+   "publisher": "Seminar (Rachel Dwyer)"
+  },
+  {
+   "title": "Saiyaara title track becomes first Indian song to top Spotify Global chart",
+   "url": "https://www.business-standard.com/entertainment/saiyaara-title-track-becomes-first-indian-song-to-top-spotify-global-chart-nc-125072800770_1.html",
+   "publisher": "Business Standard"
+  },
+  {
+   "title": "One song, multiple owners: who actually makes money when you play a Bollywood hit",
+   "url": "https://www.businesstoday.in/trending/entertainment/story/one-song-multiple-owners-who-actually-makes-money-when-you-play-a-bollywood-hit-571453-2026-12-06",
+   "publisher": "Business Today"
+  },
+  {
+   "title": "List of Indian films without songs",
+   "url": "https://en.wikipedia.org/wiki/List_of_Indian_films_without_songs",
+   "publisher": "Wikipedia"
+  },
+  {
+   "title": "Antakshari (TV series)",
+   "url": "https://en.wikipedia.org/wiki/Antakshari_(TV_series)",
+   "publisher": "Wikipedia"
+  },
+  {
+   "title": "Hanuman Chalisa dominates streaming over Saiyaara track",
+   "url": "https://newskarnataka.com/entertainment/hanuman-chalisa-dominates-streaming-over-saiyaara-track/12042026/",
+   "publisher": "NewsKarnataka"
+  }
+ ],
+ "gaps": "1) No industry-wide figure exists for music's share of a Hindi film's revenue; I used one documented case (RRKPK, ₹30 cr of ₹178 cr = about 17%) plus deal values. One search snippet claimed music is 2% of total film-industry revenue, but I could not open its source, so it is left out. 2) Scholar quotes: Rachel Dwyer's are verbatim from her Seminar essay; Tejaswini Ganti, Sangita Gopal and Anna Morcom are paraphrased because their texts sat behind paywalls or verification walls. 3) The Javed Akhtar 'embarrassing and awkward' and 'necessary evil' lines come from search-result excerpts of India TV and Dawn; I could not open either page, and outlets word them differently. Treat them as reported paraphrase, not verbatim. 4) Reddit search was blocked, so audience voice is from YouTube comments only. 5) Vividh Bharati's launch date shows up as both 3 October and 28 October 1957; 3 October is the commonly marked founding day. 6) Saiyaara totals conflict (₹404 cr vs ₹570 cr worldwide). 7) No hard data on Bollywood songs' share of wedding playlists. 8) The 'Aashiqui sold 20 million cassettes' claim, often repeated, could not be sourced and is excluded. 9) yt-dlp could not return channel or view counts for a few video ids (marked null).",
+ "quotes_from_filmmakers_and_scholars": [
+  {
+   "who": "Karan Johar",
+   "text": "For me Indian cinema would be soulless without music. It's what sets us, and our films, apart.",
+   "url": "https://www.outlookindia.com/art-entertainment/hum-se-cinema-news-231670",
+   "date": "2006-06"
+  },
+  {
+   "who": "Farah Khan",
+   "text": "I may be able to make a songless film but don't want to. I look forward to songs in an Indian movie.",
+   "url": "https://www.outlookindia.com/art-entertainment/hum-se-cinema-news-231670",
+   "date": "2006-06"
+  },
+  {
+   "who": "Mohit Suri",
+   "text": "I use songs as a screenplay, not as something that needs to be added as garnish,",
+   "url": "https://www.hollywoodreporterindia.com/features/interviews/saiyaara-director-mohit-suri-on-why-his-films-are-always-tied-to-music",
+   "date": "2025-07"
+  },
+  {
+   "who": "Mohit Suri",
+   "text": "what three scenes can't do, one song can do.",
+   "url": "https://www.hollywoodreporterindia.com/features/interviews/saiyaara-director-mohit-suri-on-why-his-films-are-always-tied-to-music",
+   "date": "2025-07"
+  },
+  {
+   "who": "Mohit Suri",
+   "text": "Music generally outlives films.",
+   "url": "https://www.hollywoodreporterindia.com/features/interviews/saiyaara-director-mohit-suri-on-why-his-films-are-always-tied-to-music",
+   "date": "2025-07"
+  },
+  {
+   "who": "Sameer (lyricist)",
+   "text": "But we have moved on from that, looking down upon lip syncing as a curse, not our inherent culture,",
+   "url": "https://www.hollywoodreporterindia.com/features/interviews/saiyaara-chamlika-and-the-lost-art-of-lip-synced-songs-in-bollywood",
+   "date": "2025-10"
+  },
+  {
+   "who": "Sameer (lyricist)",
+   "text": "They just have one brief: Give us a super-hit song.",
+   "url": "https://www.hollywoodreporterindia.com/features/interviews/saiyaara-chamlika-and-the-lost-art-of-lip-synced-songs-in-bollywood",
+   "date": "2025-10"
+  },
+  {
+   "who": "Irshad Kamil (lyricist)",
+   "text": "Music has become a part of the narrative ecosystem.",
+   "url": "https://www.hollywoodreporterindia.com/features/insight/viral-heartbreak-how-saiyaara-tere-ishk-mein-and-ek-deewane-ki-deewaniyat-used-music-reels-and-anguish-to-rule-2025-box-office",
+   "date": "2026-01"
+  },
+  {
+   "who": "Irshad Kamil (lyricist)",
+   "text": "When a film targets youth, and the music clicks, you see it translate directly into strong first-day numbers.",
+   "url": "https://www.hollywoodreporterindia.com/features/insight/viral-heartbreak-how-saiyaara-tere-ishk-mein-and-ek-deewane-ki-deewaniyat-used-music-reels-and-anguish-to-rule-2025-box-office",
+   "date": "2026-01"
+  },
+  {
+   "who": "Javed Akhtar (reported paraphrase, not verbatim)",
+   "text": "Says filmmakers find it embarrassing and awkward when someone sings at a party, so songs have gone into the background.",
+   "url": "https://www.indiatvnews.com/entertainment/celebrities/sad-that-songs-are-fading-away-from-hindi-films-javed-akhtar-726383",
+   "date": "n.d."
+  },
+  {
+   "who": "Rachel Dwyer (scholar)",
+   "text": "...and are where the genius of this form lies, pulling all the elements of the film together and enhancing them.",
+   "url": "https://www.india-seminar.com/2021/741/741_rachel_dwyer.htm",
+   "date": "2021"
+  },
+  {
+   "who": "Rachel Dwyer (scholar)",
+   "text": "They then live on outside the cinema.",
+   "url": "https://www.india-seminar.com/2021/741/741_rachel_dwyer.htm",
+   "date": "2021"
+  },
+  {
+   "who": "Jeff Gritton, former trailer editor",
+   "text": "It's a simple answer, studios believe people won't go see a musical,",
+   "url": "https://www.theringer.com/2023/12/15/movies/hollywood-hiding-musicals-wonka-the-color-purple-mean-girls-trailers",
+   "date": "2023-12"
+  },
+  {
+   "who": "Kevin Goetz, Screen Engine/ASI",
+   "text": "Keep to the traditional as long as you can, and then reveal the musical nature.",
+   "url": "https://www.theringer.com/2023/12/15/movies/hollywood-hiding-musicals-wonka-the-color-purple-mean-girls-trailers",
+   "date": "2023-12"
+  }
+ ]
+}

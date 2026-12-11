@@ -1,0 +1,160 @@
+{
+ "id": "r07-rajat-patidar",
+ "working_title": "The fraud who wasn't: Patidar's 312 to 501",
+ "lens": "The fraud who wasn't",
+ "why_this_lens": "The bible's two scripts already tell the unsold arc and the comment receipts; the slump-to-record numbers are fresher and every beat is a hard stat that works as an overlay. It also shows he won a title in his worst batting year, which answers the 'lucky' debate with evidence.",
+ "length_sec": 57,
+ "word_count": 144,
+ "hooks": [
+  {
+   "type": "contrarian",
+   "vo": "In 2025 fans called him a fraud. In 2026, 41 sixes.",
+   "visual": "Creator to camera, phone in hand showing a blurred X post; hard cut to a red '41' stat card",
+   "text_overlay": "'Fraud' → 41 sixes",
+   "bridge": "",
+   "why": "Insult then record: viewers want to know how the same man covered that gap in one year."
+  },
+  {
+   "type": "stat",
+   "vo": "41 sixes in one season. No T20 captain has hit more.",
+   "visual": "Black screen, '41' counts up in mono numerals, RCB red flash on the final digit",
+   "text_overlay": "41 sixes. Captain record.",
+   "bridge": "",
+   "why": "A clean world record lands in two seconds and the face behind it is a surprise."
+  },
+  {
+   "type": "question",
+   "vo": "Can a captain flop with the bat and win the IPL?",
+   "visual": "Creator talking head, eyebrows up, RCB jersey on a hanger behind",
+   "text_overlay": "Flop with bat. Win IPL?",
+   "bridge": "",
+   "why": "Sounds like a riddle; cricket fans start guessing the name."
+  },
+  {
+   "type": "story",
+   "vo": "May 2025. He scores 11 off 15, and X erupts.",
+   "visual": "Scoreboard-style graphic '11 (15)' with blurred tweet cards stacking on top",
+   "text_overlay": "11 (15). X erupts.",
+   "bridge": "",
+   "why": "Drops the viewer into a specific bad day, the moment fans remember."
+  },
+  {
+   "type": "visual",
+   "vo": "Same captain. Same team. Look at these two numbers.",
+   "visual": "Creator holds up two printed cards: '312' in grey, '501' in RCB red",
+   "text_overlay": "312 vs 501",
+   "bridge": "",
+   "why": "A physical prop with two mystery numbers forces a pause to decode them."
+  },
+  {
+   "type": "callout",
+   "vo": "If you called Rajat Patidar a fraud in 2025, watch this.",
+   "visual": "Creator points at camera, blurred 'fraud' tweet floats beside him",
+   "text_overlay": "Called him a fraud?",
+   "bridge": "His first season as RCB captain, 2025: 312 runs, strike rate under 144.",
+   "why": "Calls out a large group of fans directly; they stay to see if they were wrong."
+  }
+ ],
+ "recommended_hook": 0,
+ "body": [
+  {
+   "t": "3-10s",
+   "vo": "This is Rajat Patidar. His first season as RCB captain, 2025: 312 runs, strike rate under 144.",
+   "visual": "RCB press still of Patidar (licensed), stat card '2025: 312 runs | SR 143.78' desaturated",
+   "text_overlay": "2025: 312 runs, SR 143.78"
+  },
+  {
+   "t": "10-17s",
+   "vo": "One post on X: 'Rajat Patidar the Fraud is back.'",
+   "visual": "Two tweet cards, usernames stripped, sliding in over grey background",
+   "text_overlay": "'the Fraud is back'"
+  },
+  {
+   "t": "17-26s",
+   "vo": "RCB kept winning. All seven away games, a first in IPL history. Then they beat Punjab by six runs in the final. First title in 18 years.",
+   "visual": "Map graphic with seven away venues ticking green; scorecard card 190/9 vs 184/7, no celebration crowd footage",
+   "text_overlay": "7/7 away. Won final by 6."
+  },
+  {
+   "t": "26-35s",
+   "vo": "2026, same captain. 501 runs at a strike rate of 192. 41 sixes, a T20 record for a captain.",
+   "visual": "Colour snaps back to full RCB red; bar chart 312 → 501, SR 143.78 → 192.36",
+   "text_overlay": "2026: 501 runs, SR 192.36"
+  },
+  {
+   "t": "35-43s",
+   "vo": "Qualifier 1: 93 not out off 33. RCB make 254, the highest total in IPL playoffs.",
+   "visual": "Stat card '93* (33)', then '254/5' stamped across it",
+   "text_overlay": "93* (33) | 254/5"
+  },
+  {
+   "t": "43-51s",
+   "vo": "Kohli makes 75 not out in the final and RCB defend the title. Before Patidar, only Dhoni and Rohit had won back to back as captain.",
+   "visual": "Kohli stat card '75* (42) POTM'; then three portrait cards Dhoni, Rohit, Patidar",
+   "text_overlay": "Dhoni. Rohit. Patidar."
+  },
+  {
+   "t": "51-57s",
+   "vo": "He heard 'fraud' in year one and hit 41 sixes in year two. Lucky captain or great one?",
+   "visual": "Split screen: grey tweet card left, red '41' right; creator back on camera for the question",
+   "text_overlay": "Lucky or great? 👇"
+  }
+ ],
+ "full_vo": "In 2025 fans called him a fraud. In 2026, 41 sixes. This is Rajat Patidar. His first season as RCB captain, 2025: 312 runs, strike rate under 144. One post on X: 'Rajat Patidar the Fraud is back.' RCB kept winning. All seven away games, a first in IPL history. Then they beat Punjab by six runs in the final. First title in 18 years. 2026, same captain. 501 runs at a strike rate of 192. 41 sixes, a T20 record for a captain. Qualifier 1: 93 not out off 33. RCB make 254, the highest total in IPL playoffs. Kohli makes 75 not out in the final and RCB defend the title. Before Patidar, only Dhoni and Rohit had won back to back as captain. He heard 'fraud' in year one and hit 41 sixes in year two. Lucky captain or great one?",
+ "cta": "Lucky captain or great one?",
+ "caption": "2025: 312 runs and a timeline calling him a fraud. 2026: 501 runs, 41 sixes, a captain's record, and a second straight IPL title. Rajat Patidar now sits next to Dhoni and Rohit as the only captains to win back to back. Lucky or great? #RajatPatidar #RCB #IPL2026 #BackToBack #PlayBold #CricketReels #IPLStories",
+ "fact_check": [
+  {
+   "claim": "2025: 312 runs, strike rate 143.78; 2026: 501 runs, strike rate 192.36",
+   "source_url": "https://theprint.in/opinion/pov/rajat-patidar-rcb-messiah-dhoni-rohit-sharma/2947186/",
+   "confidence": "solid"
+  },
+  {
+   "claim": "2026: 501 runs in 16 matches at SR 192.36 (some sources give 486 before the final; use 501 total)",
+   "source_url": "https://en.wikipedia.org/wiki/Rajat_Patidar",
+   "confidence": "solid"
+  },
+  {
+   "claim": "X post: 'Rajat Patidar the Fraud is back.' after 11 off 15 vs CSK, IPL 2025",
+   "source_url": "https://www.sportskeeda.com/cricket/news-the-fraud-back-fans-fume-rajat-patidar-scores-11-15-balls-rcb-vs-csk-ipl-2025-match",
+   "confidence": "reported"
+  },
+  {
+   "claim": "RCB first team to win all seven away league games in an IPL season (2025)",
+   "source_url": "https://www.tribuneindia.com/news/sports/rcb-script-never-achieved-away-record-in-ipl-will-orourke-goes-down-in-unwanted-list",
+   "confidence": "solid"
+  },
+  {
+   "claim": "2025 final: RCB 190/9 beat PBKS 184/7 by six runs, 3 June 2025; first title in 18 years",
+   "source_url": "https://www.espn.com/cricket/story/_/id/45446675/ipl-final-pbks-vs-rcb-how-krunal-pandya-quietly-cracked-t20-code",
+   "confidence": "solid"
+  },
+  {
+   "claim": "41 sixes in IPL 2026, most by a captain in a single T20 tournament",
+   "source_url": "https://www.indiatvnews.com/sports/cricket/rajat-patidar-creates-t20-world-record-after-jaw-dropping-display-in-rcb-vs-gt-ipl-2026-qualifier-1-2026-05-27-1042592",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Qualifier 1, 26 May 2026: 93* off 33, RCB 254/5, highest IPL playoff total",
+   "source_url": "https://www.thenationalnews.com/sport/cricket/2026/05/27/ipl-2026-rajat-patidar-sends-reminder-to-india-after-whirlwind-knock-powers-rcb-into-final/",
+   "confidence": "solid"
+  },
+  {
+   "claim": "2026 final: RCB beat GT by five wickets; Kohli 75* off 42, Player of the Match",
+   "source_url": "https://www.iplt20.com/news/4377/tata-ipl-2026-final-rcb-v-gt-match-report",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Third captain to win back-to-back IPL titles after Dhoni and Rohit",
+   "source_url": "https://en.wikipedia.org/wiki/Rajat_Patidar",
+   "confidence": "solid"
+  }
+ ],
+ "shoot_notes": [
+  "No Commons photo of Patidar exists: use licensed RCB/BCCI stills or RCB's own clips (e.g. qVPVa-Odcyc appointment video) briefly with credit. No IPL broadcast footage.",
+  "Strip all usernames from the two tweet cards; show text only.",
+  "The 2025 title beat: no celebration crowd or homecoming footage and no celebratory music. 11 fans died outside the Chinnaswamy on 4 June 2025; if you show any parade or victory-lap imagery, add a brief, respectful acknowledgement.",
+  "Kohli fan backlash: keep the Kohli 75* POTM beat in; do not imply Patidar won the 2026 final alone (Patidar's own final score is single-sourced, so it is left out).",
+  "Do not claim he equals Dhoni or Rohit overall: say only that he matched their back-to-back feat (they have five titles each). On posting day recheck the 41-sixes record and the 501 / 192.36 figures."
+ ]
+}

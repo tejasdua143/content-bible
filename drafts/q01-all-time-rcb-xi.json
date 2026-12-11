@@ -1,0 +1,164 @@
+{
+ "id": "q01-all-time-rcb-xi",
+ "working_title": "My all-time RCB XI (no Steyn, blame the overseas rule)",
+ "lens": "The overseas cap is the real selector",
+ "why_this_lens": "The bible flags the 4-overseas rule as the choice nobody shows on screen. Picking the four overseas first builds a concrete XI in under a minute, gives each cut a number, and ends on a forced trade (who goes for Steyn) that drives comments. Neither bible script uses this lens.",
+ "length_sec": 55,
+ "word_count": 143,
+ "hooks": [
+  {
+   "type": "stat",
+   "vo": "Starc took 34 RCB wickets at 20. Steyn: 32 at 28.",
+   "visual": "Two stat cards side by side on RCB red: Starc (Commons 'Mitchell Starc bowling') and Steyn (Commons 'Dale Steyn at Adelaide Oval training'), Steyn card dims",
+   "text_overlay": "Starc 20.38 vs Steyn 28.81",
+   "bridge": "So my all-time RCB XI has no Steyn. Blame the overseas rule.",
+   "why": "Puts a number against a legend most fans assume was RCB's best overseas bowler."
+  },
+  {
+   "type": "question",
+   "vo": "Only four overseas players allowed. Which four would you pick?",
+   "visual": "Grid of ten overseas RCB faces with a plane-icon counter 0/4 in the corner",
+   "text_overlay": "RCB XI: only 4 overseas",
+   "bridge": "",
+   "why": "Viewers start picking in their head before the creator reveals his four."
+  },
+  {
+   "type": "contrarian",
+   "vo": "My all-time RCB XI has no Steyn. Blame the overseas rule.",
+   "visual": "Creator to camera holding a printed team sheet; Steyn's face card drops off the sheet",
+   "text_overlay": "All-time RCB XI. No Steyn.",
+   "bridge": "",
+   "why": "Dropping a fan favourite in the first line triggers instant disagreement, and the rule gives a reason to stay."
+  },
+  {
+   "type": "story",
+   "vo": "Steyn ranked RCB's five best bowlers. He left himself out.",
+   "visual": "Commons 'Dale Steyn at Adelaide Oval training' with an IANS quote card listing Chahal, Hazlewood, Starc, Harshal, Kumble",
+   "text_overlay": "Steyn's top 5: no Steyn",
+   "bridge": "I agree with him. My all-time RCB XI has no Steyn, and the overseas rule decides why.",
+   "why": "A legend snubbing himself is a surprising open that sets up the creator's call."
+  },
+  {
+   "type": "visual",
+   "vo": "Ten RCB overseas legends. Watch me cut six.",
+   "visual": "Top-down: creator lays ten face cards on a table and swipes six off, one by one",
+   "text_overlay": "10 legends. 4 spots.",
+   "bridge": "",
+   "why": "The physical cut is satisfying to watch and every fan waits to see if their hero survives."
+  },
+  {
+   "type": "callout",
+   "vo": "If Steyn is in your RCB XI, check these numbers.",
+   "visual": "Creator points down at Starc vs Steyn stat cards rising from the bottom of frame",
+   "text_overlay": "Steyn fans, check this",
+   "bridge": "",
+   "why": "Calls out a big camp directly; they will watch to argue back."
+  }
+ ],
+ "recommended_hook": 2,
+ "body": [
+  {
+   "t": "3-8s",
+   "vo": "Only four overseas players fit in an IPL XI. So I picked those four first.",
+   "visual": "Team-sheet board on a dark Chinnaswamy plate (Commons 'M. Chinnaswamy Stadium'); plane-icon counter 0/4 top right",
+   "text_overlay": "Overseas first: 0/4"
+  },
+  {
+   "t": "8-20s",
+   "vo": "Gayle, best average in RCB history. De Villiers, strike rate 158. Hazlewood, 60 wickets in 40 games and two titles. And Starc, 34 wickets at 20, ahead of Steyn's 32 at 28.",
+   "visual": "Four tiles snap in with one stat each (Commons Gayle Canberra 2010, ABD nets, Hazlewood bowling, Starc bowling); counter ticks to 4/4",
+   "text_overlay": "Gayle | ABD | Hazlewood | Starc"
+  },
+  {
+   "t": "20-26s",
+   "vo": "Even Steyn left himself out of RCB's top five bowlers. Faf and Kallis miss out too.",
+   "visual": "IANS quote card of Steyn's top five; Steyn, Faf, Kallis tiles slide to a 'BENCH' column",
+   "text_overlay": "Out: Steyn, Faf, Kallis"
+  },
+  {
+   "t": "26-40s",
+   "vo": "Now the Indians. Kohli, 9,336 runs. Patidar, the best RCB strike rate over 500 balls. DK keeps. Krunal, Player of the Match in the 2025 final. Bhuvi, 45 wickets in 30 games. Kumble and Chahal spin it.",
+   "visual": "Seven Indian tiles fill the board in batting order, stat under each (Commons Kohli portrait, DK portrait, Kumble portrait, Chahal; name cards for Patidar, Krunal, Bhuvi)",
+   "text_overlay": "Kohli 9,336 | Patidar SR 164 | Chahal 139"
+  },
+  {
+   "t": "40-48s",
+   "vo": "Four overseas means my impact sub has to be Indian. Harshal Patel, 99 wickets, second only to Chahal.",
+   "visual": "Impact slot under the board; Harshal tile drops in, small rule card 'XI has 4 overseas = Indian impact only'",
+   "text_overlay": "Impact: Harshal (Indian only)"
+  },
+  {
+   "t": "48-55s",
+   "vo": "Rate it out of ten. And who would you drop to bring Steyn back?",
+   "visual": "Full XI board: Gayle, Kohli, Patidar, de Villiers, Karthik (wk), Krunal, Bhuvneshwar, Kumble, Starc, Hazlewood, Chahal; creator to camera",
+   "text_overlay": "Rate /10. Who goes for Steyn?"
+  }
+ ],
+ "full_vo": "My all-time RCB XI has no Steyn. Blame the overseas rule. Only four overseas players fit in an IPL XI. So I picked those four first. Gayle, best average in RCB history. De Villiers, strike rate 158. Hazlewood, 60 wickets in 40 games and two titles. And Starc, 34 wickets at 20, ahead of Steyn's 32 at 28. Even Steyn left himself out of RCB's top five bowlers. Faf and Kallis miss out too. Now the Indians. Kohli, 9,336 runs. Patidar, the best RCB strike rate over 500 balls. DK keeps. Krunal, Player of the Match in the 2025 final. Bhuvi, 45 wickets in 30 games. Kumble and Chahal spin it. Four overseas means my impact sub has to be Indian. Harshal Patel, 99 wickets, second only to Chahal. Rate it out of ten. And who would you drop to bring Steyn back?",
+ "cta": "Rate it out of ten. And who would you drop to bring Steyn back?",
+ "caption": "My all-time RCB XI: Gayle, Kohli, Patidar, de Villiers, DK (wk), Krunal, Bhuvi, Kumble, Starc, Hazlewood, Chahal. Impact: Harshal. Four overseas max, so Steyn, Faf and Kallis miss out. RCB stats to IPL 2026. Rate it /10 and tell me who you'd drop for Steyn. #RCB #AllTimeXI #ViratKohli #ABdeVilliers #ChrisGayle #Hazlewood #RajatPatidar #IPL2027",
+ "fact_check": [
+  {
+   "claim": "Max 4 overseas in an IPL XI; if the XI has 4, the impact player must be Indian",
+   "source_url": "https://www.outlookindia.com/sports/cricket/ipl-impact-player-rule-continue-2027-season-indian-premier-league",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Gayle has the best RCB batting average (43.32, min 20 innings)",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_Royal_Challengers_Bengaluru_records",
+   "confidence": "solid"
+  },
+  {
+   "claim": "De Villiers RCB strike rate 158.63",
+   "source_url": "https://stats.cricinfo.com/ci/engine/records/batting/most_runs_career.html?id=117;team=4340;type=trophy",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Hazlewood 60 RCB wickets in 40 matches; part of both title squads",
+   "source_url": "https://stats.cricinfo.com/ci/engine/records/bowling/most_wickets_career.html?id=117;team=4340;type=trophy",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Starc 34 RCB wickets at 20.38; Steyn 32 at 28.81",
+   "source_url": "https://stats.cricinfo.com/ci/engine/records/bowling/most_wickets_career.html?id=117;team=4340;type=trophy",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Steyn's top five RCB bowlers (Apr 2026) did not include himself",
+   "source_url": "https://ianslive.in/chahal-leads-as-steyn-reveals-rcbs-top-five-all-time-bowlers--20260410141250",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Kohli 9,336 RCB runs",
+   "source_url": "https://stats.cricinfo.com/ci/engine/records/batting/most_runs_career.html?id=117;team=4340;type=trophy",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Patidar has the highest RCB strike rate among batters with 500+ balls (164.48)",
+   "source_url": "https://stats.cricinfo.com/ci/engine/records/batting/most_runs_career.html?id=117;team=4340;type=trophy",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Krunal Player of the Match in the 2025 final (4-0-17-2)",
+   "source_url": "https://www.sportskeeda.com/cricket/rcb-vs-pbks-ipl-2025-final-full-list-award-winners-player-match-scorecard-records",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Bhuvneshwar 45 RCB wickets in 30 matches",
+   "source_url": "https://stats.cricinfo.com/ci/engine/records/bowling/most_wickets_career.html?id=117;team=4340;type=trophy",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Chahal 139 RCB wickets (most); Harshal second with 99",
+   "source_url": "https://stats.cricinfo.com/ci/engine/records/bowling/most_wickets_career.html?id=117;team=4340;type=trophy",
+   "confidence": "solid"
+  }
+ ],
+ "shoot_notes": [
+  "Print a team-sheet prop for the hook; build the board graphic with a persistent plane-icon overseas counter (x/4).",
+  "No free-licence photos exist for Patidar, Krunal, Bhuvneshwar or Harshal: use name cards in RCB red, not scraped photos.",
+  "Label stat cards 'for RCB, to IPL 2026' and use Cricinfo Statsguru numbers; do not copy fan-comment figures (Kumble 6.58 is wrong).",
+  "Keep Kohli in the XI and do not name a captain on screen; if asked in comments, pin a Kohli vs Patidar poll.",
+  "Recheck on posting day whether BCCI has changed the impact-player rule for 2027; if it is scrapped, cut beat 5 and end at 50s."
+ ]
+}

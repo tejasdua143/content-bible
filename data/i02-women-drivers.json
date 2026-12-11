@@ -1,0 +1,2259 @@
+{
+ "id": "i02-women-drivers",
+ "tab": "Infotainment",
+ "title": "Are women really bad drivers? What India's data says",
+ "one_liner": "Women are about 6-8% of India's licence holders but only 3.7% of drivers killed on its roads, and every insurer, telematics app and police dataset that adjusts for exposure finds women are at least as safe as men, while the 'papa ki pari' clip you laughed at is one woman out of roughly 1 in 14 licence holders.",
+ "premise_check": {
+  "verdict": "partly holds",
+  "note": "The question is fair and the stereotype is real and loud online. The data does not support it. India has no national dataset of who CAUSED crashes by gender, so nobody can prove the claim either way from MoRTH tables alone. What India does publish: women were 3.7% of drivers killed in 2022 (2,920 of 79,827, MoRTH) while holding roughly 6.3% (March 2020) to 7.7% (March 2017) of valid licences, so they die at the wheel less often than their share of licences predicts. That gap is partly exposure: Indian women drive fewer kilometres, less at night, less on highways and almost never commercially (about 1% of commercial licences). The honest answer is 'no evidence women are worse, decent evidence men take more lethal risks, and India's data is too thin to call women better per kilometre.' Global per-mile data agrees on fatal crashes (US male drivers 2.8 vs female 1.9 fatal crash involvements per 100 million miles, IIHS) but some older US studies found women slightly MORE minor, police-reported crashes per mile. Newest Indian telematics (Zuno 2026) shows a tie: 92.86 vs 92.43. Note: MoRTH's 2023 and 2024 reports exist but I could not open their gender tables; 2022 is the latest year with verified driver-gender figures here."
+ },
+ "backstory": "The 'women can't drive' joke is older than most Indian roads. In 1963 the American cartoon The Jetsons ran an episode where George groans 'Women drivers, that's the problem!' In India the joke now travels on Instagram and YouTube as 'papa ki pari', a tag for any young woman on a Scooty who wobbles, brakes late or parks badly. Compilations titled 'Papa Ki Pari Funny Moments' run to 20+ parts, and one 'Girl Scooty Crashed' video has 1.35 crore views. Every viral crash with a woman at the wheel restarts the cycle: a Kanpur car stuck on top of parked bikes in May 2023, the Mussoorie rollback clip that went viral in June 2026, and the September 2022 crash that killed Cyrus Mistry, after which X filled with posts like 'I hate women drivers'.\n\nNow the numbers. India's Ministry of Road Transport and Highways (MoRTH) counted 4,61,312 road accidents and 1,68,491 deaths in 2022. Of the people killed, 86.2% were men. Of the 79,827 drivers killed, 76,907 were men and 2,920 were women: 3.7%. Women killed on Indian roads mostly die as passengers (14,742) and pedestrians (6,572), not as drivers.\n\nThe base-rate trap: of course men dominate raw counts, because men dominate driving. Women held about 7.7% of valid licences in March 2017 and about 6.3% by one March 2020 estimate. In Hyderabad it was 5.6% in 2017. So the fair test is not 'who crashes more' but 'do women show up in crash data more or less than their share of drivers'. Women are 6-8% of licence holders and 3.7% of drivers killed. In Andhra Pradesh, 2019-2022, women were 462 of 14,217 drivers killed (3.2%). Delhi's 2020 crash fatality report put women at about 8% of drivers and about 1% of fatal crashes.\n\nThe catch that keeps this honest: licences are not kilometres. Indian women drive less, at safer hours, on city roads, and are almost absent from trucks, buses and cabs, where the deadliest crashes happen. So some of the gap is exposure, not skill. India does not publish kilometres driven by gender, and MoRTH does not tabulate the gender of the driver at fault. That gap is the real story.\n\nWhere exposure is measured, the result holds. In the US, IIHS data for 2022 shows 2.8 fatal crash involvements per 100 million miles for male drivers vs 1.9 for female drivers, 48% higher for men. Men were 20% of speeding-related fatal crash involvements vs 12% for women, and 34% of fatally injured male drivers were over the alcohol limit vs 24% of women (2024). In France, men were 84% of presumed perpetrators of fatal crashes and 93% of drink drivers causing accidents. WHO says males are typically 3 times more likely to die in road crashes. In India, Zuno's 2026 telematics report (4.5 million trips, 55 million km) scored women 92.86 and men 92.43: basically equal.\n\nThe other side deserves airtime. Older US per-mile research (University of Michigan, 1990 data) found women had 16% higher police-reported crash rates per mile, mostly low-speed. Ahmedabad RTO data (March 2026) shows women passing the two-wheeler test less often on first attempt (77% vs 84%), though they beat men on four-wheeler tests at one RTO. A 2011 Assocham survey claimed women admitted more phone use while driving. And when women do crash, they get hurt more: IIHS found women 20-28% more likely to die per crash, mostly because they drive smaller cars, and a 2026 SAE study using Indian crash data flags higher chest, neck and pelvis injury risk for women.\n\nInsurers price the gap. Zurich Kotak says under 15% of its motor claims from April 2024 to January 2025 came from women, and has run #DriveLikeALady since 2019. That number means nothing without knowing what share of its policies women hold, which is the same base-rate trap again. The EU banned gender-based insurance pricing from 21 December 2012 after the Test-Achats ruling; India still lets insurers offer women discounts.\n\nBottom line: the stereotype runs on visibility, not data. Men cause more deaths, more speeding and more drunk driving, everywhere the data exists. Women are rare enough on Indian roads that each mistake gets filmed, captioned and remembered.",
+ "key_facts": [
+  {
+   "fact": "India recorded 4,61,312 road accidents, 1,68,491 deaths and 4,43,366 injuries in calendar year 2022.",
+   "source": "MoRTH, Road Accidents in India 2022",
+   "url": "https://www.acma.in/uploads/otherdocmanager/RA_2022_30_Oct.pdf",
+   "date": "2023-10"
+  },
+  {
+   "fact": "Of 1,68,491 people killed in 2022, 1,45,177 (86.2%) were male and 23,314 (13.8%) female.",
+   "source": "MoRTH, Road Accidents in India 2022, Table 4.3",
+   "url": "https://www.acma.in/uploads/otherdocmanager/RA_2022_30_Oct.pdf",
+   "date": "2023-10"
+  },
+  {
+   "fact": "In 2022, 76,907 male drivers (96.3%) and 2,920 female drivers (3.7%) were killed in road accidents (Annexure 31).",
+   "source": "MoRTH, Road Accidents in India 2022, para 4.10",
+   "url": "https://www.acma.in/uploads/otherdocmanager/RA_2022_30_Oct.pdf",
+   "date": "2023-10"
+  },
+  {
+   "fact": "Women killed on Indian roads in 2022 were mostly passengers: 14,742 female passengers (26.2% of passengers killed) and 6,572 female pedestrians (20% of pedestrians killed). Note: MoRTH's driver, passenger and pedestrian annexures do not sum exactly to its female total of 23,314.",
+   "source": "MoRTH, Road Accidents in India 2022, paras 4.11-4.12",
+   "url": "https://www.acma.in/uploads/otherdocmanager/RA_2022_30_Oct.pdf",
+   "date": "2023-10"
+  },
+  {
+   "fact": "Women held 7.7% of valid driving licences nationally as of 31 March 2017 (men 92.3%), excluding Gujarat, Rajasthan and Daman & Diu, per the Road Transport Year Book 2016-17.",
+   "source": "Feminism in India, citing MoRTH Road Transport Year Book 2016-17",
+   "url": "https://feminisminindia.com/?p=94948",
+   "date": "2017"
+  },
+  {
+   "fact": "Women held 6.3% of total driving licences as of March 2020; 12% of licences issued in 2019-20 went to women.",
+   "source": "High Volume Transport / The Urban Catalysts (2024), citing MoRTH Road Transport Year Book 2019-20",
+   "url": "https://transport-links.com/hvt-publications/we2-path-forward-to-increase-womens-use-and-uptake-of-electric-two-wheelers/",
+   "date": "2024"
+  },
+  {
+   "fact": "Statista puts women at 14.9% of the 1.05 crore+ new licences issued in 2019-20, which conflicts with the 12% figure above.",
+   "source": "Statista",
+   "url": "https://statista.com/statistics/667549/number-of-driving-licenses-issued-among-females-by-state-india",
+   "date": "2019-20"
+  },
+  {
+   "fact": "Women held 5.64% of driving licences in Hyderabad in 2017; TSRTC's 33% reservation for women bus drivers drew no women applicants the previous year.",
+   "source": "The News Minute",
+   "url": "https://www.thenewsminute.com/article/women-hold-just-56-hyderabad-s-driving-licences-and-they-re-sick-your-jokes-58188",
+   "date": "2017-03"
+  },
+  {
+   "fact": "In Karnal, Haryana, 27,269 licences went to women vs 2,00,917 to men between January 2010 and December 2021 (about 11-12%).",
+   "source": "The Tribune",
+   "url": "https://www.tribuneindia.com/news/haryana/karnal-drivers-licence-issued-to-not-specified-gender-in-past-11-years-371232",
+   "date": "2022-02"
+  },
+  {
+   "fact": "In Kerala, 40% of the 11 lakh learner's licences issued in 2022 went to women.",
+   "source": "Her Circle, citing Times of India",
+   "url": "https://hercircle.in/engage/get-inspired/trending/kerala-has-highest-women-driving-license-aspirants-in-india-study-5154.html",
+   "date": "2023-06"
+  },
+  {
+   "fact": "Delhi Transport Department's 2020 Road Crash Fatalities Report: women were about 8% of drivers but responsible for about 1% of fatal crashes (cases with unknown driver gender, like hit-and-runs, excluded).",
+   "source": "The Logical Indian (page now returns 404; figure seen in search results)",
+   "url": "https://thelogicalindian.com/trending/women-drivers-and-accident-in-delhi-33781",
+   "date": "2022"
+  },
+  {
+   "fact": "Andhra Pradesh 2019-2022: 462 female drivers died out of 14,217 driver fatalities; female driver deaths rose from 97 (2019) to 154 (2022).",
+   "source": "Her Circle, citing MoRTH data",
+   "url": "https://hercircle.in/engage/get-inspired/trending/women-drivers-are-safer-than-men-andhra-pradesh-report-reveals-6280.html",
+   "date": "2023-11"
+  },
+  {
+   "fact": "US 2022: male drivers had 2.8 fatal crash involvements per 100 million miles vs 1.9 for female drivers, 48% higher.",
+   "source": "IIHS Fatality Facts, Males and females",
+   "url": "https://www.iihs.org/research-areas/fatality-statistics/detail/males-and-females",
+   "date": "2024"
+  },
+  {
+   "fact": "US 2024: speeding was a factor in 20% of male vs 12% of female driver fatal crash involvements; 34% of fatally injured male drivers vs 24% of female drivers had BAC of 0.08% or more.",
+   "source": "IIHS Fatality Facts, Males and females",
+   "url": "https://www.iihs.org/research-areas/fatality-statistics/detail/males-and-females",
+   "date": "2024"
+  },
+  {
+   "fact": "Per crash, women are 20-28% more likely to be killed and 37-73% more likely to be seriously injured than men, mostly because they drive smaller, lighter cars and are more often hit from the side.",
+   "source": "IIHS",
+   "url": "https://www.iihs.org/news/detail/vehicle-choice-crash-differences-help-explain-greater-injury-risks-for-women",
+   "date": "2021-02"
+  },
+  {
+   "fact": "France: men were 84% of those who caused fatal road accidents and 93% of drivers causing accidents under the influence of alcohol; the group Victimes & Citoyens ran a 'Drive like a woman' campaign on it.",
+   "source": "The Local France",
+   "url": "https://thelocal.fr/20240513/drive-like-a-woman-french-road-safety-campaign-tells-men",
+   "date": "2024-05"
+  },
+  {
+   "fact": "Males are typically 3 times more likely to be killed in road crashes than females; about 1.16 million people die on roads each year.",
+   "source": "WHO fact sheet",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/road-traffic-injuries",
+   "date": "2026-07"
+  },
+  {
+   "fact": "In India, young men's road fatalities are 6.2 times higher than young women's; globally, males under 25 are 2.7 times more likely to die than females the same age.",
+   "source": "World Bank blog (Wei Yan, Soames Job)",
+   "url": "https://blogs.worldbank.org/en/endpovertyinsouthasia/road-crashes-affect-women-and-men-differently-heres-why",
+   "date": "2021-03"
+  },
+  {
+   "fact": "Zuno General Insurance's India Road Safety Report 2026 (4.5 million+ trips, 55 million km, 27,000+ app users, 17 states): women averaged 92.86, men 92.43; the insurer called the gap negligible.",
+   "source": "Autocar Professional",
+   "url": "https://www.autocarpro.in/news/zuno-report-flags-9%e2%80%9310-pm-as-indias-riskiest-driving-hour-133230",
+   "date": "2026-06"
+  },
+  {
+   "fact": "Zuno's earlier analysis of 1.5 lakh trips scored women 92.83% and men 92.81%.",
+   "source": "Autocar Professional",
+   "url": "https://www.autocarpro.in/news/zuno-smartdrive-logs-1-crore-kilometres-in-nine-months-130294?amp=1",
+   "date": "2025-12"
+  },
+  {
+   "fact": "Ahmedabad RTO: first-attempt pass rates were about 60% men vs 58% women overall, 84% vs 77% on two-wheelers, 53% vs 54% on four-wheelers at Subhash Bridge, and 67% vs 47% at Vastral.",
+   "source": "Gujarat Samachar English",
+   "url": "https://english.gujaratsamachar.com/news/gujarat/women-are-better-at-clearing-driving-tests-than-men-ahmedabad-rto-data-suggests-83787064765.html",
+   "date": "2026-03"
+  },
+  {
+   "fact": "Zurich Kotak says less than 15% of the motor claims it received from April 2024 to January 2025 were by women. It does not disclose women's share of its policyholders.",
+   "source": "Zurich Kotak press release",
+   "url": "https://cms.zurichkotak.com/uploads/Women_s_Day_Drive_Like_A_Lady_145b76236e.pdf",
+   "date": "2025-03"
+  },
+  {
+   "fact": "Zurich Kotak's March 2026 #DriveLikeALady film parked a dented car badly on Mumbai streets; passers-by said 'the driver must be a girl' and 'that's not how men drive'. The driver was a man.",
+   "source": "afaqs!",
+   "url": "https://www.afaqs.com/news/advertising/zurich-kotak-questions-driving-stereotype-in-new-drive-like-a-lady-ad-11188425",
+   "date": "2026-03"
+  },
+  {
+   "fact": "Delhi Traffic Police data, 1-15 March 2014: 37,898 men vs 4 women booked for traffic violations (the article's own figures are internally inconsistent).",
+   "source": "Millennium Post",
+   "url": "https://www.millenniumpost.in/women-more-traffic-law-abiding-than-men-reports-201357",
+   "date": "2014-04"
+  },
+  {
+   "fact": "A 2011 Assocham survey of 2,000 people in 14 cities claimed women drivers were more aggressive; 50% of surveyed women said they usually text while driving. No crash data backed the 'more fatal accidents' claim.",
+   "source": "DNA",
+   "url": "https://www.dnaindia.com/india/report-damsels-distressing-on-road-survey-1591039",
+   "date": "2011-09"
+  },
+  {
+   "fact": "University of Michigan analysis of 1990 US travel data: per mile, men had about 1.5 times women's fatal crash risk, but women had a 26% higher injury-crash rate and 16% higher rate of all police-reported crashes.",
+   "source": "UMTRI via Deep Blue",
+   "url": "https://deepblue.lib.umich.edu/bitstream/handle/2027.42/1007/83596.0001.001.pdf;sequence=2",
+   "date": "1990s"
+  },
+  {
+   "fact": "Carnegie Mellon / AAA Traffic STATS: male drivers had a 77% higher risk of dying in a crash per mile driven than women.",
+   "source": "AP via NBC News",
+   "url": "https://www.nbcnews.com/news/amp/wbna16698153",
+   "date": "2007-01"
+  },
+  {
+   "fact": "Women told a study was about 'why men drive better than women' were more than twice as likely to hit a jaywalking pedestrian in a simulator (Yeung & von Hippel, Accident Analysis & Prevention, 2008).",
+   "source": "Summary of Yeung & von Hippel 2008",
+   "url": "https://garcias.github.io/reducing-stereotype-threat/sources/yeung_vonhippel",
+   "date": "2008"
+  },
+  {
+   "fact": "South Africa's Netstar telematics (2022): harsh braking 16.9% women vs 22.8% men, harsh acceleration 4.5% vs 10%, harsh cornering 13.2% vs 18.8%.",
+   "source": "TimesLIVE",
+   "url": "https://www.timeslive.co.za/motoring/news/2022-08-11-new-data-suggests-women-are-actually-better-drivers-than-men/",
+   "date": "2022-08"
+  },
+  {
+   "fact": "A January 2026 SAE paper using India's RASSI crash database found women face higher chest, neck and pelvis injury risk and flagged the lack of female crash-test dummies and Indian women's body data.",
+   "source": "SAE Mobilus",
+   "url": "https://saemobilus.sae.org/papers/analysis-road-accident-statistics-females-india-gaps-safety-regulations-2026-26-0020",
+   "date": "2026-01"
+  },
+  {
+   "fact": "The EU Court of Justice ruled in the Test-Achats case that gender cannot be a risk factor in insurance pricing for new contracts from 21 December 2012.",
+   "source": "Wikipedia (case C-236/09)",
+   "url": "https://en.wikipedia.org/wiki/Association_belge_des_Consommateurs_Test-Achats_ASBL_v_Conseil_des_ministres",
+   "date": "2011-03"
+  },
+  {
+   "fact": "UK: men account for around 78% of speeding convictions and are almost twice as likely as women to hold penalty points.",
+   "source": "Zego",
+   "url": "https://www.zego.com/driving-offence-statistics-uk",
+   "date": "2025"
+  },
+  {
+   "fact": "India recorded 4,80,583 road accidents and 1,72,890 deaths in 2023.",
+   "source": "NewsGram, on MoRTH 2023 report",
+   "url": "https://www.newsgram.com/amp/story/india/2026/02/16/2023-road-accident-report-india",
+   "date": "2026-02"
+  },
+  {
+   "fact": "A viral 2021 'papa ki pari' clip of a girl on an Activa cutting off a biker and showing a middle finger was staged; the YouTuber admitted the girl was a paid actress.",
+   "source": "IBTimes India fact check",
+   "url": "https://www.ibtimes.co.in/fact-check-papa-ki-pari-viral-video-scripted-scooter-girl-paid-834286",
+   "date": "2021-03"
+  },
+  {
+   "fact": "In January 2024 a Lucknow woman stopped riding helmetless had 'Papa Gifted' written on her number plate; the clip went viral with 'Papa Ki Pari' comments.",
+   "source": "The Tribune",
+   "url": "https://www.tribuneindia.com/news/trending/lucknows-papa-ki-pari-caught-for-riding-without-a-helmet-but-it-was-the-number-plate-that-shocked-traffic-police-584533",
+   "date": "2024-01"
+  }
+ ],
+ "numbers": [
+  {
+   "value": "3.7%",
+   "label": "share of drivers killed in India in 2022 who were women (2,920 of 79,827)",
+   "context": "Women held 6.3-7.7% of licences, so they are under-represented among drivers killed by roughly half",
+   "url": "https://www.acma.in/uploads/otherdocmanager/RA_2022_30_Oct.pdf"
+  },
+  {
+   "value": "6.3%",
+   "label": "women's share of all Indian driving licences, March 2020",
+   "context": "About 1 in 16 licence holders. Older figure: 7.7% in March 2017",
+   "url": "https://transport-links.com/hvt-publications/we2-path-forward-to-increase-womens-use-and-uptake-of-electric-two-wheelers/"
+  },
+  {
+   "value": "86.2%",
+   "label": "share of India's 1,68,491 road deaths in 2022 who were male",
+   "context": "Men die on roads 6 times as often as women",
+   "url": "https://www.acma.in/uploads/otherdocmanager/RA_2022_30_Oct.pdf"
+  },
+  {
+   "value": "14,742",
+   "label": "women killed as passengers in India, 2022",
+   "context": "Five times more than the 2,920 women killed as drivers",
+   "url": "https://www.acma.in/uploads/otherdocmanager/RA_2022_30_Oct.pdf"
+  },
+  {
+   "value": "2.8 vs 1.9",
+   "label": "US fatal crash involvements per 100 million miles, male vs female drivers (2022)",
+   "context": "Per mile driven, men are 48% more likely to be in a fatal crash",
+   "url": "https://www.iihs.org/research-areas/fatality-statistics/detail/males-and-females"
+  },
+  {
+   "value": "84%",
+   "label": "share of fatal-crash perpetrators in France who were men",
+   "context": "Plus 93% of drink drivers causing accidents",
+   "url": "https://thelocal.fr/20240513/drive-like-a-woman-french-road-safety-campaign-tells-men"
+  },
+  {
+   "value": "92.86 vs 92.43",
+   "label": "Zuno driving score, Indian women vs men, 2026",
+   "context": "Across 55 million km: a statistical tie",
+   "url": "https://www.autocarpro.in/news/zuno-report-flags-9%e2%80%9310-pm-as-indias-riskiest-driving-hour-133230"
+  },
+  {
+   "value": "8% vs 1%",
+   "label": "women's share of Delhi drivers vs share of fatal crashes, 2020",
+   "context": "Women caused fatal crashes at about one-eighth of their share",
+   "url": "https://thelogicalindian.com/trending/women-drivers-and-accident-in-delhi-33781"
+  },
+  {
+   "value": "<15%",
+   "label": "share of Zurich Kotak motor claims filed by women, Apr 2024-Jan 2025",
+   "context": "Meaningless without the share of policies women hold: the base-rate trap in one number",
+   "url": "https://cms.zurichkotak.com/uploads/Women_s_Day_Drive_Like_A_Lady_145b76236e.pdf"
+  },
+  {
+   "value": "20-28%",
+   "label": "how much more likely a woman is to die than a man in a comparable crash (US)",
+   "context": "Mostly because women drive smaller, lighter cars",
+   "url": "https://www.iihs.org/news/detail/vehicle-choice-crash-differences-help-explain-greater-injury-risks-for-women"
+  },
+  {
+   "value": "6.2x",
+   "label": "Indian young men's road fatality rate vs young women's",
+   "context": "World Bank, 2021",
+   "url": "https://blogs.worldbank.org/en/endpovertyinsouthasia/road-crashes-affect-women-and-men-differently-heres-why"
+  },
+  {
+   "value": "462 of 14,217",
+   "label": "female drivers among driver deaths in Andhra Pradesh, 2019-2022",
+   "context": "3.2%",
+   "url": "https://hercircle.in/engage/get-inspired/trending/women-drivers-are-safer-than-men-andhra-pradesh-report-reveals-6280.html"
+  },
+  {
+   "value": "1.35 crore",
+   "label": "views on one 'Girl Scooty Crashed' compilation on YouTube",
+   "context": "The stereotype has a bigger audience than any road safety report",
+   "url": "https://www.youtube.com/watch?v=7_XBMeZRQEc"
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1905",
+   "event": "Suzanne RD Tata is widely credited as the first woman to drive a car in India, in Bombay (thinly sourced)."
+  },
+  {
+   "date": "1963-01",
+   "event": "The Jetsons episode 'Jane's Driving Lesson' airs; George says 'Women drivers, that's the problem!'"
+  },
+  {
+   "date": "2007-01",
+   "event": "Carnegie Mellon / AAA study: men 77% more likely to die per mile driven."
+  },
+  {
+   "date": "2008",
+   "event": "Yeung & von Hippel publish the stereotype-threat simulator study: reminding women of the stereotype doubles pedestrian hits."
+  },
+  {
+   "date": "2011-03",
+   "event": "EU Court of Justice Test-Achats ruling bans gender-based insurance pricing from 21 Dec 2012."
+  },
+  {
+   "date": "2011-09",
+   "event": "Assocham survey claims women drivers are more aggressive; the claim has no crash data behind it."
+  },
+  {
+   "date": "2017-03",
+   "event": "Women hold 7.7% of India's valid licences (Road Transport Year Book 2016-17); 5.6% in Hyderabad."
+  },
+  {
+   "date": "2018-06-24",
+   "event": "Saudi Arabia lifts the world's last ban on women driving."
+  },
+  {
+   "date": "2019",
+   "event": "Kotak General Insurance launches #DriveLikeALady, citing its claims data."
+  },
+  {
+   "date": "2020-03",
+   "event": "Women hold about 6.3% of India's driving licences."
+  },
+  {
+   "date": "2021-02",
+   "event": "IIHS study: women 20-28% more likely to die per crash, driven by vehicle size and crash type."
+  },
+  {
+   "date": "2021-03",
+   "event": "Hyundai India's #BrakeOnStereotypes Women's Day ad shows a woman parking a car a man could not."
+  },
+  {
+   "date": "2021-03",
+   "event": "A viral 'papa ki pari' Activa road-rage clip is exposed as scripted with a paid actress."
+  },
+  {
+   "date": "2022",
+   "event": "Delhi's 2020 crash fatality report: women 8% of drivers, 1% of fatal crashes."
+  },
+  {
+   "date": "2022-09",
+   "event": "Cyrus Mistry dies in a crash with a woman doctor driving; X erupts with 'women drivers are dangerous' posts."
+  },
+  {
+   "date": "2023-05",
+   "event": "Kanpur 'Papa ki Pari' clip: a car ends up on top of parked motorbikes."
+  },
+  {
+   "date": "2023-10",
+   "event": "MoRTH's 2022 report: 2,920 of 79,827 drivers killed were women."
+  },
+  {
+   "date": "2024-01",
+   "event": "Lucknow 'Papa Gifted' number-plate clip goes viral."
+  },
+  {
+   "date": "2024-05",
+   "event": "France's 'Drive like a woman' campaign: men caused 84% of fatal crashes."
+  },
+  {
+   "date": "2026-01",
+   "event": "SAE paper on Indian crash data flags higher injury risk for women and no female crash dummies."
+  },
+  {
+   "date": "2026-03",
+   "event": "Zurich Kotak's Mumbai bad-parking experiment; Ahmedabad RTO data shows women matching men on car tests."
+  },
+  {
+   "date": "2026-06",
+   "event": "Zuno India Road Safety Report 2026: women 92.86 vs men 92.43; Mussoorie rollback clip goes viral."
+  }
+ ],
+ "people": [
+  {
+   "name": "Seema Thakur",
+   "role": "HRTC driver, widely called India's first woman Volvo bus driver",
+   "why_matters": "Her ride-along videos pull 1-3 million views each: proof audiences watch competent women drivers too."
+  },
+  {
+   "name": "Surekha Yadav",
+   "role": "India's first woman loco pilot, face of Zurich Kotak's 2024 #DriveLikeALady film",
+   "why_matters": "Shows how brands use women professional drivers to fight the stereotype."
+  },
+  {
+   "name": "Neha (Nehu) Thakur",
+   "role": "Truck driver and YouTuber (Nehuthakur2529), featured by The Lallantop",
+   "why_matters": "1 million+ view vlogs from a woman driving trucks, a sector where women are near zero."
+  },
+  {
+   "name": "Nishu Deshwal ('Driver Chhori')",
+   "role": "Haryana creator known for driving tractors and heavy vehicles",
+   "why_matters": "Podcast guest on the 'women can't drive' trope; a Hinglish audience magnet."
+  },
+  {
+   "name": "Jessica Jermakian",
+   "role": "IIHS researcher, author of the 2021 women-injury-risk study",
+   "why_matters": "Her finding flips the frame: women are not worse drivers, they sit in less protective cars."
+  },
+  {
+   "name": "Wei Yan and Soames Job",
+   "role": "World Bank transport economist and Global Road Safety Facility head",
+   "why_matters": "Authors of the 6.2x young-men fatality figure for India."
+  },
+  {
+   "name": "Rachna Tyagi",
+   "role": "Auto journalist",
+   "why_matters": "Publicly called the post-Cyrus Mistry pile-on on women drivers unfair: 'It's not about women being bad drivers.'"
+  },
+  {
+   "name": "Anahita Pandole",
+   "role": "Gynaecologist driving the car in the 2022 Cyrus Mistry crash",
+   "why_matters": "Her case became a lightning rod for the stereotype; handle with care, it is a death and a legal case."
+  }
+ ],
+ "perception": {
+  "mainstream_view": "Most Indian men, and many women, believe women are nervous, slow, bad at parking and unpredictable on the road. Few have seen the crash data. The belief runs on viral clips and personal anecdotes ('meri behen ne bumper toda').",
+  "camps": [
+   {
+    "name": "Stereotype believers",
+    "believes": "Women panic, brake suddenly, can't park, and 'papa' bought them a licence. Clips are proof.",
+    "who": "Meme pages, compilation channels like Quick Cam, a large share of young male commenters"
+   },
+   {
+    "name": "Data defenders",
+    "believes": "Men cause most deaths, speeding and drunk driving. Women are safer per licence and per mile.",
+    "who": "Insurers (Zurich Kotak, Policybazaar), road safety researchers, feminist media"
+   },
+   {
+    "name": "Exposure skeptics",
+    "believes": "Women look safer only because they drive less, in daylight, in cities. Without kilometres you can't compare.",
+    "who": "Stats-literate commenters, Team-BHP-style forums, some researchers"
+   },
+   {
+    "name": "Skill-not-gender camp",
+    "believes": "India's driver training is broken for everyone; licences are bought; gender is a distraction.",
+    "who": "Driving instructors, road safety NGOs, many women drivers themselves"
+   },
+   {
+    "name": "Different-risk camp",
+    "believes": "Men cause bigger, fatal crashes; women may have more low-speed scrapes. Both need fixing.",
+    "who": "Older US per-mile research, insurers privately"
+   }
+  ],
+  "myths": [
+   {
+    "myth": "Women cause more accidents in India.",
+    "reality": "No national dataset records crash fault by driver gender. Where we can check, women are 3.7% of drivers killed and about 1% of Delhi's fatal crashes, below their 6-8% share of drivers.",
+    "url": "https://www.acma.in/uploads/otherdocmanager/RA_2022_30_Oct.pdf"
+   },
+   {
+    "myth": "Women drivers are worse because the raw numbers show it.",
+    "reality": "Raw counts show men in 96% of driver deaths. Any 'women crash more' claim needs a denominator: licences, kilometres or trips.",
+    "url": "https://transport-links.com/hvt-publications/we2-path-forward-to-increase-womens-use-and-uptake-of-electric-two-wheelers/"
+   },
+   {
+    "myth": "Insurers charge women less because they are better drivers.",
+    "reality": "Indian policy wordings are the same; any discount is marketing or claims-based. The EU banned gender pricing in 2012 because gender is a proxy, not a cause.",
+    "url": "https://en.wikipedia.org/wiki/Association_belge_des_Consommateurs_Test-Achats_ASBL_v_Conseil_des_ministres"
+   },
+   {
+    "myth": "Women die more on Indian roads because they drive badly.",
+    "reality": "Most women killed are passengers (14,742 in 2022) and pedestrians (6,572), not drivers (2,920).",
+    "url": "https://www.acma.in/uploads/otherdocmanager/RA_2022_30_Oct.pdf"
+   },
+   {
+    "myth": "Telematics proves women are far safer.",
+    "reality": "India's largest telematics dataset (Zuno, 55 million km) shows a near-tie: 92.86 vs 92.43.",
+    "url": "https://www.autocarpro.in/news/zuno-report-flags-9%e2%80%9310-pm-as-indias-riskiest-driving-hour-133230"
+   },
+   {
+    "myth": "Every 'papa ki pari' clip is real proof.",
+    "reality": "Some are staged for views: a 2021 viral road-rage clip used a paid actress, by the uploader's own admission.",
+    "url": "https://www.ibtimes.co.in/fact-check-papa-ki-pari-viral-video-scripted-scooter-girl-paid-834286"
+   }
+  ],
+  "what_nobody_is_saying": [
+   "India does not record the gender of the at-fault driver nationally. The stereotype survives partly because the government never collected the data to kill it.",
+   "Women die more per crash because Indian crash tests and car design use male-bodied dummies (SAE 2026).",
+   "Telling women the stereotype makes them drive worse: stereotype threat doubled pedestrian hits in a simulator. The memes are a road safety problem.",
+   "Women are 26% of passengers killed. The real risk to Indian women is the man driving the car they sit in.",
+   "Learner's licences are getting more female (40% in Kerala in 2022), so India's driver pool is about to change fast; the meme will have to adapt or die.",
+   "The 'papa ki pari' clip economy pays: compilation channels earn from crores of views of women's worst 5 seconds."
+  ]
+ },
+ "lenses": [
+  {
+   "name": "The denominator",
+   "angle": "Raw counts lie; divide by licences and the stereotype flips.",
+   "hook": "96% of drivers killed in India are men. Case closed?",
+   "structure": "1) Stat bomb 2) 'But men drive more' objection 3) Licence share 6-8% vs deaths share 3.7% 4) Exposure caveat 5) Verdict",
+   "emotion": "curiosity",
+   "why_it_could_work": "Teaches a reusable stats skill; satisfying aha.",
+   "risk": "Looks like men-bashing if you skip the exposure caveat.",
+   "fit": "data graphic"
+  },
+  {
+   "name": "Papa ki pari on trial",
+   "angle": "Put the meme in a courtroom; the data is the witness.",
+   "hook": "Papa ki pari, aapke khilaaf case darj hua hai.",
+   "structure": "1) Courtroom skit opens 2) Prosecution plays viral clip 3) Defence plays MoRTH stats 4) Judge reads per-mile data 5) Verdict: acquitted, male drivers charged",
+   "emotion": "humour",
+   "why_it_could_work": "Uses the meme's own language; shareable by both sides.",
+   "risk": "Skit could still amplify the meme; avoid using real women's crash clips.",
+   "fit": "skit"
+  },
+  {
+   "name": "Men are the danger",
+   "angle": "Flip the question: men drive 84-96% of fatal crashes, speeding and drunk driving.",
+   "hook": "Wrong question. Ask why men keep killing people on roads.",
+   "structure": "1) Flip 2) France 84%, US speeding 20 vs 12% 3) India 86% deaths male 4) Call to change male driving culture",
+   "emotion": "outrage",
+   "why_it_could_work": "Contrarian, comment-war fuel.",
+   "risk": "High backlash from male audience; frame as safety, not blame.",
+   "fit": "talking head"
+  },
+  {
+   "name": "Fair fight: both sides",
+   "angle": "Steelman the stereotype: per mile, women may have more minor scrapes; men have more fatal crashes.",
+   "hook": "Women are worse drivers. Partly. Here's the twist.",
+   "structure": "1) Admit the minor-crash data 2) Show the fatal-crash data 3) Severity vs frequency 4) Which matters more",
+   "emotion": "curiosity",
+   "why_it_could_work": "Credibility with skeptics; rare nuance.",
+   "risk": "The 'women worse' line gets clipped out of context.",
+   "fit": "talking head"
+  },
+  {
+   "name": "The missing dataset",
+   "angle": "India literally doesn't know who causes crashes by gender, and that's why the meme survives.",
+   "hook": "India tracks every crash. Except this one detail.",
+   "structure": "1) Search MoRTH report live 2) No fault-by-gender table 3) What other countries track 4) Ask: why not us?",
+   "emotion": "outrage",
+   "why_it_could_work": "Original investigative angle nobody covers.",
+   "risk": "Sounds dry; needs screen-recording energy.",
+   "fit": "screen recording"
+  },
+  {
+   "name": "Stereotype threat",
+   "angle": "Telling women they're bad drivers makes them worse drivers. The meme is the hazard.",
+   "hook": "This one sentence made women hit twice as many pedestrians.",
+   "structure": "1) Simulator study setup 2) Result: 2x 3) Connect to papa ki pari memes 4) Ask audience to stop",
+   "emotion": "awe",
+   "why_it_could_work": "Surprising science, emotionally sticky.",
+   "risk": "Single small study; say so on screen.",
+   "fit": "b-roll VO"
+  },
+  {
+   "name": "Passenger seat truth",
+   "angle": "Indian women mostly die in the passenger seat and on foot, not at the wheel.",
+   "hook": "Five times more women die as passengers than as drivers.",
+   "structure": "1) 14,742 vs 2,920 2) Who is driving them 3) Pedestrians 6,572 4) Safety ask",
+   "emotion": "outrage",
+   "why_it_could_work": "Reframes to a safety story everyone can share.",
+   "risk": "Grim; keep respectful, no crash gore.",
+   "fit": "data graphic"
+  },
+  {
+   "name": "Insurer's secret",
+   "angle": "Follow the money: insurers bet on women, Europe made it illegal.",
+   "hook": "Insurance companies already answered this question with money.",
+   "structure": "1) Kotak <15% claims 2) Base-rate trap 3) EU ban 2012 4) What it means for your premium",
+   "emotion": "curiosity",
+   "why_it_could_work": "Money angle hooks finance-curious viewers.",
+   "risk": "Insurer data is self-reported marketing; flag it.",
+   "fit": "green screen"
+  },
+  {
+   "name": "Street test",
+   "angle": "Recreate Zurich Kotak's bad-parking experiment in your city.",
+   "hook": "Kisne kiya hoga yeh parking? Guess karo.",
+   "structure": "1) Badly parked car 2) Ask passers-by 3) Reveal male driver 4) Hit the stats",
+   "emotion": "humour",
+   "why_it_could_work": "Proven format, real reactions.",
+   "risk": "Consent and blurring of passers-by; copying a brand idea.",
+   "fit": "talking head"
+  }
+ ],
+ "hooks": [
+  {
+   "line": "96% of drivers killed in India are men. So women are better drivers?",
+   "type": "stat"
+  },
+  {
+   "line": "Papa ki pari ka case, data ki court mein.",
+   "type": "visual"
+  },
+  {
+   "line": "Women hold 6% of licences. Guess their share of driver deaths.",
+   "type": "question"
+  },
+  {
+   "line": "Wrong question. Ask why men keep killing people on roads.",
+   "type": "contrarian"
+  },
+  {
+   "line": "India counts every crash but skips this one detail.",
+   "type": "stat"
+  },
+  {
+   "line": "This one sentence made women hit twice as many pedestrians.",
+   "type": "story"
+  },
+  {
+   "line": "Five times more women die as passengers than as drivers.",
+   "type": "stat"
+  },
+  {
+   "line": "Insurance companies already answered this with money.",
+   "type": "contrarian"
+  },
+  {
+   "line": "Every 'papa ki pari' video is missing one number.",
+   "type": "contrarian"
+  },
+  {
+   "line": "I went looking for proof women are bad drivers.",
+   "type": "story"
+  },
+  {
+   "line": "Per mile, men are 48% more likely to be in a fatal crash.",
+   "type": "stat"
+  },
+  {
+   "line": "Women are worse drivers. Partly. Here's the twist.",
+   "type": "contrarian"
+  },
+  {
+   "line": "France told men: drive like a woman.",
+   "type": "story"
+  },
+  {
+   "line": "Who parked this car? Be honest.",
+   "type": "visual"
+  },
+  {
+   "line": "Women 92.86, men 92.43. Out of 55 million kilometres.",
+   "type": "stat"
+  },
+  {
+   "line": "Bhai, scooty wali didi pe hasne se pehle yeh dekh lo.",
+   "type": "question"
+  }
+ ],
+ "scripts": [
+  {
+   "lens": "The denominator",
+   "length_sec": 60,
+   "beats": [
+    {
+     "t": "0-3s",
+     "vo": "96% of drivers killed on Indian roads are men. Case closed?",
+     "visual": "Creator to camera, phone showing a papa ki pari meme",
+     "text_overlay": "96% of drivers killed = MEN"
+    },
+    {
+     "t": "3-10s",
+     "vo": "Not so fast. Men drive way more. So raw numbers will always blame men. We need a fair comparison.",
+     "visual": "Stick-figure crowd: 94 men, 6 women",
+     "text_overlay": "Raw counts mislead"
+    },
+    {
+     "t": "10-22s",
+     "vo": "Women hold about 6 to 8 percent of India's driving licences. If they drove exactly like men, they'd be 6 to 8 percent of drivers killed. They're 3.7.",
+     "visual": "Two bars animate: licence share 6.3-7.7% vs driver deaths 3.7%",
+     "text_overlay": "Licences 6-8% | Driver deaths 3.7% (MoRTH 2022)"
+    },
+    {
+     "t": "22-32s",
+     "vo": "Delhi's 2020 report: women were 8 percent of drivers and 1 percent of fatal crashes. Andhra, 2019 to 22: 462 women out of 14,217 drivers killed.",
+     "visual": "Map of India, Delhi and AP pins pop",
+     "text_overlay": "Delhi 8% vs 1% | AP 3.2%"
+    },
+    {
+     "t": "32-44s",
+     "vo": "Fair objection: women drive fewer kilometres, less at night, almost never trucks. So per kilometre? India doesn't track it. The US does: men, 2.8 fatal crashes per 100 million miles. Women, 1.9.",
+     "visual": "Highway at night b-roll, then US bar chart",
+     "text_overlay": "Per mile: men 48% higher (IIHS)"
+    },
+    {
+     "t": "44-54s",
+     "vo": "Indian telematics, 55 million kilometres: women 92.86, men 92.43. A tie. Not worse. Not magic either.",
+     "visual": "Phone app score UI mockup",
+     "text_overlay": "Women 92.86 | Men 92.43 (Zuno 2026)"
+    },
+    {
+     "t": "54-60s",
+     "vo": "So next time someone sends a papa ki pari video, send the denominator back.",
+     "visual": "Creator sends a chart in a WhatsApp chat",
+     "text_overlay": "Always ask: out of how many?"
+    }
+   ]
+  },
+  {
+   "lens": "Papa ki pari on trial",
+   "length_sec": 75,
+   "beats": [
+    {
+     "t": "0-4s",
+     "vo": "Order order! Papa ki pari, aap par aarop hai ki aap sabse kharab driver ho.",
+     "visual": "Creator as judge with a toy gavel, second actor as 'pari' with scooty keys",
+     "text_overlay": "Case No. 2,920"
+    },
+    {
+     "t": "4-14s",
+     "vo": "Prosecution: 'Milord, crores of views of girls falling off scooties!'",
+     "visual": "Prosecutor holds phone up; blurred meme thumbnails only, no real faces",
+     "text_overlay": "Evidence A: memes"
+    },
+    {
+     "t": "14-28s",
+     "vo": "Defence: 'Milord, MoRTH 2022. 79,827 drivers killed. Women: 2,920. 3.7 percent. Women hold 6 to 8 percent of licences.'",
+     "visual": "Defence lawyer slaps printed MoRTH page on the table; chart pops",
+     "text_overlay": "3.7% of drivers killed"
+    },
+    {
+     "t": "28-42s",
+     "vo": "Defence: 'France: men caused 84 percent of fatal crashes. US: men twice as likely to be speeding in fatal crashes.'",
+     "visual": "Flags of France and US slide in",
+     "text_overlay": "84% | 20% vs 12%"
+    },
+    {
+     "t": "42-55s",
+     "vo": "Prosecution: 'But women drive less!' Judge: 'Valid. India doesn't even track kilometres by gender. Sarkar ko bhi summon karo.'",
+     "visual": "Judge points at camera",
+     "text_overlay": "No national km-by-gender data"
+    },
+    {
+     "t": "55-68s",
+     "vo": "Judge: 'Insurer data, 55 million km: women 92.86, men 92.43. Pari is not guilty. Bas parking thodi improve karo. Aur bhai log, speed kam karo.'",
+     "visual": "Gavel bang; pari does a small victory scooty-key twirl",
+     "text_overlay": "Verdict: NOT GUILTY"
+    },
+    {
+     "t": "68-75s",
+     "vo": "Comment karo: next kis stereotype ka case chalaun?",
+     "visual": "Judge leans into camera",
+     "text_overlay": "Next case? Comment"
+    }
+   ]
+  }
+ ],
+ "visuals": {
+  "direction": "Clean data-journalism look on a dark asphalt-grey background with road-marking yellow (#FFD400) and white type. Bold condensed sans (Anton or Bebas) for numbers, Inter for labels. Fast cuts, 1-2s per beat, numbers counting up. Mimic road signs and RTO forms for text cards. Avoid real women's crash clips; use blurred or illustrated stand-ins.",
+  "images": [
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/An_urban_road_and_traffic_in_Bangalore_Karnataka_India_April_2014.jpg/1280px-An_urban_road_and_traffic_in_Bangalore_Karnataka_India_April_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:An_urban_road_and_traffic_in_Bangalore_Karnataka_India_April_2014.jpg",
+    "caption": "Urban road and traffic in Bangalore, 2014",
+    "credit": "Harsha K R from Bangalore, India, CC BY-SA 2.0",
+    "use": "Opening b-roll: where the debate happens"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Traffic_Logger_jam_in_Mumbai.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Traffic_Logger_jam_in_Mumbai.jpg",
+    "caption": "Mumbai traffic jam",
+    "credit": "Lakun.patra, CC BY-SA 4.0",
+    "use": "Background for licence-share stat"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Traffic_in_Bangalore_image.jpg/1280px-Traffic_in_Bangalore_image.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Traffic_in_Bangalore_image.jpg",
+    "caption": "Traffic in Bangalore",
+    "credit": "Anandha abirami Govindan, CC BY-SA 4.0",
+    "use": "B-roll behind stat cards"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Traffic_in_Kanpur_India_%282858180501%29.jpg/1280px-Traffic_in_Kanpur_India_%282858180501%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Traffic_in_Kanpur_India_(2858180501).jpg",
+    "caption": "Traffic in Kanpur, India",
+    "credit": "David Brossard, CC BY-SA 2.0",
+    "use": "Kanpur papa ki pari beat (generic, not the incident)"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/A_Traffic_police_personel_keeping_watch_at_the_traffic_movement_in_the_morning_dense_fog_in_New_Delhi_on_January_29%2C_2007.jpg/1280px-A_Traffic_police_personel_keeping_watch_at_the_traffic_movement_in_the_morning_dense_fog_in_New_Delhi_on_January_29%2C_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:A_Traffic_police_personel_keeping_watch_at_the_traffic_movement_in_the_morning_dense_fog_in_New_Delhi_on_January_29,_2007.jpg",
+    "caption": "Traffic police in dense fog, New Delhi, 2007",
+    "credit": "Ministry of Science and Technology, GODL-India",
+    "use": "Delhi 2020 report beat"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/India_-_Kolkata_traffic_cop_-_3661.jpg/1280px-India_-_Kolkata_traffic_cop_-_3661.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:India_-_Kolkata_traffic_cop_-_3661.jpg",
+    "caption": "Kolkata traffic constable directing taxis",
+    "credit": "Jorge Royan, CC BY-SA 3.0",
+    "use": "Enforcement / challan beat"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Heavy_Traffic_Jam_in_Delhi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Heavy_Traffic_Jam_in_Delhi.jpg",
+    "caption": "Heavy traffic jam in Delhi",
+    "credit": "Srvkumar09, CC BY-SA 4.0",
+    "use": "Delhi 8% vs 1% beat"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Mumbai_traffic.jpg/1280px-Mumbai_traffic.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Mumbai_traffic.jpg",
+    "caption": "Traffic signals, Mumbai",
+    "credit": "Harsimran J.S. Basra, CC BY-SA 3.0",
+    "use": "Transition"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Killed_and_Injured_due_to_Road_Accidents_%28India%2C_2001-10%29.svg/1280px-Killed_and_Injured_due_to_Road_Accidents_%28India%2C_2001-10%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Killed_and_Injured_due_to_Road_Accidents_(India,_2001-10).svg",
+    "caption": "Chart: persons killed and injured in road accidents, India 2001-10",
+    "credit": "KCVelaga, CC BY-SA 4.0",
+    "use": "Scale of the problem"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Accident_warning_road_signs_in_Tamil_Nadu%2C_India.jpg/1280px-Accident_warning_road_signs_in_Tamil_Nadu%2C_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Accident_warning_road_signs_in_Tamil_Nadu,_India.jpg",
+    "caption": "Accident warning road signs on a Tamil Nadu hill road",
+    "credit": "PJeganathan, CC BY-SA 4.0",
+    "use": "Danger / stakes beat"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Truck_accident-India.JPG/1280px-Truck_accident-India.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Truck_accident-India.JPG",
+    "caption": "Truck accident near Jaipur, 2009",
+    "credit": "Diego Delso, CC BY-SA 3.0",
+    "use": "Exposure beat: men dominate truck driving"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Accident_on_Hosur_Road.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Accident_on_Hosur_Road.jpg",
+    "caption": "Accident on Hosur Road, Bengaluru",
+    "credit": "Dheepak Ra from India, CC BY 2.0",
+    "use": "Crash b-roll without people"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Luella_Bates_driving_a_truck_in_Clintonville%2C_WI._Provided_by_the_Four_Wheel_Drive_Museum%2C_Clintonville%2C_WI.jpg/1280px-Luella_Bates_driving_a_truck_in_Clintonville%2C_WI._Provided_by_the_Four_Wheel_Drive_Museum%2C_Clintonville%2C_WI.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Luella_Bates_driving_a_truck_in_Clintonville,_WI._Provided_by_the_Four_Wheel_Drive_Museum,_Clintonville,_WI.jpg",
+    "caption": "Luella Bates driving her truck, Clintonville, c.1920",
+    "credit": "Four Wheel Drive Auto Co.  (Life time: 1920), Public domain",
+    "use": "History: women drove trucks a century ago"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Women_taxi_drivers_LCCN2016819582.jpg/1280px-Women_taxi_drivers_LCCN2016819582.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Women_taxi_drivers_LCCN2016819582.jpg",
+    "caption": "Women taxi drivers, c.1918-1920 (National Photo Company)",
+    "credit": "National Photo Company Collection, Public domain",
+    "use": "Archive cold open"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Female_taxi_driver.JPG/1280px-Female_taxi_driver.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Female_taxi_driver.JPG",
+    "caption": "Female taxi driver, Israel 2015",
+    "credit": "Michal Lester, CC BY-SA 4.0",
+    "use": "Global comparison beat"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Bertha_Benz_with_her_husband_Carl_Benz_in_a_Benz-Viktoria%2C_model_1894.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Bertha_Benz_with_her_husband_Carl_Benz_in_a_Benz-Viktoria,_model_1894.jpg",
+    "caption": "Bertha Benz with Carl Benz in a Benz-Viktoria, 1894",
+    "credit": "Unknown authorUnknown author, Public domain",
+    "use": "Timeline: the first long-distance driver was a woman"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Unidentified_woman_driving_car%2C_ca._1910_-_DPLA_-_f82f1206a315e553ee996468ce4fcf27.jpg/1280px-Unidentified_woman_driving_car%2C_ca._1910_-_DPLA_-_f82f1206a315e553ee996468ce4fcf27.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Unidentified_woman_driving_car,_ca._1910_-_DPLA_-_f82f1206a315e553ee996468ce4fcf27.jpg",
+    "caption": "Unidentified woman driving a car, c.1910",
+    "credit": "Piper, Walter F, Public domain",
+    "use": "Timeline / history montage"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/National_Woman%27s_Party_suffragists_driving_through_Richmond%27s_Capitol_Square.jpg/1280px-National_Woman%27s_Party_suffragists_driving_through_Richmond%27s_Capitol_Square.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:National_Woman%27s_Party_suffragists_driving_through_Richmond%27s_Capitol_Square.jpg",
+    "caption": "National Woman's Party suffragists driving through Richmond",
+    "credit": "Unknown authorUnknown author, Public domain",
+    "use": "History of women claiming the wheel"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Honda_Activa_Rental-_Goa_6.jpg/1280px-Honda_Activa_Rental-_Goa_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Honda_Activa_Rental-_Goa_6.jpg",
+    "caption": "Honda Activa scooter, side view",
+    "credit": "Bssasidhar, CC0",
+    "use": "The papa ki pari vehicle; prop shot reference"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Lplate.svg/1280px-Lplate.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Lplate.svg",
+    "caption": "UK L-plate for learner drivers",
+    "credit": "AlexJ, Public domain",
+    "use": "Learner / exposure beat"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/ParallelParkingAnimation.gif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:ParallelParkingAnimation.gif",
+    "caption": "Parallel parking animation",
+    "credit": "Chris 73, CC BY-SA 3.0",
+    "use": "Parking stereotype beat"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Female_Crash_Test_Dummy_-_THOR_5th.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Female_Crash_Test_Dummy_-_THOR_5th.jpg",
+    "caption": "THOR 5th percentile female crash test dummy",
+    "credit": "Lin Pan, CC BY-SA 3.0",
+    "use": "Women injured more per crash beat"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/THOR_50th_-_male_crash_test_device.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:THOR_50th_-_male_crash_test_device.jpg",
+    "caption": "THOR 50th percentile male crash test dummy",
+    "credit": "Lin Pan, CC BY-SA 3.0",
+    "use": "Pair with female dummy: design bias"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/IIHS_crash_test_dummy_in_Hyundai_Tucson.jpg/1280px-IIHS_crash_test_dummy_in_Hyundai_Tucson.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:IIHS_crash_test_dummy_in_Hyundai_Tucson.jpg",
+    "caption": "Crash test dummy in a Hyundai Tucson at IIHS",
+    "credit": "Brady Holt, CC BY 3.0",
+    "use": "IIHS data beat"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/An_Indian_Railways_woman_guard.jpg/1280px-An_Indian_Railways_woman_guard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:An_Indian_Railways_woman_guard.jpg",
+    "caption": "Indian Railways woman guard with green flag",
+    "credit": "UY Scuti, CC BY-SA 4.0",
+    "use": "Working women in transport beat"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/India_-_Jaipur2_-_031_-_traffic_in_Jaipurs_pink-clad_Old_Town_%282178575969%29.jpg/1280px-India_-_Jaipur2_-_031_-_traffic_in_Jaipurs_pink-clad_Old_Town_%282178575969%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:India_-_Jaipur2_-_031_-_traffic_in_Jaipurs_pink-clad_Old_Town_(2178575969).jpg",
+    "caption": "Traffic in Jaipur's Old Town seen from an auto rickshaw",
+    "credit": "McKay Savage from London, UK, CC BY 2.0",
+    "use": "Indian street POV b-roll"
+   }
+  ],
+  "shot_list": [
+   {
+    "shot": "Creator scrolling a 'papa ki pari' compilation on phone, face reacting",
+    "how": "shoot yourself",
+    "note": "Show the phone screen blurred, never a real woman's face"
+   },
+   {
+    "shot": "Hand flipping pages of a printed MoRTH Road Accidents 2022 report to Annexure 31",
+    "how": "shoot yourself",
+    "note": "Print pages 66 and 172"
+   },
+   {
+    "shot": "Screen recording: searching MoRTH PDF for 'female' and landing on the 2,920 line",
+    "how": "screen record",
+    "note": "Ctrl+F gives a live 'reveal' feel"
+   },
+   {
+    "shot": "Busy Indian traffic junction, mixed two-wheelers and cars",
+    "how": "stock",
+    "note": "Commons Bangalore/Mumbai traffic photos"
+   },
+   {
+    "shot": "Woman parking a car perfectly in one go, top-down",
+    "how": "shoot yourself",
+    "note": "Counter-image to the meme"
+   },
+   {
+    "shot": "Man reversing badly, multiple attempts",
+    "how": "shoot yourself",
+    "note": "Comic flip; stage it"
+   },
+   {
+    "shot": "Night highway with truck headlights",
+    "how": "stock",
+    "note": "Illustrates exposure: who drives where"
+   },
+   {
+    "shot": "RTO driving test track",
+    "how": "stock",
+    "note": "For Ahmedabad pass-rate beat"
+   },
+   {
+    "shot": "Driving licence card close-up with gender field",
+    "how": "shoot yourself",
+    "note": "Blur personal details"
+   },
+   {
+    "shot": "Courtroom set with gavel and nameplate",
+    "how": "shoot yourself",
+    "note": "For trial skit"
+   },
+   {
+    "shot": "Seema Thakur Volvo bus clip",
+    "how": "archive",
+    "note": "From her Himbus/Mr.VishaL videos, with credit"
+   },
+   {
+    "shot": "Crash test dummy lineup",
+    "how": "stock",
+    "note": "For SAE/IIHS injury-risk beat"
+   },
+   {
+    "shot": "Woman in passenger seat, male driver speeding (staged, safe)",
+    "how": "shoot yourself",
+    "note": "For the passenger-seat lens; do NOT actually speed"
+   },
+   {
+    "shot": "Insurance policy document with 'gender' field highlighted",
+    "how": "shoot yourself",
+    "note": "Insurer lens"
+   },
+   {
+    "shot": "Animated stick-figure crowd of 100 drivers, 6 coloured",
+    "how": "AI generate",
+    "note": "Base-rate explainer"
+   },
+   {
+    "shot": "Saudi women driving 2018 news footage",
+    "how": "archive",
+    "note": "Timeline beat; news clip under fair use with credit"
+   },
+   {
+    "shot": "France 'Conduis comme une femme' campaign visuals",
+    "how": "archive",
+    "note": "Screenshot news coverage"
+   }
+  ],
+  "graphics": [
+   {
+    "idea": "Two-bar comparison: share of licences vs share of drivers killed",
+    "data": "Women licences 6.3% (Mar 2020) / 7.7% (Mar 2017); women drivers killed 3.7% (2,920 of 79,827, 2022)"
+   },
+   {
+    "idea": "Stacked bar: how women die on Indian roads",
+    "data": "Passengers 14,742; pedestrians 6,572; drivers 2,920 (MoRTH 2022)"
+   },
+   {
+    "idea": "Per-mile fatal crash rate chart",
+    "data": "US 2022: male 2.8, female 1.9 per 100 million miles (IIHS)"
+   },
+   {
+    "idea": "Behaviour comparison card",
+    "data": "Speeding in fatal crashes: men 20%, women 12%; BAC 0.08+: men 34%, women 24% (IIHS 2024)"
+   },
+   {
+    "idea": "Telematics scoreboard",
+    "data": "Zuno 2026: women 92.86, men 92.43, 55 million km, 4.5 million trips"
+   },
+   {
+    "idea": "Map pins",
+    "data": "Delhi 2020: 8% drivers, 1% fatal crashes; Andhra 2019-22: 462 of 14,217 driver deaths; Hyderabad 2017: 5.64% licences; Kerala 2022: 40% of learner licences"
+   },
+   {
+    "idea": "World card",
+    "data": "France: men 84% of fatal crash perpetrators, 93% drink drivers; WHO: males 3x more likely to die"
+   },
+   {
+    "idea": "Per-crash injury risk card",
+    "data": "Women 20-28% more likely killed, 37-73% more likely seriously injured per crash (IIHS 2021)"
+   },
+   {
+    "idea": "Ahmedabad RTO pass-rate table",
+    "data": "2W: men 84%, women 77%; 4W Subhash Bridge: men 53%, women 54%; Vastral: men 67%, women 47%"
+   }
+  ],
+  "image_searches": [
+   {
+    "label": "Seema Thakur bus driver",
+    "query": "Seema Thakur HRTC Volvo bus driver"
+   },
+   {
+    "label": "Surekha Yadav loco pilot",
+    "query": "Surekha Yadav first woman loco pilot India"
+   },
+   {
+    "label": "MoRTH report cover",
+    "query": "Road Accidents in India 2022 MoRTH report cover"
+   },
+   {
+    "label": "Papa ki pari meme",
+    "query": "papa ki pari scooty meme"
+   },
+   {
+    "label": "Woman scooty rider India",
+    "query": "Indian woman riding scooty helmet city traffic"
+   },
+   {
+    "label": "Indian driving licence card",
+    "query": "Indian smart card driving licence sample"
+   },
+   {
+    "label": "Women cab drivers India",
+    "query": "women cab drivers India Sakha consulting wings"
+   },
+   {
+    "label": "Crash test dummy female",
+    "query": "female crash test dummy THOR-5F"
+   },
+   {
+    "label": "France drive like a woman campaign",
+    "query": "Conduis comme une femme campagne Victimes et Citoyens"
+   },
+   {
+    "label": "Saudi women driving 2018",
+    "query": "Saudi women driving June 24 2018 Getty"
+   },
+   {
+    "label": "Zurich Kotak Drive Like A Lady",
+    "query": "Zurich Kotak Drive Like A Lady campaign stills"
+   },
+   {
+    "label": "Hyundai BrakeOnStereotypes",
+    "query": "Hyundai BrakeOnStereotypes ad women's day 2021"
+   },
+   {
+    "label": "Indian RTO driving test track",
+    "query": "RTO automated driving test track India"
+   },
+   {
+    "label": "Jetsons women drivers",
+    "query": "Jetsons Jane's Driving Lesson 1963 still"
+   }
+  ],
+  "ai_image_prompts": [
+   "Vertical 9:16 infographic illustration: 100 tiny car icons in a grid on dark asphalt texture, 6 highlighted in road-marking yellow, 94 in white, minimalist, bold sans-serif label space at top, no text",
+   "Vertical 9:16 cinematic photo: young Indian woman in a helmet confidently riding a scooter through a busy Bengaluru street at golden hour, shallow depth of field, realistic, candid",
+   "Vertical 9:16 courtroom scene in comic Indian style: a judge with a gavel, a scooter key as evidence on the table, warm lighting, playful, no text",
+   "Vertical 9:16 top-down photo of a perfectly parallel-parked hatchback between two cars on an Indian street, painted parking lines, crisp, editorial",
+   "Vertical 9:16 moody night highway in India, truck headlights streaking, long exposure, empty space at top for text",
+   "Vertical 9:16 flat illustration of a crash test dummy family: one male and one smaller female dummy side by side in a lab, neutral grey and yellow palette"
+  ],
+  "sound": [
+   "Courtroom drama sting ('dhan dhan dhan' TV serial style) for the trial skit",
+   "Tense lo-fi beat building under the stat reveals, cut to silence on the 3.7% number",
+   "Comedic 'vine boom' or record scratch when the meme gets debunked",
+   "Indicator tick-tock and horn SFX as transitions",
+   "Trending 'Aaj ki raat'-style dramatic Bollywood audio for the reveal moment if trending at post time"
+  ]
+ },
+ "format_ideas": [
+  {
+   "format": "Carousel companion",
+   "how": "7 slides: hook stat, licence share, driver deaths, per-mile chart, telematics tie, caveat, verdict. Post 1 day after the reel."
+  },
+  {
+   "format": "Stereotype Court series",
+   "how": "Recurring skit: next cases on 'Delhi drivers', 'truck drivers', 'old people can't drive', 'Bengaluru auto wale'."
+  },
+  {
+   "format": "Part 2: the passenger seat",
+   "how": "Follow-up reel on women dying as passengers and pedestrians, with seat-belt and rear-seat data."
+  },
+  {
+   "format": "Duet / stitch",
+   "how": "Stitch a viral 'papa ki pari' meme (blurred) with a 10-second data reply."
+  },
+  {
+   "format": "Street experiment",
+   "how": "Recreate the bad-parking reveal in your city with consent forms and blurred faces."
+  },
+  {
+   "format": "Poll story",
+   "how": "IG story poll 'Who crashes more per km?' before posting; screenshot results into the reel's opening."
+  }
+ ],
+ "captions_and_cta": {
+  "captions": [
+   "Women hold ~6% of India's licences. They're 3.7% of drivers killed. Data > memes. Sources in comments.",
+   "Papa ki pari ka case, data ki court mein. Verdict end mein dekho.",
+   "Before you forward the next 'lady driver' clip, ask one question: out of how many?"
+  ],
+  "comment_bait": [
+   "Ghar mein sabse accha driver kaun hai: mummy ya papa? Honest answer.",
+   "Per kilometre, who do you think crashes more? Guess before you check the source.",
+   "Kaunsa stereotype next court mein le jaun?"
+  ],
+  "hashtags": [
+   "#womendrivers",
+   "#papakipari",
+   "#roadsafety",
+   "#indiandata",
+   "#mythbusting",
+   "#infotainment",
+   "#genderstereotypes",
+   "#drivinginindia",
+   "#datastory",
+   "#roadaccidents",
+   "#morth",
+   "#hinglish",
+   "#didyouknow",
+   "#reelsindia"
+  ]
+ },
+ "risks": [
+  {
+   "risk": "backlash: men-bashing perception",
+   "mitigation": "Say the exposure caveat on screen; frame as 'stop judging by gender, judge by behaviour'."
+  },
+  {
+   "risk": "backlash: meme defenders calling it feminist propaganda",
+   "mitigation": "Steelman the other side (minor-crash per-mile data, Ahmedabad 2W pass rates) inside the reel."
+  },
+  {
+   "risk": "factual: overclaiming 'women are better drivers'",
+   "mitigation": "India lacks per-km and at-fault-by-gender data. Say 'no evidence women are worse', not 'women are proven better'."
+  },
+  {
+   "risk": "factual: drivers killed is not drivers at fault",
+   "mitigation": "Label MoRTH stat as 'drivers killed'; use Delhi's 'responsible for fatal crashes' figure separately and flag it is one city."
+  },
+  {
+   "risk": "factual: conflicting licence shares (6.3%, 7.7%, 12%, 14.9%)",
+   "mitigation": "Use '6-8% of licences held' and note year; don't mix stock and new-issue figures."
+  },
+  {
+   "risk": "legal / ethical: Cyrus Mistry crash",
+   "mitigation": "If mentioned, describe only the online reaction; do not name or blame the driver; case is a death with legal proceedings."
+  },
+  {
+   "risk": "copyright: reusing papa ki pari compilation clips",
+   "mitigation": "Don't rip clips; use illustrations or staged recreations; blur any real person."
+  },
+  {
+   "risk": "privacy: real women in viral clips",
+   "mitigation": "Never show identifiable women from viral crash videos; they are private individuals."
+  },
+  {
+   "risk": "brand data as evidence",
+   "mitigation": "Label Zurich Kotak and Zuno numbers as company-reported."
+  }
+ ],
+ "sources": [
+  {
+   "title": "Road Accidents in India 2022 (full report PDF, mirror)",
+   "url": "https://www.acma.in/uploads/otherdocmanager/RA_2022_30_Oct.pdf",
+   "publisher": "MoRTH (hosted by ACMA)"
+  },
+  {
+   "title": "Fatality Facts 2024: Males and females",
+   "url": "https://www.iihs.org/research-areas/fatality-statistics/detail/males-and-females",
+   "publisher": "IIHS-HLDI"
+  },
+  {
+   "title": "Vehicle choice, crash differences help explain greater injury risks for women",
+   "url": "https://www.iihs.org/news/detail/vehicle-choice-crash-differences-help-explain-greater-injury-risks-for-women",
+   "publisher": "IIHS"
+  },
+  {
+   "title": "Zuno report flags 9-10 PM as India's riskiest driving hour",
+   "url": "https://www.autocarpro.in/news/zuno-report-flags-9%e2%80%9310-pm-as-indias-riskiest-driving-hour-133230",
+   "publisher": "Autocar Professional"
+  },
+  {
+   "title": "Zuno SmartDrive logs 1 crore kilometres in nine months",
+   "url": "https://www.autocarpro.in/news/zuno-smartdrive-logs-1-crore-kilometres-in-nine-months-130294?amp=1",
+   "publisher": "Autocar Professional"
+  },
+  {
+   "title": "WE2: Path forward to increase women's use and uptake of electric two-wheelers",
+   "url": "https://transport-links.com/hvt-publications/we2-path-forward-to-increase-womens-use-and-uptake-of-electric-two-wheelers/",
+   "publisher": "High Volume Transport / FCDO"
+  },
+  {
+   "title": "Women drivers in Delhi and accidents (2020 Delhi Road Crash Fatalities Report coverage)",
+   "url": "https://thelogicalindian.com/trending/women-drivers-and-accident-in-delhi-33781",
+   "publisher": "The Logical Indian"
+  },
+  {
+   "title": "Women drivers are safer than men, Andhra Pradesh report reveals",
+   "url": "https://hercircle.in/engage/get-inspired/trending/women-drivers-are-safer-than-men-andhra-pradesh-report-reveals-6280.html",
+   "publisher": "Her Circle"
+  },
+  {
+   "title": "Women are better at clearing driving tests than men, Ahmedabad RTO data suggests",
+   "url": "https://english.gujaratsamachar.com/news/gujarat/women-are-better-at-clearing-driving-tests-than-men-ahmedabad-rto-data-suggests-83787064765.html",
+   "publisher": "Gujarat Samachar English"
+  },
+  {
+   "title": "Road crashes affect women and men differently, here's why",
+   "url": "https://blogs.worldbank.org/en/endpovertyinsouthasia/road-crashes-affect-women-and-men-differently-heres-why",
+   "publisher": "World Bank Blogs"
+  },
+  {
+   "title": "Road traffic injuries fact sheet",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/road-traffic-injuries",
+   "publisher": "WHO"
+  },
+  {
+   "title": "'Drive like a woman', French road safety campaign tells men",
+   "url": "https://thelocal.fr/20240513/drive-like-a-woman-french-road-safety-campaign-tells-men",
+   "publisher": "The Local France"
+  },
+  {
+   "title": "Women's Day Drive Like A Lady press release",
+   "url": "https://cms.zurichkotak.com/uploads/Women_s_Day_Drive_Like_A_Lady_145b76236e.pdf",
+   "publisher": "Zurich Kotak General Insurance"
+  },
+  {
+   "title": "Zurich Kotak questions driving stereotype in new Drive Like A Lady ad",
+   "url": "https://www.afaqs.com/news/advertising/zurich-kotak-questions-driving-stereotype-in-new-drive-like-a-lady-ad-11188425",
+   "publisher": "afaqs!"
+  },
+  {
+   "title": "Women more traffic law abiding than men: reports",
+   "url": "https://www.millenniumpost.in/women-more-traffic-law-abiding-than-men-reports-201357",
+   "publisher": "Millennium Post"
+  },
+  {
+   "title": "Damsels distressing on road: survey",
+   "url": "https://www.dnaindia.com/india/report-damsels-distressing-on-road-survey-1591039",
+   "publisher": "DNA"
+  },
+  {
+   "title": "Women drivers? They're safer than men",
+   "url": "https://www.nbcnews.com/news/amp/wbna16698153",
+   "publisher": "NBC News / AP"
+  },
+  {
+   "title": "Analysis of accident rates by age, gender and time of day (1990 NPTS)",
+   "url": "https://deepblue.lib.umich.edu/bitstream/handle/2027.42/1007/83596.0001.001.pdf;sequence=2",
+   "publisher": "University of Michigan (UMTRI)"
+  },
+  {
+   "title": "Yeung & von Hippel (2008) stereotype threat and driving",
+   "url": "https://garcias.github.io/reducing-stereotype-threat/sources/yeung_vonhippel",
+   "publisher": "Reducing Stereotype Threat (summary site)"
+  },
+  {
+   "title": "'Papa ki Pari' rams car into row of motorbikes, video from Kanpur goes viral",
+   "url": "https://odishatv.in/news/viral/-papa-ki-pari-rams-car-into-row-of-motorbikes-video-from-kanpur-goes-viral-203983",
+   "publisher": "OdishaTV"
+  },
+  {
+   "title": "Cyrus Mistry death: unfair to use accident to hate all female drivers",
+   "url": "https://www.businesstoday.in/latest/trends/story/cyrus-mistry-death-unfair-to-use-accident-to-hate-all-female-drivers-346428-2022-09-05",
+   "publisher": "Business Today"
+  },
+  {
+   "title": "Car rolls back as woman driver struggles on Mussoorie's steep road",
+   "url": "https://www.freepressjournal.in/india/watch-car-rolls-back-as-woman-driver-struggles-on-mussoories-steep-road-locals-step-in-to-help",
+   "publisher": "Free Press Journal"
+  },
+  {
+   "title": "Women hold just 5.6% of Hyderabad's driving licences and they're sick of your jokes",
+   "url": "https://www.thenewsminute.com/article/women-hold-just-56-hyderabad-s-driving-licences-and-they-re-sick-your-jokes-58188",
+   "publisher": "The News Minute"
+  },
+  {
+   "title": "Karnal: driver's licence issued to 'not specified' gender in past 11 years",
+   "url": "https://www.tribuneindia.com/news/haryana/karnal-drivers-licence-issued-to-not-specified-gender-in-past-11-years-371232",
+   "publisher": "The Tribune"
+  },
+  {
+   "title": "Kerala has highest women driving licence aspirants in India",
+   "url": "https://hercircle.in/engage/get-inspired/trending/kerala-has-highest-women-driving-license-aspirants-in-india-study-5154.html",
+   "publisher": "Her Circle"
+  },
+  {
+   "title": "New data suggests women are actually better drivers than men (Netstar)",
+   "url": "https://www.timeslive.co.za/motoring/news/2022-08-11-new-data-suggests-women-are-actually-better-drivers-than-men/",
+   "publisher": "TimesLIVE"
+  },
+  {
+   "title": "Analysis of Road Accident Statistics for Females in India and Gaps in Safety Regulations",
+   "url": "https://saemobilus.sae.org/papers/analysis-road-accident-statistics-females-india-gaps-safety-regulations-2026-26-0020",
+   "publisher": "SAE International"
+  },
+  {
+   "title": "Driving offence statistics UK",
+   "url": "https://www.zego.com/driving-offence-statistics-uk",
+   "publisher": "Zego"
+  },
+  {
+   "title": "Test-Achats v Conseil des ministres",
+   "url": "https://en.wikipedia.org/wiki/Association_belge_des_Consommateurs_Test-Achats_ASBL_v_Conseil_des_ministres",
+   "publisher": "Wikipedia"
+  },
+  {
+   "title": "Saudi Arabia lifts ban on female drivers",
+   "url": "https://www.npr.org/2018/06/24/622990978/saudi-arabia-lifts-ban-on-women-drivers",
+   "publisher": "NPR"
+  },
+  {
+   "title": "Suzanne RD Tata",
+   "url": "https://en.wikipedia.org/wiki/Suzanne_RD_Tata",
+   "publisher": "Wikipedia"
+  },
+  {
+   "title": "#BrakeOnStereotypes: Hyundai India shatters stereotypes around women drivers",
+   "url": "https://www.socialsamosa.com/2021/03/brake-on-stereotypes-hyundai-india-womens-day-campaign",
+   "publisher": "Social Samosa"
+  },
+  {
+   "title": "Are women bad drivers, or do they just have that reputation?",
+   "url": "https://www.shethepeople.tv/top-stories/opinion/women-bad-drivers-myth-india",
+   "publisher": "SheThePeople"
+  },
+  {
+   "title": "2023 road accident report India",
+   "url": "https://www.newsgram.com/amp/story/india/2026/02/16/2023-road-accident-report-india",
+   "publisher": "NewsGram"
+  },
+  {
+   "title": "Number of driving licences issued among females by state, India",
+   "url": "https://statista.com/statistics/667549/number-of-driving-licenses-issued-among-females-by-state-india",
+   "publisher": "Statista"
+  },
+  {
+   "title": "Fact check: papa ki pari viral video was scripted, scooter girl paid",
+   "url": "https://www.ibtimes.co.in/fact-check-papa-ki-pari-viral-video-scripted-scooter-girl-paid-834286",
+   "publisher": "IBTimes India"
+  },
+  {
+   "title": "Lucknow's 'papa ki pari' caught riding without a helmet, 'Papa Gifted' number plate",
+   "url": "https://www.tribuneindia.com/news/trending/lucknows-papa-ki-pari-caught-for-riding-without-a-helmet-but-it-was-the-number-plate-that-shocked-traffic-police-584533",
+   "publisher": "The Tribune"
+  }
+ ],
+ "gaps": "1) No national data on crash fault by driver gender: MoRTH publishes drivers KILLED by sex (Annexure 31) but not drivers responsible. NCRB ADSI gives victims by sex, not drivers. So India-level \"who causes crashes\" cannot be answered. 2) No kilometres-driven-by-gender data for India, so no per-km comparison is possible; the US (IIHS) and older UMich/CMU studies are the only per-mile sources here. 3) Could not open the gender tables of MoRTH's Road Accidents in India 2023 or 2024 (morth.gov.in and OpenCity mirrors blocked automated download); 2022 is the latest year verified (2,920 female of 79,827 drivers killed). 4) Licence share figures conflict: 7.7% valid licences (Mar 2017, excl. Gujarat/Rajasthan), 6.3% total licences (Mar 2020), 12% vs 14.9% of NEW licences in 2019-20 (Urban Catalysts vs Statista). No current Sarathi gender split found. The 7.7% figure comes from a Feminism in India page that was behind a bot check; seen in search results only. 5) Delhi 2020 \"8% of drivers, 1% of fatal crashes\": The Logical Indian page now returns 404; figure seen in multiple search results but the original Transport Department report was not opened. \"8%\" may be share of drivers in crashes or of licence holders, unclear. 6) Insurer claims by gender: no Indian insurer publishes claim RATES by gender; Zurich Kotak's \"<15% of claims\" lacks a policy-share denominator. Policybazaar/Acko pages assert women are safer without data. 7) Origin and first use of the \"papa ki pari\" meme could not be sourced. 8) Reddit search API and forum pages (Team-BHP, theautomotiveindia) blocked automated access, so no Reddit/Quora verbatim quotes; YouTube comments plus X posts quoted in news articles are the audience voice. 9) Wikimedia Commons was heavily rate-limited; few India-specific images of women drivers exist there, so the image list leans on traffic, archive and global photos; use the image_searches for licensed stock.",
+ "videos": [
+  {
+   "id": "fgE69ea10DQ",
+   "title": "Are Women Good Drivers? | Bol India Bol | Being Indian",
+   "channel": "BeingIndian",
+   "views": 457348,
+   "duration_s": 368,
+   "kind": "explainer",
+   "why": "Vox-pop on 'are women good drivers' from Being Indian; 4.5 lakh views shows the question's pull",
+   "moment": "Street answers montage"
+  },
+  {
+   "id": "8ufbIqaT3bM",
+   "title": "Do men really drive better than women?",
+   "channel": "Rishabh Bidhuri",
+   "views": 131687,
+   "duration_s": 848,
+   "kind": "explainer",
+   "why": "Rishabh Bidhuri's Hindi breakdown; comments are the best audience-voice mine on exposure",
+   "moment": "Exposure argument"
+  },
+  {
+   "id": "6FZEJ2vBTCY",
+   "title": "This is why GIRLS CAN NEVER BE GOOD DRIVERS | Mechanical Jugadu",
+   "channel": "Mechanical Jugadu",
+   "views": 87724,
+   "duration_s": 732,
+   "kind": "explainer",
+   "why": "Driving instructor's 'why girls struggle' take; clickbait title, nuanced content",
+   "moment": "Height/visibility point"
+  },
+  {
+   "id": "D9YXBNbEH5E",
+   "title": "Even WOMEN are BAD DRIVERS | Daily Observations #105",
+   "channel": "Anurag Salgaonkar",
+   "views": 241196,
+   "duration_s": 1168,
+   "kind": "style reference",
+   "why": "Moto-vlogger daily observations; Mumbai traffic b-roll style",
+   "moment": ""
+  },
+  {
+   "id": "x52pw5L5FtQ",
+   "title": "Hilarious Moments Of Papa Ki Pari 🤣 - Part 2",
+   "channel": "Quick Cam",
+   "views": 3764363,
+   "duration_s": 425,
+   "kind": "source footage",
+   "why": "The meme genre itself: 37 lakh views papa ki pari compilation. Reference only, do not reuse clips",
+   "moment": ""
+  },
+  {
+   "id": "3DYw9LgnWLY",
+   "title": "Funniest Papa Ki Pari Moments 🤣 - Part 11 ",
+   "channel": "Quick Cam",
+   "views": 987561,
+   "duration_s": 523,
+   "kind": "source footage",
+   "why": "Another Quick Cam part; shows the series' scale",
+   "moment": ""
+  },
+  {
+   "id": "YZIER-EQMJY",
+   "title": "Papa ki Pari Returns Part 1 to 6 || Papa ki Pari fell from the Scooty 😂 Papa ki Pari came out wit...",
+   "channel": "Jhatpat Gyan",
+   "views": 1865578,
+   "duration_s": 2045,
+   "kind": "source footage",
+   "why": "18 lakh view 'Papa ki Pari Returns' compilation",
+   "moment": ""
+  },
+  {
+   "id": "7_XBMeZRQEc",
+   "title": "Girl Scooty Crashed😂 | Part 1 | Funny Scooty Accident",
+   "channel": "RJ Sonu",
+   "views": 13469207,
+   "duration_s": 301,
+   "kind": "source footage",
+   "why": "1.35 crore views: the ceiling of scooty-fail content",
+   "moment": ""
+  },
+  {
+   "id": "c7YdS_6m4AA",
+   "title": "Papa Ki Pariyon के Gazab कारनामे 😂 | Funny Road Fails 2026",
+   "channel": "The Fail Factory ",
+   "views": 742304,
+   "duration_s": 312,
+   "kind": "source footage",
+   "why": "2026 'Funny Road Fails' compilation; proves the trend is alive",
+   "moment": ""
+  },
+  {
+   "id": "zsN13u-04yw",
+   "title": "Lady Driver | Standup Comedy by Arnika Jain",
+   "channel": "Arnika Jain",
+   "views": 162189,
+   "duration_s": 751,
+   "kind": "style reference",
+   "why": "Woman comic owning the 'lady driver' joke: tone reference for self-aware humour",
+   "moment": ""
+  },
+  {
+   "id": "nPWQ-QtTqrw",
+   "title": "Zurich Kotak Presents \"Drive Like A Lady\" | A Social Experiment on Bias Against Women Drivers",
+   "channel": "Zurich Kotak General Insurance",
+   "views": 131042,
+   "duration_s": 90,
+   "kind": "style reference",
+   "why": "Zurich Kotak bad-parking social experiment; reveal structure to borrow",
+   "moment": "Reveal at the end"
+  },
+  {
+   "id": "a25W35KqYD4",
+   "title": "Bas chal padi main I Drive Like A Lady 2023 I Women’s Day",
+   "channel": "Zurich Kotak General Insurance",
+   "views": 1384042,
+   "duration_s": 121,
+   "kind": "style reference",
+   "why": "Drive Like A Lady 2023 ad with 13.8 lakh views",
+   "moment": ""
+  },
+  {
+   "id": "LsR-ger4Nl8",
+   "title": "Drive Like A Lady 2024 feat. Surekha Yadav | India’s first female loco pilot I Women’s Day",
+   "channel": "Zurich Kotak General Insurance",
+   "views": 819057,
+   "duration_s": 120,
+   "kind": "style reference",
+   "why": "Drive Like A Lady 2024 with Surekha Yadav",
+   "moment": ""
+  },
+  {
+   "id": "MO3Cd40MaRk",
+   "title": "Hyundai | International Women's Day | #BrakeOnStereotypes",
+   "channel": "HyundaiIndia",
+   "views": 10823684,
+   "duration_s": 48,
+   "kind": "style reference",
+   "why": "Hyundai #BrakeOnStereotypes, 1 crore+ views; comments show skeptic pushback",
+   "moment": ""
+  },
+  {
+   "id": "bm9hIjMoB5E",
+   "title": "Why Are Women More Likely to Die in Crashes?",
+   "channel": "New York Times Opinion and The New York Times",
+   "views": 358810,
+   "duration_s": 543,
+   "kind": "explainer",
+   "why": "NYT Opinion on why women die more in crashes; crash-dummy angle",
+   "moment": "Crash dummy segment"
+  },
+  {
+   "id": "LU9ZkR77Cd8",
+   "title": "Are Men Really Better Drivers Than Women?",
+   "channel": "Seeker",
+   "views": 137689,
+   "duration_s": 166,
+   "kind": "explainer",
+   "why": "Seeker's science explainer on male vs female drivers",
+   "moment": ""
+  },
+  {
+   "id": "29e7_QMM0sY",
+   "title": "Men Vs Women: Who's The Better Driver?",
+   "channel": "AJ+",
+   "views": 17367,
+   "duration_s": 61,
+   "kind": "short",
+   "why": "AJ+ 61-second men vs women driver data short: pacing reference",
+   "moment": ""
+  },
+  {
+   "id": "kviWtRk5bNw",
+   "title": "Who are the better drivers, men or women?",
+   "channel": "ABC30 Action News",
+   "views": 3686,
+   "duration_s": 207,
+   "kind": "news",
+   "why": "ABC30 local news segment on who drives better",
+   "moment": ""
+  },
+  {
+   "id": "pbJTDEy3OMY",
+   "title": "Norm Macdonald Weekend Update SNL: Who are safer drivers Men or women 1080p HQ",
+   "channel": "Jake's Lawn Care",
+   "views": 142004,
+   "duration_s": 48,
+   "kind": "style reference",
+   "why": "Norm Macdonald SNL bit on safer drivers: comedic beat reference",
+   "moment": ""
+  },
+  {
+   "id": "fTnAA51FvnM",
+   "title": "Women Are Better Drivers Than Men? The Statistics He Didn't Show About Female Drivers.",
+   "channel": "Ilyas Abdulin",
+   "views": 203163,
+   "duration_s": 426,
+   "kind": "explainer",
+   "why": "Counter-argument video: 'the statistics he didn't show': useful to steelman",
+   "moment": ""
+  },
+  {
+   "id": "lmc_sbhVOyc",
+   "title": "Are Women Better Drivers Than Men? | Life | Life Tak",
+   "channel": "Life Tak",
+   "views": 26681,
+   "duration_s": 146,
+   "kind": "explainer",
+   "why": "Life Tak Hindi explainer, same question",
+   "moment": ""
+  },
+  {
+   "id": "4HYb0QBMmCA",
+   "title": "Cab Mein Charcha: Women on Pressing the Accelerator |The Quint",
+   "channel": "The Quint",
+   "views": 22036,
+   "duration_s": 377,
+   "kind": "interview",
+   "why": "The Quint 'Cab Mein Charcha' with women on driving",
+   "moment": ""
+  },
+  {
+   "id": "ja6KxrsCgPk",
+   "title": "लड़की को बस चलाते देख आंखे बाहर आ गईं | Nehu Thakur | Vyomika Singh | Women Drivers| Meow",
+   "channel": "The Lallantop",
+   "views": 38560,
+   "duration_s": 603,
+   "kind": "interview",
+   "why": "The Lallantop with truck driver Nehu Thakur and bus driver Vyomika Singh",
+   "moment": ""
+  },
+  {
+   "id": "CJpvGA5ruUc",
+   "title": "I’m A Rare Female Truck Driver In India And This Is How I Survive",
+   "channel": "CNA Insider",
+   "views": 2776718,
+   "duration_s": 520,
+   "kind": "documentary",
+   "why": "CNA Insider on a rare female truck driver in India, 27 lakh views",
+   "moment": ""
+  },
+  {
+   "id": "ROaIs3hl1Bc",
+   "title": "Journey With India’s First Female Volvo Bus Driver | 1.5 करोड़ की बस चलती है Seema Thakur",
+   "channel": "Mr.VishaL",
+   "views": 3191101,
+   "duration_s": 1329,
+   "kind": "source footage",
+   "why": "Ride with Seema Thakur, India's first woman Volvo bus driver",
+   "moment": ""
+  },
+  {
+   "id": "iUweSn-AiXc",
+   "title": "SEEMA THAKUR - India's first female Volvo bus driver | HRTC's first lady driver | Himbus",
+   "channel": "Himbus",
+   "views": 1222292,
+   "duration_s": 1335,
+   "kind": "source footage",
+   "why": "Himbus profile of Seema Thakur",
+   "moment": ""
+  },
+  {
+   "id": "4HhSXYs-g6o",
+   "title": "Highly skilled LADY BUS DRIVER driving 260 kms daily through dangerous KARICHERY GHAT | Kerala | 4K",
+   "channel": "Rover Jo Tales",
+   "views": 1061069,
+   "duration_s": 1157,
+   "kind": "source footage",
+   "why": "Kerala woman bus driver on Karichery ghat, 10 lakh views",
+   "moment": ""
+  },
+  {
+   "id": "PpIg8S08scw",
+   "title": "Meet Preeti Kumari, India's one of very few female train drivers (BBC Hindi)",
+   "channel": "BBC News Hindi",
+   "views": 1310476,
+   "duration_s": 127,
+   "kind": "news",
+   "why": "BBC Hindi on train driver Preeti Kumari",
+   "moment": ""
+  },
+  {
+   "id": "A3pIJVUgYFs",
+   "title": "INDIA की Viral Driver Chhori ( Nishu Deshwal ) Unfiltered HK18 Podcast With Rahul Attri EP-13",
+   "channel": "Mr. Rahul Attri",
+   "views": 57319,
+   "duration_s": 3158,
+   "kind": "podcast clip",
+   "why": "Driver Chhori Nishu Deshwal podcast",
+   "moment": ""
+  },
+  {
+   "id": "tUP_-TtJ7uk",
+   "title": "Shocking 1970s Views on Women Drivers | UK Sexism Exposed (1970)",
+   "channel": "Retold by ITN and 2 more",
+   "views": 1207,
+   "duration_s": 106,
+   "kind": "documentary",
+   "why": "1970 UK archive of sexist views on women drivers: great cold open",
+   "moment": ""
+  },
+  {
+   "id": "iuxdXsWjQjI",
+   "title": "Women Are Safer Drivers - Acharya Prashant On Sharing Responsibilities",
+   "channel": "BhartiTV Podcast Clips",
+   "views": 1345,
+   "duration_s": 217,
+   "kind": "podcast clip",
+   "why": "Acharya Prashant clip citing Delhi 8% vs 1% figure",
+   "moment": ""
+  },
+  {
+   "id": "CnVADBNTMJg",
+   "title": "Women are bad drivers, says Abhay Deol",
+   "channel": "BollywoodCountry",
+   "views": 95,
+   "duration_s": 28,
+   "kind": "short",
+   "why": "Abhay Deol 'women are bad drivers' clip: celebrity angle",
+   "moment": ""
+  },
+  {
+   "id": "vu3NwUoMQ8s",
+   "title": "Why women are better drivers than men",
+   "channel": "Imran Yusuf",
+   "views": 9688,
+   "duration_s": 29,
+   "kind": "short",
+   "why": "Imran Yusuf standup short on why women are better drivers",
+   "moment": ""
+  },
+  {
+   "id": "BXSREHYstkQ",
+   "title": "Woman crashes into lamppost, flips car during driving test",
+   "channel": "WBNS 10TV",
+   "views": 6282508,
+   "duration_s": 45,
+   "kind": "news",
+   "why": "US driving-test crash: example of how a single clip becomes 'proof' (62 lakh views)",
+   "moment": ""
+  },
+  {
+   "id": "O5-Bdtbps00",
+   "title": "Woman's Truck Driving ",
+   "channel": "Badri Narayan Bhadra",
+   "views": 2547055,
+   "duration_s": 375,
+   "kind": "source footage",
+   "why": "Woman truck driving clip with 25 lakh views",
+   "moment": ""
+  },
+  {
+   "id": "snc8EUXG9JU",
+   "title": "Who Are Better Drivers - Men Or Women?",
+   "channel": "Men and Motors",
+   "views": 13717,
+   "duration_s": 218,
+   "kind": "explainer",
+   "why": "Men and Motors segment, UK framing",
+   "moment": ""
+  }
+ ],
+ "creator_refs": [
+  {
+   "name": "Rishabh Bidhuri",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=8ufbIqaT3bM",
+   "steal": "Calm Hindi 'let's actually think about it' tone that wins over both sides in comments"
+  },
+  {
+   "name": "Zurich Kotak General Insurance (#DriveLikeALady)",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=nPWQ-QtTqrw",
+   "steal": "Hidden-camera setup plus a single reveal at the end"
+  },
+  {
+   "name": "AJ+",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=29e7_QMM0sY",
+   "steal": "60-second stat stack with bold captions on every line"
+  },
+  {
+   "name": "Arnika Jain",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=zsN13u-04yw",
+   "steal": "A woman owning the joke first so the audience laughs with, not at"
+  },
+  {
+   "name": "Quick Cam (papa ki pari compilations)",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=x52pw5L5FtQ",
+   "steal": "Commentary-over-clip pacing and timestamps comments love; invert it with data"
+  },
+  {
+   "name": "The Lallantop",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=ja6KxrsCgPk",
+   "steal": "Hindi interview with working women drivers: grounded, no lecture"
+  },
+  {
+   "name": "New York Times Opinion",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=bm9hIjMoB5E",
+   "steal": "Crash-dummy visual metaphor to explain injury risk"
+  },
+  {
+   "name": "Mechanical Jugadu",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=6FZEJ2vBTCY",
+   "steal": "Provocative title, balanced content: high comment volume from both sides"
+  }
+ ],
+ "audience_talk": {
+  "summary": "Two audiences watch this topic and they barely meet. The bigger one watches 'papa ki pari' compilations (37 lakh views for a single part) and comments in pure meme language: 'Left indicator = right turn', 'pari hai to udegi hi', 'Gov should band their license'. The second audience shows up under explainers by Rishabh Bidhuri, Mechanical Jugadu and Life Tak, and here the most-liked comments come from women explaining exposure: girls never got the cycle, the scooty or the freedom, so they learn late, and a brother or husband shouting from the passenger seat makes it worse. Several young women say the memes alone make their hands shake. Men in these threads split: many agree and compare it to men and cooking, a vocal minority cites a personal near-miss or claims women 'panic' or have lower 'analytical power'. Stats-literate skeptics push the strongest counter: women drive less, so raw accident numbers flatter them. Brand Women's Day ads (Hyundai, Zurich Kotak) draw eye-rolls: 'IMAGINE THE OUTRAGE IF THE ROLEs WERE REVERSED', 'Woke general insurance'. On global videos, women's top complaint is cars and seat belts built for male bodies. After any crash with a woman at the wheel, X fills with blanket lines like 'I hate women drivers'. What people find funny: indicators, feet-as-brakes, parking. What annoys them: being judged as a gender for one person's mistake.",
+  "themes": [
+   {
+    "theme": "Meme humour: 'left indicator, right turn'",
+    "share": "dominant",
+    "what_they_say": "Compilation viewers treat 'papa ki pari' clips as pure comedy. Running jokes: indicators mean the opposite, scooty stopped with feet, 'pari hai to udegi hi'. Some jokes slide into 'ban their licence'.",
+    "quotes": [
+     {
+      "text": "Left Indicator peeche waale ko batane ke liye hai ki wo left jaaye , didi to right jayengi 😅",
+      "platform": "YouTube",
+      "likes": 29,
+      "url": "https://www.youtube.com/watch?v=x52pw5L5FtQ"
+     },
+     {
+      "text": "Girls formula \nLeft indicator = Right turn\n😂😂😅😅",
+      "platform": "YouTube",
+      "likes": 15,
+      "url": "https://www.youtube.com/watch?v=x52pw5L5FtQ"
+     },
+     {
+      "text": "This is called papa ki pari..The Independent Girl👻😅🤣 Gov should band their license for public safety💯🤣🤣",
+      "platform": "YouTube",
+      "likes": 9,
+      "url": "https://www.youtube.com/watch?v=x52pw5L5FtQ"
+     },
+     {
+      "text": "Ab pari bologe to vo udhegi hi naa😂",
+      "platform": "YouTube",
+      "likes": 46,
+      "url": "https://www.youtube.com/watch?v=x52pw5L5FtQ"
+     },
+     {
+      "text": "Pariya hai to udana inka swabhav hai 😅",
+      "platform": "YouTube",
+      "likes": 24,
+      "url": "https://www.youtube.com/watch?v=x52pw5L5FtQ"
+     },
+     {
+      "text": "Ab se L sign walo se fasla rakhna padega 😅",
+      "platform": "YouTube",
+      "likes": 11,
+      "url": "https://www.youtube.com/watch?v=zsN13u-04yw"
+     },
+     {
+      "text": "kitna bhi disk breaks de do, scooter toh inhone pair ghis  k hi rokni hai 😂",
+      "platform": "YouTube",
+      "likes": 108,
+      "url": "https://www.youtube.com/watch?v=fgE69ea10DQ"
+     },
+     {
+      "text": "“They Cannot Differentiate Between Left & Right.\"\n\nHahahaha Epic 😂😂",
+      "platform": "YouTube",
+      "likes": 139,
+      "url": "https://www.youtube.com/watch?v=fgE69ea10DQ"
+     }
+    ]
+   },
+   {
+    "theme": "Exposure, not ability: girls never got the scooty or the cycle",
+    "share": "dominant",
+    "what_they_say": "The most-liked pushback. Women and many men say girls get less practice, less freedom and later starts, so skill lags. Several compare it to men and cooking.",
+    "quotes": [
+     {
+      "text": "True women ko driving ka exposure Kam Mila hai same for men in cooking but thanks to girls that they are not making joke of our cooking so we should also encourage women for driving instead of making jokes.",
+      "platform": "YouTube",
+      "likes": 22,
+      "url": "https://www.youtube.com/watch?v=8ufbIqaT3bM"
+     },
+     {
+      "text": "I think jo ladies bachpan se boys ki tarah cycling vgere acche se krte hai. Wo eventually good driver bann jati hai. \n\nPr Mostly ladkiyo ko bachpan utni freedom ya priority nahi di jati, ki sikh le. \nTo jab bade ho ke achanak se scooty sikte hai to wo problem ho jaati hai. Aisa mujhe lgta hai😅",
+      "platform": "YouTube",
+      "likes": 17,
+      "url": "https://www.youtube.com/watch?v=8ufbIqaT3bM"
+     },
+     {
+      "text": "I am 24 year now I joined as a Government Teacher in rural areas no public transport available there... i learned in 4 days next day bought my own first vehicle and many of man surrounding me says lots of things but i trust my self and now after 8 month of riding i can say I am good with it.... no single accident or no injury..... and I love it .........\nProblem is not with Women.... Problem is with society",
+      "platform": "YouTube",
+      "likes": 54,
+      "url": "https://www.youtube.com/watch?v=8ufbIqaT3bM"
+     },
+     {
+      "text": "As a 19 y/o female, I can 100% confirm the 'lack of experience' cause to not being a good driver. I am 19 and don't even know how to ride a scooty (don't worry I don't do it either because i am myself scared of getting injuries, having an accident, rash drive or hit something/someone), i first wanna learn scooty for a really long time and get perfect at it to finally start driving on roads. I want to be confident on it. Then with time i would learn anything that is allowed to be driven. I really lack self-confidence and esteem,i see myself as a dead body and worthless. Due to this condition of my mental health, i practice a new learned skill a lot like a lot till the extent i have atleast 1% of belief in myself. For example: many people have complimented my art and drawing skills since i was 8 or 9 and said that i draw better than 95% of my contemporaries and peers but i still see my drawing as the most disgusting piece of drawing. And i still test myself a lot in that, i still push my mind a lot, i still be very hard on me but I can't help. I cry a lot due to inability to believe in me. My family maintains a very low familiarity with the society, we don't involve in conflicts especially my papa. He himself learned scooty at 49 and still devoid of moving around the small galis and wayouts, leave me aside. While my cousin brother rides bike since he was very young. That's how it is, they think that knowing how to drive vehicles isn't necessary for women unless required while for men it is. This isn't what my parents think, but i am talking about the society. In my case, my family has been pretty simple.",
+      "platform": "YouTube",
+      "likes": 75,
+      "url": "https://www.youtube.com/watch?v=8ufbIqaT3bM"
+     },
+     {
+      "text": "Actually when I say I ll drive people are like tu gaadi chalaegi\n\nI m ur fan ma'am\nSplendid",
+      "platform": "YouTube",
+      "likes": 9,
+      "url": "https://www.youtube.com/watch?v=lmc_sbhVOyc"
+     }
+    ]
+   },
+   {
+    "theme": "The meme itself makes women nervous",
+    "share": "common",
+    "what_they_say": "Women describe shaking hands, fear of becoming 'meme material', and husbands or brothers shouting from the passenger seat. This lines up with stereotype-threat research.",
+    "quotes": [
+     {
+      "text": "Just because of these memes and the thoughts about women driving I really afraid to drive \nThere are literally some people who tried to overtake and just to avoid the accident sometimes I lost my balance",
+      "platform": "YouTube",
+      "likes": 18,
+      "url": "https://www.youtube.com/watch?v=8ufbIqaT3bM"
+     },
+     {
+      "text": "I'm 19 y/o girl I recently started learning scooty but whenever I get on it suddenly fear of becoming a meme material comes in my mind and my hands start shaking ,.🥺 😑 due to this I drove the scooty into bush ( I learning at home ) my younger brother who is 15 years old was also learning to ride scooty and he made fun of me then his turn came to drive scooty and he he struck the scooty  into the wall and got little injured 😂😂😂 our score becomes 1-1",
+      "platform": "YouTube",
+      "likes": 8,
+      "url": "https://www.youtube.com/watch?v=8ufbIqaT3bM"
+     },
+     {
+      "text": "Actually being a girl mai bta skti hu ki hum log galtiyan krne se kyo darte hain \nKyoki jab bhi hum glti krte hain to logo ka yei rehta hai ladki hai chla nai skti leke niklte hi kyo and all \nTo wo sab sunna thoda frustrating ho jata hai mentally pressure pdta hai .\nBaki I have taken your points in a positive way and definitely try to be more bold while driving ❤️.",
+      "platform": "YouTube",
+      "likes": 42,
+      "url": "https://www.youtube.com/watch?v=6FZEJ2vBTCY"
+     },
+     {
+      "text": "Very nice and informative videos. I totally agree with your points. I would like to add one thing why women are specifically slow if male is sitting next to her who knows driving (Brother, Friend, Husband etc.) ; reason is males start raising their voice the moment women make a mistake while driving newly. So what happens is  next time a male is sitting, women get conscious and to avoid any scolding, they drive slow or with lack of confidence. Believe me, this is a feedback after talking to almost 10 colleagues of mine and reason they left driving after learning is because their husbands won't let them drive or they themselves don't want to drive because of non-stop commentary by husband.\n\nP.S : I am female & got my first car at age of 43, single and first person from our family who owns a car. Learning on my own and practicing as much as I can without any support from anyone. Thanks to you tube videos for timely help & guidance.",
+      "platform": "YouTube",
+      "likes": 24,
+      "url": "https://www.youtube.com/watch?v=6FZEJ2vBTCY"
+     },
+     {
+      "text": "One more reason,  I have seen people saying ladki nahi chala sakti. So ladki already apne dimag mai ye thus leti hai ki mai nahi chala sakti. And low confident rehti hai.",
+      "platform": "YouTube",
+      "likes": 7,
+      "url": "https://www.youtube.com/watch?v=6FZEJ2vBTCY"
+     }
+    ]
+   },
+   {
+    "theme": "Personal anecdotes that confirm the stereotype",
+    "share": "common",
+    "what_they_say": "Men (and some women) cite a specific near-miss: a sudden left turn, makeup at the wheel, panic braking. A few claim biological explanations.",
+    "quotes": [
+     {
+      "text": "Maximum times girls are noob, yesterday a noob girl was driving and suddenly turn left without indicators and didn't notice a car was coming from left she applied emergency braking i also applied but the car at my back touched my scooty☹️",
+      "platform": "YouTube",
+      "likes": 49,
+      "url": "https://www.youtube.com/watch?v=6FZEJ2vBTCY"
+     },
+     {
+      "text": "I have had many experiences where young boys were doing rash driving which is quite risky but I have also had encounters where women drivers involuntary change lanes because they were doing make up while driving or talking on the phone. I agree with a lot things here, it just boils down to good practice and an intention to drive safely. More practice means more muscle memory, practice to the point that it becomes second nature and you don't have to think before taking action.",
+      "platform": "YouTube",
+      "likes": 34,
+      "url": "https://www.youtube.com/watch?v=8ufbIqaT3bM"
+     },
+     {
+      "text": "sahi tha apka opinion ..aur eke point ye bhi hai ki girls ekdum panic ho jati hai kuch situations me..lekin boys zydatar nhi hote hai panic",
+      "platform": "YouTube",
+      "likes": 4,
+      "url": "https://www.youtube.com/watch?v=6FZEJ2vBTCY"
+     },
+     {
+      "text": "Ye baat sahi hai ki ladkiyon ko exposure Kum Mila hai but ye baat bhi utni hi sach hai ki ladkiyon ki analytical power Kam hota hai (maine neural control me padha hai) . Wo nervous ho jati hai aur thik se react nhi kar pati.",
+      "platform": "YouTube",
+      "likes": 2,
+      "url": "https://www.youtube.com/watch?v=8ufbIqaT3bM"
+     },
+     {
+      "text": "But it's true that women don't really know how to drive and we fear riding around them on the roads just because we think they might lose control and hit us unintentionally but it would be men who would face criticism or abuse of not driving safely even if women are at fault on that given time.",
+      "platform": "YouTube",
+      "likes": 3,
+      "url": "https://www.youtube.com/watch?v=8ufbIqaT3bM"
+     }
+    ]
+   },
+   {
+    "theme": "Indians in general can't drive safely",
+    "share": "common",
+    "what_they_say": "A popular middle position: the problem is Indian driver training and road culture, not gender.",
+    "quotes": [
+     {
+      "text": "In India, the majority dont really know how to drive safe. We know how to drive but not how to drive safe. I have a English friend whose wife drove us to Northampton and back. Never for a second did i feel tensed because everyone followed rules even in roads without police or camera. This is a huge difference between the driving of our two countries.",
+      "platform": "YouTube",
+      "likes": 170,
+      "url": "https://www.youtube.com/watch?v=8ufbIqaT3bM"
+     },
+     {
+      "text": "I feel you are the first person to adress the height issue. being 5'2'' you really cannot see the bonnet in the front. And far more importantly, most drivers that height dont KNOW that you can see the bonnet in the front. Even though we can drive estimating the distance, height does play an advantage when estimating when driving thanks to the design of most cars . And lack of height is a disadvantage, eventually leading the driver to spend more effort estimating distance, more small accidents, and eventual reputation as bad drivers",
+      "platform": "YouTube",
+      "likes": 13,
+      "url": "https://www.youtube.com/watch?v=6FZEJ2vBTCY"
+     }
+    ]
+   },
+   {
+    "theme": "Male ego and harassment on the road",
+    "share": "niche",
+    "what_they_say": "Women report men overtaking aggressively or following them because a woman is riding, then laughing when they fall.",
+    "quotes": [
+     {
+      "text": "I remember people laughing on me when I slipped out from my bike because a boy tried to over take me with rash riding because his smaller then pea ego got hurt that a girl is riding a motorcycle.",
+      "platform": "YouTube",
+      "likes": 5,
+      "url": "https://www.youtube.com/watch?v=8ufbIqaT3bM"
+     }
+    ]
+   },
+   {
+    "theme": "Women make the meme content too",
+    "share": "niche",
+    "what_they_say": "Some point out that staged or self-made clips feed the trope. One viral 'papa ki pari' road-rage clip was admitted to be scripted with a paid actress.",
+    "quotes": [
+     {
+      "text": "women's ki driving ka majak udane ka ak bhut bda Karan social media bhi hai ,\nBhut saari ladkiya khud Aisa video banati hai jisase ladkiyo ka majak Bane aur boys comment kre share Jayda views aaye .",
+      "platform": "YouTube",
+      "likes": 3,
+      "url": "https://www.youtube.com/watch?v=8ufbIqaT3bM"
+     }
+    ]
+   },
+   {
+    "theme": "Viral crash pile-ons on X",
+    "share": "common",
+    "what_they_say": "After any crash with a woman driver (Cyrus Mistry 2022, Kanpur 2023), X fills with blanket statements about women drivers.",
+    "quotes": [
+     {
+      "text": "women drivers are dangerous",
+      "platform": "X",
+      "likes": 0,
+      "url": "https://www.businesstoday.in/latest/trends/story/cyrus-mistry-death-unfair-to-use-accident-to-hate-all-female-drivers-346428-2022-09-05"
+     },
+     {
+      "text": "I hate women drivers",
+      "platform": "X",
+      "likes": 0,
+      "url": "https://www.businesstoday.in/latest/trends/story/cyrus-mistry-death-unfair-to-use-accident-to-hate-all-female-drivers-346428-2022-09-05"
+     },
+     {
+      "text": "Papa ki Pari in Kanpur.",
+      "platform": "X",
+      "likes": 0,
+      "url": "https://odishatv.in/news/viral/-papa-ki-pari-rams-car-into-row-of-motorbikes-video-from-kanpur-goes-viral-203983"
+     },
+     {
+      "text": "Papa ki Pari was in a great hurry.",
+      "platform": "X",
+      "likes": 0,
+      "url": "https://odishatv.in/news/viral/-papa-ki-pari-rams-car-into-row-of-motorbikes-video-from-kanpur-goes-viral-203983"
+     }
+    ]
+   },
+   {
+    "theme": "Eye-rolls at 'woke' brand ads",
+    "share": "common",
+    "what_they_say": "Women's Day ads from Hyundai and Zurich Kotak get pushback: viewers ask to see the unedited parking, call the role-reversal hypocritical, or label the insurer 'woke'. A minority says the bias shown is real.",
+    "quotes": [
+     {
+      "text": "IMAGINE THE OUTRAGE IF THE ROLEs WERE REVERSED",
+      "platform": "YouTube",
+      "likes": 63,
+      "url": "https://www.youtube.com/watch?v=MO3Cd40MaRk"
+     },
+     {
+      "text": "Good ad, part of me want to believe it, if you show her parking the car by herself (I only see her coming out of the door.)",
+      "platform": "YouTube",
+      "likes": 21,
+      "url": "https://www.youtube.com/watch?v=MO3Cd40MaRk"
+     },
+     {
+      "text": "Abe poori real video dikhaona park karte waqt aise shot cut kyu kiye hai😏😏😏😏",
+      "platform": "YouTube",
+      "likes": 5,
+      "url": "https://www.youtube.com/watch?v=MO3Cd40MaRk"
+     },
+     {
+      "text": "When 90% work is done and you have to just add toping and whole credit goes to you. Lol",
+      "platform": "YouTube",
+      "likes": 1,
+      "url": "https://www.youtube.com/watch?v=MO3Cd40MaRk"
+     },
+     {
+      "text": "Woke general insurance",
+      "platform": "YouTube",
+      "likes": 0,
+      "url": "https://www.youtube.com/watch?v=nPWQ-QtTqrw"
+     },
+     {
+      "text": "Not gonna lie, this happens more often than people admit.",
+      "platform": "YouTube",
+      "likes": 5,
+      "url": "https://www.youtube.com/watch?v=nPWQ-QtTqrw"
+     }
+    ]
+   },
+   {
+    "theme": "Cars are built for male bodies",
+    "share": "common",
+    "what_they_say": "On global explainers, the top comments (thousands of likes) are short women describing seat belts at the neck and pedals too far. Height, not gender, drives part of the 'bad driver' perception.",
+    "quotes": [
+     {
+      "text": "The book Invisible Women (by Caroline Criado Perez) covers this and other biases in the design of how our society works. It's pretty shocking.",
+      "platform": "YouTube",
+      "likes": 6900,
+      "url": "https://www.youtube.com/watch?v=bm9hIjMoB5E"
+     },
+     {
+      "text": "I've been saying for years that seat belts don't fit me properly and I'm afraid I'd be decapitated by one in a crash.",
+      "platform": "YouTube",
+      "likes": 3700,
+      "url": "https://www.youtube.com/watch?v=bm9hIjMoB5E"
+     },
+     {
+      "text": "As a woman who's 5'4\", I think about this every time I get behind the wheel. Trying to sit close enough to reach the petals, but not too close to the steering wheel.",
+      "platform": "YouTube",
+      "likes": 3200,
+      "url": "https://www.youtube.com/watch?v=bm9hIjMoB5E"
+     },
+     {
+      "text": "Where are the insurance companies in this argument?  Surely it would save them money and profits by insuring cars that better protected women?",
+      "platform": "YouTube",
+      "likes": 781,
+      "url": "https://www.youtube.com/watch?v=bm9hIjMoB5E"
+     }
+    ]
+   },
+   {
+    "theme": "Stats skeptics: 'women drive less, so of course'",
+    "share": "common",
+    "what_they_say": "The sharpest objection to any 'women are safer' video: raw counts ignore how little women drive. Some go further and claim the per-km rate is worse.",
+    "quotes": [
+     {
+      "text": "The statics which you are talking about first girl most of drivers are males so thier is higher chance of male with accident women drive less then men if you take that in account women do more often accident then men not only that men do more drink and drive its not make them worse drivers its just make them irresponsible and more risk taker. And that the reality that males are better at handling vehicle better then women",
+      "platform": "YouTube",
+      "likes": 3,
+      "url": "https://www.youtube.com/watch?v=lmc_sbhVOyc"
+     },
+     {
+      "text": "Women  are most carefull driver\nYouTube : Really 🤣😂😂\nYouTube : Search \nPAPA KI PARI \nALL of skill there",
+      "platform": "YouTube",
+      "likes": 5,
+      "url": "https://www.youtube.com/watch?v=lmc_sbhVOyc"
+     },
+     {
+      "text": "Women's are only good at arguing & complainings, but not in driving.... Gnta caution se chalati ho.... Peer neeche lagte ni scooty se...😂😂😂",
+      "platform": "YouTube",
+      "likes": 6,
+      "url": "https://www.youtube.com/watch?v=lmc_sbhVOyc"
+     }
+    ]
+   },
+   {
+    "theme": "Respect for working women drivers",
+    "share": "niche",
+    "what_they_say": "Under videos of women cab, bus and truck drivers the tone flips to admiration; viewers ask for more women-driven cabs for safety.",
+    "quotes": [
+     {
+      "text": "This is real women empowerment not what the government is showing and modelling us. I'm waiting for the day that these ladies feel free and dont need to carry any weapon with them. Then I can proudly say that my country is safe for women. Really a big big big respect and honour for me to see a video like this today.",
+      "platform": "YouTube",
+      "likes": 106,
+      "url": "https://www.youtube.com/watch?v=4HYb0QBMmCA"
+     },
+     {
+      "text": "Waaaaaao... Really in Delhi? Great! :) I hope I also get to take a cab with women driver... Respect ! Period.",
+      "platform": "YouTube",
+      "likes": 34,
+      "url": "https://www.youtube.com/watch?v=4HYb0QBMmCA"
+     }
+    ]
+   },
+   {
+    "theme": "Women who agree with the stereotype, and the backlash to that",
+    "share": "common",
+    "what_they_say": "Under Being Indian's vox pop, women saying women drive badly get praised by men ('kudos for being honest') and called out by others. Commenters also point out the double standard if a man said it.",
+    "quotes": [
+     {
+      "text": "0:13 imagine if a man said that. He'd be labeled as a misogynistic pig.",
+      "platform": "YouTube",
+      "likes": 430,
+      "url": "https://www.youtube.com/watch?v=fgE69ea10DQ"
+     },
+     {
+      "text": "ladies accepting women indeed are bad drivers. kudos for being honest!!☺ you have my respect!",
+      "platform": "YouTube",
+      "likes": 106,
+      "url": "https://www.youtube.com/watch?v=fgE69ea10DQ"
+     },
+     {
+      "text": "It's so sad when women talk ill about other women. Extremely shameful",
+      "platform": "YouTube",
+      "likes": 68,
+      "url": "https://www.youtube.com/watch?v=fgE69ea10DQ"
+     },
+     {
+      "text": "I drive myself. I don't need a guy to parallel park for me, I have complete presence of mind, my hands don't shiver, I can differentiate between left and right, I give correct indicators. I am a 20 year old female driver.",
+      "platform": "YouTube",
+      "likes": 195,
+      "url": "https://www.youtube.com/watch?v=fgE69ea10DQ"
+     },
+     {
+      "text": "stereotyping reduces confidence of women which in turn becomes the reason of stereotyping.. this vicious circle has to stop.. Everybody need some external assurance, so we should encourage them, not make fun of them..\nP.s. : Respect for Mrs Pradnya..",
+      "platform": "YouTube",
+      "likes": 32,
+      "url": "https://www.youtube.com/watch?v=fgE69ea10DQ"
+     },
+     {
+      "text": "There are good and bad drivers, be it men or women.",
+      "platform": "YouTube",
+      "likes": 276,
+      "url": "https://www.youtube.com/watch?v=fgE69ea10DQ"
+     }
+    ]
+   }
+  ],
+  "questions_people_ask": [
+   "Are women actually worse drivers, or is that just a stereotype?",
+   "Women drive less, so isn't it obvious they have fewer accidents?",
+   "Per kilometre driven, who has more accidents, men or women?",
+   "Why do women stop a scooty with their feet?",
+   "Why are insurance premiums lower for women drivers?",
+   "Why do women die more often than men in the same crash?",
+   "Who causes more fatal accidents in India, men or women?",
+   "Are women better at passing the driving test?",
+   "Is the 'papa ki pari' video real or scripted?",
+   "Why don't more Indian women drive at all?"
+  ],
+  "search_and_trend_notes": "Interest spikes around International Women's Day (8 March), when Hyundai (#BrakeOnStereotypes, 2021), Zurich Kotak (#DriveLikeALady since 2019, Mumbai experiment March 2026) and others release ads. Spikes also follow viral crash clips: Kanpur car on bikes (May 2023), Lucknow 'Papa Gifted' number plate (January 2024), Mussoorie rollback (June 2026), and the Cyrus Mistry crash (September 2022). 'Papa ki pari' compilation series run 20+ parts (Quick Cam) and still post new 2026 editions. Running jokes: left indicator means right turn, scooty stopped with feet, 'L' board means 'loud plus us'. Some viral clips are staged: one 2021 'papa ki pari' road-rage video was admitted to be scripted with a paid actress (IBTimes fact check). Google Trends could not be pulled for this brief."
+ }
+}

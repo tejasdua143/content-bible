@@ -1,0 +1,1985 @@
+{
+ "id": "i17-abhishek-upmanyu",
+ "tab": "Infotainment",
+ "title": "Abhishek Upmanyu's standups are an experience.",
+ "one_liner": "Abhishek Upmanyu has uploaded only 19 videos in nine years, yet they average about 28 million views each, because every set is built like a machine: a normal premise, a logic chain that refuses to stop, and a straight face while the hall falls apart.",
+ "premise_check": {
+  "verdict": "holds",
+  "note": "The core claim holds and the numbers back it: 19 uploads on @aupmanyu total roughly 533 million views and the channel has 5.28M subscribers (yt-dlp channel read, Dec 2026). Two corrections to common assumptions. First, 'Thoda Saaf Bol' was a 2018-2019 touring show (Melbourne Nov 2018, Singapore 2019 listings), never released as a full special on YouTube; anything titled 'Thoda Saaf Bol' on YouTube is a fan re-upload or clip. Second, 'Toxic' is his live tour (North America, UK, Gulf, India, Australia dates from 2024 into Oct 2026), not a released special. As of 10 Dec 2026 his last upload is 'Employee No.1' (21 Dec 2023), so there is no 2025-2026 special online. The only paid release was 'Jealous of Sabziwala' (Feb 2023, YouTube channel membership, about Rs 299 per The Quint, plus Vimeo On Demand), which he made free on 9 Oct 2023. Also note the April 2025 X controversy (a 'Yup' reply to a Pakistani user) that led him to deactivate X; any 'experience' reel in 2026 should know it exists."
+ },
+ "backstory": "Abhishek Upmanyu is a Delhi-born (19 May 1990 per profile sites) chemical engineer from Panjab University, Chandigarh, who worked corporate jobs before comedy. His 'Employee No.1' story set is about his first job at a refinery near Talwandi Sabo in Bathinda, and engineers from that plant pile into the comments confirming the details. He moved to Mumbai, lived in Mahim (a running reference in his sets), and wrote for AIB's Hotstar/Star news-satire show 'On Air With AIB' (launched 29 Oct 2015). He calls himself a fan of the craft first: in Chalchitra Talks' 'The Longest Interview' (Mar 2025) he says that for his first year on stage he imitated Sarah Silverman's pauses, then lifted bits of Louis CK and Stewart Lee's style, and within a few open mics realised none of it was coming from inside him, so he had to build his own voice.\n\nThat voice arrived on YouTube in January 2017 with 'Indian Insults & Comebacks' and 'Delhi, Mumbai & Rich People', uploaded weeks apart. Both crossed tens of millions of views. Then came 'Besharam' (2018), 'Friends, Crime, & The Cosmos' (May 2019, now 68.8M views, his biggest), 'Marriage & Indian English' (Oct 2019), 'Team Animals' (Apr 2021) and the 'Trash Jokes' shorts. By 2019 he was touring 'Thoda Saaf Bol' in Australia and Singapore and selling 'Jealous of Sabjiwala' tickets in India.\n\n'Jealous of Sabziwala' became his first filmed hour, directed by British comedy director Stuart Laws. In February 2023 he released two chunks free ('Tongue Issues', 'Health Anxiety') and put the full hour behind YouTube channel membership and Vimeo On Demand. The Quint reviewed it under the headline 'worth the Rs 299 membership?'. On 9 Oct 2023 he uploaded the full special free with the line: 'Thank you to those who bought the special and no thank you to those who stole it.' It now sits at 43.8M views. On 21 Dec 2023 he released 'Employee No.1', the second half of that show, a 40-minute single story; DeadAnt reported 1.3M views in under 12 hours and #1 on India trending. It has 40.8M views today.\n\nThen silence. No upload for nearly three years. He has been touring 'Toxic' since 2024: Toronto and the Bay Area, London's Soho Theatre (July 2026), Bahrain, Muscat and Doha (Jan 2026), Bengaluru (Feb 2026, Rs 999 to Rs 2,999), Australia (Oct 2026). The fans treat the gap as a running joke ('Last time you uploaded .. I was in CA Final and now I m still in CA Final').\n\nWhy it feels like an experience: his comments section has written the analysis for you. The style is a straight face while the audience howls, a nasal Delhi voice with a slight lisp he built a whole bit around ('Tongue Issues'), act-outs with full-body physicality, and premises taken from middle-class life (parents, Crime Patrol, local trains) pushed through absurd but airtight logic. By our own count of two early sets, he lands roughly 3 to 4 laugh lines a minute. He also refuses the crowd-work-clip economy; the most-liked comment on 'Employee No.1' (45K likes) praises exactly that. In interviews he obsesses over 'tight' writing, calling Brian Regan's 'I Walked on the Moon' the tightest special ever, with 'not one word unnecessary'.\n\nThe complication: in April 2025, after the Pahalgam attack, he replied 'Yup' to a Pakistani X user who said Indians deserve racism abroad (she was responding to a crude post by commentator Abhijit Iyer Mitra). He faced a wave of backlash, 'ban' trends, and deactivated X. He made no public statement in the coverage we found. His touring continued through 2026.",
+ "key_facts": [
+  {
+   "fact": "His YouTube channel @aupmanyu has 5.28M subscribers and only 19 public videos.",
+   "source": "YouTube channel data via yt-dlp",
+   "url": "https://www.youtube.com/@aupmanyu/videos",
+   "date": "2026-12"
+  },
+  {
+   "fact": "His first uploads were 'Indian Insults & Comebacks' (9 Jan 2017) and 'Delhi, Mumbai & Rich People' (24 Jan 2017), shot at Canvas Laugh Club.",
+   "source": "YouTube upload metadata",
+   "url": "https://www.youtube.com/watch?v=uvqD_VUZI24",
+   "date": "2017-01"
+  },
+  {
+   "fact": "'Friends, Crime, & The Cosmos' (8 May 2019, shot at The Habitat, Khar) is his most-viewed video at 68.8M views.",
+   "source": "YouTube",
+   "url": "https://www.youtube.com/watch?v=c7QYEedjb_o",
+   "date": "2019-05"
+  },
+  {
+   "fact": "'Jealous of Sabziwala' was directed by Stuart Laws; chunks 'Tongue Issues' and 'Health Anxiety' went up free in Feb 2023 with links to the full special on YouTube membership and Vimeo On Demand.",
+   "source": "YouTube video description",
+   "url": "https://www.youtube.com/watch?v=_fWyWcZB7VA",
+   "date": "2023-02"
+  },
+  {
+   "fact": "The Quint reviewed 'Jealous of Sabziwaala' as his first full-length special, released members-only on his channel, and asked if it was worth the Rs 299 membership.",
+   "source": "The Quint",
+   "url": "https://www.thequint.com/podcast/standup-comedy-abhishek-upmanyu-review-jealous-of-sabziwaala",
+   "date": "2023-02"
+  },
+  {
+   "fact": "He made the full 'Jealous of Sabziwala' free on 9 Oct 2023, writing 'Thank you to those who bought the special and no thank you to those who stole it.'",
+   "source": "YouTube video description",
+   "url": "https://www.youtube.com/watch?v=IcAV5qiko8M",
+   "date": "2023-10"
+  },
+  {
+   "fact": "'Employee No.1' (21 Dec 2023) is described by him as 'the second of the show Jealous of Sabziwala. It's a story.'",
+   "source": "YouTube video description",
+   "url": "https://www.youtube.com/watch?v=t8HrZTLRCeU",
+   "date": "2023-12"
+  },
+  {
+   "fact": "DeadAnt reported 'Employee No.1' hit 1.3 million views in under 12 hours and trended #1 in India.",
+   "source": "DeadAnt",
+   "url": "https://deadant.co/abhishek-upmanyus-drops-40-minute-video-titled-employee-no-1-hits-1-million-views-in-less-than-12-hours",
+   "date": "2023-12"
+  },
+  {
+   "fact": "As of Dec 2026, 'Employee No.1' is still his latest upload, a gap of almost three years.",
+   "source": "YouTube channel listing",
+   "url": "https://www.youtube.com/@aupmanyu/videos",
+   "date": "2026-12"
+  },
+  {
+   "fact": "'Thoda Saaf Bol' was a touring show staged in Melbourne (Nov 2018) and Singapore (2019), not a released special.",
+   "source": "Premier Tickets / Eventfinda listings via search",
+   "url": "https://www.premiertickets.co/?p=5516",
+   "date": "2018-11"
+  },
+  {
+   "fact": "His current tour is 'Toxic': Bengaluru 21-22 Feb 2026 at Good Shepherd Auditorium, tickets Rs 999 to Rs 2,999, Hindi, 18+.",
+   "source": "AllEvents",
+   "url": "https://allevents.in/bangalore/toxic-abhishek-upmanyu-live/3900029363103633",
+   "date": "2026-02"
+  },
+  {
+   "fact": "'Toxic' played Soho Theatre Walthamstow, London on 25 July 2026, listed at 120 minutes in Hindi.",
+   "source": "Soho Theatre",
+   "url": "https://sohotheatre.com/events/abhishek-upmanyu-toxic/",
+   "date": "2026-07"
+  },
+  {
+   "fact": "North American 'Toxic' dates (Redwood City, Toronto) were priced at $45 and CA$40.",
+   "source": "Sulekha",
+   "url": "https://events.sulekha.com/buzz/blog/toxic-by-abhishek-upmanyu",
+   "date": "2026-05"
+  },
+  {
+   "fact": "Australian dates in Oct 2026 (Perth, Melbourne, Sydney) were billed as a brand-new 90-minute Hindi set, from A$65.70.",
+   "source": "india.com.au",
+   "url": "https://india.com.au/artists/abhishek-upmanyu",
+   "date": "2026-10"
+  },
+  {
+   "fact": "He was a writer on AIB's 'On Air with AIB' and rose on viral YouTube sets, per Chalchitra Talks' episode description.",
+   "source": "Chalchitra Talks (YouTube)",
+   "url": "https://www.youtube.com/watch?v=OoViN6no9IY",
+   "date": "2025-03"
+  },
+  {
+   "fact": "'On Air with AIB' premiered on Hotstar on 29 Oct 2015 with 20 episodes (10 English, 10 Hindi), later airing on Star World and Star Plus.",
+   "source": "afaqs / indiantelevision",
+   "url": "https://www.afaqs.com/news/digital/46123_hotstar-bets-big-on-aib",
+   "date": "2015-10"
+  },
+  {
+   "fact": "In 2019, Scroll reported that for Comicstaan 2 finalists Samay Raina and Aakash Gupta, 'Abhishek Upmanyu emerged to be the go-to funnyman.'",
+   "source": "Scroll.in",
+   "url": "https://scroll.in/reel/933937/scroll_in",
+   "date": "2019-08"
+  },
+  {
+   "fact": "On 28 Apr 2025 he replied 'Yup' to a Pakistani X user saying Indians deserve racism in the West, then deactivated X after backlash.",
+   "source": "Free Press Journal",
+   "url": "https://www.freepressjournal.in/entertainment/comedian-abhishek-upamanyu-agrees-to-pak-x-user-saying-indians-deserve-racism-deactivates-x-account-after-backlash",
+   "date": "2025-05"
+  },
+  {
+   "fact": "In Feb 2025, amid the India's Got Latent row, Dhruv Rathee praised Upmanyu, Gaurav Kapoor, Manik Mahna and Kunal Kamra while urging less abusive language.",
+   "source": "Top Indian News",
+   "url": "https://www.topindiannews.com/trending/-chichorapanti-in-name-of-comedy-dhruv-rathee-condemns-vulgar-jokes-online-hypocrisy-news-30088",
+   "date": "2025-02"
+  },
+  {
+   "fact": "Anup Soni, host of Crime Patrol, named Upmanyu his favourite comedian and said he made a lip-sync reel of Upmanyu's Crime Patrol bit.",
+   "source": "Aftab Puttoo Clips (YouTube)",
+   "url": "https://www.youtube.com/watch?v=opRUQ_BreQA",
+   "date": "2025-08"
+  },
+  {
+   "fact": "He appeared with Varun Grover, Biswa Kalyan Rath and Prashasti Singh in a panel of engineer-turned comics promoting 'All India Rank' (Feb 2024).",
+   "source": "Varun Grover (YouTube)",
+   "url": "https://www.youtube.com/watch?v=xNfDz6ZClj4",
+   "date": "2024-02"
+  },
+  {
+   "fact": "In 2020 his channel had over 2.9M subscribers and about 700K Instagram followers; he co-founded the Twitter handle GareebGuy.",
+   "source": "Republic World",
+   "url": "https://www.republicworld.com/world-news/abhishek-upmanyus-throwback-pic-might-trigger-fans-to-reiterate-his-iconic-punch-lines",
+   "date": "2020-11"
+  }
+ ],
+ "numbers": [
+  {
+   "value": "19",
+   "label": "public videos on his channel in ~10 years (first upload Jan 2017)",
+   "context": "Most comics with 5M+ subscribers upload weekly clips; he averages about two a year",
+   "url": "https://www.youtube.com/@aupmanyu/videos"
+  },
+  {
+   "value": "~533M",
+   "label": "total views across those 19 videos (sum of per-video counts, Dec 2026)",
+   "context": "About 28M views per upload on average",
+   "url": "https://www.youtube.com/@aupmanyu/videos"
+  },
+  {
+   "value": "5.28M",
+   "label": "YouTube subscribers (Dec 2026)",
+   "context": "Up from 2.9M in Nov 2020 with only a handful of uploads in between",
+   "url": "https://www.youtube.com/@aupmanyu/videos"
+  },
+  {
+   "value": "68.8M",
+   "label": "views on 'Friends, Crime, & The Cosmos' (2019)",
+   "context": "His biggest video, a 15-minute set",
+   "url": "https://www.youtube.com/watch?v=c7QYEedjb_o"
+  },
+  {
+   "value": "43.8M",
+   "label": "views on the free full 'Jealous of Sabziwala' hour",
+   "context": "Same special was sold for about Rs 299 via membership eight months earlier",
+   "url": "https://www.youtube.com/watch?v=IcAV5qiko8M"
+  },
+  {
+   "value": "Rs 299",
+   "label": "membership price cited for the paid 'Jealous of Sabziwaala' release (Feb 2023)",
+   "context": "Made free on 9 Oct 2023, about 7.5 months later",
+   "url": "https://www.thequint.com/podcast/standup-comedy-abhishek-upmanyu-review-jealous-of-sabziwaala"
+  },
+  {
+   "value": "1.3M in <12 hours",
+   "label": "'Employee No.1' first-day views, #1 trending in India",
+   "context": "A 40-minute story set, not a short clip",
+   "url": "https://deadant.co/abhishek-upmanyus-drops-40-minute-video-titled-employee-no-1-hits-1-million-views-in-less-than-12-hours"
+  },
+  {
+   "value": "~3 years",
+   "label": "time since last upload (21 Dec 2023 to Dec 2026)",
+   "context": "Fans: 'Petition to change \"once in a blue moon\" to \"when Abhishek uploads\"' (2,900 likes)",
+   "url": "https://www.youtube.com/watch?v=t8HrZTLRCeU"
+  },
+  {
+   "value": "Rs 999 to Rs 2,999",
+   "label": "Toxic live ticket tiers, Bengaluru Feb 2026",
+   "context": "His YouTube hour is free; the live show is the paid product",
+   "url": "https://allevents.in/bangalore/toxic-abhishek-upmanyu-live/3900029363103633"
+  },
+  {
+   "value": "~3 to 4 per minute",
+   "label": "laugh lines per minute, our own hand count from auto-captions",
+   "context": "About 17 punchlines in the 5.5-minute 'Delhi, Mumbai & Rich People' and about 17 in the first 4 minutes of 'Friends, Crime, & The Cosmos'. Method: counted distinct punchlines/tags; treat as estimate",
+   "url": "https://www.youtube.com/watch?v=mPCDQ34S8Rs"
+  },
+  {
+   "value": "45,000",
+   "label": "likes on top comment praising him for skipping 'humiliating crowd work'",
+   "context": "The single most-liked comment we found across his videos",
+   "url": "https://www.youtube.com/watch?v=t8HrZTLRCeU"
+  }
+ ],
+ "timeline": [
+  {
+   "date": "1990-05-19",
+   "event": "Born in New Delhi (per profile sites; unverified by primary source)."
+  },
+  {
+   "date": "c. 2011",
+   "event": "Works at the Guru Gobind Singh refinery near Talwandi Sabo, Bathinda, the setting of 'Employee No.1' (per commenters from the same refinery)."
+  },
+  {
+   "date": "2015-10-29",
+   "event": "'On Air with AIB' premieres on Hotstar; Upmanyu is on its writing team."
+  },
+  {
+   "date": "2017-01",
+   "event": "First uploads: 'Indian Insults & Comebacks' (9 Jan) and 'Delhi, Mumbai & Rich People' (24 Jan)."
+  },
+  {
+   "date": "2018-06",
+   "event": "'Besharam' uploaded; 'Thoda Saaf Bol' tours Australia (Melbourne, Nov 2018)."
+  },
+  {
+   "date": "2019-05-08",
+   "event": "'Friends, Crime, & The Cosmos' released; becomes his biggest video (68.8M)."
+  },
+  {
+   "date": "2019-08",
+   "event": "Scroll reports he was the 'go-to funnyman' for Comicstaan 2 winners Samay Raina and Aakash Gupta."
+  },
+  {
+   "date": "2019-10",
+   "event": "'Marriage & Indian English' released; 'Jealous of Sabjiwala' India tour tickets on sale."
+  },
+  {
+   "date": "2021-04-02",
+   "event": "'Team Animals' released (40.8M views)."
+  },
+  {
+   "date": "2023-02",
+   "event": "'Tongue Issues' and 'Health Anxiety' released free; full 'Jealous of Sabziwala' sold via channel membership and Vimeo."
+  },
+  {
+   "date": "2023-10-09",
+   "event": "Full 'Jealous of Sabziwala' made free on YouTube."
+  },
+  {
+   "date": "2023-12-21",
+   "event": "'Employee No.1' released; 1.3M views in under 12 hours. Still his last upload as of Dec 2026."
+  },
+  {
+   "date": "2024",
+   "event": "'Toxic' tour begins, including North America."
+  },
+  {
+   "date": "2025-03-29",
+   "event": "Two-hour Chalchitra Talks interview on comedy craft and influences."
+  },
+  {
+   "date": "2025-04-28",
+   "event": "'Yup' reply on X triggers backlash; he deactivates his X account."
+  },
+  {
+   "date": "2026-01 to 2026-10",
+   "event": "'Toxic' plays Gulf (Bahrain, Muscat, Doha), Bengaluru, London, Australia."
+  }
+ ],
+ "people": [
+  {
+   "name": "Abhishek Upmanyu",
+   "role": "Stand-up comic, writer",
+   "why_matters": "The subject. Ex-chemical engineer, ex-AIB writer, low-output high-impact YouTube catalogue."
+  },
+  {
+   "name": "Stuart Laws",
+   "role": "Director of 'Jealous of Sabziwala'",
+   "why_matters": "British comedy director; explains why the hour looks more polished than typical Indian YouTube sets."
+  },
+  {
+   "name": "Samay Raina",
+   "role": "Comic, Comicstaan 2 co-winner",
+   "why_matters": "Scroll called Upmanyu his 'go-to funnyman' during the show; a clip claims Raina won because of him."
+  },
+  {
+   "name": "Anup Soni",
+   "role": "Actor, Crime Patrol host",
+   "why_matters": "The target of Upmanyu's Crime Patrol bit, and a public fan who made a reel of it."
+  },
+  {
+   "name": "Varun Grover",
+   "role": "Writer, comic, director of 'All India Rank'",
+   "why_matters": "Hosted Upmanyu in an engineer-comics panel; useful peer voice."
+  },
+  {
+   "name": "Biswa Kalyan Rath",
+   "role": "Comic",
+   "why_matters": "Fellow engineer-turned-comic, often compared for deadpan delivery."
+  },
+  {
+   "name": "Vaibhav (Chalchitra Talks)",
+   "role": "Interviewer",
+   "why_matters": "His 'Longest Interview' is the best source of Upmanyu on craft, in his own words."
+  },
+  {
+   "name": "Abhijit Iyer Mitra",
+   "role": "Commentator",
+   "why_matters": "His crude post about Pakistani women prompted the reply Upmanyu said 'Yup' to in April 2025."
+  },
+  {
+   "name": "Dhruv Rathee",
+   "role": "YouTuber",
+   "why_matters": "Named Upmanyu among comics he admires in his Feb 2025 video on vulgar comedy, sending new viewers to his catalogue."
+  }
+ ],
+ "audience_talk": {
+  "summary": "His comment sections read like fan clubs that run on in-jokes. Three things dominate. First, rewatching: people say they know every line and keep coming back, often as a study-break or 'therapy' ritual. Second, the upload drought: 'new video kab' jokes measured in CA exams, pregnancies and Virat's age are a genre of their own. Third, craft: viewers break down his method unprompted (gestures, expressions, pauses, middle-class topics, the straight face) and praise him for writing jokes instead of roasting crowd members, a point that grew louder after the India's Got Latent row. Catchphrases from the bits become life captions: 'Yahi baatein toh baad mein yaad aayengi', 'Itna kaun khush hai apne ghar pe', 'Toh rehne do phir', 'Tum subah uthke toh dekho', 'Kitna ganda aadmi hoon main'. Professionals pile in to validate the material: psychiatrists and doctors on 'Health Anxiety', refinery engineers on 'Employee No.1'. Arguments are rarer but real. Some ask why he never sold to Netflix or Prime; others say YouTube is the smarter play. A minority, mainly on nationalist channels, turned on him after his April 2025 'Yup' reply, while others in those same threads defended the substance of what he agreed with. A small strand misses his 'old nerdy look' after his glow-up, and 'Shinchan grown up' is a recurring comparison.",
+  "themes": [
+   {
+    "theme": "Rewatch ritual and memorised lines",
+    "share": "dominant",
+    "what_they_say": "They admit to 20, 50, 150 rewatches and know the dialogue by heart.",
+    "quotes": [
+     {
+      "text": "Don't lie this isn't ur first time here.",
+      "platform": "YouTube",
+      "likes": 16000,
+      "url": "https://www.youtube.com/watch?v=c7QYEedjb_o"
+     },
+     {
+      "text": "I don’t know how many times I have watched this and it still doesn’t feel repetitive and is hilarious everytime",
+      "platform": "YouTube",
+      "likes": 13000,
+      "url": "https://www.youtube.com/watch?v=c7QYEedjb_o"
+     },
+     {
+      "text": "Bhai ek ek line yaad ho chuki hai, abb toh nayi video daal de 😭😭😭",
+      "platform": "YouTube",
+      "likes": 6800,
+      "url": "https://www.youtube.com/watch?v=t8HrZTLRCeU"
+     },
+     {
+      "text": "I am a simple person ..I see his new video...and then repeat all the old ones...🙌",
+      "platform": "YouTube",
+      "likes": 11000,
+      "url": "https://www.youtube.com/watch?v=uvqD_VUZI24"
+     },
+     {
+      "text": "Jealous of sabziwala, health anxiety, employee no.1 yeh sb itni baar dekh chuki hu har dialogue phle se pta hota hai kash memory erase krke firse dekh skti sari videos",
+      "platform": "YouTube",
+      "likes": 239,
+      "url": "https://www.youtube.com/watch?v=IcAV5qiko8M"
+     }
+    ]
+   },
+   {
+    "theme": "Upload drought jokes",
+    "share": "dominant",
+    "what_they_say": "His rare uploads are measured against life events.",
+    "quotes": [
+     {
+      "text": "Last time you uploaded .. I was in CA Final and now I m still in CA Final.. 😃😃",
+      "platform": "YouTube",
+      "likes": 19000,
+      "url": "https://www.youtube.com/watch?v=c7QYEedjb_o"
+     },
+     {
+      "text": "Bhai 9.months me toh bachha aa jaata hai par tera video nahi aaya",
+      "platform": "YouTube",
+      "likes": 7800,
+      "url": "https://www.youtube.com/watch?v=t8HrZTLRCeU"
+     },
+     {
+      "text": "Petition to change \"once in a blue moon\" to \"when Abhishek uploads\"",
+      "platform": "YouTube",
+      "likes": 2900,
+      "url": "https://www.youtube.com/watch?v=c7QYEedjb_o"
+     },
+     {
+      "text": "last time he uploaded a video virat was playing under 17",
+      "platform": "YouTube",
+      "likes": 2900,
+      "url": "https://www.youtube.com/watch?v=c7QYEedjb_o"
+     },
+     {
+      "text": "Abhishek upmanyu i am begging you please come back and save Indian comedy",
+      "platform": "YouTube",
+      "likes": 326,
+      "url": "https://www.youtube.com/watch?v=t8HrZTLRCeU"
+     }
+    ]
+   },
+   {
+    "theme": "Craft: straight face, gestures, delivery",
+    "share": "dominant",
+    "what_they_say": "Viewers analyse his method: deadpan face, body language, pauses, voice.",
+    "quotes": [
+     {
+      "text": "His method apart from jokes which is just the surface\n1. A lot of hand and body gestures\n2. A lot of facial expressions\n3. Pauses after speaking so the audience to visualize the scene\n4. Topics based on day-to-day life, which everyone can relate to\n5. Charming, middle-class personality     \nHands down he's the best stand-up comedian currently. Hope he stays this way.",
+      "platform": "YouTube",
+      "likes": 11000,
+      "url": "https://www.youtube.com/watch?v=c7QYEedjb_o"
+     },
+     {
+      "text": "His way of conveying jokes is funnier than the joke itself 😂",
+      "platform": "YouTube",
+      "likes": 9500,
+      "url": "https://www.youtube.com/watch?v=IcAV5qiko8M"
+     },
+     {
+      "text": "Abhishek's serious face after every joke is much funnier than the jokes he cracks😂",
+      "platform": "YouTube",
+      "likes": 2800,
+      "url": "https://www.youtube.com/watch?v=_fWyWcZB7VA"
+     },
+     {
+      "text": "The way he controls his posture/face in the middle of laughing audience is absolutely phenomenal 🫡",
+      "platform": "YouTube",
+      "likes": 2000,
+      "url": "https://www.youtube.com/watch?v=_fWyWcZB7VA"
+     },
+     {
+      "text": "Your accent surely adds alot to the humour level!",
+      "platform": "YouTube",
+      "likes": 9300,
+      "url": "https://www.youtube.com/watch?v=mPCDQ34S8Rs"
+     },
+     {
+      "text": "As a long time stand up fan I can now say that Upmanyu is the best Hindi standup comic who writes actual good jokes. He is way above his peers in joke writing.",
+      "platform": "YouTube",
+      "likes": 1900,
+      "url": "https://www.youtube.com/watch?v=IcAV5qiko8M"
+     }
+    ]
+   },
+   {
+    "theme": "Writing over crowd work",
+    "share": "common",
+    "what_they_say": "He is held up as the anti-crowd-work, anti-humiliation comic.",
+    "quotes": [
+     {
+      "text": "In the era of stupid and  humiliating crowd work we have a gem who actually gives time to master his content... Respect",
+      "platform": "YouTube",
+      "likes": 45000,
+      "url": "https://www.youtube.com/watch?v=t8HrZTLRCeU"
+     },
+     {
+      "text": "This is Indian Standup Comedy’s Peak Here.. No toxic crowd work.. Respect Brother.. ❤",
+      "platform": "YouTube",
+      "likes": 2700,
+      "url": "https://www.youtube.com/watch?v=t8HrZTLRCeU"
+     },
+     {
+      "text": "No humiliating the audience, no biased jokes.. pure storytelling❤",
+      "platform": "YouTube",
+      "likes": 5800,
+      "url": "https://www.youtube.com/watch?v=IcAV5qiko8M"
+     },
+     {
+      "text": "Koi audience ki bezzti nahi just pure talent, amazing writing skills 👌👌",
+      "platform": "YouTube",
+      "likes": 2600,
+      "url": "https://www.youtube.com/watch?v=_fWyWcZB7VA"
+     }
+    ]
+   },
+   {
+    "theme": "Catchphrases as life captions",
+    "share": "dominant",
+    "what_they_say": "Lines from bits get reused for exams, horror movies, Covid and breakups.",
+    "quotes": [
+     {
+      "text": "\"Yahi baatein to baaad me yaad aayengi\"",
+      "platform": "YouTube",
+      "likes": 32000,
+      "url": "https://www.youtube.com/watch?v=c7QYEedjb_o"
+     },
+     {
+      "text": "That line \"itna kaun khush hai apne ghar main \"😂😂",
+      "platform": "YouTube",
+      "likes": 10000,
+      "url": "https://www.youtube.com/watch?v=c7QYEedjb_o"
+     },
+     {
+      "text": "\"Toh rehne do phir\"😂😂😂 my slogan in every lecture 😂😂",
+      "platform": "YouTube",
+      "likes": 4100,
+      "url": "https://www.youtube.com/watch?v=c7QYEedjb_o"
+     },
+     {
+      "text": "Epic line...'ab tumlog apni body lekar bahr ghumoge toh criminal toh kaat hi dega na' 🤣",
+      "platform": "YouTube",
+      "likes": 3200,
+      "url": "https://www.youtube.com/watch?v=c7QYEedjb_o"
+     },
+     {
+      "text": "\"Paise to honge iske pass, paise toh sab pass hote hai\". \n\"Isko shayad cab ka na pata ho\".. Epic👌👌😂😂😂",
+      "platform": "YouTube",
+      "likes": 11000,
+      "url": "https://www.youtube.com/watch?v=mPCDQ34S8Rs"
+     },
+     {
+      "text": "Nobody can ever understand Indian father's obsession with 'subah uthkar dekho'!! 😂",
+      "platform": "YouTube",
+      "likes": 8900,
+      "url": "https://www.youtube.com/watch?v=uvqD_VUZI24"
+     }
+    ]
+   },
+   {
+    "theme": "Free on YouTube vs OTT and pay",
+    "share": "common",
+    "what_they_say": "Gratitude for free hours, guilt about not paying, debate about Netflix.",
+    "quotes": [
+     {
+      "text": "The first ever comedian I saw who shared his whole concert free in YouTube \nSalute to you 🎉",
+      "platform": "YouTube",
+      "likes": 24000,
+      "url": "https://www.youtube.com/watch?v=IcAV5qiko8M"
+     },
+     {
+      "text": "Can't believe this man still hasn't received any SPECIAL from Netflix or Amazon, he's truly amazing <3",
+      "platform": "YouTube",
+      "likes": 16000,
+      "url": "https://www.youtube.com/watch?v=IcAV5qiko8M"
+     },
+     {
+      "text": "Poora special YT membership pe aur Vimeo pe bhi hai. 6 mahine baad wo bhi free ho jayega.",
+      "platform": "YouTube",
+      "likes": 16000,
+      "url": "https://www.youtube.com/watch?v=_fWyWcZB7VA"
+     },
+     {
+      "text": "Genius level comedy😂🤣. Feels wrong to not pay for it",
+      "platform": "YouTube",
+      "likes": 1500,
+      "url": "https://www.youtube.com/watch?v=_fWyWcZB7VA"
+     },
+     {
+      "text": "People are saying he didn't sell it to expensive ott platforms  because he also knows uske videos ke comments me jyada paisa mil jata hai 💀",
+      "platform": "YouTube",
+      "likes": 351,
+      "url": "https://www.youtube.com/watch?v=IcAV5qiko8M"
+     }
+    ]
+   },
+   {
+    "theme": "Experts validate the material",
+    "share": "common",
+    "what_they_say": "Doctors, psychiatrists and refinery engineers confirm his details.",
+    "quotes": [
+     {
+      "text": "Nice as always. I am a psychiatrist, and its heartening to see that more and more comedians are talking about the mental health issues. It actually helps in normalising these disorders. Also returning Rs 1500 that you paid to one of our colleagues :-)",
+      "platform": "YouTube",
+      "likes": 31000,
+      "url": "https://www.youtube.com/watch?v=_fWyWcZB7VA"
+     },
+     {
+      "text": "As chemical engineer from the same college and who has worked at the same refinery, I can confirm all that he said is true af 😂",
+      "platform": "YouTube",
+      "likes": 10000,
+      "url": "https://www.youtube.com/watch?v=t8HrZTLRCeU"
+     },
+     {
+      "text": "How deeply he studied about anxiety to make this act, just phenomenal!!",
+      "platform": "YouTube",
+      "likes": 19000,
+      "url": "https://www.youtube.com/watch?v=_fWyWcZB7VA"
+     },
+     {
+      "text": "As a medical student I can confirm that this is by far most intelligent comedy... What a content man! 👌😂",
+      "platform": "YouTube",
+      "likes": 3100,
+      "url": "https://www.youtube.com/watch?v=_fWyWcZB7VA"
+     }
+    ]
+   },
+   {
+    "theme": "Comedy as therapy",
+    "share": "common",
+    "what_they_say": "People use his hours for depression, anxiety, night duty and exam stress.",
+    "quotes": [
+     {
+      "text": "A straight one hour Abhishek Upmanyu video is literally a therapy for many of us!",
+      "platform": "YouTube",
+      "likes": 2900,
+      "url": "https://www.youtube.com/watch?v=IcAV5qiko8M"
+     },
+     {
+      "text": "I am a patient of depression. And this guy's performance is the one I search for whenever things get worse. God bless you!",
+      "platform": "YouTube",
+      "likes": 1700,
+      "url": "https://www.youtube.com/watch?v=IcAV5qiko8M"
+     },
+     {
+      "text": "1 hour Show of abhishek feels like 10-15 minutes show...nobody want it to end... Loved it 😍😍😍",
+      "platform": "YouTube",
+      "likes": 1900,
+      "url": "https://www.youtube.com/watch?v=IcAV5qiko8M"
+     }
+    ]
+   },
+   {
+    "theme": "2025 X controversy backlash and defence",
+    "share": "niche",
+    "what_they_say": "On a nationalist channel, some cheer his fall, others defend his point.",
+    "quotes": [
+     {
+      "text": "I'm very happy... Acha huha abhishek ke sath... Ab stand up comedian ke naam pe khudko sabse upar rakhne lgge hai... ",
+      "platform": "YouTube",
+      "likes": 88,
+      "url": "https://www.youtube.com/watch?v=Pudw4nV0V7k"
+     },
+     {
+      "text": "But this doesn't justify abhijit iyer's vulger and sexist comment 👍",
+      "platform": "YouTube",
+      "likes": 23,
+      "url": "https://www.youtube.com/watch?v=Pudw4nV0V7k"
+     },
+     {
+      "text": "i still don't see how abhishek's tweet was wrong!? just because pakistan is worse than us,doesn't justify the things in India...",
+      "platform": "YouTube",
+      "likes": 4,
+      "url": "https://www.youtube.com/watch?v=Pudw4nV0V7k"
+     }
+    ]
+   },
+   {
+    "theme": "Looks and persona",
+    "share": "niche",
+    "what_they_say": "Glow-up jokes, Shinchan comparisons, 'totla' affection.",
+    "quotes": [
+     {
+      "text": "Iska transformation is like - from bolero to Fortuner.....😂😂🤣",
+      "platform": "YouTube",
+      "likes": 3200,
+      "url": "https://www.youtube.com/watch?v=c7QYEedjb_o"
+     },
+     {
+      "text": "He is definitely the Shinchan kid who grew older and became Abhishek Upmanyu . His jokes are 10/10 and his expressions are too good .",
+      "platform": "YouTube",
+      "likes": 5900,
+      "url": "https://www.youtube.com/watch?v=IcAV5qiko8M"
+     },
+     {
+      "text": "Ayeee upmanyu my fav Totla human",
+      "platform": "YouTube",
+      "likes": 1400,
+      "url": "https://www.youtube.com/watch?v=OoViN6no9IY"
+     }
+    ]
+   }
+  ],
+  "questions_people_ask": [
+   "When is the next video coming?",
+   "Why doesn't he sell his specials to Netflix or Amazon?",
+   "Is 'Thoda Saaf Bol' available to watch online?",
+   "Is Toxic coming to my city, and will it be uploaded?",
+   "Why doesn't he laugh at his own jokes?",
+   "Is the Employee No.1 refinery story true?",
+   "Did he really research health anxiety this deeply?",
+   "What did he tweet in 2025 and why did he delete X?",
+   "Who are his favourite comedians?",
+   "Is he the best stand-up in India right now?"
+  ],
+  "search_and_trend_notes": "Interest spikes on each rare upload (Employee No.1 hit #1 trending in Dec 2023), on Dhruv Rathee's Feb 2025 vulgar-comedy video (comments 'Who is here after dhruv Rathee's video'), and around the April 2025 X controversy. Meme templates of 'Yahi baatein toh baad mein yaad aati hai' circulate as short clips. 'Anyone in 2025' attendance comments show steady back-catalogue traffic. Toxic tour listings dominate search results in 2026."
+ },
+ "perception": {
+  "mainstream_view": "He is widely seen as the cleanest, best-written Hindi stand-up in India, a comic who makes rare but perfect videos and doesn't need crowd work or shock.",
+  "camps": [
+   {
+    "name": "The purists",
+    "believes": "He is the best joke writer in Hindi comedy and the antidote to crowd-work and roast culture.",
+    "who": "Long-time stand-up fans, comment section majority"
+   },
+   {
+    "name": "The impatient fans",
+    "believes": "His talent is wasted on a three-year upload gap; he should post more.",
+    "who": "Students and young viewers who rewatch the catalogue"
+   },
+   {
+    "name": "The business readers",
+    "believes": "Scarcity is the strategy: free YouTube hours sell 2,000-rupee tour tickets worldwide.",
+    "who": "Creators, industry watchers"
+   },
+   {
+    "name": "The critics after April 2025",
+    "believes": "His 'Yup' reply was anti-India and comics like him should be boycotted.",
+    "who": "Nationalist channels and X users"
+   },
+   {
+    "name": "The defenders",
+    "believes": "He agreed with a point about crime and racism, prompted by a crude post, and the outrage was overblown.",
+    "who": "Some commenters on the same critical videos"
+   }
+  ],
+  "myths": [
+   {
+    "myth": "'Thoda Saaf Bol' is a YouTube special.",
+    "reality": "It was a 2018-2019 tour show; no official upload exists on his channel.",
+    "url": "https://www.youtube.com/@aupmanyu/videos"
+   },
+   {
+    "myth": "He has never charged for his special.",
+    "reality": "'Jealous of Sabziwala' was paid via channel membership (about Rs 299) and Vimeo for roughly eight months before going free.",
+    "url": "https://www.thequint.com/podcast/standup-comedy-abhishek-upmanyu-review-jealous-of-sabziwaala"
+   },
+   {
+    "myth": "Toxic is a new special you can stream.",
+    "reality": "Toxic is a live tour only as of Dec 2026.",
+    "url": "https://sohotheatre.com/events/abhishek-upmanyu-toxic/"
+   },
+   {
+    "myth": "He is a pure natural who just talks.",
+    "reality": "He describes a year of imitating Sarah Silverman's pauses and obsessively studying tight specials before finding his voice.",
+    "url": "https://www.youtube.com/watch?v=OoViN6no9IY"
+   }
+  ],
+  "what_nobody_is_saying": [
+   "The paywall-then-free release was a market test: he sold to superfans first, then used the free hour to sell tour tickets.",
+   "His biggest views come from 2017-2019 short sets, not the polished hour. Early rawness travels further than production.",
+   "His act-outs are dialogue scenes with two characters, which is why they cut so well into Reels.",
+   "He says he can't watch his own old stand-up and would like people to forget it, while fans rewatch it 150 times.",
+   "The 2025 controversy did not stop his tour; the live business seems insulated from X outrage."
+  ]
+ },
+ "lenses": [
+  {
+   "name": "Joke anatomy",
+   "angle": "His laughs come from logic chains, not punchlines. Show one bit step by step.",
+   "hook": "This one joke has five punchlines hiding inside it.",
+   "structure": "Clip setup / freeze and label premise / label each escalation / final act-out / why it works",
+   "emotion": "curiosity",
+   "why_it_could_work": "Teaches craft, rewards rewatchers who already love the bit.",
+   "risk": "Copyright on clips; keep under fair-use length with commentary.",
+   "fit": "screen recording"
+  },
+  {
+   "name": "19 videos, 533M views",
+   "angle": "Scarcity is his strategy: fewer uploads, bigger events.",
+   "hook": "He uploads less than once a year. Still 28 million views each.",
+   "structure": "Stat / upload timeline / what fans say / tour ticket money / lesson for creators",
+   "emotion": "awe",
+   "why_it_could_work": "Creator-economy angle that infotainment audiences share.",
+   "risk": "Speculating on his income; stick to public prices.",
+   "fit": "data graphic"
+  },
+  {
+   "name": "The straight face",
+   "angle": "His deadpan is the engine: the less he reacts, the harder the room laughs.",
+   "hook": "Watch his face, not his words.",
+   "structure": "Split screen face vs audience / Sarah Silverman origin / lisp bit / why deadpan works",
+   "emotion": "humour",
+   "why_it_could_work": "Visual, easy to demonstrate, matches top comments.",
+   "risk": "Needs his footage.",
+   "fit": "b-roll VO"
+  },
+  {
+   "name": "Paid then free",
+   "angle": "He sold the special at Rs 299, then gave it away. Why that was smart.",
+   "hook": "He charged you 299 for this. Then made it free.",
+   "structure": "Feb 2023 paywall / Oct 2023 free with 'thief' note / 43.8M views / tour prices",
+   "emotion": "curiosity",
+   "why_it_could_work": "Money angle plus a funny quote from his own description.",
+   "risk": "Exact revenue unknown; say so.",
+   "fit": "screen recording"
+  },
+  {
+   "name": "Engineer to comic",
+   "angle": "Refinery engineer, AIB writer, then India's most rewatched comic.",
+   "hook": "He used to work at an oil refinery in Bathinda.",
+   "structure": "Refinery / Employee No.1 / AIB writers room / first viral set / today",
+   "emotion": "pride",
+   "why_it_could_work": "Relatable career-switch story for engineers.",
+   "risk": "Early bio details come from profile sites; flag them.",
+   "fit": "talking head"
+  },
+  {
+   "name": "Anti crowd work",
+   "angle": "In the Latent era, the most-liked comment on his biggest recent video praises him for not humiliating anyone.",
+   "hook": "45,000 people liked one comment about this comic.",
+   "structure": "Latent row / crowd-work clip economy / his comments / writing vs riffing",
+   "emotion": "outrage",
+   "why_it_could_work": "Taps a live debate.",
+   "risk": "Punching at other named comics invites backlash.",
+   "fit": "green screen"
+  },
+  {
+   "name": "Fan dictionary",
+   "angle": "His lines became a language: a reel of catchphrases with where they came from.",
+   "hook": "Yahi baatein toh baad mein yaad aayengi. Where's it from?",
+   "structure": "5 catchphrases / source bit / how people use it now",
+   "emotion": "nostalgia",
+   "why_it_could_work": "Comment bait; people add their favourite.",
+   "risk": "Low novelty for hardcore fans.",
+   "fit": "skit"
+  },
+  {
+   "name": "Recreate the bit",
+   "angle": "Act out his Crime Patrol logic with a fake Crime Patrol reenactment.",
+   "hook": "Crime Patrol solves every case the same way.",
+   "structure": "Mock reenactment / phone records gag / lonely man twist / credit to Upmanyu",
+   "emotion": "humour",
+   "why_it_could_work": "Original footage avoids copyright and shows the structure.",
+   "risk": "Reads as stealing a joke unless credited clearly.",
+   "fit": "skit"
+  },
+  {
+   "name": "The complicated hero",
+   "angle": "Fans call him the cleanest comic, but 2025 showed his audience can turn too.",
+   "hook": "One word on X. 'Yup.' Then he vanished from it.",
+   "structure": "Clean reputation / April 2025 reply and context / both sides / tour continued",
+   "emotion": "curiosity",
+   "why_it_could_work": "Adds tension to a fan-love topic.",
+   "risk": "Sensitive India-Pakistan context; present both sides and the original post context.",
+   "fit": "talking head"
+  }
+ ],
+ "hooks": [
+  {
+   "line": "19 videos. 533 million views. Let me explain.",
+   "type": "stat"
+  },
+  {
+   "line": "He uploads less often than you renew your passport.",
+   "type": "contrarian"
+  },
+  {
+   "line": "Watch his face, not his words.",
+   "type": "visual"
+  },
+  {
+   "line": "This joke has five punchlines hiding inside it.",
+   "type": "contrarian"
+  },
+  {
+   "line": "He charged 299 for this special. Then gave it away.",
+   "type": "story"
+  },
+  {
+   "line": "Why do people rewatch the same stand-up 150 times?",
+   "type": "question"
+  },
+  {
+   "line": "He used to work at an oil refinery in Bathinda.",
+   "type": "story"
+  },
+  {
+   "line": "Yahi baatein toh baad mein yaad aayengi. Kahan se aaya?",
+   "type": "question"
+  },
+  {
+   "line": "The most-liked comment on his video isn't about a joke.",
+   "type": "contrarian"
+  },
+  {
+   "line": "Last upload: December 2023. Still trending in your feed.",
+   "type": "stat"
+  },
+  {
+   "line": "Crime Patrol's own host made a reel of this joke.",
+   "type": "story"
+  },
+  {
+   "line": "Three to four laughs a minute. I counted.",
+   "type": "stat"
+  },
+  {
+   "line": "He copied Sarah Silverman for a year. Then this happened.",
+   "type": "story"
+  },
+  {
+   "line": "Why is Abhishek Upmanyu never on Netflix?",
+   "type": "question"
+  },
+  {
+   "line": "Mute him. You'll still laugh at the hands.",
+   "type": "visual"
+  },
+  {
+   "line": "Nani ji ki barsi se pizza tak, in 30 seconds.",
+   "type": "story"
+  }
+ ],
+ "scripts": [
+  {
+   "lens": "Joke anatomy",
+   "length_sec": 60,
+   "beats": [
+    {
+     "t": "0-3s",
+     "vo": "Ye ek joke nahi hai. Ye paanch punchlines ki chain hai.",
+     "visual": "Creator to camera, Upmanyu thumbnail behind",
+     "text_overlay": "1 joke = 5 punchlines"
+    },
+    {
+     "t": "3-12s",
+     "vo": "Premise bilkul normal: 'Maine kabhi gareebon ki madad nahi ki. Sirf jab ghar mein kisi ki death hoti hai, mummy bolti hai, nani ji ki barsi hai, khana de aao.'",
+     "visual": "Clip from 'Delhi, Mumbai & Rich People' around 4:40",
+     "text_overlay": "STEP 1: relatable premise"
+    },
+    {
+     "t": "12-22s",
+     "vo": "Step two, logic: khana dene ke liye kisi ka marna zaroori kyun hai?",
+     "visual": "Freeze frame, arrow graphic",
+     "text_overlay": "STEP 2: question the custom"
+    },
+    {
+     "t": "22-32s",
+     "vo": "Step three, he keeps going: agar gareebon ko pata chal gaya ki buddhon ke marne se khana milta hai...",
+     "visual": "Clip continues, audience laugh",
+     "text_overlay": "STEP 3: follow the logic too far"
+    },
+    {
+     "t": "32-42s",
+     "vo": "...toh area ke buddhon ki life khatre mein aa jayegi. Aur phir act-out: 'Wo dekho nani ji ja rahi hai, dhakka maar, pizza milega.'",
+     "visual": "Clip of act-out, zoom on his face",
+     "text_overlay": "STEP 4: act it out"
+    },
+    {
+     "t": "42-52s",
+     "vo": "Notice: he never laughs. Straight face, scene khud audience ke dimaag mein banta hai.",
+     "visual": "Split screen: his face vs audience",
+     "text_overlay": "Deadpan = engine"
+    },
+    {
+     "t": "52-60s",
+     "vo": "Isiliye log 50 baar dekhte hain. Tumhara favourite Upmanyu bit kaunsa hai? Next breakdown wahi.",
+     "visual": "Creator to camera",
+     "text_overlay": "Comment your bit"
+    }
+   ]
+  },
+  {
+   "lens": "19 videos, 533M views",
+   "length_sec": 55,
+   "beats": [
+    {
+     "t": "0-3s",
+     "vo": "Saal mein ek video. Phir bhi 28 million views har baar.",
+     "visual": "Channel page scroll, 19 videos",
+     "text_overlay": "19 videos | 533M views"
+    },
+    {
+     "t": "3-14s",
+     "vo": "Abhishek Upmanyu ka last upload December 2023. Employee No.1. 12 ghante mein 1.3 million views, India mein number one trending.",
+     "visual": "DeadAnt headline screenshot, thumbnail",
+     "text_overlay": "1.3M in 12 hrs"
+    },
+    {
+     "t": "14-26s",
+     "vo": "Usse pehle, Jealous of Sabziwala. Pehle paid tha, membership pe, around 299 rupees. Aath mahine baad free, description mein likha: thank you to those who bought it, no thank you to those who stole it.",
+     "visual": "Screenshot of description, Quint headline",
+     "text_overlay": "Paid → free → 43.8M"
+    },
+    {
+     "t": "26-38s",
+     "vo": "Free video ka kaam? Ticket bechna. Toxic tour, Bengaluru mein 999 se 2,999 tak. London, Doha, Sydney.",
+     "visual": "Map with tour pins, ticket tiers card",
+     "text_overlay": "₹999 - ₹2,999"
+    },
+    {
+     "t": "38-48s",
+     "vo": "Fans ka jawab? 'Last time you uploaded I was in CA Final and now I m still in CA Final.' 19 hazaar likes.",
+     "visual": "Comment screenshot",
+     "text_overlay": "Scarcity = event"
+    },
+    {
+     "t": "48-55s",
+     "vo": "Kam bano, par aisa bano ki log wait karein. Tum next video kab expect kar rahe ho?",
+     "visual": "Creator to camera",
+     "text_overlay": "Guess the date 👇"
+    }
+   ]
+  }
+ ],
+ "visuals": {
+  "direction": "Warm stage-light palette: deep black background, amber spotlight, off-white type. Clean sans (Inter or Satoshi) for labels, monospace for 'step' tags like a script annotation. Fast cuts on setup, hold frames on punchlines. Use red underline/arrow annotations over clips like a teacher marking a script. Reference: Nerdwriter-style breakdowns compressed to 60s.",
+  "images": [
+   {
+    "url": "https://i.ytimg.com/vi/IcAV5qiko8M/hqdefault.jpg",
+    "page": "https://www.youtube.com/watch?v=IcAV5qiko8M",
+    "caption": "Jealous of Sabziwala full special thumbnail",
+    "credit": "Abhishek Upmanyu YouTube (copyrighted, use as cited reference)",
+    "use": "Paid-then-free beat"
+   },
+   {
+    "url": "https://i.ytimg.com/vi/t8HrZTLRCeU/hqdefault.jpg",
+    "page": "https://www.youtube.com/watch?v=t8HrZTLRCeU",
+    "caption": "Employee No.1 thumbnail",
+    "credit": "Abhishek Upmanyu YouTube (copyrighted)",
+    "use": "Last upload beat"
+   },
+   {
+    "url": "https://i.ytimg.com/vi/c7QYEedjb_o/hqdefault.jpg",
+    "page": "https://www.youtube.com/watch?v=c7QYEedjb_o",
+    "caption": "Friends, Crime, & The Cosmos thumbnail",
+    "credit": "Abhishek Upmanyu YouTube (copyrighted)",
+    "use": "Biggest video stat"
+   },
+   {
+    "url": "https://i.ytimg.com/vi/mPCDQ34S8Rs/hqdefault.jpg",
+    "page": "https://www.youtube.com/watch?v=mPCDQ34S8Rs",
+    "caption": "Delhi, Mumbai & Rich People thumbnail",
+    "credit": "Abhishek Upmanyu YouTube (copyrighted)",
+    "use": "Joke anatomy source"
+   },
+   {
+    "url": "https://i.ytimg.com/vi/uvqD_VUZI24/hqdefault.jpg",
+    "page": "https://www.youtube.com/watch?v=uvqD_VUZI24",
+    "caption": "Indian Insults & Comebacks, first upload 2017",
+    "credit": "Abhishek Upmanyu YouTube (copyrighted)",
+    "use": "Timeline start"
+   },
+   {
+    "url": "https://i.ytimg.com/vi/_fWyWcZB7VA/hqdefault.jpg",
+    "page": "https://www.youtube.com/watch?v=_fWyWcZB7VA",
+    "caption": "Health Anxiety thumbnail",
+    "credit": "Abhishek Upmanyu YouTube (copyrighted)",
+    "use": "Experts validate beat"
+   },
+   {
+    "url": "https://i.ytimg.com/vi/E16WhXcIghM/hqdefault.jpg",
+    "page": "https://www.youtube.com/watch?v=E16WhXcIghM",
+    "caption": "Team Animals thumbnail",
+    "credit": "Abhishek Upmanyu YouTube (copyrighted)",
+    "use": "Catalogue grid"
+   },
+   {
+    "url": "https://i.ytimg.com/vi/Slqo8SHnFaU/hqdefault.jpg",
+    "page": "https://www.youtube.com/watch?v=Slqo8SHnFaU",
+    "caption": "Tongue Issues thumbnail",
+    "credit": "Abhishek Upmanyu YouTube (copyrighted)",
+    "use": "Voice and lisp beat"
+   },
+   {
+    "url": "https://i.ytimg.com/vi/OoViN6no9IY/hqdefault.jpg",
+    "page": "https://www.youtube.com/watch?v=OoViN6no9IY",
+    "caption": "Chalchitra Talks Longest Interview thumbnail",
+    "credit": "Chalchitra Talks (copyrighted)",
+    "use": "Craft origin beat"
+   },
+   {
+    "url": "https://i.ytimg.com/vi/xNfDz6ZClj4/hqdefault.jpg",
+    "page": "https://www.youtube.com/watch?v=xNfDz6ZClj4",
+    "caption": "Engineer-comics panel with Varun Grover, Biswa, Prashasti",
+    "credit": "Varun Grover YouTube (copyrighted)",
+    "use": "Engineer to comic lens"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Mumbai_03-2016_47_Mahim_Junction.jpg/1280px-Mumbai_03-2016_47_Mahim_Junction.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Mumbai_03-2016_47_Mahim_Junction.jpg",
+    "caption": "Mahim Junction, Mumbai",
+    "credit": "A.Savin, FAL",
+    "use": "Mahim references in his sets"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Mumbai_Suburban_Railway_passengers_hanging_off_doors_Mumbai_India_17Aug2006.jpg/1280px-Mumbai_Suburban_Railway_passengers_hanging_off_doors_Mumbai_India_17Aug2006.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Mumbai_Suburban_Railway_passengers_hanging_off_doors_Mumbai_India_17Aug2006.jpg",
+    "caption": "Passengers hanging off a Mumbai local",
+    "credit": "Wikimedia Commons, see page for author, CC BY-SA",
+    "use": "'Sorry bhai sahab' local train bit"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Mumbai_Local_Train_passing.jpg/1280px-Mumbai_Local_Train_passing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Mumbai_Local_Train_passing.jpg",
+    "caption": "Mumbai local train passing",
+    "credit": "Pratishkhedekar, CC BY-SA 4.0",
+    "use": "Delhi vs Mumbai b-roll"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/IMPERIAL_CINEMA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:IMPERIAL_CINEMA.jpg",
+    "caption": "Imperial Cinema, a Mumbai single screen",
+    "credit": "Rudolphfurtado, CC0",
+    "use": "Single-screen popcorn bit"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/PALACE_TALKIES_in_Byculla.jpg/1280px-PALACE_TALKIES_in_Byculla.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:PALACE_TALKIES_in_Byculla.jpg",
+    "caption": "Palace Talkies, Byculla",
+    "credit": "Rudolph.A.furtado, CC0",
+    "use": "Single-screen b-roll"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/A_Train_of_Delhi_Metro%27s_Pink_Line_at_Anand_Vihar_ISBT_Metro_Station.jpg/1280px-A_Train_of_Delhi_Metro%27s_Pink_Line_at_Anand_Vihar_ISBT_Metro_Station.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:A_Train_of_Delhi_Metro%27s_Pink_Line_at_Anand_Vihar_ISBT_Metro_Station.jpg",
+    "caption": "Delhi Metro Pink Line train",
+    "credit": "Kool Nerd 123, CC BY 4.0",
+    "use": "'Metro mein talwar' bit"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Aerial_photo_of_Takht_Sri_Damdama_Sahib_and_Gurdwara_Lakhnsar_Sahib.jpg/1280px-Aerial_photo_of_Takht_Sri_Damdama_Sahib_and_Gurdwara_Lakhnsar_Sahib.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Aerial_photo_of_Takht_Sri_Damdama_Sahib_and_Gurdwara_Lakhnsar_Sahib.jpg",
+    "caption": "Takht Sri Damdama Sahib, Talwandi Sabo",
+    "credit": "Teerserv, CC BY-SA 4.0",
+    "use": "Employee No.1 location card"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Bathinda_City.jpg/1280px-Bathinda_City.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Bathinda_City.jpg",
+    "caption": "Bathinda city",
+    "credit": "Sharada Prasad CS, CC BY 2.0",
+    "use": "Refinery-engineer origin"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Anup_Soni_at_People%27s_Choice_Awards_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Anup_Soni_at_People%27s_Choice_Awards_2012.jpg",
+    "caption": "Anup Soni, Crime Patrol host",
+    "credit": "Bollywood Hungama, CC BY 3.0",
+    "use": "Crime Patrol bit and his fan reel"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Anoop_soni_colors_indian_telly_awards.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Anoop_soni_colors_indian_telly_awards.jpg",
+    "caption": "Anup Soni at Indian Telly Awards",
+    "credit": "Bollywood Hungama, CC BY 3.0",
+    "use": "Alt Anup Soni image"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Vegetable_Vendor_Hyderabad.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Vegetable_Vendor_Hyderabad.jpg",
+    "caption": "Vegetable vendor, Hyderabad",
+    "credit": "Michael Coghlan, CC BY 2.0",
+    "use": "'Jealous of Sabziwala' title card"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Goa%2C_India._A_vegetable_vendor_in_the_market_01.jpg/1280px-Goa%2C_India._A_vegetable_vendor_in_the_market_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Goa,_India._A_vegetable_vendor_in_the_market_01.jpg",
+    "caption": "Vegetable vendor in a Goa market",
+    "credit": "Fredericknoronha, CC BY-SA 4.0",
+    "use": "Sabziwala b-roll"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Manjeet_Sarkar_at_BIC.jpg/1280px-Manjeet_Sarkar_at_BIC.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Manjeet_Sarkar_at_BIC.jpg",
+    "caption": "Indian comic on stage at Bangalore International Centre",
+    "credit": "StandUpIndia, CC BY-SA 4.0",
+    "use": "Generic Indian stand-up stage b-roll (not Upmanyu)"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Amir_Asgharnejad_Parkteatret_%28212906%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Amir_Asgharnejad_Parkteatret_(212906).jpg",
+    "caption": "Comedian under a spotlight on stage",
+    "credit": "Tore Sætre, CC BY-SA 4.0",
+    "use": "Generic spotlight texture for title cards"
+   }
+  ],
+  "shot_list": [
+   {
+    "shot": "Scroll of @aupmanyu videos tab showing only 19 videos",
+    "how": "screen record",
+    "note": "Hold on 'Employee No.1, 3 years ago'"
+   },
+   {
+    "shot": "Freeze-frame of Delhi Mumbai set with step labels",
+    "how": "screen record",
+    "note": "Under 15s of his clip per beat, with commentary"
+   },
+   {
+    "shot": "Split screen: his deadpan face vs audience laughing",
+    "how": "screen record",
+    "note": "From Health Anxiety or Employee No.1"
+   },
+   {
+    "shot": "Jealous of Sabziwala description text highlighted",
+    "how": "screen record",
+    "note": "'no thank you to those who stole it'"
+   },
+   {
+    "shot": "Quint 'worth the Rs 299 membership' headline",
+    "how": "screen record",
+    "note": "Paid-then-free beat"
+   },
+   {
+    "shot": "Top comments scrolling with like counts",
+    "how": "screen record",
+    "note": "45K crowd-work comment, CA Final comment"
+   },
+   {
+    "shot": "Tour map with Toxic city pins",
+    "how": "AI generate",
+    "note": "Or build in Figma"
+   },
+   {
+    "shot": "Creator reading a 'script' with red pen marks",
+    "how": "shoot yourself",
+    "note": "Joke anatomy intro"
+   },
+   {
+    "shot": "Mock Crime Patrol reenactment with phone-record line-up",
+    "how": "shoot yourself",
+    "note": "Credit the joke on screen"
+   },
+   {
+    "shot": "Mumbai local door, Delhi metro b-roll",
+    "how": "stock",
+    "note": "Delhi vs Mumbai bit"
+   },
+   {
+    "shot": "Single screen cinema exterior",
+    "how": "archive",
+    "note": "Commons images listed"
+   },
+   {
+    "shot": "Refinery at night / Bathinda",
+    "how": "stock",
+    "note": "Engineer origin"
+   },
+   {
+    "shot": "Chalchitra interview clip at 1:18:29 (Sarah Silverman pauses)",
+    "how": "screen record",
+    "note": "Craft origin"
+   },
+   {
+    "shot": "Anup Soni clip saying Upmanyu is his favourite",
+    "how": "screen record",
+    "note": "Peer validation"
+   },
+   {
+    "shot": "Free Press Journal headline on X deactivation",
+    "how": "screen record",
+    "note": "Only for the complicated-hero lens"
+   },
+   {
+    "shot": "Counter graphic ticking laugh lines over a set",
+    "how": "screen record",
+    "note": "Show the ~3-4 per minute count"
+   }
+  ],
+  "graphics": [
+   {
+    "idea": "Upload timeline bar",
+    "data": "2017: 2 videos; 2018: 1; 2019: 2; 2021: 1; 2022: 1; 2023: 4 (Tongue Issues, Health Anxiety, Jealous full, Employee No.1); 2024-2026: 0"
+   },
+   {
+    "idea": "Views per video bars",
+    "data": "Friends Crime Cosmos 68.8M; Delhi Mumbai 46.4M; Jealous of Sabziwala 43.8M; Marriage 41.3M; Employee No.1 40.8M; Team Animals 40.8M"
+   },
+   {
+    "idea": "Paid vs free timeline",
+    "data": "Feb 2023 membership ~Rs 299 + Vimeo; 9 Oct 2023 free; now 43.8M views"
+   },
+   {
+    "idea": "Ticket ladder",
+    "data": "Toxic Bengaluru Feb 2026: Rs 999 / 1,499 / 1,999 / 2,499 / 2,999"
+   },
+   {
+    "idea": "Joke chain flowchart",
+    "data": "Premise (never helped poor) → Custom (barsi khana) → Logic (why must someone die?) → Escalation (old people in danger) → Act-out (dhakka maar, pizza milega)"
+   },
+   {
+    "idea": "Laughs-per-minute counter",
+    "data": "~17 punchlines in 5.5 min Delhi Mumbai set; ~17 in first 4 min of Friends Crime Cosmos (own count)"
+   },
+   {
+    "idea": "Subscriber growth card",
+    "data": "2.9M (Nov 2020) → 5.28M (Dec 2026)"
+   }
+  ],
+  "image_searches": [
+   {
+    "label": "Live stage photo",
+    "query": "Abhishek Upmanyu live stand up stage"
+   },
+   {
+    "label": "Toxic tour poster",
+    "query": "Abhishek Upmanyu Toxic tour poster"
+   },
+   {
+    "label": "Jealous of Sabziwala poster",
+    "query": "Jealous of Sabziwala Abhishek Upmanyu poster"
+   },
+   {
+    "label": "Old nerdy look",
+    "query": "Abhishek Upmanyu 2017 Canvas Laugh Club"
+   },
+   {
+    "label": "Instagram glow-up",
+    "query": "Abhishek Upmanyu Instagram selfie"
+   },
+   {
+    "label": "AIB writers",
+    "query": "On Air With AIB writers room"
+   },
+   {
+    "label": "Getty stage",
+    "query": "Abhishek Upmanyu Getty Images"
+   },
+   {
+    "label": "Crime Patrol set",
+    "query": "Crime Patrol Anup Soni Sony TV still"
+   },
+   {
+    "label": "Refinery",
+    "query": "HMEL Guru Gobind Singh Refinery Bathinda"
+   },
+   {
+    "label": "Habitat venue",
+    "query": "The Habitat comedy club Khar Mumbai"
+   },
+   {
+    "label": "Engineer comics panel",
+    "query": "Varun Grover Biswa Abhishek Upmanyu All India Rank"
+   },
+   {
+    "label": "Pinterest memes",
+    "query": "yahi baatein toh baad mein yaad aayengi meme"
+   },
+   {
+    "label": "Chalchitra interview",
+    "query": "Abhishek Upmanyu Chalchitra Longest Interview"
+   }
+  ],
+  "ai_image_prompts": [
+   "9:16 vertical, dark comedy club stage, single amber spotlight on an empty mic stand, a cardboard sabzi crate beside it, cinematic grain, no people, text-safe space at top",
+   "9:16 vertical, flat illustration of a flowchart drawn in red pen on a white script page, five boxes connected by arrows, comedy notebook style",
+   "9:16 vertical, retro TV showing a crime reenactment show with a dramatic narrator silhouette, VHS scanlines, moody blue light",
+   "9:16 vertical, giant calendar with pages flying off from 2023 to 2026 above a YouTube-style empty upload icon, minimal, black background",
+   "9:16 vertical, world map in dark mode with glowing pins over Bengaluru, London, Toronto, Doha, Sydney, labelled 'TOXIC tour', clean infographic"
+  ],
+  "sound": [
+   "Soft lo-fi beat under breakdown beats, drop to silence right before each punchline clip",
+   "Record-scratch or pen-click SFX on each 'STEP' label",
+   "Laugh-track swell under the views counter",
+   "Trending 'explain the joke' style audio with a slow piano for the controversy lens",
+   "Crime Patrol style dramatic sting for the reenactment skit (create your own, do not rip the show's theme)"
+  ]
+ },
+ "videos": [
+  {
+   "id": "c7QYEedjb_o",
+   "title": "ABHISHEK UPMANYU |Friends, Crime, & The Cosmos | Stand-Up Comedy by Abhishek Upmanyu",
+   "channel": "Abhishek Upmanyu",
+   "views": 68789038,
+   "duration_s": 902,
+   "kind": "source footage",
+   "why": "Biggest video; 'Yahi baatein' and Crime Patrol bits",
+   "moment": "1:46-4:10 yaad aayengi chain; 4:20-7:20 Crime Patrol"
+  },
+  {
+   "id": "IcAV5qiko8M",
+   "title": "Abhishek Upmanyu - Jealous of Sabziwala (FULL SPECIAL)",
+   "channel": "Abhishek Upmanyu",
+   "views": 43766948,
+   "duration_s": 3820,
+   "kind": "source footage",
+   "why": "The once-paid hour, now free",
+   "moment": "Description text for paid-then-free beat"
+  },
+  {
+   "id": "t8HrZTLRCeU",
+   "title": "Employee No.1 - Standup Comedy by Abhishek Upmanyu | Story",
+   "channel": "Abhishek Upmanyu",
+   "views": 40819971,
+   "duration_s": 2415,
+   "kind": "source footage",
+   "why": "40-minute story set; last upload",
+   "moment": "7:15-8:40 Talwandi Sabo refinery setup"
+  },
+  {
+   "id": "mPCDQ34S8Rs",
+   "title": "Delhi, Mumbai & Rich People | Stand-up Comedy by Abhishek Upmanyu",
+   "channel": "Abhishek Upmanyu",
+   "views": 46379262,
+   "duration_s": 330,
+   "kind": "source footage",
+   "why": "Densest short set; nani ji barsi chain",
+   "moment": "4:38-5:28 nani ji barsi to pizza"
+  },
+  {
+   "id": "uvqD_VUZI24",
+   "title": "Indian Insults & Comebacks | Stand-up Comedy by Abhishek Upmanyu",
+   "channel": "Abhishek Upmanyu",
+   "views": 32947259,
+   "duration_s": 279,
+   "kind": "source footage",
+   "why": "First upload, 'subah uthkar dekho' parent logic",
+   "moment": "4:20 subah uthne se problems khatam"
+  },
+  {
+   "id": "_fWyWcZB7VA",
+   "title": "Health Anxiety - Standup Comedy by Abhishek Upmanyu",
+   "channel": "Abhishek Upmanyu",
+   "views": 26825430,
+   "duration_s": 1429,
+   "kind": "source footage",
+   "why": "Research-heavy writing; the one he says he still stands by",
+   "moment": "15:00-15:40 ice cream expressions"
+  },
+  {
+   "id": "Slqo8SHnFaU",
+   "title": "Tongue Issues - Standup Comedy by Abhishek Upmanyu",
+   "channel": "Abhishek Upmanyu",
+   "views": 18597308,
+   "duration_s": 741,
+   "kind": "source footage",
+   "why": "He turns his own lisp/voice into material",
+   "moment": ""
+  },
+  {
+   "id": "E16WhXcIghM",
+   "title": "Team Animals - Stand-Up Comedy by Abhishek Upmanyu",
+   "channel": "Abhishek Upmanyu",
+   "views": 40765827,
+   "duration_s": 1414,
+   "kind": "source footage",
+   "why": "Long-form story about his first pet",
+   "moment": ""
+  },
+  {
+   "id": "dtaJzUbQS7E",
+   "title": "Marriage & Indian English | Stand-Up Comedy by Abhishek Upmanyu",
+   "channel": "Abhishek Upmanyu",
+   "views": 41346228,
+   "duration_s": 489,
+   "kind": "source footage",
+   "why": "Language and marriage bits",
+   "moment": ""
+  },
+  {
+   "id": "AyafgNZZees",
+   "title": "Shameless | Stand-Up Comedy by Abhishek Upmanyu",
+   "channel": "Abhishek Upmanyu",
+   "views": 37223729,
+   "duration_s": 570,
+   "kind": "source footage",
+   "why": "2018 set (Besharam)",
+   "moment": ""
+  },
+  {
+   "id": "8q4xY8NO7yQ",
+   "title": "Breakup, Respecting Elders, & Discrimination | Stand-Up Comedy by Abhishek Upmanyu",
+   "channel": "Abhishek Upmanyu",
+   "views": 38982404,
+   "duration_s": 329,
+   "kind": "source footage",
+   "why": "Short dense set",
+   "moment": ""
+  },
+  {
+   "id": "HQILxqS831E",
+   "title": "Names & Pigeons | Trash Jokes 4 | Ghatia Comedy by Abhishek Upmanyu",
+   "channel": "Abhishek Upmanyu",
+   "views": 23275853,
+   "duration_s": 510,
+   "kind": "source footage",
+   "why": "His self-labelled 'ghatia' one-liners show the other gear",
+   "moment": ""
+  },
+  {
+   "id": "3uS2hj4yZME",
+   "title": "Trash \"Jokes\" - 1 | Ghatia comedy by Abhishek Upmanyu",
+   "channel": "Abhishek Upmanyu",
+   "views": 3499873,
+   "duration_s": 26,
+   "kind": "short",
+   "why": "26-second vertical-length format he already tested",
+   "moment": ""
+  },
+  {
+   "id": "ZOPhSSFYRIo",
+   "title": "One Joke - Abhishek Upmanyu",
+   "channel": "Abhishek Upmanyu",
+   "views": 4398743,
+   "duration_s": 110,
+   "kind": "short",
+   "why": "Single-joke drop, his shortest-form experiment",
+   "moment": ""
+  },
+  {
+   "id": "xLpZZScqgKo",
+   "title": "Khichdi Recipe - Abhishek Upmanyu",
+   "channel": "Abhishek Upmanyu",
+   "views": 7227479,
+   "duration_s": 202,
+   "kind": "source footage",
+   "why": "Non-stage format",
+   "moment": ""
+  },
+  {
+   "id": "zHD6kxU45BY",
+   "title": "Instagram Jokes Compilation(Colorblindness, Cycle, Students) | Abhishek Upmanyu",
+   "channel": "Abhishek Upmanyu",
+   "views": 17637448,
+   "duration_s": 745,
+   "kind": "source footage",
+   "why": "His Instagram-native bits",
+   "moment": ""
+  },
+  {
+   "id": "OoViN6no9IY",
+   "title": "Abhishek Upmanyu | Sunil Grover, Hera Pheri and Anurag Kashyap | The Longest Interview Season 3",
+   "channel": "Chalchitra Talks",
+   "views": 1047707,
+   "duration_s": 6961,
+   "kind": "interview",
+   "why": "His own words on craft, plagiarism, influences",
+   "moment": "15:40-18:10 on originality; 44:30-45:40 'tightest special'; 1:18:25-1:18:55 Sarah Silverman pauses; 1:42:10-1:42:30 can't watch old sets"
+  },
+  {
+   "id": "xNfDz6ZClj4",
+   "title": "Gravity vs Comedy | Upmanyu | Biswa | Prashasti | Grover | All India Rank | Releasing 23rd Feb",
+   "channel": "Varun Grover",
+   "views": 1881404,
+   "duration_s": 4378,
+   "kind": "podcast clip",
+   "why": "Engineer-turned-comics panel",
+   "moment": ""
+  },
+  {
+   "id": "SOihlcs91f0",
+   "title": "Fitness Ka Scam | Chaar Yaar with Amit Tandon Ep.8 ft @aupmanyu @VarunGroverComedy @KaruneshTalwar",
+   "channel": "Amit Tandon",
+   "views": 1149876,
+   "duration_s": 5378,
+   "kind": "podcast clip",
+   "why": "Peer banter, offstage persona",
+   "moment": ""
+  },
+  {
+   "id": "ZxIOo7lxwv0",
+   "title": "Mahacool baatein with Nishant Tanwar feat. @aupmanyu",
+   "channel": "Nishant Tanwar",
+   "views": 1132572,
+   "duration_s": 9982,
+   "kind": "podcast clip",
+   "why": "Long peer conversation",
+   "moment": ""
+  },
+  {
+   "id": "FqhyeFt639I",
+   "title": "'You Started It' with Daniel Fernandes - Ep 6 feat. Abhishek Upmanyu and Rohini Ramnathan",
+   "channel": "Daniel Fernandes",
+   "views": 463076,
+   "duration_s": 4828,
+   "kind": "podcast clip",
+   "why": "2017 early-career interview on comedy languages",
+   "moment": ""
+  },
+  {
+   "id": "Z-cLODdTl8c",
+   "title": "A Decade Of Comedy ft. Vir Das, Abhishek Upmanyu, Rohan Joshi, Anu Menon, Neeti Palta, Karthik Kumar",
+   "channel": "DeadAnt",
+   "views": 221893,
+   "duration_s": 3622,
+   "kind": "podcast clip",
+   "why": "Industry roundtable, collectives era",
+   "moment": ""
+  },
+  {
+   "id": "SY4_ftVQo7I",
+   "title": "Abhishek Upmanyu | The Otherside | Episode 10",
+   "channel": "Myoho Films",
+   "views": 716884,
+   "duration_s": 788,
+   "kind": "documentary",
+   "why": "Made by his long-time production team",
+   "moment": ""
+  },
+  {
+   "id": "I-O2jh4y7Xw",
+   "title": "How Samay Raina won Comicstaan because of Abhishek Upmanyu",
+   "channel": "ChessBase India Clips",
+   "views": 95969,
+   "duration_s": 224,
+   "kind": "podcast clip",
+   "why": "Peer influence story",
+   "moment": ""
+  },
+  {
+   "id": "opRUQ_BreQA",
+   "title": "Anup Soni on Why Abhishek Upmanyu’s Comedy Feels So Real",
+   "channel": "Aftab Puttoo Clips",
+   "views": 1081,
+   "duration_s": 67,
+   "kind": "short",
+   "why": "Crime Patrol host calls him his favourite",
+   "moment": "0:03-0:45"
+  },
+  {
+   "id": "Pudw4nV0V7k",
+   "title": "Abhishek Upmanyu : कॉमेडियन से जोकर तक! Stand Up Comedy | The Pamphlet",
+   "channel": "The Pamphlet",
+   "views": 64543,
+   "duration_s": 381,
+   "kind": "news",
+   "why": "Critical take on the April 2025 X row",
+   "moment": ""
+  },
+  {
+   "id": "H4p74Dtnuwc",
+   "title": "Yahin Baatein Toh Baad Main Yaad Aayengi - Abhishek Upmanyu Stand Up Comedy | Reaction",
+   "channel": "Desi Standup",
+   "views": 47785,
+   "duration_s": 127,
+   "kind": "short",
+   "why": "Reaction format reference",
+   "moment": ""
+  },
+  {
+   "id": "rSANDPaDu6s",
+   "title": "Yahi Baatein Toh Baad Mein Yaad Aati Hai Meme Template",
+   "channel": "Fiction",
+   "views": 2743,
+   "duration_s": 5,
+   "kind": "short",
+   "why": "Proof the line became a meme template",
+   "moment": ""
+  },
+  {
+   "id": "vz7l03WwM6U",
+   "title": "Abhishek upmanyu live in Kanpur #abhishekupamanyu #Kanpur #toxic",
+   "channel": "Some more of me",
+   "views": 1286,
+   "duration_s": 65,
+   "kind": "short",
+   "why": "Fan footage of Toxic tour",
+   "moment": ""
+  },
+  {
+   "id": "0aTRiDBwGhY",
+   "title": "Abhishek upmanyu in Dublin 🎭 #abhishekupamanyu #comedy #dublin #indiansinireland #toxic #indian",
+   "channel": "Nidhi Singh",
+   "views": 979,
+   "duration_s": 59,
+   "kind": "short",
+   "why": "Toxic tour reaches Ireland",
+   "moment": ""
+  },
+  {
+   "id": "s-bpy4y1bQo",
+   "title": "ABHISHEK UPMANYU LATEST SHOW THODA SAAF BOL",
+   "channel": "Jaat like Unique",
+   "views": 22599,
+   "duration_s": 228,
+   "kind": "short",
+   "why": "Fan upload; shows Thoda Saaf Bol only lives as clips",
+   "moment": ""
+  },
+  {
+   "id": "zIYOvAc3DmU",
+   "title": "Premises & Punchlines | All I Know About Comedy - EP01 | Kunal Kamra",
+   "channel": "Kunal Kamra",
+   "views": 272083,
+   "duration_s": 2191,
+   "kind": "explainer",
+   "why": "Indian comic explaining premise/punch vocabulary",
+   "moment": ""
+  },
+  {
+   "id": "9woXq9arJyE",
+   "title": "HOW TO: Setup, Punch, & Tag ft. Anthony Jeselnik, Daniel Simonsen, and Hannibal Burress",
+   "channel": "Comedy Zola",
+   "views": 24479,
+   "duration_s": 470,
+   "kind": "style reference",
+   "why": "Annotation style for joke breakdowns",
+   "moment": ""
+  },
+  {
+   "id": "itWxXyCfW5s",
+   "title": "Jerry Seinfeld Interview: How to Write a Joke | The New York Times",
+   "channel": "The New York Times",
+   "views": 3143797,
+   "duration_s": 302,
+   "kind": "style reference",
+   "why": "Classic 'show the craft' format",
+   "moment": ""
+  },
+  {
+   "id": "vOM-ekg708I",
+   "title": "Casually Explained: Stand-up Comedy",
+   "channel": "Casually Explained",
+   "views": 2666521,
+   "duration_s": 296,
+   "kind": "style reference",
+   "why": "Deadpan explainer tone",
+   "moment": ""
+  }
+ ],
+ "creator_refs": [
+  {
+   "name": "Comedy Zola",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=9woXq9arJyE",
+   "steal": "On-screen setup/punch/tag labels over real clips"
+  },
+  {
+   "name": "Kunal Kamra 'All I Know About Comedy'",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=zIYOvAc3DmU",
+   "steal": "Hindi-English vocabulary for premises and punchlines"
+  },
+  {
+   "name": "Chalchitra Talks",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=OoViN6no9IY",
+   "steal": "Pull a single craft quote and build the reel around it"
+  },
+  {
+   "name": "Casually Explained",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=vOM-ekg708I",
+   "steal": "Deadpan narration that mirrors Upmanyu's own straight face"
+  },
+  {
+   "name": "DeadAnt",
+   "platform": "Web/Instagram",
+   "url": "https://deadant.co/abhishek-upmanyus-drops-40-minute-video-titled-employee-no-1-hits-1-million-views-in-less-than-12-hours",
+   "steal": "Comedy-industry news hooks with numbers"
+  },
+  {
+   "name": "The New York Times (Seinfeld)",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=itWxXyCfW5s",
+   "steal": "Walk one joke line by line with a pen"
+  },
+  {
+   "name": "Desi Standup reaction",
+   "platform": "YouTube Shorts",
+   "url": "https://www.youtube.com/watch?v=H4p74Dtnuwc",
+   "steal": "Vertical clip + reaction framing for Indian stand-up"
+  }
+ ],
+ "format_ideas": [
+  {
+   "format": "Series: 'Joke ka Postmortem'",
+   "how": "One Upmanyu bit per episode, 60s each: Nani ji barsi, Crime Patrol, Yahi baatein, Subah uthke dekho."
+  },
+  {
+   "format": "Carousel companion",
+   "how": "Slide per step of the logic chain with the verbatim line, last slide asks for next bit."
+  },
+  {
+   "format": "Part 2: 'Comics who write vs comics who riff'",
+   "how": "Compare writing-led specials vs crowd-work clips using public view numbers."
+  },
+  {
+   "format": "Stitch/duet challenge",
+   "how": "Ask followers to apply the 5-step chain to their own family custom and duet it."
+  },
+  {
+   "format": "Countdown post",
+   "how": "'Days since Abhishek's last upload' counter as a recurring story sticker; bump it when he finally drops."
+  },
+  {
+   "format": "Tour explainer",
+   "how": "Where Toxic is playing next with ticket tiers, updated monthly."
+  }
+ ],
+ "captions_and_cta": {
+  "captions": [
+   "19 videos. 533M views. One straight face. Here's how an Abhishek Upmanyu joke is built.",
+   "He sold the special for 299, then gave it away. Smartest move in Indian comedy?",
+   "Yahi baatein toh baad mein yaad aayengi. Breaking down why his bits live in your head."
+  ],
+  "comment_bait": [
+   "Kaunsi Upmanyu line tum real life mein use karte ho?",
+   "Next video kab aayega? Guess the month.",
+   "Writing wale comics ya crowd work wale: tum kis team mein ho?"
+  ],
+  "hashtags": [
+   "#AbhishekUpmanyu",
+   "#standupcomedy",
+   "#indianstandup",
+   "#JealousOfSabziwala",
+   "#EmployeeNo1",
+   "#comedywriting",
+   "#hindicomedy",
+   "#infotainment",
+   "#yahibaateintohbaadmeinyaadaayengi",
+   "#comedybreakdown",
+   "#ToxicTour",
+   "#desicomedy",
+   "#creatoreconomy"
+  ]
+ },
+ "risks": [
+  {
+   "risk": "copyright",
+   "mitigation": "Use short clips (under 10-15s each) with clear commentary and on-screen analysis; or recreate bits as skits with explicit credit. Do not post his full bits."
+  },
+  {
+   "risk": "backlash (April 2025 X row)",
+   "mitigation": "If you mention it, give the full context: Abhijit Iyer Mitra's crude post, the Pakistani user's reply, his one-word 'Yup', the deactivation, and that he gave no statement in coverage we found. Present critics and defenders. Avoid it entirely in the pure craft lenses."
+  },
+  {
+   "risk": "factual: Thoda Saaf Bol and Toxic",
+   "mitigation": "Call Thoda Saaf Bol a 2018-19 tour show and Toxic a live tour; do not say either is streaming."
+  },
+  {
+   "risk": "factual: price and money",
+   "mitigation": "Say 'about Rs 299 membership per The Quint'; do not estimate his earnings."
+  },
+  {
+   "risk": "factual: bio details",
+   "mitigation": "Birth date, school and early employers come from profile sites; phrase as 'reportedly'. The refinery link is from his set and commenters, not an official CV."
+  },
+  {
+   "risk": "joke theft perception",
+   "mitigation": "When recreating a bit, put 'Joke by Abhishek Upmanyu' on screen the whole time; he talks publicly about hating stolen material."
+  },
+  {
+   "risk": "laughs-per-minute stat",
+   "mitigation": "Label it 'my count' and show the method; it is not an official metric."
+  }
+ ],
+ "sources": [
+  {
+   "title": "Abhishek Upmanyu YouTube channel (videos tab)",
+   "url": "https://www.youtube.com/@aupmanyu/videos",
+   "publisher": "YouTube"
+  },
+  {
+   "title": "Jealous of Sabziwaala review: worth the Rs 299 membership?",
+   "url": "https://www.thequint.com/podcast/standup-comedy-abhishek-upmanyu-review-jealous-of-sabziwaala",
+   "publisher": "The Quint"
+  },
+  {
+   "title": "Abhishek Upmanyu drops 40-minute video 'Employee No 1', hits 1 million views in less than 12 hours",
+   "url": "https://deadant.co/abhishek-upmanyus-drops-40-minute-video-titled-employee-no-1-hits-1-million-views-in-less-than-12-hours",
+   "publisher": "DeadAnt"
+  },
+  {
+   "title": "Yahi jokes toh baad mein yaad aayenge: 5 Abhishek Upmanyu clips",
+   "url": "https://deadant.co/yahi-jokes-toh-baad-mein-yaad-aayenge-5-abhishek-upmanyu-clips-to-light-up-your-sunday",
+   "publisher": "DeadAnt"
+  },
+  {
+   "title": "Comedian Abhishek Upamanyu agrees to Pak X user saying 'Indians deserve racism', deactivates X account",
+   "url": "https://www.freepressjournal.in/entertainment/comedian-abhishek-upamanyu-agrees-to-pak-x-user-saying-indians-deserve-racism-deactivates-x-account-after-backlash",
+   "publisher": "Free Press Journal"
+  },
+  {
+   "title": "Abhishek Upmanyu deactivates X account amid backlash",
+   "url": "https://www.indiatvnews.com/entertainment/news/abhishek-upmanyu-deactivates-x-account-amid-backlash-over-liking-pakistani-users-tweets-2025-04-29-987859",
+   "publisher": "India TV"
+  },
+  {
+   "title": "'Comicstaan 2' finalists Aakash Gupta and Samay Raina recall their experiences",
+   "url": "https://scroll.in/reel/933937/scroll_in",
+   "publisher": "Scroll.in"
+  },
+  {
+   "title": "'Chichorapanti in name of comedy': Dhruv Rathee condemns vulgar jokes",
+   "url": "https://www.topindiannews.com/trending/-chichorapanti-in-name-of-comedy-dhruv-rathee-condemns-vulgar-jokes-online-hypocrisy-news-30088",
+   "publisher": "Top Indian News"
+  },
+  {
+   "title": "Abhishek Upmanyu: Toxic",
+   "url": "https://sohotheatre.com/events/abhishek-upmanyu-toxic/",
+   "publisher": "Soho Theatre"
+  },
+  {
+   "title": "TOXIC - Abhishek Upmanyu Live, Bengaluru",
+   "url": "https://allevents.in/bangalore/toxic-abhishek-upmanyu-live/3900029363103633",
+   "publisher": "AllEvents"
+  },
+  {
+   "title": "TOXIC by Abhishek Upmanyu (North America)",
+   "url": "https://events.sulekha.com/buzz/blog/toxic-by-abhishek-upmanyu",
+   "publisher": "Sulekha"
+  },
+  {
+   "title": "Abhishek Upmanyu Australia tour",
+   "url": "https://india.com.au/artists/abhishek-upmanyu",
+   "publisher": "india.com.au"
+  },
+  {
+   "title": "Abhishek Upmanyu brings Toxic stand-up comedy to Bahrain",
+   "url": "https://platinumlist.net/guide/abhishek-upmanyu-brings-toxic-stand-up-comedy-to-bahrain/",
+   "publisher": "Platinumlist"
+  },
+  {
+   "title": "Thoda Saaf Bol by Abhishek Upmanyu (Melbourne)",
+   "url": "https://www.premiertickets.co/?p=5516",
+   "publisher": "Premier Tickets"
+  },
+  {
+   "title": "Who is Abhishek Upmanyu: full profile",
+   "url": "https://thedailyguardian.com/entertainment-news/who-is-abhishek-upmanyu-net-worth-age-tattoo-education-stand-up-specials-more-full-profile-671538/",
+   "publisher": "The Daily Guardian"
+  },
+  {
+   "title": "Abhishek Upmanyu's throwback pic",
+   "url": "https://www.republicworld.com/world-news/abhishek-upmanyus-throwback-pic-might-trigger-fans-to-reiterate-his-iconic-punch-lines",
+   "publisher": "Republic World"
+  },
+  {
+   "title": "Hotstar bets big on AIB",
+   "url": "https://www.afaqs.com/news/digital/46123_hotstar-bets-big-on-aib",
+   "publisher": "afaqs"
+  },
+  {
+   "title": "The Longest Interview Season 3 ft. Abhishek Upmanyu",
+   "url": "https://www.youtube.com/watch?v=OoViN6no9IY",
+   "publisher": "Chalchitra Talks"
+  },
+  {
+   "title": "Anup Soni on why Abhishek Upmanyu's comedy feels so real",
+   "url": "https://www.youtube.com/watch?v=opRUQ_BreQA",
+   "publisher": "Aftab Puttoo Clips"
+  },
+  {
+   "title": "Abhishek Upmanyu YouTube stats",
+   "url": "https://qoruz.com/AbhiUpmanyu/youtube",
+   "publisher": "Qoruz"
+  }
+ ],
+ "gaps": "1) No official Wikipedia page; birth date, schooling and early employers come from profile sites. 2) Exact membership price is only cited by The Quint's headline (Rs 299); Vimeo price not found. 3) No sales or revenue figures for the paid window or tours. 4) No critical press review of 'Toxic' found; listings conflict on runtime (60, 90, 120 min). 5) Reddit was blocked (JSON returned non-JSON), so audience voice is YouTube-only. 6) Could not verify the Indian Comedy Awards 2018 'Comedian of the Year' or Forbes 30 Under 30 claims beyond promo pages, so they are excluded. 7) The laughs-per-minute number is our own hand count from Hindi auto-captions of two sets, not an industry metric. 8) The Samay Raina 'won Comicstaan because of Upmanyu' clip was not transcribed (YouTube 429). 9) No Commons photo of Upmanyu himself exists; use video thumbnails or licensed press photos. 10) Interview quotes from Chalchitra are paraphrased from Hindi auto-captions, not verbatim.",
+ "bit_breakdowns": [
+  {
+   "bit": "Nani ji ki barsi (Delhi, Mumbai & Rich People)",
+   "video": "https://www.youtube.com/watch?v=mPCDQ34S8Rs",
+   "timestamp": "4:38-5:28",
+   "structure": [
+    "Self-own premise: he notices people sleeping on Mahim streets, feels righteous, then admits he has never helped either.",
+    "Specific custom: the only time he fed the poor was when someone died, because mom says 'Beta aaj nani ji ki barsi hai, jao gareebon ko khana de aao.'",
+    "Logic question: 'bina nani ji ke mare bhi de dena chahiye', no one needs to die for us to be good people.",
+    "Absurd extension: 'agar gareebon ko pata chal gaya ki buddhon ke marne se khana milta hai, area ke buddhon ki life khatre mein aa jayegi.'",
+    "Act-out tag: 'O wo dekho nani ji ja rahi hai, dhakka maar, pizza milega.' The bigger laugh lands on the act-out."
+   ],
+   "why_it_works": "Each step is reasonable on its own; the laugh comes from him refusing to stop following the logic. The act-out turns an idea into a picture."
+  },
+  {
+   "bit": "Yahi baatein toh baad mein yaad aayengi (Friends, Crime, & The Cosmos)",
+   "video": "https://www.youtube.com/watch?v=c7QYEedjb_o",
+   "timestamp": "1:46-4:10",
+   "structure": [
+    "Character intro: a friend who says 'Yahi baatein toh baad mein yaad aayengi' to drag him to the lower stall.",
+    "Label the character: 'Ye aisa aadmi hai jo present mein nostalgia mein ji raha hai.'",
+    "Rapid examples: 'Oye yaad hai jab...' while still chewing the Chinese food; narrating moments while they happen.",
+    "Transfer to new context: girlfriend says 'koi moment bana', complains the drive won't be memorable.",
+    "Escalation and callback: he drives into a pole, 'ab pakka yaad rahegi', then nostalgic voice: 'wo pal jab chhaati mein steering ghus gaya tha... wo ICU.'"
+   ],
+   "why_it_works": "One catchphrase gets reused across three situations, each bigger. The callback rewards attention and turned the line into a meme template."
+  },
+  {
+   "bit": "Crime Patrol (Friends, Crime, & The Cosmos)",
+   "video": "https://www.youtube.com/watch?v=c7QYEedjb_o",
+   "timestamp": "4:20-8:10",
+   "structure": [
+    "Confession premise: in a dark phase he took leave from office to binge Crime Patrol and made notes.",
+    "Thesis: the show is victim blaming. Act-out: 'Ab tum log apni body lekar bahar ghumoge toh criminal toh kaat hi dega na.'",
+    "Second observation: police solve every case with phone records. Tag: 'station se bahar jaana hi chhod diya hai, indoor job hai ab.'",
+    "Twist: a man with no friends gets murdered, no phone records to pull. 'Ye lonely log kyun mar jaate hain yaar.'",
+    "Escalation: they pull the whole city's phone records. Then the reenactment voice-over parody: 'Usse kya pata tha ki uska aakhri 'Hi Papa' hoga', leading to 'Itna kaun khush hai apne ghar pe?'"
+   ],
+   "why_it_works": "Shared pop-culture target, a clear thesis, and act-outs of the show's own narration voice. Crime Patrol's host Anup Soni later called it his favourite and made a reel of it."
+  }
+ ],
+ "craft_in_his_words": [
+  {
+   "point": "For his first year on stage he imitated Sarah Silverman's pauses; it got laughs but within two or three open mics he felt it wasn't coming from him. He then borrowed from Louis CK and Stewart Lee before deciding he had to build his own.",
+   "where": "Chalchitra Talks, about 1:18:25-1:18:55 (paraphrased from Hindi auto-captions)",
+   "url": "https://www.youtube.com/watch?v=OoViN6no9IY"
+  },
+  {
+   "point": "Calls Brian Regan's 'I Walked on the Moon' the tightest special in comedy history, 'not one word unnecessary', and says early on he believed every bit should be that tight.",
+   "where": "Chalchitra Talks, about 44:30-45:40 (paraphrased)",
+   "url": "https://www.youtube.com/watch?v=OoViN6no9IY"
+  },
+  {
+   "point": "Says stealing material defeats the point of stand-up because 'saari mehnat hi joke dhoondhne mein hai'; a thought can be similar but the take must be different.",
+   "where": "Chalchitra Talks, about 15:40-18:10 (paraphrased)",
+   "url": "https://www.youtube.com/watch?v=OoViN6no9IY"
+  },
+  {
+   "point": "Says he can't watch his old stand-up and would like people to forget it; the Health Anxiety special is the last thing he still stands by.",
+   "where": "Chalchitra Talks, about 1:42:10-1:42:30 (paraphrased)",
+   "url": "https://www.youtube.com/watch?v=OoViN6no9IY"
+  }
+ ]
+}

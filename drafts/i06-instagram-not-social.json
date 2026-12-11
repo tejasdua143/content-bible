@@ -1,0 +1,156 @@
+{
+ "id": "i06-instagram-not-social",
+ "working_title": "Your friends didn't get buried. They stopped posting.",
+ "lens": "Your friends moved to DMs (with the court's 7% as proof)",
+ "why_this_lens": "Every viewer believes the algorithm hides their friends, and the court record says friends post less and share in DMs instead. That myth-bust carries more surprise than a plain verdict recap, and it lets the reel use the corrected premise: Meta argued Instagram is mostly entertainment, it never said 'not a social network'.",
+ "length_sec": 55,
+ "word_count": 143,
+ "hooks": [
+  {
+   "type": "contrarian",
+   "vo": "Your friends vanished from Instagram because they stopped posting.",
+   "visual": "Creator to camera, holding phone up to lens showing an Instagram home feed full of Reels from strangers.",
+   "text_overlay": "They stopped posting",
+   "bridge": "",
+   "why": "Flips the universal complaint ('the algorithm hides my friends') and puts the blame somewhere the viewer did not expect."
+  },
+  {
+   "type": "stat",
+   "vo": "Americans spend 7% of their Instagram time on friends' posts.",
+   "visual": "Heavy condensed '7%' slams onto off-white legal-paper background, Instagram gradient bleeding in from the edges.",
+   "text_overlay": "7% = friends' content",
+   "bridge": "(replaces beat 1 VO) That's Meta's own number, from a 2025 US trial where the government wanted Meta to sell Instagram.",
+   "why": "One small, specific number that feels wrong for a 'social' app."
+  },
+  {
+   "type": "question",
+   "vo": "Why don't you see your friends on Instagram anymore?",
+   "visual": "Screen recording: fast scroll through Reels, thumb pauses, nothing from a friend.",
+   "text_overlay": "Where did your friends go?",
+   "bridge": "(insert before beat 1) Because they stopped posting.",
+   "why": "It is the top question people ask about Instagram, word for word."
+  },
+  {
+   "type": "story",
+   "vo": "April 2025. Meta's lawyers showed a judge one number: 7%.",
+   "visual": "E. Barrett Prettyman US Courthouse establishing shot, then hard cut to '7%' on a court-document card.",
+   "text_overlay": "Meta, in court: 7%",
+   "bridge": "(replaces beat 1 VO) That's the share of Americans' Instagram time spent on friends' content. The government wanted Meta to sell Instagram.",
+   "why": "Date plus courtroom plus a mystery number opens a story the viewer wants closed."
+  },
+  {
+   "type": "visual",
+   "vo": "I scrolled twenty posts. Count how many are my friends.",
+   "visual": "Screen recording of creator's own feed with an on-screen tally counter ticking 'friend' vs 'stranger' vs 'ad'.",
+   "text_overlay": "Friends: 1. Strangers: 19?",
+   "bridge": "(replaces beat 1 VO) My feed proves nothing. A US court has the real number: Americans spend 7% of Instagram time on friends' content.",
+   "why": "Participatory; viewers start counting their own feed before the reel tells them anything."
+  },
+  {
+   "type": "callout",
+   "vo": "If your last grid post is from 2022, you're the reason.",
+   "visual": "Creator holding phone to camera showing an old grid with the date circled in red.",
+   "text_overlay": "Last grid post: 2022?",
+   "bridge": "(insert before beat 1) Your friends stopped posting too.",
+   "why": "Most viewers recognise their own dead grid and feel personally called out."
+  }
+ ],
+ "recommended_hook": 0,
+ "body": [
+  {
+   "t": "3-12s",
+   "vo": "That's from a US court. In 2025, the government wanted Meta to sell Instagram. Meta's data showed Americans spend 7% of Instagram time on friends' content.",
+   "visual": "Seal of the US Federal Trade Commission, then bar chart animating Instagram 11% (2023) to 7% (2025).",
+   "text_overlay": "Friends' content: 11% to 7%"
+  },
+  {
+   "t": "12-22s",
+   "vo": "The rest is mostly Reels from strangers. The judge agreed Instagram competes with TikTok, and wrote, 'Instagram is less social than the FTC thinks.'",
+   "visual": "Fast Reels scroll, TikTok logo, then the opinion PDF with the line highlighted in yellow over Boasberg's official portrait (public-domain court portrait).",
+   "text_overlay": "'less social than the FTC thinks'"
+  },
+  {
+   "t": "22-31s",
+   "vo": "He also rejected the claim that Meta buried friends' posts. An internal Instagram deck said, 'We are running out of friends and family inventory.'",
+   "visual": "Document zoom: quote card in black serif on legal paper, highlighter sweep across 'running out'.",
+   "text_overlay": "'running out of inventory'"
+  },
+  {
+   "t": "31-37s",
+   "vo": "Facebook pushed friend posts up and down by 20%. Time spent barely moved.",
+   "visual": "Simple dial graphic: friend content +20% / -20%, time-spent needle stays still.",
+   "text_overlay": "+/-20% friends: no change"
+  },
+  {
+   "t": "37-48s",
+   "vo": "Your friends moved into DMs. Instagram head Adam Mosseri says people share way more photos and videos there than in Stories. His words: 'That feed is dead.'",
+   "visual": "Image: three phones showing Instagram home feed, Reels and the DM inbox; then Adam Mosseri portrait with quote card.",
+   "text_overlay": "'That feed is dead'"
+  },
+  {
+   "t": "48-55s",
+   "vo": "Meta won, and the FTC has appealed. Yes, I'm saying this on Instagram. What year was your last grid post?",
+   "visual": "Creator to camera, holding phone showing own grid; end card with Instagram app icon.",
+   "text_overlay": "Your last grid post: which year?"
+  }
+ ],
+ "full_vo": "Your friends vanished from Instagram because they stopped posting. That's from a US court. In 2025, the government wanted Meta to sell Instagram. Meta's data showed Americans spend 7% of Instagram time on friends' content. The rest is mostly Reels from strangers. The judge agreed Instagram competes with TikTok, and wrote, 'Instagram is less social than the FTC thinks.' He also rejected the claim that Meta buried friends' posts. An internal Instagram deck said, 'We are running out of friends and family inventory.' Facebook pushed friend posts up and down by 20%. Time spent barely moved. Your friends moved into DMs. Instagram head Adam Mosseri says people share way more photos and videos there than in Stories. His words: 'That feed is dead.' Meta won, and the FTC has appealed. Yes, I'm saying this on Instagram. What year was your last grid post?",
+ "cta": "What year was your last grid post?",
+ "caption": "Meta told a US court that Americans spend 7% of their Instagram time on friends' content. The judge also found Instagram wasn't hiding your friends. They post less and send things in DMs instead. Meta won; the FTC has appealed. Sources: FTC v. Meta opinion (Nov 2025). Last grid post kab kiya tha? #Instagram #Meta #Reels #FTC #AdamMosseri #SocialMedia #TechExplained",
+ "fact_check": [
+  {
+   "claim": "At a 2025 trial (Apr 14 to May 27), the FTC sought to make Meta sell Instagram (and WhatsApp).",
+   "source_url": "https://www.pbs.org/newshour/nation/meta-wins-historic-antitrust-case-and-wont-have-to-spin-off-whatsapp-instagram",
+   "confidence": "solid"
+  },
+  {
+   "claim": "US users spend 7% of Instagram time viewing friends' content (Jan 2025), down from 11% in 2023.",
+   "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/MemorandumofOpinion.pdf",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Most US Instagram time is Reels, which are unconnected content; Meta argued it competes with TikTok and YouTube.",
+   "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/MemorandumofOpinion.pdf",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Judge Boasberg wrote 'Instagram is less social than the FTC thinks.'",
+   "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/MemorandumofOpinion.pdf",
+   "confidence": "solid"
+  },
+  {
+   "claim": "The judge rejected the claim Meta hid friends' posts; an internal deck said 'We are running out of [friends and family] inventory to show our users.'",
+   "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/MemorandumofOpinion.pdf",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Raising or cutting friend content on Facebook by 20% left time spent 'virtually unchanged.'",
+   "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/MemorandumofOpinion.pdf",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Mosseri: 'way more photos and videos shared into DMs than into stories.'",
+   "source_url": "https://www.yahoo.com/news/instagram-head-adam-mosseri-paradigm-100002931.html",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Mosseri's Dec 31, 2025 memo: 'That feed is dead.'",
+   "source_url": "https://om.co/2026/01/01/what-is-instagrams-adam-mosseri-really-saying-in-his-year-end-memo/",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Meta won on Nov 18, 2025; the FTC appealed Jan 20, 2026 and the appeal is pending (no decision found as of Dec 2026).",
+   "source_url": "https://www.axios.com/2026/01/20/ftc-appeal-meta-monopoly-case",
+   "confidence": "solid"
+  }
+ ],
+ "shoot_notes": [
+  "Never say Meta used the words 'Instagram is not a social network'. Meta argued it is mostly entertainment; the 'less social' line is the judge's.",
+  "Always say 'Americans' with the 7%. It measures time viewing friends' content and excludes DMs. If commenters cite 10%, that is Zuckerberg's separate content-share estimate.",
+  "Screen-capture the opinion PDF (ftc.gov MemorandumofOpinion.pdf) pages 9, 32, 33 and 69 for the highlighted quotes; credit 'FTC v. Meta opinion' on screen.",
+  "The 'running out of inventory' quote has '[friends and family]' in brackets in the source; show the brackets on the quote card.",
+  "Posting day: check the D.C. Circuit docket (No. 26-5028) for a decision. If the appeal has been decided, rewrite the last beat.",
+  "For the hypocrisy line, record a take with a deadpan pause before 'And yes, I'm saying this on Instagram.'",
+  "Bridges marked '(replaces beat 1 VO)' swap out the whole first body beat; '(insert before beat 1)' adds one line and keeps beat 1 as written."
+ ]
+}

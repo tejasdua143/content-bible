@@ -1,0 +1,2134 @@
+{
+ "id": "i06-instagram-not-social",
+ "tab": "Infotainment",
+ "title": "Instagram isn't a social network anymore. Meta said so in court.",
+ "one_liner": "To avoid being broken up, Meta showed a US court that Americans spend just 7% of their Instagram time on friends' posts, the judge agreed Instagram now competes with TikTok and YouTube, and Meta won.",
+ "premise_check": {
+  "verdict": "partly holds",
+  "note": "TRUE: In FTC v. Meta (trial April 14 to May 27, 2025), Meta argued its apps mostly show unconnected short video and compete with TikTok, YouTube and iMessage. Its exhibits showed US users spend 7% of Instagram time and 17% of Facebook time viewing friends' content (Jan 2025, down from 11% and 22% in 2023). Judge James Boasberg adopted those numbers and ruled for Meta on Nov 18, 2025 (public opinion filed Dec 2, 2025), writing that 'Instagram is less social than the FTC thinks.' NOT QUITE: Meta never said the words 'Instagram is not a social network.' Its lawyers attacked the FTC's 'personal social networking' market as 'gerrymandered' and 'fictitious'; Zuckerberg called Facebook 'more of a broad discovery-entertainment space'. Headlines turned this into 'social networking is dead' (Ars Technica) and 'Meta has admitted as much' (Fast Company). The 7% is US data, measures time viewing friends' content, and does not count DMs, where Mosseri says most personal sharing now happens. So the social part moved into private chats rather than vanishing. CHANGED SINCE: the FTC appealed on Jan 20, 2026 (D.C. Circuit No. 26-5028, opening brief May 22, 2026); no decision found as of Dec 2026. Instagram has since leaned further into video: Reels-first test in India (Sept 2025), TV app (Dec 2025 onward, Apple TV Oct 2026), and 90-minute 'Features' videos (Oct 26, 2026)."
+ },
+ "backstory": "In December 2020 the US Federal Trade Commission sued Facebook, now Meta, for buying Instagram (2012, $1 billion) and WhatsApp (2014, $22 billion) to protect a monopoly. The FTC's theory rested on a market it called 'personal social networking': apps people use to keep up with friends and family. It said only four apps lived there: Facebook, Instagram, Snapchat and a small app called MeWe. TikTok and YouTube, the FTC said, were entertainment and did not count. If the FTC won, the remedy on the table was forcing Meta to sell Instagram and WhatsApp.\n\nThe trial ran in Washington from April 14 to May 27, 2025, before Chief Judge James Boasberg. Meta's defence turned the FTC's own premise against it. Its opening slides showed that the share of time US users spend viewing friends' content fell from 22% to 17% on Facebook and from 11% to 7% on Instagram between 2023 and 2025. Mark Zuckerberg testified that Facebook had become 'more of a broad discovery-entertainment space' and that 'the friend part has gone down quite a bit.' He put friend-made content at about 20% of Facebook and 10% of Instagram, a different measure from the 7% time figure. Meta's lawyer called the FTC market 'gerrymandering'. Meta's chief legal officer wrote that Instagram 'competes with TikTok (and YouTube and X and many other apps).'\n\nInstagram head Adam Mosseri supplied the most vivid evidence. When Meta rolled Reels out and held a control group back, users with Reels spent almost 50% more time on Instagram. 'It's insane,' Mosseri testified. 'Nothing I can think of ever moved time by 48 percent.' When TikTok went dark in the US in January 2025, Americans used Instagram 58% to 72% more. 'In a world where we fight for basis points, .01 percent wins,' he said. 'The idea of the entire app doubling was jaw dropping.' India's 2020 TikTok ban, used as a natural experiment, showed Indians spending 150% more time on Instagram nine months in.\n\nOn November 18, 2025, Boasberg ruled for Meta. His opinion opens with Heraclitus and the river that never stays the same. He wrote that Facebook and Instagram 'bear little resemblance' to their 2010s versions, that 'what has replaced content from friends' is 'short videos posted by strangers and recommended by AI,' that most US Instagram time is spent on Reels, and that 'Instagram is less social than the FTC thinks.' He also rejected the FTC's claim that Meta was hiding friends' posts: people simply post less. An internal Instagram deck said, 'We are running out of [friends and family] inventory to show our users.' His conclusion: TikTok and YouTube belong in the market, and 'even if YouTube is out, including TikTok alone defeats the FTC's case.'\n\nThe social part did not disappear. It moved into DMs. Mosseri told Business Insider in May 2025 that there are 'way more photos and videos shared into DMs than into stories.' When Instagram hit 3 billion monthly users in September 2025 he said 'almost all of our growth has been driven by DMs, Reels, and recommendations,' and Instagram began testing a Reels-first app in India, its largest market. His year-end memo on Dec 31, 2025 said of the old square-photo feed: 'That feed is dead. People stopped sharing personal moments to feed years ago.'\n\nSince the ruling, the FTC filed an appeal (Jan 20, 2026), now briefed in the D.C. Circuit with no decision found. Instagram kept moving toward TV: a TV app (Fire TV Dec 2025, Apple TV Oct 2026) and 90-minute horizontal 'Features' (Oct 26, 2026), from a man who had said, 'For a long time, I have been against doing long-form video on Instagram.' The irony for a reel: the argument that saved Instagram from a breakup ('we are an entertainment app fighting TikTok for your time') is the same picture of the app that addiction plaintiffs used when a Los Angeles jury found Meta negligent in March 2026.",
+ "key_facts": [
+  {
+   "fact": "The court found Americans now spend only 17% of their time on Facebook viewing content from their friends, and 7% on Instagram (Meta exhibits DX 1152 and DX 1153, January 2025 surface breakdowns).",
+   "source": "FTC v. Meta, Memorandum Opinion, p. 8",
+   "url": "https://www.ftc.gov/system/files/ftc_gov/pdf/MemorandumofOpinion.pdf",
+   "date": "2025-11"
+  },
+  {
+   "fact": "Meta's opening-statement slide showed friend-content viewing time falling from 22% (2023) to 17% (2025) on Facebook and 11% to 7% on Instagram.",
+   "source": "Business Insider Japan",
+   "url": "https://www.businessinsider.jp/article/meta-reveals-decline-friend-content-instagram-facebook-amid-ftc-trial-2025-4/",
+   "date": "2025-04"
+  },
+  {
+   "fact": "On Instagram's Feed, only 5% of posts users see are original posts from friends; on Facebook's News Feed it is fewer than 15%.",
+   "source": "FTC v. Meta, Memorandum Opinion, p. 9",
+   "url": "https://www.ftc.gov/system/files/ftc_gov/pdf/MemorandumofOpinion.pdf",
+   "date": "2025-11"
+  },
+  {
+   "fact": "In two years the share of Instagram time spent on friends' content fell by more than a third while the share spent watching Reels more than tripled.",
+   "source": "FTC v. Meta, Memorandum Opinion, p. 14",
+   "url": "https://www.ftc.gov/system/files/ftc_gov/pdf/MemorandumofOpinion.pdf",
+   "date": "2025-11"
+  },
+  {
+   "fact": "Most of the time Americans spend on Instagram is spent watching Reels, and Reels is entirely 'unconnected' content (from accounts the user does not follow).",
+   "source": "FTC v. Meta, Memorandum Opinion, p. 9",
+   "url": "https://www.ftc.gov/system/files/ftc_gov/pdf/MemorandumofOpinion.pdf",
+   "date": "2025-11"
+  },
+  {
+   "fact": "Zuckerberg testified that Facebook's feed has become 'more of a broad discovery-entertainment space'.",
+   "source": "Politico via Yahoo News",
+   "url": "https://www.yahoo.com/news/zuckerberg-testifies-ftc-meta-trade-183153231.html",
+   "date": "2025-04"
+  },
+  {
+   "fact": "Zuckerberg testified that about 20% of content on Facebook and 10% on Instagram now comes from users' friends (a content-share measure, different from the 7% time measure).",
+   "source": "Reuters via Yahoo News",
+   "url": "https://www.yahoo.com/news/meta-trial-5-key-moments-152043553.html",
+   "date": "2025-04"
+  },
+  {
+   "fact": "A Reels holdout test showed users with Reels spent almost 50% more time on Instagram; Mosseri called it 'the most successful series of features as measured by a holdout in my 17 years at the company.'",
+   "source": "FTC v. Meta, Memorandum Opinion, p. 33",
+   "url": "https://www.ftc.gov/system/files/ftc_gov/pdf/MemorandumofOpinion.pdf",
+   "date": "2025-11"
+  },
+  {
+   "fact": "When Facebook raised or cut friend content in feeds by 20%, time spent was 'virtually unchanged.'",
+   "source": "FTC v. Meta, Memorandum Opinion, p. 33",
+   "url": "https://www.ftc.gov/system/files/ftc_gov/pdf/MemorandumofOpinion.pdf",
+   "date": "2025-11"
+  },
+  {
+   "fact": "An internal Instagram deck said: 'We are running out of [friends and family] inventory to show our users.' The judge found friend content fell because people post less, not because Meta hid it.",
+   "source": "FTC v. Meta, Memorandum Opinion, p. 32",
+   "url": "https://www.ftc.gov/system/files/ftc_gov/pdf/MemorandumofOpinion.pdf",
+   "date": "2025-11"
+  },
+  {
+   "fact": "Judge Boasberg wrote that 'Instagram is less social than the FTC thinks,' citing a survey where more people said they use it for entertainment than to keep up with friends and family.",
+   "source": "FTC v. Meta, Memorandum Opinion, p. 69",
+   "url": "https://www.ftc.gov/system/files/ftc_gov/pdf/MemorandumofOpinion.pdf",
+   "date": "2025-11"
+  },
+  {
+   "fact": "Ruling on Nov 18, 2025: 'YouTube and TikTok belong in the product market, and they prevent Meta from holding a monopoly. Even if YouTube is out, including TikTok alone defeats the FTC's case.'",
+   "source": "FTC v. Meta, Memorandum Opinion, p. 88; PBS NewsHour",
+   "url": "https://www.pbs.org/newshour/nation/meta-wins-historic-antitrust-case-and-wont-have-to-spin-off-whatsapp-instagram",
+   "date": "2025-11"
+  },
+  {
+   "fact": "During the January 2025 TikTok outage, Americans used Instagram 58% to 72% more than on comparable weekends; teens doubled their Instagram time.",
+   "source": "FTC v. Meta, Memorandum Opinion, p. 51",
+   "url": "https://www.ftc.gov/system/files/ftc_gov/pdf/MemorandumofOpinion.pdf",
+   "date": "2025-11"
+  },
+  {
+   "fact": "After India banned TikTok in 2020, Indians' Instagram time rose 150% within nine months versus about 25% in a synthetic control of other countries.",
+   "source": "FTC v. Meta, Memorandum Opinion, p. 48",
+   "url": "https://www.ftc.gov/system/files/ftc_gov/pdf/MemorandumofOpinion.pdf",
+   "date": "2025-11"
+  },
+  {
+   "fact": "TikTok users spend only about 1% of their time in TikTok's Friends tab, which the judge used to show friend features are 'ancillary' on every app.",
+   "source": "FTC v. Meta, Memorandum Opinion, p. 65",
+   "url": "https://www.ftc.gov/system/files/ftc_gov/pdf/MemorandumofOpinion.pdf",
+   "date": "2025-11"
+  },
+  {
+   "fact": "Meta spent around $4 billion on Reels in 2024 and was on track for about $4.5 billion in 2025.",
+   "source": "FTC v. Meta, Memorandum Opinion, p. 55",
+   "url": "https://www.ftc.gov/system/files/ftc_gov/pdf/MemorandumofOpinion.pdf",
+   "date": "2025-11"
+  },
+  {
+   "fact": "Meta's post-trial brief said new young adult Facebook users with zero friends after 90 days rose from 8% to 10% in 2012 to nearly 50%.",
+   "source": "Fast Company (Middle East edition)",
+   "url": "https://fastcompanyme.com/technology/social-media-is-dead-meta-has-admitted-as-much-what-now/",
+   "date": "2025-08"
+  },
+  {
+   "fact": "The FTC said it was 'deeply disappointed' and filed a notice of appeal on Jan 20, 2026; the D.C. Circuit case is No. 26-5028, FTC opening brief filed May 22, 2026, amicus briefs for Meta filed Aug 27, 2026.",
+   "source": "Axios; Washington Legal Foundation; Nevada AG states' amicus",
+   "url": "https://www.axios.com/2026/01/20/ftc-appeal-meta-monopoly-case",
+   "date": "2026-01"
+  },
+  {
+   "fact": "Instagram reached 3 billion monthly users; Mosseri said 'almost all of our growth has been driven by DMs, Reels, and recommendations' and promised to 'reorient the app more around' them.",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2025/09/24/instagram-now-has-3-billion-monthly-active-users-will-test-features-to-help-users-control-their-feeds",
+   "date": "2025-09"
+  },
+  {
+   "fact": "Instagram began testing a Reels-first app in India: it opens to Reels, DMs one tap away, and a new 'Following' tab with All, Friends and Latest feeds.",
+   "source": "Meta Newsroom",
+   "url": "https://about.fb.com/news/2025/09/in-india-instagram-debuts-a-reels-first-experience-for-its-mobile-app/",
+   "date": "2025-09"
+  },
+  {
+   "fact": "Mosseri's year-end memo: 'That feed is dead.' 'People stopped sharing personal moments to feed years ago.' 'The primary way people share now is in DMs: blurry photos and shaky videos of daily experiences.'",
+   "source": "Om Malik (om.co)",
+   "url": "https://om.co/2026/01/01/what-is-instagrams-adam-mosseri-really-saying-in-his-year-end-memo/",
+   "date": "2025-12"
+  },
+  {
+   "fact": "Mosseri: 'there are way more photos and videos shared into DMs than into stories' and private sharing 'moves more and more of that friend content into private experiences.'",
+   "source": "Business Insider via Yahoo",
+   "url": "https://www.yahoo.com/news/instagram-head-adam-mosseri-paradigm-100002931.html",
+   "date": "2025-05"
+  },
+  {
+   "fact": "Zuckerberg on Meta's Q3 2025 call: video time on Instagram up more than 30% year on year; Reels annual revenue run rate over $50 billion; 'Social media has gone through two eras so far.'",
+   "source": "Meta Q3 2025 earnings call transcript",
+   "url": "https://s21.q4cdn.com/399680738/files/doc_financials/2025/q3/META-Q3-2025-Earnings-Call-Transcript.pdf",
+   "date": "2025-10"
+  },
+  {
+   "fact": "India is Instagram's largest market: 480.55 million users vs 181.75 million in the US (Oct 2025, DataReportal via Statista).",
+   "source": "Statista (search result)",
+   "url": "https://www.statista.com/statistics/578364/countries-with-most-instagram-users/",
+   "date": "2025-10"
+  },
+  {
+   "fact": "Mosseri at WAVES 2025 in India: 'India's changes in usage patterns are leading indicators for global trends.'",
+   "source": "Storyboard18",
+   "url": "https://www.storyboard18.com/how-it-works/instagrams-adam-mosseri-on-india-setting-global-benchmarks-in-social-media-habits-64230.htm",
+   "date": "2025-05"
+  },
+  {
+   "fact": "Instagram launched 'Features', horizontal videos up to 90 minutes, after Mosseri said: 'For a long time, I have been against doing long-form video on Instagram.'",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/10/26/watch-out-youtube-instagram-goes-from-short-form-to-90-minute-videos/",
+   "date": "2026-10"
+  },
+  {
+   "fact": "Instagram's TV app, which shows Reels rather than posts, reached Apple TV on Oct 23, 2026 after Fire TV (Dec 2025), Google TV and Samsung.",
+   "source": "MacRumors",
+   "url": "https://macrumors.com/2026/10/25/instagram-launches-apple-tv-app",
+   "date": "2026-10"
+  },
+  {
+   "fact": "A Los Angeles jury found Meta and Google negligent in the first social media addiction trial, after Zuckerberg and Mosseri testified in February 2026.",
+   "source": "NPR (search result)",
+   "url": "https://www.npr.org/2026/03/25/nx-s1-5746125/meta-youtube-social-media-trial-verdict",
+   "date": "2026-03"
+  }
+ ],
+ "numbers": [
+  {
+   "value": "7%",
+   "label": "Share of US Instagram time spent viewing friends' content, Jan 2025",
+   "context": "Down from 11% in 2023. About 4 minutes of every hour.",
+   "url": "https://www.ftc.gov/system/files/ftc_gov/pdf/MemorandumofOpinion.pdf"
+  },
+  {
+   "value": "17%",
+   "label": "Same measure on Facebook, Jan 2025",
+   "context": "Down from 22% in 2023. Facebook is 'more social' than Instagram by this measure.",
+   "url": "https://www.ftc.gov/system/files/ftc_gov/pdf/MemorandumofOpinion.pdf"
+  },
+  {
+   "value": "5%",
+   "label": "Share of posts in Instagram's main Feed that are original posts from friends",
+   "context": "1 in 20 posts in the feed you think of as 'friends'.",
+   "url": "https://www.ftc.gov/system/files/ftc_gov/pdf/MemorandumofOpinion.pdf"
+  },
+  {
+   "value": "48%",
+   "label": "Extra time users spent on Instagram when given Reels (holdout test)",
+   "context": "Mosseri: 'It's insane.'",
+   "url": "https://www.ftc.gov/system/files/ftc_gov/pdf/MemorandumofOpinion.pdf"
+  },
+  {
+   "value": "58% to 72%",
+   "label": "Rise in US Instagram use when TikTok went offline, Jan 2025",
+   "context": "Teens doubled their Instagram time. Mosseri: '.01 percent wins.'",
+   "url": "https://www.ftc.gov/system/files/ftc_gov/pdf/MemorandumofOpinion.pdf"
+  },
+  {
+   "value": "150%",
+   "label": "Rise in Indians' Instagram time nine months after the 2020 TikTok ban",
+   "context": "Synthetic control rose only about 25%. India is literally a court exhibit.",
+   "url": "https://www.ftc.gov/system/files/ftc_gov/pdf/MemorandumofOpinion.pdf"
+  },
+  {
+   "value": "~1%",
+   "label": "Share of TikTok time spent in its Friends tab",
+   "context": "Friend features are a side dish on every app.",
+   "url": "https://www.ftc.gov/system/files/ftc_gov/pdf/MemorandumofOpinion.pdf"
+  },
+  {
+   "value": "~50%",
+   "label": "New young adult Facebook users with zero friends after 90 days (Meta's post-trial brief)",
+   "context": "Was 8% to 10% in 2012.",
+   "url": "https://fastcompanyme.com/technology/social-media-is-dead-meta-has-admitted-as-much-what-now/"
+  },
+  {
+   "value": "3 billion",
+   "label": "Instagram monthly active users, Sept 2025",
+   "context": "1 billion in 2018, 2 billion in 2022.",
+   "url": "https://techcrunch.com/2025/09/24/instagram-now-has-3-billion-monthly-active-users-will-test-features-to-help-users-control-their-feeds"
+  },
+  {
+   "value": "480.55 million",
+   "label": "Instagram users in India, Oct 2025 (DataReportal via Statista)",
+   "context": "vs 181.75 million in the US. CONFLICT: NapoleonCat ad-audience estimates say 508.1 million (Dec 2025) and 551 million (July 2026, cited in a sponsored ThePrint piece).",
+   "url": "https://www.statista.com/statistics/578364/countries-with-most-instagram-users/"
+  },
+  {
+   "value": "46%",
+   "label": "Reels share of US Instagram time in 2025 (Sensor Tower, reported by CNBC)",
+   "context": "Up from 37% in 2024. CONFLICT: Zuckerberg said in 2024 Reels was 50% of time globally; the court only says 'most'. Exact Meta exhibit figure not public.",
+   "url": "https://mediapost.com/publications/article/412177/most-instagram-ads-currently-run-on-reels-data-sh.html"
+  },
+  {
+   "value": ">30%",
+   "label": "Year-on-year growth in video time on Instagram, Q3 2025",
+   "context": "Reels annual revenue run rate: over $50 billion.",
+   "url": "https://s21.q4cdn.com/399680738/files/doc_financials/2025/q3/META-Q3-2025-Earnings-Call-Transcript.pdf"
+  },
+  {
+   "value": "$4.5 billion",
+   "label": "Meta's projected 2025 spend on Reels",
+   "context": "After about $4 billion in 2024.",
+   "url": "https://www.ftc.gov/system/files/ftc_gov/pdf/MemorandumofOpinion.pdf"
+  },
+  {
+   "value": "54%",
+   "label": "Meta's share of a market including TikTok in 2025 (FTC expert estimate cited by court)",
+   "context": "Down from 58% in 2022. Meta's own chart claimed under 30% with YouTube and TikTok included.",
+   "url": "https://www.ftc.gov/system/files/ftc_gov/pdf/MemorandumofOpinion.pdf"
+  },
+  {
+   "value": "90 minutes",
+   "label": "Max length of Instagram 'Features' videos in the Oct 2026 test",
+   "context": "The app built on square photos now hosts movie-length video.",
+   "url": "https://techcrunch.com/2026/10/26/watch-out-youtube-instagram-goes-from-short-form-to-90-minute-videos/"
+  }
+ ],
+ "timeline": [
+  {
+   "date": "Oct 2010",
+   "event": "Instagram launches as a photo-sharing app."
+  },
+  {
+   "date": "Apr 2012",
+   "event": "Facebook buys Instagram for $1 billion."
+  },
+  {
+   "date": "Feb 2014",
+   "event": "Facebook buys WhatsApp for $22 billion."
+  },
+  {
+   "date": "Jun 2020",
+   "event": "India bans TikTok; Meta later uses the ban as a natural experiment in court."
+  },
+  {
+   "date": "Jul 2020",
+   "event": "Instagram launches Reels (India was an early launch market) to respond to TikTok."
+  },
+  {
+   "date": "Dec 2020",
+   "event": "FTC sues Facebook claiming a monopoly in 'personal social networking'."
+  },
+  {
+   "date": "Jun 2021",
+   "event": "Judge Boasberg dismisses the first complaint; FTC refiles and the case survives in 2022."
+  },
+  {
+   "date": "2022",
+   "event": "Zuckerberg floats 'wiping everyone's graphs and having them start again' in an internal email (shown at trial)."
+  },
+  {
+   "date": "Jan 2025",
+   "event": "TikTok briefly goes dark in the US; Instagram use jumps 58% to 72%. Meta's internal surface breakdowns record 7% friend-content time on Instagram."
+  },
+  {
+   "date": "Apr 13, 2025",
+   "event": "Meta CLO Jennifer Newstead publishes 'The FTC's Weak Case Against Meta Ignores Reality'."
+  },
+  {
+   "date": "Apr 14, 2025",
+   "event": "Trial opens; Zuckerberg takes the stand, calls Facebook 'more of a broad discovery-entertainment space'."
+  },
+  {
+   "date": "May 8, 2025",
+   "event": "Mosseri testifies about Reels ('It's insane') and the TikTok outage ('jaw dropping')."
+  },
+  {
+   "date": "May 27, 2025",
+   "event": "Trial ends."
+  },
+  {
+   "date": "Aug 2025",
+   "event": "Post-trial briefs; Meta cites 'de minimis usage' of Facebook's Friends tab; FTC replies Aug 29."
+  },
+  {
+   "date": "Sep 24, 2025",
+   "event": "Instagram hits 3 billion monthly users; Mosseri: growth driven by 'DMs, Reels, and recommendations'."
+  },
+  {
+   "date": "Sep 28, 2025",
+   "event": "Instagram tests a Reels-first app in India."
+  },
+  {
+   "date": "Nov 18, 2025",
+   "event": "Boasberg rules for Meta: no monopoly, no breakup."
+  },
+  {
+   "date": "Dec 2, 2025",
+   "event": "Public (redacted) version of the 89-page opinion is filed."
+  },
+  {
+   "date": "Dec 2025",
+   "event": "Instagram TV app starts on Amazon Fire TV in the US; 'Your Algorithm' topic controls arrive for Reels."
+  },
+  {
+   "date": "Dec 31, 2025",
+   "event": "Mosseri's year-end memo: 'That feed is dead.'"
+  },
+  {
+   "date": "Jan 20, 2026",
+   "event": "FTC announces appeal to the D.C. Circuit."
+  },
+  {
+   "date": "Feb to Mar 2026",
+   "event": "Zuckerberg and Mosseri testify in the Los Angeles social media addiction trial; jury finds Meta and Google negligent on Mar 25."
+  },
+  {
+   "date": "May 22, 2026",
+   "event": "FTC files its opening appeal brief arguing the judge used the wrong time frame."
+  },
+  {
+   "date": "Oct 23 to 26, 2026",
+   "event": "Instagram lands on Apple TV and launches 90-minute 'Features' videos."
+  }
+ ],
+ "people": [
+  {
+   "name": "James E. Boasberg",
+   "role": "Chief Judge, US District Court for D.C.",
+   "why_matters": "Wrote the 89-page opinion that adopted Meta's 7% and 17% figures and ruled the FTC had not proved a current monopoly."
+  },
+  {
+   "name": "Mark Zuckerberg",
+   "role": "Meta CEO",
+   "why_matters": "Testified Facebook became a 'discovery-entertainment space'; his old emails on buying Instagram were the FTC's core evidence."
+  },
+  {
+   "name": "Adam Mosseri",
+   "role": "Head of Instagram",
+   "why_matters": "Gave the Reels holdout and TikTok outage testimony; publicly says growth comes from DMs, Reels and recommendations and that 'that feed is dead'."
+  },
+  {
+   "name": "Jennifer Newstead",
+   "role": "Meta Chief Legal Officer",
+   "why_matters": "Authored Meta's public case that the FTC 'gerrymandered a fictitious market'; issued Meta's statement after the win."
+  },
+  {
+   "name": "Tom Alison",
+   "role": "Head of Facebook",
+   "why_matters": "Testified TikTok is 'a very strong competitor'; wrote internally 'Is TikTok chasing Facebook?'"
+  },
+  {
+   "name": "Daniel Matheson",
+   "role": "FTC lead trial lawyer",
+   "why_matters": "Argued Zuckerberg bought Instagram because he saw it as a threat."
+  },
+  {
+   "name": "Mark C. Hansen",
+   "role": "Meta's lead trial lawyer (Politico spells it 'Marc')",
+   "why_matters": "Called the FTC's four-app market 'indefensible' and 'gerrymandering'."
+  },
+  {
+   "name": "C. Scott Hemphill",
+   "role": "FTC economic expert",
+   "why_matters": "His rebuttal estimate (54% share in 2025 with TikTok) was used by the judge to show Meta's share was falling."
+  },
+  {
+   "name": "John List",
+   "role": "Economist, Meta's expert",
+   "why_matters": "Ran the payment experiment and the India TikTok-ban synthetic control the judge relied on."
+  },
+  {
+   "name": "Joe Simonson",
+   "role": "FTC spokesperson",
+   "why_matters": "Said the FTC was 'deeply disappointed' and the deck was 'always stacked against us' with Boasberg."
+  },
+  {
+   "name": "Tessa Lyons",
+   "role": "Instagram VP of Product",
+   "why_matters": "Pushed long-form 'Features' and the TV app; the next step away from friends' photos."
+  },
+  {
+   "name": "Arun Srinivas",
+   "role": "MD and Head, Meta India",
+   "why_matters": "Says 'Reels is India's leading short-form video platform'; India is Instagram's biggest user base."
+  }
+ ],
+ "audience_talk": {
+  "summary": "Real audiences already believe the core claim, they just never heard Meta say it under oath. On the big 'why nobody posts anymore' videos (BBC Global 1.37M views, Firstpost Vantage 2.3M), the top comments call social media 'junk mail', 'commercial television' and 'ad platforms, not social platforms'. A second camp says the social part never died, it moved to the group chat; this is exactly what Mosseri says about DMs. Indian viewers add a sharper twist: posting stopped but scrolling did not. 'Posting doesn't means they are not scrolling' is the most-liked comment (13K) on Firstpost's video, and Mohak Mangal's reels-addiction video is full of students who deleted Instagram and moved to YouTube Shorts. On trial and verdict news, US commenters see the ruling as Meta escaping, while a few argue buying rivals is normal business. Creators are annoyed that Instagram copies YouTube without paying like YouTube. The funny bits: people laughing that they 'thought I'm the one who stopped posting', and Hindi commenters convinced Instagram listens to them 'danke ki chot par'. Almost nobody in comments knows the 7% number or that it came from Meta's own lawyers, which is the reel's opening.",
+  "themes": [
+   {
+    "theme": "Social media turned into TV and ads",
+    "share": "dominant",
+    "what_they_say": "The biggest-liked comments on every 'why nobody posts' video say the apps stopped being about people and became broadcast channels for ads, influencers and strangers. This is Meta's courtroom argument, said angrily.",
+    "quotes": [
+     {
+      "text": "Basically, social media is becoming the new junk mail.",
+      "platform": "YouTube",
+      "likes": 11000,
+      "url": "https://www.youtube.com/watch?v=bN4MNdCAnWA"
+     },
+     {
+      "text": "In other words, social media has morphed into commercial television: something broadcasting junk at you that you didn't ask for",
+      "platform": "YouTube",
+      "likes": 8600,
+      "url": "https://www.youtube.com/watch?v=bN4MNdCAnWA"
+     },
+     {
+      "text": "They're ad platforms, not social platforms.",
+      "platform": "YouTube",
+      "likes": 3200,
+      "url": "https://www.youtube.com/watch?v=bN4MNdCAnWA"
+     },
+     {
+      "text": "When it went from Social Networks to Social Media, we as the users lost out on human connection.",
+      "platform": "YouTube",
+      "likes": 39,
+      "url": "https://www.youtube.com/watch?v=bN4MNdCAnWA"
+     },
+     {
+      "text": "\"Social media has become less social\" really sums it up for me",
+      "platform": "YouTube",
+      "likes": 1100,
+      "url": "https://www.youtube.com/watch?v=bN4MNdCAnWA"
+     },
+     {
+      "text": "Social media got gentrified.",
+      "platform": "YouTube",
+      "likes": 27,
+      "url": "https://www.youtube.com/watch?v=fQ274ieBfcE"
+     }
+    ]
+   },
+   {
+    "theme": "We still share, just in the group chat",
+    "share": "common",
+    "what_they_say": "People describe moving everyday posts into DMs and family groups. This matches Mosseri's line that 'the primary way people share now is in DMs' and is the strongest counter to 'Instagram isn't social'.",
+    "quotes": [
+     {
+      "text": "My mundane posts (meals I made, cute pictures of my dog, silly little nothings) go into the group chat with either friends or family instead of on any social media",
+      "platform": "YouTube",
+      "likes": 422,
+      "url": "https://www.youtube.com/watch?v=fQ274ieBfcE"
+     },
+     {
+      "text": "It feels like casual posting has moved to the group chat spaces.",
+      "platform": "YouTube",
+      "likes": 41,
+      "url": "https://www.youtube.com/watch?v=fQ274ieBfcE"
+     },
+     {
+      "text": "When I look to all my friends and family, we are already in a zero posting stage. We are texting or meeting each other, like it was before social media.",
+      "platform": "YouTube",
+      "likes": 612,
+      "url": "https://www.youtube.com/watch?v=bN4MNdCAnWA"
+     },
+     {
+      "text": "many people actually dont want to tell others whats happening in their lives anymore",
+      "platform": "YouTube",
+      "likes": 2700,
+      "url": "https://www.youtube.com/watch?v=gXnNvtbsKf8"
+     },
+     {
+      "text": "Because people realize that many things should stay personal",
+      "platform": "YouTube",
+      "likes": 5000,
+      "url": "https://www.youtube.com/watch?v=gXnNvtbsKf8"
+     }
+    ]
+   },
+   {
+    "theme": "Nobody posts, everybody scrolls (reels addiction)",
+    "share": "dominant",
+    "what_they_say": "Indian audiences in particular push back on 'posting zero': people stopped posting but never stopped watching. Reels addiction, students and lost focus dominate Hindi and Hinglish threads.",
+    "quotes": [
+     {
+      "text": "Posting doesn't means they are not scrolling.....scrolling addiction is the silent epidemic that is destroying generations....",
+      "platform": "YouTube",
+      "likes": 13000,
+      "url": "https://www.youtube.com/watch?v=gXnNvtbsKf8"
+     },
+     {
+      "text": "The doomscroling is the real challenge.  People might not be posting but the hours spent looking at other people who are posting is the scary part",
+      "platform": "YouTube",
+      "likes": 176,
+      "url": "https://www.youtube.com/watch?v=gXnNvtbsKf8"
+     },
+     {
+      "text": "2010 : internet is the escape from real world\n2025 : real world is the escape from internet",
+      "platform": "YouTube",
+      "likes": 2600,
+      "url": "https://www.youtube.com/watch?v=PwYvpwzCsio"
+     },
+     {
+      "text": "If something is free, you are the product. Instagram is free but we pay the price in terms of time and mental peace.",
+      "platform": "YouTube",
+      "likes": 2300,
+      "url": "https://www.youtube.com/watch?v=PwYvpwzCsio"
+     },
+     {
+      "text": "deleted instagram a year ago to focus on studies. now i have the entire day to watch youtube shorts.",
+      "platform": "YouTube",
+      "likes": 257,
+      "url": "https://www.youtube.com/watch?v=PwYvpwzCsio"
+     },
+     {
+      "text": "YouTube se reels hatana chahiye",
+      "platform": "YouTube",
+      "likes": 13,
+      "url": "https://www.youtube.com/watch?v=5XuLB-aJyno"
+     }
+    ]
+   },
+   {
+    "theme": "I miss seeing my actual friends",
+    "share": "common",
+    "what_they_say": "Nostalgia for a chronological feed of friends' photos, and anger that Reels and ads buried them. Many blame Meta's algorithm; the court found the bigger cause is that friends post less.",
+    "quotes": [
+     {
+      "text": "I miss just seeing what my friends were doing every now and then on Instagram. All the ads and recommended accounts, the algorithm changes just keep making Instagram unbearable, and they never listened.",
+      "platform": "YouTube",
+      "likes": 533,
+      "url": "https://www.youtube.com/watch?v=fQ274ieBfcE"
+     },
+     {
+      "text": "I missed Instagram when it was just for pictures and your feed was chronological and you knew when you caught up. same for Tumblr. and how YouTube felt like sitting down with a friend and engaging in whatever hobby they have. Nowadays it's all just so performative and high production that sometimes lacks the genuine feeling it used to have. I just feel like I'm watching adds 100% of the time since EVERYONE is trying to sell something",
+      "platform": "YouTube",
+      "likes": 705,
+      "url": "https://www.youtube.com/watch?v=mwIYwsONFes"
+     },
+     {
+      "text": "I miss Instagram just being photos my friends took - can't they split off all the extra stuff",
+      "platform": "YouTube",
+      "likes": 15,
+      "url": "https://www.youtube.com/watch?v=sxizdQ2hRfk"
+     },
+     {
+      "text": "OMG, SO TRUE. I miss the old social media days. Earlier it used to be a personal photo album, now it's like a product catalogue.",
+      "platform": "YouTube",
+      "likes": 4,
+      "url": "https://www.youtube.com/watch?v=gXnNvtbsKf8"
+     },
+     {
+      "text": "I personally feel that social media died when TikTok was introduced, and Instagram introduced reels. Now everyone is making content, everyone wants to make money out of it, and it is over-saturated. There used to be something so organic and real about social media in the past, where you could connect with communities, now it is just another form of dystopian mass media",
+      "platform": "YouTube",
+      "likes": 1900,
+      "url": "https://www.youtube.com/watch?v=mwIYwsONFes"
+     }
+    ]
+   },
+   {
+    "theme": "Meta got away with it",
+    "share": "common",
+    "what_they_say": "On US news uploads about the trial and verdict, viewers see the ruling as big tech buying its way out, with a minority saying buying rivals is normal business.",
+    "quotes": [
+     {
+      "text": "Meta and Alphabet should both be forced to breakup.",
+      "platform": "YouTube",
+      "likes": 59,
+      "url": "https://www.youtube.com/watch?v=niNfBiM2VgQ"
+     },
+     {
+      "text": "of course they won. they control everything",
+      "platform": "YouTube",
+      "likes": 4,
+      "url": "https://www.youtube.com/watch?v=M_UxfpBRUFk"
+     },
+     {
+      "text": "LOL it doesn’t violate anti trust?  Really?  What’s their competition?",
+      "platform": "YouTube",
+      "likes": 0,
+      "url": "https://www.youtube.com/watch?v=M_UxfpBRUFk"
+     },
+     {
+      "text": "Literally all the big corporations do this exact same practice of buying out potential competition….",
+      "platform": "YouTube",
+      "likes": 8,
+      "url": "https://www.youtube.com/watch?v=B1LFSdyGNvg"
+     },
+     {
+      "text": "Waste of taxpayers money…they wont be able to break it up because it’s not a monopoly",
+      "platform": "YouTube",
+      "likes": 5,
+      "url": "https://www.youtube.com/watch?v=B1LFSdyGNvg"
+     }
+    ]
+   },
+   {
+    "theme": "Creators: Instagram wants to be YouTube without paying like YouTube",
+    "share": "niche",
+    "what_they_say": "Under the Colin and Samir interview with Mosseri, creators complain that Instagram is chasing long-form video but lacks YouTube's revenue share.",
+    "quotes": [
+     {
+      "text": "Soooo it’s YouTube but with no monetization and a worse algorithm 😑",
+      "platform": "YouTube",
+      "likes": 208,
+      "url": "https://www.youtube.com/watch?v=sxizdQ2hRfk"
+     },
+     {
+      "text": "Meta will always receive only the dregs of creativity until they start paying creators. No self-respecting creator is going to prioritise your platform if you don’t prioritise us.",
+      "platform": "YouTube",
+      "likes": 64,
+      "url": "https://www.youtube.com/watch?v=sxizdQ2hRfk"
+     },
+     {
+      "text": "Instagram doesn't know what it wants to be anymore. I notice I rarely scroll through it anymore. I only post and then leave. Maybe like 2 or 3 post. He's really ruin the app",
+      "platform": "YouTube",
+      "likes": 6,
+      "url": "https://www.youtube.com/watch?v=sxizdQ2hRfk"
+     }
+    ]
+   },
+   {
+    "theme": "The algorithm knows (and listens to) me",
+    "share": "niche",
+    "what_they_say": "Hindi comments under The Lallantop's Mosseri clip insist the phone listens. Useful because it shows how Indian users experience recommendations: as surveillance, not as friends.",
+    "quotes": [
+     {
+      "text": "Chori se nahi, danke ki chot par din dahade sunta hai",
+      "platform": "YouTube",
+      "likes": 0,
+      "url": "https://www.youtube.com/watch?v=zxZjyyKRl_k"
+     },
+     {
+      "text": "Instagram hi nhi google bhi or dusre app bhi isi trah se kr rhe h aap jo bolte h vo hi dikha deta h next add m",
+      "platform": "YouTube",
+      "likes": 1,
+      "url": "https://www.youtube.com/watch?v=zxZjyyKRl_k"
+     },
+     {
+      "text": "Instagram bharat me ban hona chahiye ...baccho ki zindagi kharab kar raha hai....",
+      "platform": "YouTube",
+      "likes": 0,
+      "url": "https://www.youtube.com/watch?v=zxZjyyKRl_k"
+     }
+    ]
+   }
+  ],
+  "questions_people_ask": [
+   "Why don't I see my friends' posts on Instagram anymore?",
+   "Is Instagram even social media now or just TikTok with a camera?",
+   "Did Meta lose Instagram and WhatsApp in the FTC case? (No.)",
+   "If Meta is not a monopoly, who is its competition?",
+   "Can I get a chronological or friends-only feed back?",
+   "Why does Instagram open straight into Reels now?",
+   "Does Instagram listen to my conversations to pick reels and ads?",
+   "Will Instagram pay creators for long videos like YouTube does?",
+   "Is the FTC still fighting the case? (Yes, appeal pending in the D.C. Circuit.)",
+   "If nobody posts, why does everyone still spend hours scrolling?"
+  ],
+  "search_and_trend_notes": "Spikes: April 14 to 16, 2025 (Zuckerberg testimony, 'Facebook no longer about friends' headlines), Nov 18, 2025 (verdict), Dec 31, 2025 to early Jan 2026 (Mosseri memo 'that feed is dead', 'authenticity is infinitely reproducible'), Jan 20, 2026 (FTC appeal), Oct 26, 2026 (90-minute Features). Running memes: 'posting zero' / 'nobody posts anymore', 'dead internet theory', 'Instagram is TikTok now' (Triggered Insaan's 'Instagram Reels Has Actually Become Tiktok Now' roast has 14.3M views), 'Instagram is listening to me'. Indian search interest centres on reels addiction and algorithm hacks ('Instagram algorithm 2026 explained' videos by Click Ankit and Sunny Gala) rather than the antitrust case, which got little Indian coverage (NDTV Profit, moneycontrol uploads under 2K views). That gap is the opportunity."
+ },
+ "perception": {
+  "mainstream_view": "Most people feel Instagram has become 'just reels and ads' and blame Meta's algorithm for hiding friends. They do not know Meta itself argued this in court, or that the judge found the main cause is that friends post less publicly and share in DMs instead.",
+  "camps": [
+   {
+    "name": "It's TV now",
+    "believes": "Instagram is an entertainment and ad machine; 'social' is marketing.",
+    "who": "Top commenters on BBC, Lorenz and Mina Le videos; Futurism and Fast Company headline writers."
+   },
+   {
+    "name": "Social moved to DMs",
+    "believes": "Friendship on Instagram is alive, just private: DMs, close friends, group chats.",
+    "who": "Mosseri, Meta; many 20-somethings describing group-chat sharing."
+   },
+   {
+    "name": "Antitrust skeptics of Meta",
+    "believes": "Meta bought Instagram and WhatsApp to kill rivals and redefined itself to escape; the ruling is wrong.",
+    "who": "FTC, state attorneys general amicus, American Antitrust Institute, US commenters."
+   },
+   {
+    "name": "Market realists",
+    "believes": "TikTok's rise proves there was no monopoly; the court followed evidence.",
+    "who": "Judge Boasberg, US Chamber of Commerce, Washington Legal Foundation, Meta."
+   },
+   {
+    "name": "Addiction critics",
+    "believes": "Whether social or entertainment, the product is built to maximise time and harms young users.",
+    "who": "LA addiction-trial plaintiffs, Indian parents and students, Mohak Mangal and DD News audiences."
+   }
+  ],
+  "myths": [
+   {
+    "myth": "Meta admitted in court that 'Instagram is not a social network.'",
+    "reality": "No such quote was found. Meta argued the FTC's 'personal social networking' market was 'gerrymandered' and 'fictitious' and that Instagram competes with TikTok and YouTube. The judge wrote 'Instagram is less social than the FTC thinks.'",
+    "url": "https://about.fb.com/news/2025/04/the-ftcs-case-against-meta-defies-reality/"
+   },
+   {
+    "myth": "Only 7% of what you see on Instagram is from friends, everywhere.",
+    "reality": "7% is the share of US users' Instagram time spent viewing friends' content (Jan 2025). It is US data, and it excludes time in DMs. Zuckerberg's separate estimate was about 10% of Instagram content from friends.",
+    "url": "https://www.ftc.gov/system/files/ftc_gov/pdf/MemorandumofOpinion.pdf"
+   },
+   {
+    "myth": "Instagram's algorithm is hiding your friends' posts.",
+    "reality": "The court found friend content fell because people post less; an Instagram deck said 'We are running out of [friends and family] inventory.' Boosting friend content by 20% barely changed time spent.",
+    "url": "https://www.ftc.gov/system/files/ftc_gov/pdf/MemorandumofOpinion.pdf"
+   },
+   {
+    "myth": "Meta lost the case / had to sell Instagram.",
+    "reality": "Meta won on Nov 18, 2025. Nothing was sold. The FTC appealed in Jan 2026; the appeal is pending.",
+    "url": "https://www.npr.org/2025/11/18/nx-s1-5495626/meta-ftc-instagram-whatsapp-antitrust-ruling"
+   },
+   {
+    "myth": "Nobody uses Instagram socially anymore.",
+    "reality": "Mosseri says 'way more photos and videos' are shared in DMs than in Stories, and DMs are one of the three growth drivers behind 3 billion monthly users.",
+    "url": "https://www.yahoo.com/news/instagram-head-adam-mosseri-paradigm-100002931.html"
+   }
+  ],
+  "what_nobody_is_saying": [
+   "India is literally a court exhibit: the 2020 TikTok ban, where Instagram time jumped 150%, helped prove Instagram and TikTok are substitutes. Indian coverage of the case barely exists.",
+   "The same argument cuts both ways: 'we are an entertainment app fighting for your time' won Meta the antitrust case, and the same time-maximising design is what the March 2026 LA addiction jury held against it.",
+   "The 7% figure is about Americans. Mosseri says India's usage patterns are 'leading indicators for global trends', so India's own friend-content share could be even lower, but nobody has published it.",
+   "Your followers are not your audience anymore. If friends are 7% of time, creators compete mostly in unconnected recommendations, where 'sends' (DM shares) matter, so the DM shift and the Reels shift are the same story.",
+   "Meta's lawyers and its own critics now agree on the facts. Commenters screaming 'it's just ads and reels' are, unknowingly, repeating Meta's winning defence.",
+   "Mosseri's U-turns are the tell: from 'we are not doing long-form' (July 2024) to 90-minute Features (Oct 2026), from square photos to 'that feed is dead'."
+  ]
+ },
+ "lenses": [
+  {
+   "name": "Courtroom confession",
+   "angle": "Meta's own lawyers proved Instagram is barely about friends: 7% of time. They said it to avoid a breakup, and it worked.",
+   "hook": "Meta told a judge you barely see your friends on Instagram.",
+   "structure": "1) The stat on screen: 7%. 2) Why Meta wanted it public: FTC breakup threat. 3) Judge's line 'Instagram is less social than the FTC thinks'. 4) Meta wins. 5) Question: so what is Instagram now?",
+   "emotion": "curiosity",
+   "why_it_could_work": "Counter-intuitive source (the company itself) plus a single killer number.",
+   "risk": "Must not claim Meta said the exact words 'not a social network'.",
+   "fit": "green screen"
+  },
+  {
+   "name": "Headline vs transcript",
+   "angle": "Fact-check: what Meta actually said versus what headlines claimed.",
+   "hook": "Every headline said Meta admitted social media is dead. Did it?",
+   "structure": "1) Show 3 headlines. 2) Show the real words: 'discovery-entertainment space', 'gerrymandered'. 3) The real stat and what it measures. 4) Verdict: partly true. 5) The nuance: DMs.",
+   "emotion": "curiosity",
+   "why_it_could_work": "Builds trust; creators love 'actually' content; comment wars on both sides.",
+   "risk": "Can feel pedantic if slow; keep each beat under 8 seconds.",
+   "fit": "screen recording"
+  },
+  {
+   "name": "Your friends moved to DMs",
+   "angle": "Instagram did not stop being social. The social part moved into private chats, and Meta redesigned the app around it.",
+   "hook": "Your friends didn't leave Instagram. They moved into your DMs.",
+   "structure": "1) Feed vs DM visual. 2) Mosseri: more photos in DMs than Stories. 3) 3 billion users driven by DMs, Reels, recommendations. 4) India Reels-first test with DMs one tap away. 5) Ask: when did you last post vs send a reel?",
+   "emotion": "nostalgia",
+   "why_it_could_work": "Relatable; every viewer has a 'reels sent to friends' chat.",
+   "risk": "Less shocking than the 7% opener; pair with it.",
+   "fit": "talking head"
+  },
+  {
+   "name": "India was the evidence",
+   "angle": "India's TikTok ban became proof in a US court that Instagram is basically TikTok.",
+   "hook": "India accidentally helped Meta win its biggest court case.",
+   "structure": "1) June 2020 TikTok ban. 2) Indians' Instagram time +150% in nine months. 3) Meta's expert used it in court. 4) Judge: TikTok alone defeats FTC's case. 5) India is now Instagram's biggest market and Reels-first test bed.",
+   "emotion": "pride",
+   "why_it_could_work": "Desi angle on a global story nobody in India covered.",
+   "risk": "Pride framing should not glamorise addiction; add one line on time spent.",
+   "fit": "b-roll VO"
+  },
+  {
+   "name": "Creator playbook",
+   "angle": "If friends are 7% of time, your followers are not your audience; strangers and DM shares are.",
+   "hook": "If you're a creator, this court case changes your strategy.",
+   "structure": "1) 7% stat. 2) Reels shown to non-followers first. 3) Sends per reach matter. 4) Trial reels and originality rules. 5) Make things people forward to one friend.",
+   "emotion": "curiosity",
+   "why_it_could_work": "Actionable; saves and shares from aspiring creators.",
+   "risk": "Algorithm claims age fast; cite Mosseri's stated signals only.",
+   "fit": "talking head"
+  },
+  {
+   "name": "The double-edged defence",
+   "angle": "'We are an entertainment app built to hold your time' saved Meta in one court and hurt it in another.",
+   "hook": "Meta won one trial by saying exactly what lost it another.",
+   "structure": "1) Antitrust: we compete with TikTok for your time. 2) Reels holdout +48%. 3) LA jury March 2026: built to be addictive, negligent. 4) Same facts, two verdicts. 5) What it means for your screen time.",
+   "emotion": "outrage",
+   "why_it_could_work": "Smart irony; high comment debate.",
+   "risk": "Legal nuance: different courts, different claims; addiction case details and damages vary by outlet.",
+   "fit": "data graphic"
+  },
+  {
+   "name": "Mosseri's U-turns",
+   "angle": "Track Instagram's boss changing his mind: square photos, 'not long-form', then 'that feed is dead' and 90-minute videos.",
+   "hook": "Instagram's boss said no to this. Two years later, he did it.",
+   "structure": "1) 2024: 'no long-form'. 2) 2025: Reels 'insane' +48%. 3) Dec 2025: 'That feed is dead.' 4) Oct 2026: 90-minute Features. 5) Instagram is becoming YouTube.",
+   "emotion": "humour",
+   "why_it_could_work": "Quote-collage format is fast and funny.",
+   "risk": "Quote accuracy; only use verified lines.",
+   "fit": "b-roll VO"
+  },
+  {
+   "name": "Count your own feed",
+   "angle": "Live experiment: scroll 50 items and count friends; compare to Meta's 7%.",
+   "hook": "I scrolled 50 posts. Guess how many were my friends.",
+   "structure": "1) Start screen record with counter. 2) Tally friends vs strangers vs ads. 3) Reveal count. 4) Meta's number: 7% of time. 5) Invite viewers to try and comment their number.",
+   "emotion": "curiosity",
+   "why_it_could_work": "Participatory; comment bait built in.",
+   "risk": "Your personal feed is not a sample; say so.",
+   "fit": "screen recording"
+  },
+  {
+   "name": "The river judge",
+   "angle": "A judge quoted Heraclitus to say apps change faster than the law; by the time a case ends, the app is different.",
+   "hook": "A US judge used a Greek philosopher to save Instagram.",
+   "structure": "1) Heraclitus quote. 2) Case filed 2020, app then vs now. 3) 'Those versions of Meta's apps are gone.' 4) Verdict. 5) Is the law always five years late?",
+   "emotion": "awe",
+   "why_it_could_work": "Literary hook stands out in a feed of rants.",
+   "risk": "Abstract; needs strong visuals.",
+   "fit": "b-roll VO"
+  },
+  {
+   "name": "Wipe your friends",
+   "angle": "Zuckerberg once floated 'wiping everyone's graphs' to make Facebook relevant again; friends were already a problem in 2022.",
+   "hook": "Zuckerberg once wanted to delete all your Facebook friends.",
+   "structure": "1) The 2022 email. 2) Why: friend graphs were stale. 3) Meta's brief: half of new young users have zero friends after 90 days. 4) Answer was Reels instead. 5) Punchline.",
+   "emotion": "humour",
+   "why_it_could_work": "Absurd true story; shareable.",
+   "risk": "It was an idea, not implemented; say 'floated'.",
+   "fit": "skit"
+  }
+ ],
+ "hooks": [
+  {
+   "line": "Meta told a judge you barely see your friends on Instagram.",
+   "type": "contrarian"
+  },
+  {
+   "line": "7%. That's how much of your Instagram time is friends.",
+   "type": "stat"
+  },
+  {
+   "line": "Instagram's own lawyers argued it isn't really about friends anymore.",
+   "type": "contrarian"
+  },
+  {
+   "line": "When did you last post on your grid? Exactly.",
+   "type": "question"
+  },
+  {
+   "line": "Your friends didn't leave Instagram. They moved into your DMs.",
+   "type": "story"
+  },
+  {
+   "line": "India accidentally helped Meta win its biggest court case.",
+   "type": "story"
+  },
+  {
+   "line": "A US judge quoted a Greek philosopher to save Instagram.",
+   "type": "story"
+  },
+  {
+   "line": "Meta almost lost Instagram. Reels saved it, in court.",
+   "type": "story"
+  },
+  {
+   "line": "Instagram's boss: 'That feed is dead.' His words, not mine.",
+   "type": "contrarian"
+  },
+  {
+   "line": "Is Instagram social media or just TikTok with a camera?",
+   "type": "question"
+  },
+  {
+   "line": "I scrolled 50 posts. Guess how many were my friends.",
+   "type": "visual"
+  },
+  {
+   "line": "Every headline said Meta admitted social media is dead. Did it?",
+   "type": "question"
+  },
+  {
+   "line": "Reels made people use Instagram 48% more. Mosseri called it 'insane'.",
+   "type": "stat"
+  },
+  {
+   "line": "TikTok went down for one weekend. Instagram nearly doubled.",
+   "type": "stat"
+  },
+  {
+   "line": "Zuckerberg once wanted to delete all your Facebook friends.",
+   "type": "story"
+  },
+  {
+   "line": "Meta won one trial by saying exactly what lost it another.",
+   "type": "contrarian"
+  },
+  {
+   "line": "Creators, your followers are not your audience anymore.",
+   "type": "contrarian"
+  },
+  {
+   "line": "Instagram said no to long videos. Now it allows 90 minutes.",
+   "type": "stat"
+  }
+ ],
+ "scripts": [
+  {
+   "lens": "Courtroom confession",
+   "length_sec": 60,
+   "beats": [
+    {
+     "t": "0-3s",
+     "vo": "Meta told a judge you barely see your friends on Instagram.",
+     "visual": "Creator on green screen over Instagram home feed; slam zoom on '7%'.",
+     "text_overlay": "META, IN COURT: 7%"
+    },
+    {
+     "t": "3-10s",
+     "vo": "Last year the US government tried to break Meta up and take away Instagram and WhatsApp. Their argument: Meta owns the 'friends and family' app market.",
+     "visual": "FTC seal, headline cards 'FTC v. Meta', Instagram and WhatsApp logos splitting apart.",
+     "text_overlay": "FTC: 'Sell Instagram'"
+    },
+    {
+     "t": "10-20s",
+     "vo": "Meta's answer? What friends? Its own data: Americans spend just 7% of their Instagram time on friends' content. Two years earlier it was 11%.",
+     "visual": "Bar chart animating 11% to 7% (Instagram), 22% to 17% (Facebook).",
+     "text_overlay": "Friends' content: 11% to 7%"
+    },
+    {
+     "t": "20-30s",
+     "vo": "The rest? Reels from strangers, picked by AI. Zuckerberg himself called Facebook a 'discovery-entertainment space'.",
+     "visual": "Fast scroll of Reels; Zuckerberg photo with quote card.",
+     "text_overlay": "'discovery-entertainment space'"
+    },
+    {
+     "t": "30-42s",
+     "vo": "And the judge bought it. He wrote, quote, 'Instagram is less social than the FTC thinks.' TikTok and YouTube are real competition. No monopoly. Meta keeps Instagram.",
+     "visual": "Opinion PDF screen grab highlighting the line; gavel SFX; Boasberg photo.",
+     "text_overlay": "Nov 18, 2025: Meta wins"
+    },
+    {
+     "t": "42-52s",
+     "vo": "But here's the catch. Social didn't die. It moved to your DMs. Instagram's boss says way more photos are shared in DMs than in Stories.",
+     "visual": "Screen record of a DM thread full of forwarded reels.",
+     "text_overlay": "Social moved to DMs"
+    },
+    {
+     "t": "52-60s",
+     "vo": "So be honest. When did you last post on your grid, and when did you last send a reel? Comment both.",
+     "visual": "Creator to camera, split-screen: grid post date vs DM reel count.",
+     "text_overlay": "Last post? Last reel sent?"
+    }
+   ]
+  },
+  {
+   "lens": "India was the evidence",
+   "length_sec": 45,
+   "beats": [
+    {
+     "t": "0-3s",
+     "vo": "India accidentally helped Meta win its biggest court case.",
+     "visual": "India map pulse; Instagram logo.",
+     "text_overlay": "India = Exhibit A?"
+    },
+    {
+     "t": "3-10s",
+     "vo": "June 2020. India bans TikTok. Overnight, crores of users need a new scroll.",
+     "visual": "Archive-style news ticker 'TikTok banned', phone switching apps.",
+     "text_overlay": "June 2020: TikTok ban"
+    },
+    {
+     "t": "10-20s",
+     "vo": "Meta's expert measured it. Nine months later, Indians were spending 150% more time on Instagram. Comparable countries without a ban? About 25%.",
+     "visual": "Two-line chart: India vs synthetic control.",
+     "text_overlay": "+150% vs +25%"
+    },
+    {
+     "t": "20-30s",
+     "vo": "In a US court, that was proof: if TikTok vanishes, people run to Instagram. So they're the same market. The judge agreed and Meta won in November 2025.",
+     "visual": "Opinion page 'India TikTok Ban' heading; verdict card.",
+     "text_overlay": "'TikTok alone defeats the FTC's case'"
+    },
+    {
+     "t": "30-38s",
+     "vo": "Today India is Instagram's biggest market, around 48 crore users, and the first place it tested an app that opens straight into Reels.",
+     "visual": "Meta's Reels-first test screenshots; counter 480M vs US 182M.",
+     "text_overlay": "India 480M | US 182M"
+    },
+    {
+     "t": "38-45s",
+     "vo": "Instagram's boss says India shows where the world is going. So, is your Instagram still for friends, or just for reels? Comment.",
+     "visual": "Mosseri photo with quote 'leading indicators for global trends'.",
+     "text_overlay": "Friends or reels?"
+    }
+   ]
+  }
+ ],
+ "visuals": {
+  "direction": "Courtroom-document meets phone UI. Off-white legal-paper background with black serif quotes (like the opinion PDF), interrupted by saturated Instagram gradient UI and full-bleed Reels. Big numbers in heavy condensed sans (7%, 48%, 150%) that slam in on beat. Highlighter-yellow underlines on quoted court text. Pace: cut every 1.5 to 2.5 seconds, slower on the 7% reveal. Reference styles: Mohak Mangal's data-plus-story pacing, Firstpost Vantage headline cards, Johnny Harris-style document zooms.",
+  "images": [
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Adam_Mosseri.jpg/1280px-Adam_Mosseri.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Adam_Mosseri.jpg",
+    "caption": "Adam Mosseri, Head of Instagram",
+    "credit": "TechCrunch, CC BY 2.0 (Wikimedia Commons)",
+    "use": "Quote cards: 'It's insane', 'That feed is dead'"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Head_of_Instagram_Adam_Mosseri_META_%2852321174173%29.jpg/1280px-Head_of_Instagram_Adam_Mosseri_META_%2852321174173%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Head_of_Instagram_Adam_Mosseri_META_(52321174173).jpg",
+    "caption": "Mosseri speaking on stage at a Meta event",
+    "credit": "Anthony Quintano from Mount Laurel, United States, CC BY 2.0 (Wikimedia Commons)",
+    "use": "Lens 'Mosseri's U-turns' opener"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Head_of_Instagram_Adam_Mosseri_META_%2852321290009%29_%28cropped%29.jpg/1280px-Head_of_Instagram_Adam_Mosseri_META_%2852321290009%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Head_of_Instagram_Adam_Mosseri_META_(52321290009)_(cropped).jpg",
+    "caption": "Mosseri close-up, cropped portrait",
+    "credit": "Anthony Quintano from Mount Laurel, United States, CC BY 2.0 (Wikimedia Commons)",
+    "use": "Vertical crop for green screen"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Mark_Zuckerberg_%282025%29.jpg/1280px-Mark_Zuckerberg_%282025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Mark_Zuckerberg_(2025).jpg",
+    "caption": "Mark Zuckerberg, 2025 portrait",
+    "credit": "Jeff Sainlar; Social Producer and Editor, Meta, CC BY-SA 4.0 (Wikimedia Commons)",
+    "use": "Quote card 'discovery-entertainment space'"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Mark_Zuckerberg_%282025%29_%28cropped%29.jpg/1280px-Mark_Zuckerberg_%282025%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Mark_Zuckerberg_(2025)_(cropped).jpg",
+    "caption": "Zuckerberg 2025, cropped",
+    "credit": "Jeff Sainlar; Social Producer and Editor, Meta, CC BY-SA 4.0 (Wikimedia Commons)",
+    "use": "Vertical headshot"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Mark_Zuckerberg_in_September_2025_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Mark_Zuckerberg_in_September_2025_(cropped).jpg",
+    "caption": "Zuckerberg at the White House tech dinner, Sept 2025",
+    "credit": "The White House, Public domain (Wikimedia Commons)",
+    "use": "Context: Meta's political moves during the case"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Mark_Zuckerberg_F8_2018_Keynote.jpg/1280px-Mark_Zuckerberg_F8_2018_Keynote.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Mark_Zuckerberg_F8_2018_Keynote.jpg",
+    "caption": "Zuckerberg at F8 2018 keynote",
+    "credit": "Anthony Quintano from Honolulu, HI, United States, CC BY 2.0 (Wikimedia Commons)",
+    "use": "Past era b-roll: 'friends and family' Facebook"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Boasberg_J.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Boasberg_J.jpg",
+    "caption": "Chief Judge James E. Boasberg official portrait",
+    "credit": "United States District Court for the District of Columbia, Public domain (Wikimedia Commons)",
+    "use": "Verdict beat"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/James_Boasberg_District_Judge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:James_Boasberg_District_Judge.jpg",
+    "caption": "Boasberg, District Judge portrait",
+    "credit": "United States District Court for the District of Columbia, Public domain (Wikimedia Commons)",
+    "use": "Alternate verdict card"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Meta_Platforms_Headquarters_Menlo_Park_California.jpg/1280px-Meta_Platforms_Headquarters_Menlo_Park_California.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Meta_Platforms_Headquarters_Menlo_Park_California.jpg",
+    "caption": "Entrance sign at Meta HQ, Menlo Park",
+    "credit": "LPS.1, CC0 (Wikimedia Commons)",
+    "use": "Establishing shot for Meta"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Aerial_view_of_Facebook_campus_in_Menlo_Park%2C_September_2019.JPG/1280px-Aerial_view_of_Facebook_campus_in_Menlo_Park%2C_September_2019.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Facebook_campus_in_Menlo_Park,_September_2019.JPG",
+    "caption": "Aerial view of Facebook campus, 2019",
+    "credit": "Pi.1415926535, CC BY-SA 3.0 (Wikimedia Commons)",
+    "use": "Scale and power b-roll"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/TikTok_logo.svg/1280px-TikTok_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:TikTok_logo.svg",
+    "caption": "TikTok logo",
+    "credit": "ByteDance Ltd, Public domain (Wikimedia Commons)",
+    "use": "Competitor graphic: 'TikTok alone defeats the FTC's case'"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Kevin_Systrom_2018_%2840980041741%29.jpg/1280px-Kevin_Systrom_2018_%2840980041741%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Kevin_Systrom_2018_(40980041741).jpg",
+    "caption": "Kevin Systrom in 2018, the year he left Instagram",
+    "credit": "Christopher Michel from San Francisco, USA, CC BY 2.0 (Wikimedia Commons)",
+    "use": "Timeline beat"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Using_Mobile_Phone_0251.JPG/1280px-Using_Mobile_Phone_0251.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Using_Mobile_Phone_0251.JPG",
+    "caption": "Woman in India using a mobile phone",
+    "credit": "Biswarup Ganguly, CC BY-SA 3.0 (Wikimedia Commons)",
+    "use": "India section texture"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Instagram_logo_2022.svg/1280px-Instagram_logo_2022.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Instagram_logo_2022.svg",
+    "caption": "Instagram app icon (2022 version)",
+    "credit": "Instagram, Public domain (Wikimedia Commons)",
+    "use": "Title card and end card"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Instagram_wordmark.svg/1280px-Instagram_wordmark.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Instagram_wordmark.svg",
+    "caption": "Original Instagram wordmark used 2010 to 2013",
+    "credit": "Meta Inc., Public domain (Wikimedia Commons)",
+    "use": "'Instagram then' flashback"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Threads-Instagram_combined_logo.svg/1280px-Threads-Instagram_combined_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Threads-Instagram_combined_logo.svg",
+    "caption": "Instagram and Threads combined logo",
+    "credit": "Meta Platforms, Inc., Public domain (Wikimedia Commons)",
+    "use": "Meta family-of-apps beat"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Seal_of_the_United_States_Federal_Trade_Commission.svg/1280px-Seal_of_the_United_States_Federal_Trade_Commission.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Seal_of_the_United_States_Federal_Trade_Commission.svg",
+    "caption": "Seal of the US Federal Trade Commission",
+    "credit": "Tiffany &amp; Co., Public domain (Wikimedia Commons)",
+    "use": "FTC sues beat"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Man_Controlling_Trade_statue%2C_FTC_Building%2C_Washington%2C_D.C_LCCN2011630575.tif/lossy-page1-1280px-Man_Controlling_Trade_statue%2C_FTC_Building%2C_Washington%2C_D.C_LCCN2011630575.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Man_Controlling_Trade_statue,_FTC_Building,_Washington,_D.C_LCCN2011630575.tif",
+    "caption": "'Man Controlling Trade' statue outside the FTC building, Washington DC",
+    "credit": "Michael Lantz, Public domain (Wikimedia Commons)",
+    "use": "Antitrust metaphor shot"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Relief_on_FTC.JPG/1280px-Relief_on_FTC.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Relief_on_FTC.JPG",
+    "caption": "Relief sculpture on the FTC building",
+    "credit": "AlbertHerring, Public domain (Wikimedia Commons)",
+    "use": "Texture b-roll for FTC beats"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/E._Barrett_Prettyman_Courthouse_from_NGA_East_Building.jpg/1280px-E._Barrett_Prettyman_Courthouse_from_NGA_East_Building.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:E._Barrett_Prettyman_Courthouse_from_NGA_East_Building.jpg",
+    "caption": "E. Barrett Prettyman US Courthouse, where the trial was held",
+    "credit": "Toohool, CC BY-SA 4.0 (Wikimedia Commons)",
+    "use": "Trial establishing shot"
+   },
+   {
+    "url": "https://about.fb.com/wp-content/uploads/2025/04/02_Metas-Share-of-Time-Spent.jpg?w=1200",
+    "page": "https://about.fb.com/news/2025/04/the-ftcs-case-against-meta-defies-reality/",
+    "caption": "Meta's own chart: 'Meta's Share of Time Spent' under 30% when TikTok, YouTube, Snapchat, MeWe are counted",
+    "credit": "Meta Newsroom (press material, editorial use)",
+    "use": "Meta's argument beat; contrast with judge's 54% figure"
+   },
+   {
+    "url": "https://about.fb.com/wp-content/uploads/2025/04/FTC-vs.-Meta_Header.jpg?w=1200",
+    "page": "https://about.fb.com/news/2025/04/the-ftcs-case-against-meta-defies-reality/",
+    "caption": "Header image from Meta's blog post 'The FTC's Weak Case Against Meta Ignores Reality'",
+    "credit": "Meta Newsroom (press material, editorial use)",
+    "use": "Headline vs transcript lens"
+   },
+   {
+    "url": "https://about.fb.com/wp-content/uploads/2025/09/3-up_16x9.png?w=1200",
+    "page": "https://about.fb.com/news/2025/09/in-india-instagram-debuts-a-reels-first-experience-for-its-mobile-app/",
+    "caption": "Three phones: Instagram home feed, Reels with Friends tab, and DM inbox with Notes and Map",
+    "credit": "Meta Newsroom (press material, editorial use)",
+    "use": "DMs beat; shows the new navigation"
+   },
+   {
+    "url": "https://about.fb.com/wp-content/uploads/2025/09/3-up_16x9_firstswipe_following.png?w=1200",
+    "page": "https://about.fb.com/news/2025/09/in-india-instagram-debuts-a-reels-first-experience-for-its-mobile-app/",
+    "caption": "India Reels-first test: app opens into full-screen Reels, plus the new Following tab with All, Friends, Latest",
+    "credit": "Meta Newsroom (press material, editorial use)",
+    "use": "India lens, 'opens straight into Reels'"
+   },
+   {
+    "url": "https://about.fb.com/wp-content/uploads/2025/09/547128363_811175561354766_3507705812489596251_n.png?w=1200",
+    "page": "https://about.fb.com/news/2025/09/five-years-on-reels-reigns-as-indias-top-short-form-video-platform/",
+    "caption": "Meta India 'Made on Reels' vertical collage of Indian creator and brand Reels",
+    "credit": "Meta Newsroom (press material, editorial use)",
+    "use": "India is Reels country beat (already 9:16)"
+   },
+   {
+    "url": "https://www.engadget.com/engadget/instagram-tests-new-layout-that-puts-the-spotlight-on-reels-and-dms-215407062/386d8030-a620-11f0-afbd-6d88e17c9c33.jpg",
+    "page": "https://www.engadget.com/social-media/instagram-tests-new-layout-that-puts-the-spotlight-on-reels-and-dms-215407062.html",
+    "caption": "Engadget lead image for Instagram's new layout test prioritising Reels and DMs",
+    "credit": "Engadget (editorial; check rights before use)",
+    "use": "Reference only for the nav change"
+   },
+   {
+    "url": "https://www.engadget.com/engadget/instagram-chief-ai-is-so-ubiquitous-it-will-be-more-practical-to-fingerprint-real-media-than-fake-media-202620080/872ec860-88d5-412d-8e0b-3c4947e70b54.jpg",
+    "page": "https://www.engadget.com/social-media/instagram-chief-ai-is-so-ubiquitous-it-will-be-more-practical-to-fingerprint-real-media-than-fake-media-202620080.html",
+    "caption": "Engadget lead image for Mosseri's Dec 31, 2025 memo story",
+    "credit": "Engadget (editorial; check rights before use)",
+    "use": "Reference for 'That feed is dead' beat"
+   },
+   {
+    "url": "https://about.fb.com/wp-content/uploads/2025/09/542025547_783852144390683_9099656428423244180_n.png?w=1200",
+    "page": "https://about.fb.com/news/2025/09/five-years-on-reels-reigns-as-indias-top-short-form-video-platform/",
+    "caption": "Infographic from Meta's 'Five Years On, Reels Reigns as India's Top Short-Form Video Platform' post (Ipsos survey stats)",
+    "credit": "Meta Newsroom (press material, editorial use)",
+    "use": "India stats beat; preview before use"
+   },
+   {
+    "url": "https://about.fb.com/wp-content/uploads/2025/09/542877124_1241226091354134_149751116540699335_n.png?w=1200",
+    "page": "https://about.fb.com/news/2025/09/five-years-on-reels-reigns-as-indias-top-short-form-video-platform/",
+    "caption": "Infographic from Meta's 'Five Years On, Reels Reigns as India's Top Short-Form Video Platform' post (Ipsos survey stats)",
+    "credit": "Meta Newsroom (press material, editorial use)",
+    "use": "India stats beat; preview before use"
+   },
+   {
+    "url": "https://about.fb.com/wp-content/uploads/2025/09/546370861_1724768018180464_8102100846437560857_n.png?w=1200",
+    "page": "https://about.fb.com/news/2025/09/five-years-on-reels-reigns-as-indias-top-short-form-video-platform/",
+    "caption": "Infographic from Meta's 'Five Years On, Reels Reigns as India's Top Short-Form Video Platform' post (Ipsos survey stats)",
+    "credit": "Meta Newsroom (press material, editorial use)",
+    "use": "India stats beat; preview before use"
+   },
+   {
+    "url": "https://about.fb.com/wp-content/uploads/2025/09/547391184_2272521959846283_9184251062013287072_n.png?w=1200",
+    "page": "https://about.fb.com/news/2025/09/five-years-on-reels-reigns-as-indias-top-short-form-video-platform/",
+    "caption": "Infographic from Meta's 'Five Years On, Reels Reigns as India's Top Short-Form Video Platform' post (Ipsos survey stats)",
+    "credit": "Meta Newsroom (press material, editorial use)",
+    "use": "India stats beat; preview before use"
+   }
+  ],
+  "shot_list": [
+   {
+    "shot": "Creator scrolls own Instagram home feed with a tally counter overlay (friends vs strangers vs ads)",
+    "how": "screen record",
+    "note": "Use for 'Count your own feed' lens; blur private accounts"
+   },
+   {
+    "shot": "Slow zoom on opinion PDF page 8 line 'On Instagram, that number is 7%'",
+    "how": "screen record",
+    "note": "Public court document from ftc.gov; highlight with yellow"
+   },
+   {
+    "shot": "Opinion page 69: 'Instagram is less social than the FTC thinks'",
+    "how": "screen record",
+    "note": "Key quote beat"
+   },
+   {
+    "shot": "Opinion page 1: Heraclitus river opening",
+    "how": "screen record",
+    "note": "For 'river judge' lens"
+   },
+   {
+    "shot": "DM inbox full of forwarded reels from friends",
+    "how": "shoot yourself",
+    "note": "Use a test account or blur names"
+   },
+   {
+    "shot": "Old-style grid of square photos vs today's Reels tab, side by side",
+    "how": "screen record",
+    "note": "Use own profile archive"
+   },
+   {
+    "shot": "Zuckerberg arriving at court / testifying (news footage)",
+    "how": "archive",
+    "note": "From CBS News upload niNfBiM2VgQ; fair-use length only, credit"
+   },
+   {
+    "shot": "Washington DC courthouse exterior",
+    "how": "stock",
+    "note": "E. Barrett Prettyman courthouse"
+   },
+   {
+    "shot": "Phone switching from TikTok icon to Instagram icon (India 2020 ban)",
+    "how": "AI generate",
+    "note": "Or motion graphic with logos"
+   },
+   {
+    "shot": "Line chart India vs synthetic control (+150% vs +25%)",
+    "how": "AI generate",
+    "note": "Build as motion graphic, not AI image"
+   },
+   {
+    "shot": "Friends in a cafe each staring at Reels on their phones",
+    "how": "shoot yourself",
+    "note": "Skit opener for DMs lens"
+   },
+   {
+    "shot": "Creator at desk reading Mosseri's 'That feed is dead' memo on phone",
+    "how": "shoot yourself",
+    "note": "Reaction shot"
+   },
+   {
+    "shot": "Instagram app opening straight into Reels (India test UI)",
+    "how": "screen record",
+    "note": "If your account has the test; else use Meta press image"
+   },
+   {
+    "shot": "TV in a living room playing Instagram Reels",
+    "how": "stock",
+    "note": "For 'Instagram is becoming TV' beat (TV app, Features)"
+   },
+   {
+    "shot": "Gavel and nameplate close-up",
+    "how": "stock",
+    "note": "Verdict beat"
+   },
+   {
+    "shot": "Split screen: antitrust verdict card vs LA addiction verdict card",
+    "how": "AI generate",
+    "note": "Make as text card; for double-edged lens"
+   },
+   {
+    "shot": "Hand pulling a thread from Instagram logo labelled 'friends'",
+    "how": "AI generate",
+    "note": "Metaphor visual for hook"
+   }
+  ],
+  "graphics": [
+   {
+    "idea": "Bar chart: share of time on friends' content, 2023 vs 2025",
+    "data": "Instagram 11% to 7%; Facebook 22% to 17% (US, Meta exhibits)"
+   },
+   {
+    "idea": "Donut: what Instagram's main Feed shows",
+    "data": "Original friend posts 5%; everything else 95% (US, Jan 2025)"
+   },
+   {
+    "idea": "Big number slam",
+    "data": "+48% time with Reels (holdout); +58% to +72% Instagram use during TikTok outage; Instagram time in India +150% after TikTok ban vs +25% control"
+   },
+   {
+    "idea": "Market map: FTC's market vs judge's market",
+    "data": "FTC: Facebook, Instagram, Snapchat, MeWe. Judge: plus TikTok and YouTube. Meta share: FTC expert estimate 54% in 2025 with TikTok included (58% in 2022); Meta's own chart 'under 30%' with YouTube and TikTok"
+   },
+   {
+    "idea": "Timeline ribbon",
+    "data": "2012 buy Instagram $1B; 2014 WhatsApp $22B; 2020 FTC sues + India bans TikTok + Reels; Apr 2025 trial; Nov 18, 2025 Meta wins; Jan 20, 2026 FTC appeals; Oct 2026 90-minute Features"
+   },
+   {
+    "idea": "Country comparison: Instagram users",
+    "data": "India 480.55M vs US 181.75M vs Brazil 147M (Oct 2025, DataReportal via Statista)"
+   },
+   {
+    "idea": "Quote card stack",
+    "data": "'discovery-entertainment space' (Zuckerberg, Apr 2025); 'It's insane' (Mosseri, May 2025); 'Instagram is less social than the FTC thinks' (Boasberg, Nov 2025); 'That feed is dead' (Mosseri, Dec 2025)"
+   },
+   {
+    "idea": "Headline vs reality card",
+    "data": "Headline: 'Meta wins monopoly trial, convinces judge that social networking is dead' (Ars Technica). Reality: judge said the wall between social networking and social media 'has since broken down'."
+   }
+  ],
+  "image_searches": [
+   {
+    "label": "Zuckerberg arriving at court April 2025",
+    "query": "Mark Zuckerberg arrives federal court Washington April 14 2025 FTC trial"
+   },
+   {
+    "label": "Mosseri at FTC trial",
+    "query": "Adam Mosseri arrives courthouse FTC Meta trial May 2025"
+   },
+   {
+    "label": "Courtroom sketch",
+    "query": "FTC v Meta trial courtroom sketch Zuckerberg Boasberg"
+   },
+   {
+    "label": "Judge Boasberg",
+    "query": "Chief Judge James Boasberg portrait"
+   },
+   {
+    "label": "Meta trial slide 7%",
+    "query": "Meta trial slide friends content 7% Instagram 17% Facebook"
+   },
+   {
+    "label": "Instagram 2012 app UI",
+    "query": "Instagram 2012 app interface square photos filters screenshot"
+   },
+   {
+    "label": "Instagram Reels-first India test",
+    "query": "Instagram Reels first test India new navigation DMs tab"
+   },
+   {
+    "label": "Mosseri year-end memo slides",
+    "query": "Adam Mosseri 2025 year end slides 'that feed is dead'"
+   },
+   {
+    "label": "Instagram TV app",
+    "query": "Instagram TV app Apple TV Reels screenshot 2026"
+   },
+   {
+    "label": "Instagram Features long-form",
+    "query": "Instagram Features 90 minute horizontal video announcement"
+   },
+   {
+    "label": "Indian youth scrolling reels",
+    "query": "Indian college students scrolling Instagram reels phone"
+   },
+   {
+    "label": "TikTok ban India 2020",
+    "query": "TikTok ban India June 2020 news photo"
+   },
+   {
+    "label": "FTC building",
+    "query": "Federal Trade Commission headquarters building Washington"
+   },
+   {
+    "label": "Instagram DM sharing reels",
+    "query": "Instagram direct message reel shared friends screenshot"
+   }
+  ],
+  "ai_image_prompts": [
+   "Vertical 9:16, photoreal: a smartphone on a wooden courtroom table under warm light, screen showing an Instagram-style Reels feed, a judge's gavel beside it, shallow depth of field, cinematic, no logos legible",
+   "Vertical 9:16 illustration: a giant phone as a river, tiny people on its banks holding phones, a Greek philosopher statue watching, soft painterly style, muted blues with Instagram-gradient highlights",
+   "Vertical 9:16, photoreal: five Indian college friends at a chai stall, each looking at their own phone, glowing screens, dusk, candid documentary style, nobody talking",
+   "Vertical 9:16 minimal 3D render: a pie chart where a tiny 7% slice is labelled 'friends' and the rest is a swirl of video play icons, off-white background, bold black type",
+   "Vertical 9:16 collage: torn newspaper headlines about social media being dead layered over a court document with yellow highlighter marks, editorial zine aesthetic",
+   "Vertical 9:16, photoreal: living room TV playing a vertical short video while a family sits on a sofa, warm lamp light, Indian home interior"
+  ],
+  "sound": [
+   "Courtroom tension bed: low strings or a ticking pulse under the first 10 seconds, drop to silence on the '7%' reveal",
+   "Gavel SFX on 'Meta wins'; paper-flip SFX on each opinion page zoom",
+   "Phone notification 'ding' each time a DM appears in the DMs beat",
+   "Trending audio type: slowed nostalgic piano or 'old Instagram 2014' throwback sounds for the 'I miss my friends' beat",
+   "For the humour lens, a record-scratch on the 'wipe your friends' email reveal",
+   "Keep music under VO at about -18 LUFS; avoid copyrighted tracks if posting as a branded reel"
+  ]
+ },
+ "videos": [
+  {
+   "id": "niNfBiM2VgQ",
+   "title": "Mark Zuckerberg testifies at Meta antitrust trial",
+   "channel": "CBS News",
+   "views": 73709,
+   "duration_s": 237,
+   "kind": "news",
+   "why": "Clean footage of Zuckerberg's testimony day; most-viewed trial clip (uploaded 20250414)",
+   "moment": "Arrival and stand footage, first 30s"
+  },
+  {
+   "id": "B1LFSdyGNvg",
+   "title": "Why the FTC alleges Meta is an illegal monopoly",
+   "channel": "CBS News",
+   "views": 14377,
+   "duration_s": 353,
+   "kind": "explainer",
+   "why": "CBS explainer of the FTC's monopoly theory; good for the 'personal social networking' setup (uploaded 20250415)",
+   "moment": "FTC argument section"
+  },
+  {
+   "id": "oKFNFy0qWAk",
+   "title": "Meta’s Antitrust Case Goes to Trial | EP 132",
+   "channel": "Hard Fork",
+   "views": 9331,
+   "duration_s": 4854,
+   "kind": "podcast clip",
+   "why": "Hard Fork (NYT) deep discussion of the trial; lift framing about Instagram's evolution (uploaded 20250418)",
+   "moment": "Segment on the trial"
+  },
+  {
+   "id": "ps32EijDez4",
+   "title": "Meta Faces Potential Breakup Over FTC's Monopoly Claims",
+   "channel": "Bloomberg Podcasts",
+   "views": 4704,
+   "duration_s": 391,
+   "kind": "news",
+   "why": "Bloomberg summary of the breakup stakes (uploaded 20250414)",
+   "moment": "Opening 60s"
+  },
+  {
+   "id": "M_UxfpBRUFk",
+   "title": "Meta wins antitrust case, keeps WhatsApp and Instagram",
+   "channel": "LiveNOW from FOX",
+   "views": 2444,
+   "duration_s": 364,
+   "kind": "news",
+   "why": "Verdict-day news segment (uploaded 20251120)",
+   "moment": "Anchor read of the ruling"
+  },
+  {
+   "id": "DKB3Yi-qzJA",
+   "title": "Zuckerberg’s antitrust trial reveals his big plans: ‘Buy Snapchat, wipe off Facebook friends’",
+   "channel": "The Economic Times",
+   "views": 1777,
+   "duration_s": 204,
+   "kind": "news",
+   "why": "Economic Times clip on Zuckerberg's 'wipe off Facebook friends' idea; Indian outlet (uploaded 20250416)",
+   "moment": "Email reveal"
+  },
+  {
+   "id": "0Q66w2N5H1o",
+   "title": "FTC Doc Dump Reveals Zuck's Struggle With Friends",
+   "channel": "This Week in Startups Clips",
+   "views": 27,
+   "duration_s": 207,
+   "kind": "podcast clip",
+   "why": "This Week in Startups on the trial docs and Zuckerberg's friends problem (uploaded 20250421)",
+   "moment": "Whole clip"
+  },
+  {
+   "id": "PgmYLncMg8A",
+   "title": "Analyst on Facebook's FTC lawsuit win and what it means for the stock",
+   "channel": "CNBC Television",
+   "views": 3094,
+   "duration_s": 128,
+   "kind": "news",
+   "why": "CNBC analyst on what the win means for Meta stock (uploaded 20210628)",
+   "moment": "Analyst quote"
+  },
+  {
+   "id": "55-yyE_IMTA",
+   "title": "What The FTC v. Meta Decision Means For The Future of Antitrust Enforcement | Capitalisn't Clips",
+   "channel": "Capitalisn't",
+   "views": 363,
+   "duration_s": 603,
+   "kind": "podcast clip",
+   "why": "Capitalisn't on the decision and antitrust enforcement (uploaded 20251121)",
+   "moment": "Expert framing"
+  },
+  {
+   "id": "8NrgTNrrJ94",
+   "title": "FTC v. Meta: The End of Antitrust Populism?",
+   "channel": "TechPolicy",
+   "views": 553,
+   "duration_s": 3786,
+   "kind": "podcast clip",
+   "why": "TechPolicy panel 'FTC v. Meta: The End of Antitrust Populism?' (uploaded 20251217)",
+   "moment": "Legal perspective"
+  },
+  {
+   "id": "HDQZiNZrYBM",
+   "title": "Antitrust Case: Will Facebook Lose WhatsApp And Instagram? | Big Story",
+   "channel": "moneycontrol",
+   "views": 1585,
+   "duration_s": 229,
+   "kind": "explainer",
+   "why": "moneycontrol Big Story: Indian business-media angle on the case (uploaded 20201211)",
+   "moment": "Hinglish framing reference"
+  },
+  {
+   "id": "Xkn3AoHS0rM",
+   "title": "Will Zuckerberg Lose Whatsapp & Instagram? I Meta Antitrust Trial EXPLAINED",
+   "channel": "NDTV Profit",
+   "views": 1227,
+   "duration_s": 218,
+   "kind": "explainer",
+   "why": "NDTV Profit explainer: Will Zuckerberg lose WhatsApp and Instagram (uploaded 20250416)",
+   "moment": "India coverage reference"
+  },
+  {
+   "id": "jSO77UELdF0",
+   "title": "Facebook Might Lose Instagram and Whatsapp | Meta Antitrust Case Explained",
+   "channel": "Sagar Kashyap",
+   "views": 947,
+   "duration_s": 332,
+   "kind": "explainer",
+   "why": "Sagar Kashyap Hindi explainer on the antitrust case (uploaded 20250429)",
+   "moment": "Hindi creator approach"
+  },
+  {
+   "id": "t8rTQrmtKK4",
+   "title": "Zuckerberg Testifies At Landmark Antitrust Trial That Could Force Him To Sell Instagram",
+   "channel": "NDTV World",
+   "views": 66,
+   "duration_s": 174,
+   "kind": "news",
+   "why": "NDTV World report on Zuckerberg testifying (uploaded 20250415)",
+   "moment": "Footage reference"
+  },
+  {
+   "id": "QHKFAPak5fQ",
+   "title": "How Facebook Beat The FTC’s Antitrust Lawsuit And Reached A $1 Trillion Market Cap | Forbes",
+   "channel": "Forbes",
+   "views": 8636,
+   "duration_s": 146,
+   "kind": "explainer",
+   "why": "Forbes on the 2021 dismissal; shows the case's long history (uploaded 20210701)",
+   "moment": "2021 backstory"
+  },
+  {
+   "id": "MLDqdP_ucDs",
+   "title": "Former FTC insider's take on the Meta antitrust trial",
+   "channel": "Yahoo Finance",
+   "views": 2724,
+   "duration_s": 353,
+   "kind": "interview",
+   "why": "Former FTC insider on the trial (uploaded 20250415)",
+   "moment": "Insider view on market definition"
+  },
+  {
+   "id": "gXnNvtbsKf8",
+   "title": "Why Nobody is Posting on Social Media Anymore | Vantage with Palki Sharma | N18G",
+   "channel": "Firstpost",
+   "views": 2332217,
+   "duration_s": 337,
+   "kind": "explainer",
+   "why": "Firstpost Vantage 'Why Nobody is Posting on Social Media Anymore', 2.3M views, Indian audience (uploaded 20251127)",
+   "moment": "Comment section is gold for audience voice"
+  },
+  {
+   "id": "bN4MNdCAnWA",
+   "title": "Why did our friends stop posting on social media? | BBC Global",
+   "channel": "BBC Global",
+   "views": 1374725,
+   "duration_s": 576,
+   "kind": "documentary",
+   "why": "BBC Global 'Why did our friends stop posting on social media?', 1.37M views (uploaded 20250724)",
+   "moment": "Expert lines on posting zero"
+  },
+  {
+   "id": "fQ274ieBfcE",
+   "title": "Nobody wants to post anymore!!",
+   "channel": "Taylor Lorenz",
+   "views": 159971,
+   "duration_s": 1850,
+   "kind": "podcast clip",
+   "why": "Taylor Lorenz 'Nobody wants to post anymore!!' (uploaded 20250910)",
+   "moment": "Group-chat shift discussion"
+  },
+  {
+   "id": "mwIYwsONFes",
+   "title": "why is social media not fun anymore?",
+   "channel": "Mina Le",
+   "views": 1532148,
+   "duration_s": 2580,
+   "kind": "style reference",
+   "why": "Mina Le 'why is social media not fun anymore?', 1.5M views; essay style (uploaded 20250219)",
+   "moment": "Tone reference for nostalgia beat"
+  },
+  {
+   "id": "qkdYoEEMY9A",
+   "title": "The Problem With Deleting Social Media No One Talks About",
+   "channel": "Christophersen",
+   "views": 378592,
+   "duration_s": 497,
+   "kind": "style reference",
+   "why": "Christophersen 'The Problem With Deleting Social Media No One Talks About' (uploaded 20260509)",
+   "moment": "Talking-head pacing"
+  },
+  {
+   "id": "sxizdQ2hRfk",
+   "title": "Why Instagram Completely Changed Its Mind",
+   "channel": "Colin and Samir",
+   "views": 181247,
+   "duration_s": 4299,
+   "kind": "interview",
+   "why": "Colin and Samir with Mosseri 'Why Instagram Completely Changed Its Mind' (long-form reversal) (uploaded 20261026)",
+   "moment": "Mosseri on long-form and creators"
+  },
+  {
+   "id": "zf0-2HnAXkA",
+   "title": "In conversation with Adam Mosseri - Head Of Instagram | #RealTalk | @MostlySane ​",
+   "channel": "MostlySane",
+   "views": 74488,
+   "duration_s": 998,
+   "kind": "interview",
+   "why": "MostlySane (Prajakta Koli) with Mosseri; Indian creator-host (uploaded 20250516)",
+   "moment": "India-facing Mosseri soundbites"
+  },
+  {
+   "id": "zxZjyyKRl_k",
+   "title": "क्या फोन में सच में कान लगाकर बैठा है Instagram? हेड Adam Mosseri ने सच बता दिया",
+   "channel": "The Lallantop",
+   "views": 47754,
+   "duration_s": 248,
+   "kind": "short",
+   "why": "The Lallantop Hindi clip: Mosseri on whether Instagram listens through the phone (uploaded 20261125)",
+   "moment": "Hindi framing, comment debate"
+  },
+  {
+   "id": "yQ_EWmtfWvQ",
+   "title": "The rise of taste, human authenticity and judgment in an AI world | Adam Mosseri (Head of IG)",
+   "channel": "Lenny's Podcast",
+   "views": 48972,
+   "duration_s": 4109,
+   "kind": "podcast clip",
+   "why": "Lenny's Podcast with Mosseri on taste and authenticity in an AI world (uploaded 20260709)",
+   "moment": "Authenticity and 'feed is dead' context"
+  },
+  {
+   "id": "b_MGyd8TKdQ",
+   "title": "Head of INSTAGRAM reveals secrets to GROWING in 2026",
+   "channel": "Build Your Tribe",
+   "views": 421963,
+   "duration_s": 2961,
+   "kind": "interview",
+   "why": "Build Your Tribe: Mosseri on growing in 2026 (uploaded 20250403)",
+   "moment": "Creator strategy soundbites"
+  },
+  {
+   "id": "CN8c1edTCew",
+   "title": "Head of Instagram Reveals How the Top 1% Actually Work With AI",
+   "channel": "Silicon Valley Girl",
+   "views": 222692,
+   "duration_s": 2679,
+   "kind": "interview",
+   "why": "Silicon Valley Girl with Mosseri on AI (uploaded 20261117)",
+   "moment": "AI content angle"
+  },
+  {
+   "id": "7afTeh_PQus",
+   "title": "Adam Mosseri on Instagram, Algorithms, & How To Beat TikTok",
+   "channel": "Semafor",
+   "views": 3352,
+   "duration_s": 3329,
+   "kind": "interview",
+   "why": "Semafor: Mosseri on algorithms and beating TikTok (uploaded 20251219)",
+   "moment": "TikTok competition quotes"
+  },
+  {
+   "id": "sXZlrZRkubA",
+   "title": "Line Between Organic, AI Content Getting 'More Blurred,' Says Instagram's Mosseri",
+   "channel": "Bloomberg Podcasts",
+   "views": 1555,
+   "duration_s": 1291,
+   "kind": "interview",
+   "why": "Bloomberg: Mosseri says line between organic and AI content is 'more blurred' (uploaded 20251009)",
+   "moment": "AI authenticity"
+  },
+  {
+   "id": "ZPBSKgnzWu0",
+   "title": "Adam Mosseri Returns (Head of Instagram) | Armchair Expert with Dax Shepard",
+   "channel": "Armchair Expert with Dax Shepard",
+   "views": 31807,
+   "duration_s": 5444,
+   "kind": "podcast clip",
+   "why": "Armchair Expert with Mosseri (uploaded 20260225)",
+   "moment": "Long-form personality context"
+  },
+  {
+   "id": "7a_mERQoLKY",
+   "title": "Instagram’s CEO Leaks How The Algorithm Changed",
+   "channel": "heyDominik",
+   "views": 74933,
+   "duration_s": 551,
+   "kind": "explainer",
+   "why": "heyDominik 'Instagram's CEO Leaks How The Algorithm Changed' (uploaded 20260319)",
+   "moment": "Creator-side algorithm framing"
+  },
+  {
+   "id": "P1lZvcCTFSk",
+   "title": "Instagram's NEW Algorithm | Here's What Changed in 2026 | Sunny Gala",
+   "channel": "Sunny Gala",
+   "views": 70024,
+   "duration_s": 687,
+   "kind": "explainer",
+   "why": "Sunny Gala Hindi 'Instagram's NEW Algorithm, What Changed in 2026' (uploaded 20260710)",
+   "moment": "Indian creator audience"
+  },
+  {
+   "id": "RAvC1gN-5RY",
+   "title": "Instagram Algorithm 2026 EXPLAINED 🚀 | Get More Reach, Views & Followers Fast! ( REELS ALGORITHM ) 😱",
+   "channel": "Click Ankit",
+   "views": 72780,
+   "duration_s": 605,
+   "kind": "explainer",
+   "why": "Click Ankit 'Instagram Algorithm 2026 EXPLAINED' (uploaded 20260920)",
+   "moment": "Indian creator audience"
+  },
+  {
+   "id": "PwYvpwzCsio",
+   "title": "The Scary Reels Addiction in Gen-Zs",
+   "channel": "Mohak Mangal",
+   "views": 2812101,
+   "duration_s": 1722,
+   "kind": "documentary",
+   "why": "Mohak Mangal 'The Scary Reels Addiction in Gen-Zs', 2.8M views (uploaded 20250208)",
+   "moment": "Style and audience reference for India"
+  },
+  {
+   "id": "5XuLB-aJyno",
+   "title": "Decode: Reels की लत का दिमाग पर खतरनाक असर | Sudhir Chaudhary | Social Media Addiction | Hindi News",
+   "channel": "DD News",
+   "views": 558672,
+   "duration_s": 365,
+   "kind": "news",
+   "why": "DD News Decode on reels addiction (Hindi) (uploaded 20260226)",
+   "moment": "Mass Hindi audience framing"
+  },
+  {
+   "id": "9tZm6ikavlk",
+   "title": "Instagram Reels Has Actually Become Tiktok Now - Reels Roast",
+   "channel": "Triggered Insaan",
+   "views": 14277741,
+   "duration_s": 779,
+   "kind": "style reference",
+   "why": "Triggered Insaan 'Instagram Reels Has Actually Become Tiktok Now', 14M views (uploaded 20230311)",
+   "moment": "Roast format for a comedy version"
+  },
+  {
+   "id": "P7PICWU56KI",
+   "title": "Instagram Reels - The New Age TikTok",
+   "channel": "Triggered Insaan",
+   "views": 29892779,
+   "duration_s": 508,
+   "kind": "style reference",
+   "why": "Triggered Insaan 'Instagram Reels - The New Age TikTok', 29.9M views (uploaded 20200912)",
+   "moment": "Proof Indian audience already jokes about this"
+  },
+  {
+   "id": "SfBa5RZSrNQ",
+   "title": "Instagram atinge a marca de 3 bilhões de usuários ativos",
+   "channel": "Olhar Digital",
+   "views": 379,
+   "duration_s": 305,
+   "kind": "news",
+   "why": "Olhar Digital: Instagram hits 3 billion active users (uploaded 20250925)",
+   "moment": "Milestone b-roll reference"
+  },
+  {
+   "id": "X9ZXhDyBN4k",
+   "title": "When Will Instagram Pay their Creators?",
+   "channel": "WVFRM Podcast",
+   "views": 133426,
+   "duration_s": 3126,
+   "kind": "podcast clip",
+   "why": "WVFRM (MKBHD) 'When Will Instagram Pay their Creators?' (uploaded 20251014)",
+   "moment": "Creator economics angle"
+  }
+ ],
+ "creator_refs": [
+  {
+   "name": "Mohak Mangal",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=PwYvpwzCsio",
+   "steal": "Open on a personal confession, then stack 3 hard numbers; ends with a 'delete it' challenge that floods comments"
+  },
+  {
+   "name": "Firstpost Vantage (Palki Sharma)",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=gXnNvtbsKf8",
+   "steal": "Headline-card pacing and a confident 'here is the trend' anchor read for a global story"
+  },
+  {
+   "name": "BBC Global",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=bN4MNdCAnWA",
+   "steal": "Simple question title ('Why did our friends stop posting?') that invites people to answer about themselves"
+  },
+  {
+   "name": "Taylor Lorenz",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=fQ274ieBfcE",
+   "steal": "Internet-culture framing: 'posting zero' and group chats as the new feed"
+  },
+  {
+   "name": "Triggered Insaan",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=9tZm6ikavlk",
+   "steal": "Roast format; a comedy cut of 'Instagram is TikTok now' with the court stat as punchline"
+  },
+  {
+   "name": "The Lallantop",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=zxZjyyKRl_k",
+   "steal": "Hindi Q&A framing of a Mosseri soundbite; short, one question, one answer"
+  },
+  {
+   "name": "Colin and Samir",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=sxizdQ2hRfk",
+   "steal": "Platform-strategy interview angle: what the change means for creators"
+  },
+  {
+   "name": "heyDominik",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=7a_mERQoLKY",
+   "steal": "'CEO leaked' framing that turns a public Mosseri statement into creator tactics"
+  }
+ ],
+ "format_ideas": [
+  {
+   "format": "Carousel companion",
+   "how": "10 slides: 7% stat, 5% of feed, Reels +48%, TikTok outage, India +150%, verdict, DMs, India 480M, Mosseri 'feed is dead', question slide. Link from the reel caption."
+  },
+  {
+   "format": "Part 2: India was the evidence",
+   "how": "Follow-up reel using the 45-second India script; pin a comment on part 1 pointing to it."
+  },
+  {
+   "format": "Comment-driven experiment",
+   "how": "Ask followers to count friends in their next 20 scrolls and comment the number; make a reel compiling the results vs Meta's 7%."
+  },
+  {
+   "format": "Series: 'Said under oath'",
+   "how": "Recurring reels on what tech CEOs admitted in court (this case, the LA addiction trial, Google search case). Same visual template each time."
+  },
+  {
+   "format": "Duet/stitch-style reaction",
+   "how": "React to a Mosseri clip ('That feed is dead') with the court numbers as on-screen receipts."
+  },
+  {
+   "format": "Broadcast channel or Story poll",
+   "how": "Story poll 'Last time you posted on your grid: this month / this year / don't remember'; share results in the reel."
+  }
+ ],
+ "captions_and_cta": {
+  "captions": [
+   "Meta's lawyers told a US judge that only 7% of Americans' Instagram time goes to friends' content. The judge agreed it now competes with TikTok and YouTube, and Meta kept Instagram. Social didn't die. It moved to your DMs. Sources in comments.",
+   "Instagram in 2012: your friends' brunch. Instagram in 2025, per Meta's own court exhibits: 7% friends, mostly Reels from strangers. Kab last post kiya tha grid pe? Batao.",
+   "India's TikTok ban became evidence in a US court. Nine months after it, Instagram time in India was up 150%. That helped Meta win its biggest case. Full story in the reel."
+  ],
+  "comment_bait": [
+   "Last post on your grid vs last reel you sent a friend: drop both dates.",
+   "Is Instagram still social media for you, or just TikTok with a camera?",
+   "Scroll 20 posts right now. How many were actual friends?"
+  ],
+  "hashtags": [
+   "#Instagram",
+   "#Meta",
+   "#Reels",
+   "#FTC",
+   "#Zuckerberg",
+   "#AdamMosseri",
+   "#SocialMedia",
+   "#TechNews",
+   "#Infotainment",
+   "#InstagramAlgorithm",
+   "#CreatorEconomy",
+   "#TikTok",
+   "#DigitalIndia",
+   "#TechExplained",
+   "#Hinglish"
+  ]
+ },
+ "risks": [
+  {
+   "risk": "factual: saying Meta literally declared 'Instagram is not a social network'",
+   "mitigation": "Phrase as 'Meta argued in court that Instagram is mostly entertainment and competes with TikTok'; quote verified lines only ('discovery-entertainment space', 'gerrymandered', 'Instagram is less social than the FTC thinks' is the judge)."
+  },
+  {
+   "risk": "factual: applying the 7% to India or to all content",
+   "mitigation": "Say 'Americans' and 'time spent viewing friends' content'. Mention it excludes DMs. Note Zuckerberg's separate 10% content figure if challenged."
+  },
+  {
+   "risk": "legal: case still on appeal",
+   "mitigation": "Say 'Meta won in Nov 2025; the FTC has appealed and the case is pending' as of Dec 2026. Do not say 'case closed'."
+  },
+  {
+   "risk": "factual: conflicting Reels and India user numbers",
+   "mitigation": "Use '480 million, per DataReportal' and 'most of Instagram time is Reels (court)'; avoid stating 50% as fact."
+  },
+  {
+   "risk": "copyright: news footage and Meta press images",
+   "mitigation": "Use short clips with commentary, credit outlets on screen; prefer Commons images and the public court PDF; Meta newsroom images for editorial use only."
+  },
+  {
+   "risk": "backlash: hypocrisy of posting 'Instagram isn't social' on Instagram",
+   "mitigation": "Lean into it in the CTA ('yes, I'm saying this on Instagram'); it reads as self-aware humour."
+  },
+  {
+   "risk": "sensitive: linking to the addiction verdict",
+   "mitigation": "Keep it to one line, note it is a different court and claim, and that Meta said it was evaluating legal options; damages figures differ across outlets so skip them."
+  },
+  {
+   "risk": "both sides: ruling as 'Meta got away with it'",
+   "mitigation": "Present the FTC's view (appeal, 'deeply disappointed', timing argument) and the court's evidence (TikTok outage, India ban) together."
+  }
+ ],
+ "sources": [
+  {
+   "title": "FTC v. Meta Platforms, Memorandum Opinion (Boasberg, public version filed Dec 2, 2025)",
+   "url": "https://www.ftc.gov/system/files/ftc_gov/pdf/MemorandumofOpinion.pdf",
+   "publisher": "US District Court for D.C. via FTC"
+  },
+  {
+   "title": "Judge sides with Meta in antitrust trial, will not spin off WhatsApp and Instagram",
+   "url": "https://www.npr.org/2025/11/18/nx-s1-5495626/meta-ftc-instagram-whatsapp-antitrust-ruling",
+   "publisher": "NPR"
+  },
+  {
+   "title": "Meta wins historic antitrust case and won't have to spin off WhatsApp, Instagram",
+   "url": "https://www.pbs.org/newshour/nation/meta-wins-historic-antitrust-case-and-wont-have-to-spin-off-whatsapp-instagram",
+   "publisher": "PBS NewsHour / AP"
+  },
+  {
+   "title": "Meta reveals decline in friend content on Instagram and Facebook amid FTC trial",
+   "url": "https://www.businessinsider.jp/article/meta-reveals-decline-friend-content-instagram-facebook-amid-ftc-trial-2025-4/",
+   "publisher": "Business Insider Japan"
+  },
+  {
+   "title": "Zuckerberg testifies as FTC, Meta trade opening salvos in antitrust trial",
+   "url": "https://www.yahoo.com/news/zuckerberg-testifies-ftc-meta-trade-183153231.html",
+   "publisher": "Politico via Yahoo"
+  },
+  {
+   "title": "Meta trial: 5 key moments from Zuckerberg's testimony",
+   "url": "https://www.yahoo.com/news/meta-trial-5-key-moments-152043553.html",
+   "publisher": "Reuters via Yahoo"
+  },
+  {
+   "title": "Zuckerberg Tells Court That Facebook Is No Longer About Connecting With Friends",
+   "url": "https://futurism.com/zuckerberg-facebook-friends-meta-antitrust",
+   "publisher": "Futurism"
+  },
+  {
+   "title": "Social media is dead. Meta has admitted as much. What now?",
+   "url": "https://fastcompanyme.com/technology/social-media-is-dead-meta-has-admitted-as-much-what-now/",
+   "publisher": "Fast Company"
+  },
+  {
+   "title": "Meta wins monopoly trial, convinces judge that social networking is dead (headline only, article blocked)",
+   "url": "https://arstechnica.com/tech-policy/2025/11/meta-wins-monopoly-trial-convinces-judge-that-social-networking-is-dead/",
+   "publisher": "Ars Technica"
+  },
+  {
+   "title": "The FTC's Weak Case Against Meta Ignores Reality",
+   "url": "https://about.fb.com/news/2025/04/the-ftcs-case-against-meta-defies-reality/",
+   "publisher": "Meta (Jennifer Newstead)"
+  },
+  {
+   "title": "FTC to appeal loss in Meta monopoly case",
+   "url": "https://www.axios.com/2026/01/20/ftc-appeal-meta-monopoly-case",
+   "publisher": "Axios"
+  },
+  {
+   "title": "WLF asks D.C. Circuit to reject FTC's antitrust accusation against Meta",
+   "url": "https://www.wlf.org/2026/08/27/communicating/wlf-asks-d-c-circuit-to-reject-ftcs-implausible-antitrust-accusation-against-meta/",
+   "publisher": "Washington Legal Foundation"
+  },
+  {
+   "title": "States' amicus brief in support of FTC (D.C. Cir. No. 26-5028)",
+   "url": "https://ag.nv.gov/uploadedFiles/agnvgov/Content/News/PR/PR_Docs/2026/FTC%20v.%20Meta%20-%20States'%20Amicus%20ISO%20FTC.pdf",
+   "publisher": "Nevada Attorney General"
+  },
+  {
+   "title": "Instagram now has 3 billion monthly active users",
+   "url": "https://techcrunch.com/2025/09/24/instagram-now-has-3-billion-monthly-active-users-will-test-features-to-help-users-control-their-feeds",
+   "publisher": "TechCrunch"
+  },
+  {
+   "title": "In India, Instagram debuts a Reels-first experience for its mobile app",
+   "url": "https://about.fb.com/news/2025/09/in-india-instagram-debuts-a-reels-first-experience-for-its-mobile-app/",
+   "publisher": "Meta Newsroom"
+  },
+  {
+   "title": "Five Years On, Reels Reigns as India's Top Short-Form Video Platform",
+   "url": "https://about.fb.com/news/2025/09/five-years-on-reels-reigns-as-indias-top-short-form-video-platform/",
+   "publisher": "Meta Newsroom"
+  },
+  {
+   "title": "What is Instagram's Adam Mosseri really saying in his year-end memo",
+   "url": "https://om.co/2026/01/01/what-is-instagrams-adam-mosseri-really-saying-in-his-year-end-memo/",
+   "publisher": "Om Malik"
+  },
+  {
+   "title": "Instagram chief: AI is so ubiquitous it will be more practical to fingerprint real media than fake media",
+   "url": "https://www.engadget.com/social-media/instagram-chief-ai-is-so-ubiquitous-it-will-be-more-practical-to-fingerprint-real-media-than-fake-media-202620080.html",
+   "publisher": "Engadget"
+  },
+  {
+   "title": "Instagram head Adam Mosseri on the 'paradigm shift' from posting in public to sharing in private",
+   "url": "https://www.yahoo.com/news/instagram-head-adam-mosseri-paradigm-100002931.html",
+   "publisher": "Business Insider via Yahoo"
+  },
+  {
+   "title": "Meta Q3 2025 Earnings Call Transcript",
+   "url": "https://s21.q4cdn.com/399680738/files/doc_financials/2025/q3/META-Q3-2025-Earnings-Call-Transcript.pdf",
+   "publisher": "Meta Investor Relations"
+  },
+  {
+   "title": "Instagram's Adam Mosseri on India setting global benchmarks in social media habits",
+   "url": "https://www.storyboard18.com/how-it-works/instagrams-adam-mosseri-on-india-setting-global-benchmarks-in-social-media-habits-64230.htm",
+   "publisher": "Storyboard18"
+  },
+  {
+   "title": "Countries with the most Instagram users",
+   "url": "https://www.statista.com/statistics/578364/countries-with-most-instagram-users/",
+   "publisher": "Statista (DataReportal data)"
+  },
+  {
+   "title": "Meta's India dilemma (sponsored; NapoleonCat 551M figure)",
+   "url": "https://theprint.in/brandit/metas-india-dilemma-why-instagram-still-does-not-let-551-million-users-download-content-they-watch/3036695/",
+   "publisher": "ThePrint BrandIt"
+  },
+  {
+   "title": "Most Instagram Ads Currently Run On Reels, Data Shows",
+   "url": "https://mediapost.com/publications/article/412177/most-instagram-ads-currently-run-on-reels-data-sh.html",
+   "publisher": "MediaPost"
+  },
+  {
+   "title": "Watch out YouTube: Instagram goes from short-form to 90-minute videos",
+   "url": "https://techcrunch.com/2026/10/26/watch-out-youtube-instagram-goes-from-short-form-to-90-minute-videos/",
+   "publisher": "TechCrunch"
+  },
+  {
+   "title": "Instagram Launches Apple TV App",
+   "url": "https://macrumors.com/2026/10/25/instagram-launches-apple-tv-app",
+   "publisher": "MacRumors"
+  },
+  {
+   "title": "Mark Zuckerberg almost deleted everyone's Facebook friends",
+   "url": "https://www.yahoo.com/news/mark-zuckerberg-almost-deleted-everyone-172138684.html",
+   "publisher": "Yahoo News"
+  },
+  {
+   "title": "Jury finds Meta and Google negligent in social media harms trial",
+   "url": "https://www.npr.org/2026/03/25/nx-s1-5746125/meta-youtube-social-media-trial-verdict",
+   "publisher": "NPR"
+  },
+  {
+   "title": "Who wants photos? Instagram Reels take attention (Zuckerberg 50% Reels quote)",
+   "url": "https://routenote.com/blog/who-wants-photos-instagram-reels-take-attention/",
+   "publisher": "RouteNote"
+  }
+ ],
+ "gaps": "1) Reddit JSON and search were blocked (HTML challenge); X and Instagram comments not reachable, so audience voice is YouTube-only. 2) Meta's post-trial brief text was not read directly; its wording comes via Fast Company and the judge's summary. No source shows Meta saying the literal words 'Instagram is not a social network'. 3) The exact Reels share of Instagram time in Meta's exhibit DX 1153 is redacted or unstated; the court says only 'most'. Sensor Tower's 46% (US, 2025) comes via secondary reports of a CNBC story; Zuckerberg's 50% quote (2024) via RouteNote. 4) No India-specific friend-content figure exists publicly. 5) India user counts conflict: 480.55M (DataReportal, Oct 2025), 508.1M and 551M (NapoleonCat ad audience). 6) Ars Technica article body could not be fetched; only its headline is used. 7) D.C. Circuit appeal: latest found filing is Meta-side amicus briefs on Aug 27, 2026; no argument date or decision found. 8) LA addiction verdict damages differ by outlet ($6M NPR vs $3M Al Jazeera) and the NPR page timed out, so details come from search results. 9) The FTC's '78% share' claim appears only in a search summary of Fast Company, not verified. 10) Wikimedia rate limits (HTTP 429) blocked some image checks; a few late candidates (FTC building photo, smartphone scrolling, Systrom 2013) were dropped as unverified. All 32 listed images returned 200/206."
+}

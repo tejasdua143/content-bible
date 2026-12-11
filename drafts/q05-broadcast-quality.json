@@ -1,0 +1,139 @@
+{
+  "id": "q05-broadcast-quality",
+  "working_title": "A product designer tears down the IPL score bug (and fixes it)",
+  "lens": "Designer teardown of the score bug, tightened: one frame, the money behind the clutter, the phone test, a redesign, and a fair benchmark",
+  "why_this_lens": "The creator's real edge is product design, and nobody in Indian cricket content does design critique. This version keeps the bible's teardown idea but drops its unsourced claims (the Fox quote, 'most of India watches on a phone') and adds the ₹118 crore cause plus The Hundred's 'completely unreadable' backlash, so the critique stays fair to broadcasters.",
+  "length_sec": 56,
+  "word_count": 136,
+  "hooks": [
+    {
+      "type": "visual",
+      "vo": "Can you read this score in two seconds? Try.",
+      "visual": "Creator holds a phone in portrait right up to the lens, showing a frozen IPL broadcast frame (own screenshot). A 2-second countdown ring closes around the score bug.",
+      "text_overlay": "Read the score. 2 seconds.",
+      "bridge": "",
+      "why": "Turns the viewer into a test subject; most will fail or squint, which proves the point before any argument."
+    },
+    {
+      "type": "stat",
+      "vo": "This shrinking ad costs four and a half lakh per play.",
+      "visual": "TV frame (own recording) as the squeeze-up L-band pushes the pitch into a corner; a mono price tag '₹4.5 L / play (CTV)' pins to the ad.",
+      "text_overlay": "₹4.5 lakh. Per play.",
+      "bridge": "",
+      "why": "Every fan hates the squeeze-up; learning it is a premium product makes the clutter make sense."
+    },
+    {
+      "type": "question",
+      "vo": "Why can't you read the IPL score on your phone?",
+      "visual": "Creator squints at a phone, pulls it closer, then farther away; the bug on screen sits at real size.",
+      "text_overlay": "Why is this so small?",
+      "bridge": "",
+      "why": "Names a daily annoyance fans feel but rarely blame on design."
+    },
+    {
+      "type": "contrarian",
+      "vo": "Your IPL score bug serves advertisers first. Watch.",
+      "visual": "Frozen IPL frame; red boxes snap around each sponsor element one by one, the score box last and smallest.",
+      "text_overlay": "Built for sponsors first",
+      "bridge": "",
+      "why": "Reframes a 'bad design' complaint as a business decision, which feels like insider knowledge."
+    },
+    {
+      "type": "story",
+      "vo": "During PBKS vs RR, Star's scorecard vanished for 1.3 overs.",
+      "visual": "Black frame with a missing-score outline where the bug should sit; monospace caption 'IPL 2025, overs 13.3 to 15'.",
+      "text_overlay": "The scorecard vanished. 1.3 overs.",
+      "bridge": "",
+      "why": "A strange, real glitch cold-opens the question of what the bug is for."
+    },
+    {
+      "type": "callout",
+      "vo": "If you squint at the IPL score, this one's for you.",
+      "visual": "Creator squints hard at the camera, then puts on reading glasses as a joke.",
+      "text_overlay": "Squinting at the score?",
+      "bridge": "",
+      "why": "Calls out a shared habit; viewers send it to the friend who always asks 'kitna hua?'."
+    }
+  ],
+  "recommended_hook": 0,
+  "body": [
+    {
+      "t": "3-9s",
+      "vo": "I design products for a living. A score bug has one job: score, overs and batters, in one glance.",
+      "visual": "Creator to camera at a desk with Figma open behind. A clean wireframe draws itself: three boxes labelled SCORE, OVERS, BATTERS.",
+      "text_overlay": "1 job: read it in 1 glance"
+    },
+    {
+      "t": "9-19s",
+      "vo": "Count what sits around the IPL one. Sponsor plates. A win predictor. Sometimes an ad that shrinks the whole picture. The score fights for space.",
+      "visual": "Single frozen IPL frame (own screenshot), numbered red callouts 1, 2, 3, 4 snap onto each element, design-review style. Score box gets the last number.",
+      "text_overlay": "Score = item #4"
+    },
+    {
+      "t": "19-29s",
+      "vo": "IPL rights cost about 118 crore a match, so JioStar sells the screen. That squeeze-up costs advertisers two and a half lakh per play on mobile.",
+      "visual": "Bar chart: NFL $35.07M, IPL $15.11M (₹118 cr), EPL $11.34M per match. Cut to mono rate card: squeeze-up ₹2.5 L mobile / ₹4.5 L CTV per exposure.",
+      "text_overlay": "₹118 cr a match. ₹2.5 L per squeeze."
+    },
+    {
+      "t": "29-37s",
+      "vo": "Now put it on a six-inch phone. One fan wrote: 'hindi font too small'.",
+      "visual": "Bug scaled to true size on a phone held in portrait; creator squints. Overlay of the YouTube comment 'Score board font letter size special hindi font too small' (video WjEoOKGLwvE).",
+      "text_overlay": "'hindi font too small'"
+    },
+    {
+      "t": "37-48s",
+      "vo": "My fix. Score and overs at double size. Batters second. Sponsors share one rotating slot that never covers the pitch.",
+      "visual": "Figma timelapse: the redesign builds in three steps, then drops onto a phone mock in portrait. Brief reference: Fox Cricket UHD AR pitch map image (data on the field, not on the bug).",
+      "text_overlay": "Score 2x. Batters 2nd. 1 sponsor slot."
+    },
+    {
+      "t": "48-56s",
+      "vo": "Even Sky got it wrong once: viewers called the Hundred's graphics 'completely unreadable'. Old bug or mine, which would you put on air?",
+      "visual": "Quick insert of a Hundred 2021 graphics headline (Telegraph/Yahoo, credited). Then split screen: old IPL bug left, redesign right, both on phones.",
+      "text_overlay": "OLD or NEW? Comment."
+    }
+  ],
+  "full_vo": "Can you read this score in two seconds? Try. I design products for a living. A score bug has one job: score, overs and batters, in one glance. Count what sits around the IPL one. Sponsor plates. A win predictor. Sometimes an ad that shrinks the whole picture. The score fights for space. IPL rights cost about 118 crore a match, so JioStar sells the screen. That squeeze-up costs advertisers two and a half lakh per play on mobile. Now put it on a six-inch phone. One fan wrote: 'hindi font too small'. My fix. Score and overs at double size. Batters second. Sponsors share one rotating slot that never covers the pitch. Even Sky got it wrong once: viewers called the Hundred's graphics 'completely unreadable'. Old bug or mine, which would you put on air?",
+  "cta": "Old bug or mine, which would you put on air?",
+  "caption": "I'm a product designer, so I tore down the IPL score bug and rebuilt it for a phone. IPL rights cost about ₹118 crore a match, and you can see where that bill lands on screen. Old or new: which would you put on air?\n\n#IPL #IPL2027 #cricket #cricketbroadcast #designcritique #uxdesign #productdesign #sportsbusiness #indiancricket",
+  "fact_check": [
+    {
+      "claim": "IPL media rights 2023-27 work out to about ₹118 crore (US$15.11M) per match; NFL about $35.07M, EPL about $11.34M",
+      "source_url": "https://www.espn.com/cricket/story/_/id/34092076",
+      "confidence": "solid"
+    },
+    {
+      "claim": "JioStar holds IPL TV and digital rights after the Reliance-Disney merger",
+      "source_url": "https://www.tribuneindia.com/news/business/disney-reliance-overcome-cricket-concerns-to-win-approval-from-cci-for-8-5-bn-merger",
+      "confidence": "solid"
+    },
+    {
+      "claim": "IPL 2026 live squeeze-up ads cost ₹2.5 lakh per exposure on mobile and ₹4.5 lakh on connected TV",
+      "source_url": "https://www.exchange4media.com/ipl-2026-news/ipl-ad-rates-hold-steady-tv-at-rs18-lakh-ctv-at-rs21-lakh-as-bundled-deals-scale-153433.html",
+      "confidence": "solid"
+    },
+    {
+      "claim": "Star Sports' scorecard disappeared for about 1.3 overs during PBKS vs RR, IPL 2025 (story hook)",
+      "source_url": "https://www.crictracker.com/social-tracker-cricket/pbks-vs-rr-star-sports-scorecard-missing-13-3-to-15-overs",
+      "confidence": "solid"
+    },
+    {
+      "claim": "Viewers called Sky and BBC's 2021 Hundred graphics 'completely unreadable'",
+      "source_url": "https://sports.yahoo.com/bbc-sky-under-fire-over-134914505.html",
+      "confidence": "solid"
+    },
+    {
+      "claim": "Fan comment quoted: 'Score board font letter size special hindi font too small'",
+      "source_url": "https://www.youtube.com/watch?v=WjEoOKGLwvE",
+      "confidence": "reported"
+    }
+  ],
+  "shoot_notes": [
+    "Screen-capture your own IPL frame (JioHotstar app, portrait and landscape) and count the elements around the score before recording beat 2. If your frame shows no win predictor or squeeze-up, change the list in the VO to match what you see. Use one frozen frame with heavy annotation; no live broadcast clips.",
+    "Build the redesign in Figma first and record the timelapse; that is the payoff, so give it the full 11 seconds. Export a clean phone mock of old vs new for the final split screen and a carousel companion.",
+    "Capture Sky, Fox and Channel 7 bugs yourself (bible image_searches give the queries) if you add a benchmark grid; they are copyrighted, so keep them small, annotated and credited.",
+    "Keep it about design and money, not people: no jabs at JioStar staff, commentators or individual advertisers. Do not use the unverified 25fps or '70% ads' claims.",
+    "Recheck on posting day that squeeze-up rates are still the IPL 2026 figures and say 'IPL 2026 rates' in the caption if IPL 2027 rate cards are out by then."
+  ]
+}

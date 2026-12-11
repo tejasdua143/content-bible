@@ -1,0 +1,170 @@
+{
+ "id": "i05-gta6-hype",
+ "working_title": "3 weeks later: is GTA 6 worth the hype in India?",
+ "lens": "India watched it, didn't play it",
+ "why_this_lens": "The bible's two scripts already cover the score split and the ₹70,989 bill; the spectator angle answers the hype question for Indian viewers specifically and is what the Indian comment sections are already joking about ('Legends watching without money'). It still gives a straight verdict on the game, using owner ratings instead of the review-bombed user score.",
+ "length_sec": 56,
+ "word_count": 147,
+ "hooks": [
+  {
+   "type": "question",
+   "vo": "Three weeks later, is GTA 6 actually worth the hype?",
+   "visual": "Creator to camera with a PS5 controller, GTA VI 'Out Now' trailer (_yl5ELcmugI) on a screen behind, under 3s",
+   "text_overlay": "3 weeks later: worth it?",
+   "bridge": "",
+   "why": "The exact question the viewer is searching for, with a timestamp that signals a considered answer."
+  },
+  {
+   "type": "stat",
+   "vo": "7.5 lakh PS5s in India. 19 million views on one stream.",
+   "visual": "Two number cards count up side by side in neon yellow: '~7.5 lakh PS5s (est.)' vs '19.1M views'",
+   "text_overlay": "7.5 lakh PS5s vs 19M views",
+   "bridge": "Is the game worth the hype? Yes. Critics gave it 99 on Metacritic, tied for the best-reviewed game ever.",
+   "why": "Two numbers that don't fit together; the gap begs an explanation."
+  },
+  {
+   "type": "contrarian",
+   "vo": "In India, GTA 6 is a spectator sport.",
+   "visual": "Creator on a couch watching a phone livestream, controller untouched on the table",
+   "text_overlay": "India watched it",
+   "bridge": "Is the game worth the hype? Yes. Critics gave it 99 on Metacritic, tied for the best-reviewed game ever.",
+   "why": "Reframes the biggest launch ever as something Indians mostly watched; feels true and a little cheeky."
+  },
+  {
+   "type": "story",
+   "vo": "Launch night, 19 November: a Delhi gaming cafe doubled its rate.",
+   "visual": "Neon text card '19 Nov, 12 am IST', then a cafe-style rate board flipping from ₹250 to ₹500",
+   "text_overlay": "₹250/hr to ₹500/hr",
+   "bridge": "Is the game worth the hype? Yes. Critics gave it 99 on Metacritic, tied for the best-reviewed game ever.",
+   "why": "A specific, local cold-open with a price jump viewers can feel."
+  },
+  {
+   "type": "visual",
+   "vo": "The game costs ₹5,999. Now watch the receipt grow.",
+   "visual": "Creator holds a ₹5,999 price tag; a printed receipt unrolls to ₹70,989 (PS5 Digital ₹64,990 + game)",
+   "text_overlay": "₹5,999... or ₹70,989?",
+   "bridge": "Is the game worth the hype? Yes. Critics gave it 99 on Metacritic, tied for the best-reviewed game ever.",
+   "why": "A prop gag with a reveal; works on mute and sets up the India money beat."
+  },
+  {
+   "type": "callout",
+   "vo": "If you've only watched GTA 6 on YouTube, you're not alone.",
+   "visual": "Phone screen recording of a YouTube GTA 6 stream with a 'you are here' arrow",
+   "text_overlay": "Only watched it? Same.",
+   "bridge": "Is the game worth the hype? Yes. Critics gave it 99 on Metacritic, tied for the best-reviewed game ever.",
+   "why": "Names the majority Indian experience without mocking it; viewers feel seen."
+  }
+ ],
+ "recommended_hook": 0,
+ "body": [
+  {
+   "t": "3-9s",
+   "vo": "The game, yes. Critics gave it 99 on Metacritic, tied for the best-reviewed game ever.",
+   "visual": "Screen-record the Metacritic page or Dexerto headline, highlight '99'",
+   "text_overlay": "Metacritic: 99"
+  },
+  {
+   "t": "9-17s",
+   "vo": "Skip the 5.6 user score. Metacritic doesn't check who owns the game. On the PlayStation Store, about 2.7 lakh buyers rate it 4.8 out of 5.",
+   "visual": "Split screen: Metacritic user 5.6 crossed out, PlayStation Store 4.8/5 card (KitGuru numbers), dated 'late Nov 2026'",
+   "text_overlay": "Buyers: 4.8/5"
+  },
+  {
+   "t": "17-23s",
+   "vo": "The real complaints: it's locked at 30fps, even on PS5 Pro, and the opening drags.",
+   "visual": "Digital Foundry 'Why Isn't GTA 6 A 60FPS Game?' (zzIwge_vV1o) clip under 5s with credit",
+   "text_overlay": "30fps. Slow start."
+  },
+  {
+   "t": "23-32s",
+   "vo": "Now India. The game costs ₹5,999, second-cheapest in the world. There's no PC version. A PS5 Digital costs ₹64,990.",
+   "visual": "Price tag animation: ₹5,999 small, ₹64,990 PS5 tag drops on top; 'No PC version' stamp",
+   "text_overlay": "Game ₹5,999. PS5 ₹64,990."
+  },
+  {
+   "t": "32-41s",
+   "vo": "India has an estimated 7.5 lakh PS5s. CarryMinati's launch stream has 19 million views. Mythpat's has 19 million too.",
+   "visual": "Screen-record the CarryMinati stream (irNhWMG560k) view counter dated on screen; Mythpat stream counter beside it",
+   "text_overlay": "~7.5 lakh PS5s vs 38M views"
+  },
+  {
+   "t": "41-48s",
+   "vo": "A Delhi cafe doubled its rate to ₹500 an hour. And 97 percent of Indian gamers play on phones.",
+   "visual": "Rate board flip ₹250 to ₹500; then a phone-in-hand shot with '97%' (Lumikai) overlay",
+   "text_overlay": "97% play on phones"
+  },
+  {
+   "t": "48-56s",
+   "vo": "So the hype was earned. In India, most of it played out on YouTube. Did you play GTA 6, or watch Carry play it?",
+   "visual": "Creator to camera, puts the controller down and picks up a phone",
+   "text_overlay": "Played it or watched it?"
+  }
+ ],
+ "full_vo": "Three weeks later, is GTA 6 actually worth the hype? The game, yes. Critics gave it 99 on Metacritic, tied for the best-reviewed game ever. Skip the 5.6 user score. Metacritic doesn't check who owns the game. On the PlayStation Store, about 2.7 lakh buyers rate it 4.8 out of 5. The real complaints: it's locked at 30fps, even on PS5 Pro, and the opening drags. Now India. The game costs ₹5,999, second-cheapest in the world. There's no PC version. A PS5 Digital costs ₹64,990. India has an estimated 7.5 lakh PS5s. CarryMinati's launch stream has 19 million views. Mythpat's has 19 million too. A Delhi cafe doubled its rate to ₹500 an hour. And 97 percent of Indian gamers play on phones. So the hype was earned. In India, most of it played out on YouTube. Did you play GTA 6, or watch Carry play it?",
+ "cta": "Did you play GTA 6, or watch Carry play it?",
+ "caption": "3 weeks after launch: critics say 99, PlayStation buyers say 4.8/5, and the real complaints are 30fps and a slow start. In India the game is cheap (₹5,999) but there's no PC version and a PS5 is ₹64,990. With an estimated 7.5 lakh PS5s in the country, most of us watched it on CarryMinati and Mythpat streams. Played or watched? 🎮\n\n#GTA6 #GTA6India #PS5India #GamingIndia #CarryMinati #Rockstar",
+ "fact_check": [
+  {
+   "claim": "GTA 6 launched 19 Nov 2026 on PS5 and Xbox Series X|S only; no PC version (today is 3 weeks after launch)",
+   "source_url": "https://www.aljazeera.com/news/2026/11/19/grand-theft-auto-vi-launches-to-rave-reviews-after-13-year-wait",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Metacritic critic score 99, tying Ocarina of Time for highest ever",
+   "source_url": "https://www.dexerto.com/gta/gta-6-is-the-joint-best-reviewed-game-of-the-all-time-3429300/",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Metacritic user score about 5.6; Metacritic doesn't verify ownership; PlayStation Store 4.8/5 from about 270,000 ratings",
+   "source_url": "https://www.kitguru.net/?p=752447",
+   "confidence": "solid"
+  },
+  {
+   "claim": "30fps cap on every console including PS5 Pro",
+   "source_url": "https://www.ynetnews.com/tech-and-digital/article/b142ougj7l",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Slow, tutorial-heavy opening flagged by reviews and players",
+   "source_url": "https://www.youtube.com/watch?v=Bhti3dZCtXM",
+   "confidence": "reported"
+  },
+  {
+   "claim": "India price ₹5,999 Standard; PS5 Digital ₹64,990",
+   "source_url": "https://www.businesstoday.in/technology/photo/gta-6-costs-rs5999-in-india-but-rs70989-if-you-dont-own-a-ps5-the-full-bill-570808-2026-12-02",
+   "confidence": "solid"
+  },
+  {
+   "claim": "India is the second-cheapest market for GTA 6 after Japan",
+   "source_url": "https://dailypioneer.com/technology/gta-vi-is-finally-here-but-can-india-afford-to-play-it",
+   "confidence": "reported"
+  },
+  {
+   "claim": "India's PS5 install base about 750,000 (industry estimate, no official figure)",
+   "source_url": "https://dailypioneer.com/technology/gta-vi-is-finally-here-but-can-india-afford-to-play-it",
+   "confidence": "estimate"
+  },
+  {
+   "claim": "CarryMinati's launch stream 19.1M views; Mythpat's 19.2M views (bible 'people' section; views, not unique viewers)",
+   "source_url": "https://www.youtube.com/watch?v=irNhWMG560k",
+   "confidence": "reported"
+  },
+  {
+   "claim": "Delhi's Immortal Gaming cafe raised hourly rate from ₹250 to ₹500 for launch",
+   "source_url": "https://www.outlookindia.com/national/gta-6-fever-how-india-is-experiencing-the-worlds-biggest-gaming-phenomenon",
+   "confidence": "reported"
+  },
+  {
+   "claim": "97% of surveyed Indian gamers play on smartphones (Lumikai 2024-25)",
+   "source_url": "https://www.outlookindia.com/national/gta-6-fever-how-india-is-experiencing-the-worlds-biggest-gaming-phenomenon",
+   "confidence": "reported"
+  }
+ ],
+ "shoot_notes": [
+  "Screen-record the CarryMinati and Mythpat stream view counters on posting day and update the VO if they've moved; the 19M stream figures sit only in the bible's people section, so the live counter is your proof.",
+  "Keep Rockstar and Digital Foundry clips under 5 seconds each, with commentary and credit; no licensed soundtrack songs as background.",
+  "Say 'estimated' for the 7.5 lakh PS5 figure on screen; never present it as official.",
+  "Recheck Metacritic user score, PlayStation Store rating and any official PC date (only rumoured for Q1 2027) before posting.",
+  "If anyone asks about PC downloads in comments, pin a warning: no official PC version exists and 'PC download' links are scams."
+ ]
+}

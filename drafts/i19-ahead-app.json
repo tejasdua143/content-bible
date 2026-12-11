@@ -1,0 +1,166 @@
+{
+ "id": "i19-ahead-app",
+ "working_title": "One push day with Ahead, the gym app almost nobody has found",
+ "lens": "Gym-floor POV",
+ "why_this_lens": "'Coolest' is a personal claim with no public buzz behind it, so the reel has to show the app working in a real session instead of asserting it. The bible's scripts used a designer teardown and logbook-vs-coach on screen recordings; a push-day walkthrough covers the same features in gym footage and ends on an honest catch.",
+ "length_sec": 56,
+ "word_count": 148,
+ "hooks": [
+  {
+   "type": "visual",
+   "vo": "Push day. My rest timer sits on my lock screen.",
+   "visual": "Gym floor POV: phone on the bench between sets, lock screen showing Ahead's Live Activity with set and rest timer counting down",
+   "text_overlay": "Rest timer. Lock screen.",
+   "bridge": "",
+   "why": "Real gym footage plus a small, slick detail lifters haven't seen in their own app."
+  },
+  {
+   "type": "stat",
+   "vo": "This gym app has 3 US ratings. Watch it work.",
+   "visual": "App Store listing of 'Ahead Training: AI Gym Coach', zoom on '3 Ratings' next to Hevy's 108K",
+   "text_overlay": "3 ratings. Hevy: 108K.",
+   "bridge": "",
+   "why": "A tiny number sparks 'what am I missing' and the urge to be early."
+  },
+  {
+   "type": "question",
+   "vo": "What if your gym app told you what to lift today?",
+   "visual": "Close-up of the set row: last time's numbers beside today's suggested weight in green pills (App Store screenshot 3, or own recording)",
+   "text_overlay": "What should I lift today?",
+   "bridge": "",
+   "why": "Every lifter asks this question at the rack."
+  },
+  {
+   "type": "contrarian",
+   "vo": "Most gym apps record your sets. That's the boring half.",
+   "visual": "Generic notes-app log of sets and reps, swiped away to reveal Ahead's post-workout analysis card",
+   "text_overlay": "Logging is the boring half",
+   "bridge": "",
+   "why": "Challenges the apps people already use and promises the missing half."
+  },
+  {
+   "type": "story",
+   "vo": "One developer in Argentina. 22 updates in ten months. This app.",
+   "visual": "Fast scroll through the App Store version history, v1.0.0 to v1.10.0",
+   "text_overlay": "1 developer. 22 updates.",
+   "bridge": "",
+   "why": "Indie-maker story makes viewers root for the app before they see it."
+  },
+  {
+   "type": "callout",
+   "vo": "If you still log your sets in Notes, watch this.",
+   "visual": "Creator at the rack holding a phone with a messy Notes list of sets",
+   "text_overlay": "Still logging in Notes?",
+   "bridge": "",
+   "why": "Calls out a habit many beginners share; they want the upgrade."
+  }
+ ],
+ "recommended_hook": 0,
+ "body": [
+  {
+   "t": "3-9s",
+   "vo": "It's called Ahead Training, an iPhone app from Argentina. Almost nobody has found it yet.",
+   "visual": "App icon and exact App Store name 'Ahead Training: AI Gym Coach' by Agustin Sandoval on screen",
+   "text_overlay": "Ahead Training (iPhone)"
+  },
+  {
+   "t": "9-17s",
+   "vo": "Open today's workout. Each exercise is a card with a looping form video and one cue, like elbows at 45 degrees.",
+   "visual": "Own screen recording of the exercise card carousel with form video and yellow cue (App Store screenshot 4 as backup)",
+   "text_overlay": "Form video + one cue"
+  },
+  {
+   "t": "17-24s",
+   "vo": "Under it, last session's numbers sit next to today's suggested weight. You know what to load before you touch the bar.",
+   "visual": "Set row with green pills, then creator loading plates on the bar",
+   "text_overlay": "Last time vs today"
+  },
+  {
+   "t": "24-30s",
+   "vo": "Between sets, your set and rest timer stay on the lock screen.",
+   "visual": "Phone on the bench, Live Activity counting down",
+   "text_overlay": "Live Activity on lock screen"
+  },
+  {
+   "t": "30-39s",
+   "vo": "After the session, it writes what improved, where volume dropped and what to change next time. Every Monday you get a weekly report.",
+   "visual": "Own recording of the post-session analysis screen; then the weekly report notification",
+   "text_overlay": "Analysis after every session"
+  },
+  {
+   "t": "39-47s",
+   "vo": "Then the leagues. Fifteen tiers up to Ahead Masters, ranked by strength for your bodyweight. Daily app opens earn nothing.",
+   "visual": "Rankings screen with podium and league badge (App Store screenshot 5)",
+   "text_overlay": "15 leagues, ranked by strength"
+  },
+  {
+   "t": "47-56s",
+   "vo": "The catch: 3 US ratings, no Android build right now, and prices differ by country, so check yours. Would you let an app pick your weights?",
+   "visual": "Creator to camera at the rack, Indian App Store paywall screen-recorded on filming day",
+   "text_overlay": "Would you trust it?"
+  }
+ ],
+ "full_vo": "Push day. My rest timer sits on my lock screen. It's called Ahead Training, an iPhone app from Argentina. Almost nobody has found it yet. Open today's workout. Each exercise is a card with a looping form video and one cue, like elbows at 45 degrees. Under it, last session's numbers sit next to today's suggested weight. You know what to load before you touch the bar. Between sets, your set and rest timer stay on the lock screen. After the session, it writes what improved, where volume dropped and what to change next time. Every Monday you get a weekly report. Then the leagues. Fifteen tiers up to Ahead Masters, ranked by strength for your bodyweight. Daily app opens earn nothing. The catch: 3 US ratings, no Android build right now, and prices differ by country, so check yours. Would you let an app pick your weights?",
+ "cta": "Would you let an app pick your weights?",
+ "caption": "Ahead Training: AI Gym Coach. One developer in Argentina, 22 updates since January, 3 ratings in the US. My pick for the best-looking gym tracker I've tried; iPhone only for now, and price depends on your store. Not sponsored. App weight suggestions are not medical advice. #GymApp #WorkoutTracker #FitnessApps #Ahead #GymTok #iPhoneApps",
+ "fact_check": [
+  {
+   "claim": "'Ahead Training: AI Gym Coach' by Agustin Sandoval, launched 13 Jan 2026",
+   "source_url": "https://itunes.apple.com/lookup?id=6753819031&country=us",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Developed in Argentina; Spanish-first website; biggest rating pocket is Argentina (18 ratings)",
+   "source_url": "https://itunes.apple.com/lookup?id=6753819031&country=ar",
+   "confidence": "reported"
+  },
+  {
+   "claim": "3 US App Store ratings (5.0); Hevy has 108,012",
+   "source_url": "https://itunes.apple.com/search?term=hevy&entity=software&country=us",
+   "confidence": "solid"
+  },
+  {
+   "claim": "22 releases between 13 Jan and 17 Oct 2026",
+   "source_url": "https://apps.apple.com/us/app/ahead-training-ai-gym-coach/id6753819031",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Exercise cards with looping form videos and cues; set row shows last time vs today's suggested weight",
+   "source_url": "https://apps.apple.com/us/app/ahead-training-ai-gym-coach/id6753819031",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Live Activities put workout tracking on the lock screen (v1.5.6, v1.6.0)",
+   "source_url": "https://apps.apple.com/us/app/ahead-training-ai-gym-coach/id6753819031",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Post-session analysis (improved, volume drops, adjustments) and weekly report every Monday",
+   "source_url": "https://apps.apple.com/us/app/ahead-training-ai-gym-coach/id6753819031",
+   "confidence": "solid"
+  },
+  {
+   "claim": "15 leagues up to Ahead Masters, ranked by strength relative to bodyweight, 'not from opening the app'",
+   "source_url": "https://apps.apple.com/us/app/ahead-training-ai-gym-coach/id6753819031",
+   "confidence": "solid"
+  },
+  {
+   "claim": "Android listing (com.agusandoval.ahead) returned 404 on 10 Dec 2026",
+   "source_url": "https://appgoblin.info/apps/com.agusandoval.ahead",
+   "confidence": "reported"
+  },
+  {
+   "claim": "Prices conflict across storefronts ($34.99/yr live US vs $199.99/yr snapshot)",
+   "source_url": "https://apps.apple.com/us/app/ahead-training-ai-gym-coach/id6753819031",
+   "confidence": "reported"
+  }
+ ],
+ "shoot_notes": [
+  "Confirm with the creator that this is the 'Ahead' they meant; show the exact store name and developer on screen so nobody lands on the emotions app.",
+  "Film one real push day with the app before posting; if the coach's suggestions or analysis look wrong, cut the praise in beats 3 and 5.",
+  "Screen-record the Indian App Store paywall on filming day. Check Google Play again: if the Android build is back, change 'no Android build right now'.",
+  "Get gym permission to film. Prefer own screen recordings over App Store marketing screenshots.",
+  "Disclose any deal in the caption. Keep the 'not medical advice' line in the caption; the listing carries the same disclaimer.",
+  "Re-check the US rating count on posting day; if it has grown, update hook 2 and the catch line."
+ ]
+}
